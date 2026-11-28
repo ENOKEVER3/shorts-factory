@@ -1,30 +1,8 @@
 {
-  "generated_at": "2026-11-27T22:04:03.799661+00:00",
-  "start_date": "2026-11-27",
-  "end_date": "2026-12-26",
+  "generated_at": "2026-11-28T15:30:53.428771+00:00",
+  "start_date": "2026-11-28",
+  "end_date": "2026-12-27",
   "items": [
-    {
-      "date": "2026-11-27",
-      "slot": "afternoon",
-      "hour_utc": 16,
-      "script_id": "c-005-undersea-cables",
-      "title": "How the internet crosses the ocean floor",
-      "theme": "curiosity",
-      "ending": "Next time a video loads, remember it may have crossed an ocean floor.",
-      "ending_type": "payoff",
-      "status": "ready"
-    },
-    {
-      "date": "2026-11-27",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "v3-033-can-humans-regrow-a-whole-limb",
-      "title": "Can humans regrow a whole limb?",
-      "theme": "biology",
-      "ending": "Which structure sounds hardest to reconnect: nerves or blood vessels?",
-      "ending_type": "question",
-      "status": "ready"
-    },
     {
       "date": "2026-11-28",
       "slot": "afternoon",
@@ -34,7 +12,7 @@
       "theme": "future-tech",
       "ending": "Which would you trade first: faster charging or longer battery life?",
       "ending_type": "question",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-11-28",
@@ -660,6 +638,28 @@
       "title": "What Is an Algorithm? The YouTube and TikTok Version",
       "theme": "ai",
       "ending": "Comment what AI word confuses you most.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-27",
+      "slot": "afternoon",
+      "hour_utc": 16,
+      "script_id": "f-004-jobs-fired",
+      "title": "Why Apple fired Steve Jobs and then begged him back",
+      "theme": "founders",
+      "ending": "Can losing everything be the start of something bigger?",
+      "ending_type": "question",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-27",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "s034-robots-in-the-operating-room",
+      "title": "Robots in the Operating Room",
+      "theme": "biology",
+      "ending": "For now, the surgeon is still firmly in charge.",
       "ending_type": "payoff",
       "status": "planned"
     }
