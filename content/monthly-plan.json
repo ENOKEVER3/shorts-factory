@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:30:53.428771+00:00",
+  "generated_at": "2026-11-28T18:19:29.573344+00:00",
   "start_date": "2026-11-28",
   "end_date": "2026-12-27",
   "items": [
@@ -23,7 +23,7 @@
       "theme": "curiosity",
       "ending": "Knowing this, would you still take a spacewalk?",
       "ending_type": "question",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-11-29",
