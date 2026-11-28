@@ -1275,5 +1275,533 @@
       "volcano",
       "Iceland"
     ]
+  },
+  {
+    "id": "c-021-photos-upload",
+    "kind": "curiosity",
+    "title": "Where your photos really go when you upload them",
+    "theme": "curiosity",
+    "sentences": [
+      "You take a photo, tap upload, and it feels like it floats into the cloud.",
+      "But the cloud is not in the sky. It is a building full of computers.",
+      "Your photo travels as light through fibre cables to a data centre.",
+      "There it is split into pieces and written onto hard drives or solid state drives.",
+      "Big providers usually keep extra copies, often in more than one location.",
+      "So if one drive fails, your photo can be rebuilt from the other pieces.",
+      "These buildings need so much power and cooling that some sit next to rivers or in cold countries.",
+      "So when you delete a photo, how many copies do you think are really gone?"
+    ],
+    "visuals": [
+      "a hand holding a phone taking a photo",
+      "rows of servers in a data center",
+      "glowing fibre optic cables",
+      "close up of a hard drive",
+      "aerial view of a large data center building",
+      "technician replacing a server drive",
+      "cooling towers and pipes in a data center",
+      "person looking at phone gallery"
+    ],
+    "photos": [
+      {
+        "source": "stock",
+        "query": "phone taking photo"
+      },
+      {
+        "source": "stock",
+        "query": "data center servers"
+      },
+      {
+        "source": "stock",
+        "query": "fiber optic cable light"
+      },
+      {
+        "source": "stock",
+        "query": "hard drive closeup"
+      },
+      {
+        "source": "stock",
+        "query": "data center aerial"
+      },
+      {
+        "source": "stock",
+        "query": "technician server rack"
+      },
+      {
+        "source": "stock",
+        "query": "data center cooling"
+      },
+      {
+        "source": "stock",
+        "query": "person scrolling phone"
+      }
+    ],
+    "tags": [
+      "cloud storage",
+      "data center",
+      "where photos go",
+      "hidden infrastructure"
+    ]
+  },
+  {
+    "id": "c-022-flush-water",
+    "kind": "curiosity",
+    "title": "Where your water really goes when you flush",
+    "theme": "curiosity",
+    "sentences": [
+      "Every time you flush, the water vanishes in seconds. But where does it go?",
+      "In most cities it joins a hidden river of pipes under the streets.",
+      "Gravity and pump stations push it, sometimes for many kilometres, to a treatment plant.",
+      "First, screens pull out wipes, rags and anything that should never have been flushed.",
+      "Then huge tanks let heavy solids sink to the bottom.",
+      "Next, trillions of bacteria are given air so they can eat much of what is left.",
+      "The cleaned water is usually released into a river or the sea, and some cities reuse it.",
+      "Did you know your flush might end up in someone else's river?"
+    ],
+    "visuals": [
+      "toilet water swirling",
+      "large underground sewer tunnel",
+      "industrial pumps and pipes",
+      "screening machine removing debris",
+      "round settling tanks seen from above",
+      "bubbling aeration tank",
+      "clean water flowing from an outlet into a river",
+      "river flowing through a city"
+    ],
+    "photos": [
+      {
+        "source": "stock",
+        "query": "toilet flush"
+      },
+      {
+        "source": "stock",
+        "query": "sewer tunnel"
+      },
+      {
+        "source": "stock",
+        "query": "pump station pipes"
+      },
+      {
+        "source": "stock",
+        "query": "wastewater screen debris"
+      },
+      {
+        "source": "stock",
+        "query": "wastewater treatment tanks aerial"
+      },
+      {
+        "source": "stock",
+        "query": "aeration tank bubbles"
+      },
+      {
+        "source": "stock",
+        "query": "river water outlet"
+      },
+      {
+        "source": "stock",
+        "query": "city river aerial"
+      }
+    ],
+    "tags": [
+      "wastewater",
+      "sewage treatment",
+      "where does it go",
+      "hidden infrastructure"
+    ]
+  },
+  {
+    "id": "c-023-liver-regrow",
+    "kind": "curiosity",
+    "title": "Can humans regrow an organ? Your liver can",
+    "theme": "biology",
+    "sentences": [
+      "Humans cannot regrow an arm. But one organ inside you can rebuild itself.",
+      "It is your liver.",
+      "Surgeons can remove a large part of a healthy liver, and the rest grows back toward its full size.",
+      "It does not regrow its original shape. The remaining lobes swell and multiply their cells.",
+      "Much of that regrowth can happen within weeks.",
+      "That is why a living person can donate part of their liver to someone else.",
+      "Both pieces can grow, in the donor and in the patient.",
+      "So if the liver can do it, why can't the rest of us? What do you think?"
+    ],
+    "visuals": [
+      "anatomy model of a human torso",
+      "medical illustration of the liver",
+      "surgeons operating in a bright theatre",
+      "microscope view of cells",
+      "calendar and hospital recovery room",
+      "two hospital beds side by side",
+      "doctor reviewing a scan",
+      "scientist looking through a microscope"
+    ],
+    "photos": [
+      {
+        "source": "stock",
+        "query": "human anatomy model"
+      },
+      {
+        "source": "stock",
+        "query": "liver anatomy"
+      },
+      {
+        "source": "stock",
+        "query": "surgeons operating room"
+      },
+      {
+        "source": "stock",
+        "query": "cells under microscope"
+      },
+      {
+        "source": "stock",
+        "query": "hospital recovery room"
+      },
+      {
+        "source": "stock",
+        "query": "hospital beds"
+      },
+      {
+        "source": "stock",
+        "query": "doctor looking at scan"
+      },
+      {
+        "source": "stock",
+        "query": "scientist microscope lab"
+      }
+    ],
+    "tags": [
+      "liver regeneration",
+      "human body",
+      "can humans regrow",
+      "organ transplant"
+    ]
+  },
+  {
+    "id": "c-024-cold-battery",
+    "kind": "curiosity",
+    "title": "Why your phone battery dies faster in the cold",
+    "theme": "curiosity",
+    "sentences": [
+      "Your phone says 40 percent, you step into the cold, and suddenly it shuts down.",
+      "The battery did not lose its charge. It lost its speed.",
+      "Inside, lithium ions have to move through a liquid between two layers.",
+      "Cold makes that liquid thicker and the chemical reactions slower.",
+      "So the battery cannot deliver power fast enough, and the phone protects itself by switching off.",
+      "Warm it up, and much of that missing charge often comes back.",
+      "Charging a very cold lithium battery can damage it, which is why phones may refuse to charge.",
+      "Has your phone ever died on you in the cold?"
+    ],
+    "visuals": [
+      "phone in a gloved hand in snow",
+      "close up of a phone battery",
+      "laboratory chemistry liquid",
+      "frost forming on glass",
+      "a black phone screen",
+      "hands holding a phone near a warm cup",
+      "phone plugged into charger",
+      "person in winter street looking at phone"
+    ],
+    "photos": [
+      {
+        "source": "stock",
+        "query": "phone snow glove"
+      },
+      {
+        "source": "stock",
+        "query": "lithium battery closeup"
+      },
+      {
+        "source": "stock",
+        "query": "battery laboratory"
+      },
+      {
+        "source": "stock",
+        "query": "frost crystals"
+      },
+      {
+        "source": "stock",
+        "query": "phone black screen"
+      },
+      {
+        "source": "stock",
+        "query": "phone warm coffee"
+      },
+      {
+        "source": "stock",
+        "query": "phone charging cable"
+      },
+      {
+        "source": "stock",
+        "query": "winter street phone"
+      }
+    ],
+    "tags": [
+      "phone battery",
+      "cold weather",
+      "why does",
+      "lithium ion"
+    ]
+  },
+  {
+    "id": "c-025-human-hibernate",
+    "kind": "curiosity",
+    "title": "Can humans hibernate like bears?",
+    "theme": "biology",
+    "sentences": [
+      "Bears can sleep through winter. Could a human do the same?",
+      "Right now, no. Humans have no natural hibernation.",
+      "But doctors already cool some patients' bodies on purpose to protect the brain after cardiac arrest.",
+      "Lowering body temperature slows the body's need for oxygen.",
+      "Space agencies are studying whether a hibernation-like state could help astronauts on long missions.",
+      "Fewer meals, less waste, and maybe less boredom on the way to Mars.",
+      "The hard part is waking up safely, with strong muscles and bones.",
+      "Would you sleep for months to reach another planet?"
+    ],
+    "visuals": [
+      "bear sleeping in a den",
+      "person sleeping in a dark room",
+      "hospital intensive care monitor",
+      "thermometer showing low temperature",
+      "astronaut inside a spacecraft",
+      "Mars surface",
+      "astronaut exercising in orbit",
+      "spacecraft heading into deep space"
+    ],
+    "photos": [
+      {
+        "source": "stock",
+        "query": "bear sleeping"
+      },
+      {
+        "source": "stock",
+        "query": "person sleeping dark"
+      },
+      {
+        "source": "stock",
+        "query": "intensive care unit"
+      },
+      {
+        "source": "stock",
+        "query": "thermometer cold"
+      },
+      {
+        "source": "nasa",
+        "query": "astronaut sleeping station"
+      },
+      {
+        "source": "nasa",
+        "query": "mars surface"
+      },
+      {
+        "source": "nasa",
+        "query": "astronaut exercise iss"
+      },
+      {
+        "source": "nasa",
+        "query": "spacecraft deep space"
+      }
+    ],
+    "tags": [
+      "hibernation",
+      "human body",
+      "space travel",
+      "can humans"
+    ]
+  },
+  {
+    "id": "c-026-airplane-mode",
+    "kind": "curiosity",
+    "title": "What airplane mode really does to your phone",
+    "theme": "curiosity",
+    "sentences": [
+      "Every flight, you are asked to switch on airplane mode. But what does it actually turn off?",
+      "Your phone is constantly talking to cell towers, even when you are not using it.",
+      "Airplane mode shuts off that cellular radio, and usually Wi-Fi and Bluetooth too.",
+      "At high speed, a phone can keep searching for towers and pushing out signals.",
+      "Regulators worried those signals could add interference to radios and cockpit headsets.",
+      "Many airlines now let you turn Wi-Fi back on for onboard internet.",
+      "Bonus: with the radios off, your phone charges faster and the battery lasts longer.",
+      "Do you actually switch it on, or not?"
+    ],
+    "visuals": [
+      "airplane cabin with passengers",
+      "cell tower against the sky",
+      "phone settings screen",
+      "airplane flying above clouds",
+      "pilots in a cockpit",
+      "person using laptop on a plane",
+      "phone battery icon full",
+      "plane window at sunset"
+    ],
+    "photos": [
+      {
+        "source": "stock",
+        "query": "airplane cabin passengers"
+      },
+      {
+        "source": "stock",
+        "query": "cell tower"
+      },
+      {
+        "source": "stock",
+        "query": "phone settings"
+      },
+      {
+        "source": "stock",
+        "query": "airplane above clouds"
+      },
+      {
+        "source": "stock",
+        "query": "airplane cockpit pilots"
+      },
+      {
+        "source": "stock",
+        "query": "laptop on airplane"
+      },
+      {
+        "source": "stock",
+        "query": "phone charging"
+      },
+      {
+        "source": "stock",
+        "query": "airplane window sunset"
+      }
+    ],
+    "tags": [
+      "airplane mode",
+      "phone settings",
+      "how it works",
+      "flying"
+    ]
+  },
+  {
+    "id": "c-027-teeth-heal",
+    "kind": "curiosity",
+    "title": "Why your bones heal but your teeth can't",
+    "theme": "biology",
+    "sentences": [
+      "Break a bone and it can heal. Chip a tooth and it stays chipped. Why?",
+      "Bone is alive. It is packed with cells that tear down and rebuild it all the time.",
+      "After a break, the body builds a bridge of new tissue and slowly turns it into bone.",
+      "Tooth enamel is the hardest material in your body, but it has no living cells.",
+      "The cells that made your enamel are lost once the tooth comes through the gum.",
+      "Saliva and fluoride can repair tiny early weak spots, but they cannot rebuild a broken piece.",
+      "Scientists are now testing materials that try to grow enamel-like crystals.",
+      "If we could regrow teeth, would dentists disappear?"
+    ],
+    "visuals": [
+      "x-ray of a broken arm",
+      "microscope view of bone tissue",
+      "doctor looking at x-rays",
+      "close up of a human smile",
+      "dental model of a tooth",
+      "dentist examining teeth",
+      "scientist in a lab",
+      "dental chair in a clinic"
+    ],
+    "photos": [
+      {
+        "source": "stock",
+        "query": "x-ray broken bone"
+      },
+      {
+        "source": "stock",
+        "query": "bone tissue microscope"
+      },
+      {
+        "source": "stock",
+        "query": "doctor x-ray"
+      },
+      {
+        "source": "stock",
+        "query": "teeth closeup"
+      },
+      {
+        "source": "stock",
+        "query": "tooth model"
+      },
+      {
+        "source": "stock",
+        "query": "dentist examining"
+      },
+      {
+        "source": "stock",
+        "query": "scientist lab"
+      },
+      {
+        "source": "stock",
+        "query": "dental chair"
+      }
+    ],
+    "tags": [
+      "teeth",
+      "enamel",
+      "human body",
+      "why can't"
+    ]
+  },
+  {
+    "id": "c-028-light-switch",
+    "kind": "curiosity",
+    "title": "Where your electricity really comes from when you flip a switch",
+    "theme": "curiosity",
+    "sentences": [
+      "You flip a switch and the light is on instantly. But that power was made less than a second ago.",
+      "Big power grids cannot store much electricity, so it must be made as it is used.",
+      "Every second, operators balance power plants against millions of homes.",
+      "When everyone boils a kettle at once, extra power has to appear fast.",
+      "That power can come from gas, nuclear, hydro, wind or solar, sometimes far away.",
+      "It travels at very high voltage, then substations step it down for your street.",
+      "If supply and demand drift too far apart, parts of a grid can black out.",
+      "So who do you think keeps your lights on at 3 a.m.?"
+    ],
+    "visuals": [
+      "hand flipping a light switch",
+      "high voltage power lines at dusk",
+      "grid control room with screens",
+      "kettle boiling steam",
+      "wind turbines and solar panels",
+      "electrical substation",
+      "city skyline during a blackout",
+      "city lights at night from above"
+    ],
+    "photos": [
+      {
+        "source": "stock",
+        "query": "light switch"
+      },
+      {
+        "source": "stock",
+        "query": "power lines sunset"
+      },
+      {
+        "source": "stock",
+        "query": "power control room"
+      },
+      {
+        "source": "stock",
+        "query": "kettle steam"
+      },
+      {
+        "source": "stock",
+        "query": "wind turbines solar"
+      },
+      {
+        "source": "stock",
+        "query": "electrical substation"
+      },
+      {
+        "source": "stock",
+        "query": "city blackout night"
+      },
+      {
+        "source": "nasa",
+        "query": "city lights night from space"
+      }
+    ],
+    "tags": [
+      "power grid",
+      "electricity",
+      "hidden infrastructure",
+      "how it works"
+    ]
   }
 ]
