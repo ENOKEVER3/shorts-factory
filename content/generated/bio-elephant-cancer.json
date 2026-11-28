@@ -1,0 +1,57 @@
+{
+ "id": "bio-elephant-cancer",
+ "kind": "curiosity",
+ "theme": "biology",
+ "title": "Why don't elephants get cancer like humans do?",
+ "sentences": [
+  "An elephant has about a hundred times more cells than you, so by simple math it should get cancer far more often.",
+  "But elephants rarely die of cancer: one study estimated under five percent, compared with roughly eleven to twenty-five percent of people.",
+  "Scientists call this Peto's paradox: bigger, longer-lived animals do not get more cancer.",
+  "Part of the answer is a guardian gene called TP53, which helps cells respond to damaged DNA.",
+  "Humans carry one copy of it, but elephants carry about twenty, including extra backup versions.",
+  "In lab tests, damaged elephant cells were more likely to destroy themselves before they could turn dangerous.",
+  "Researchers are studying whether that defense could ever help people, but it is not a cancer cure today.",
+  "So if self-destructing cells protect elephants, what would that same switch cost a human body?"
+ ],
+ "visuals": [
+  "Real photograph of an African elephant walking in the savannah",
+  "Real photograph of an elderly elephant herd",
+  "Real photograph of an elephant beside a small animal for size comparison",
+  "Real photograph of a DNA model in a laboratory",
+  "Real photograph of elephant close up, skin and eye",
+  "Real photograph of a scientist at a microscope",
+  "Real photograph of cancer research laboratory with test tubes",
+  "Real photograph of an elephant family at sunset"
+ ],
+ "photos": [
+  {"source": "stock", "query": "african elephant savanna"},
+  {"source": "stock", "query": "elephant herd"},
+  {"source": "stock", "query": "elephant and mouse"},
+  {"source": "stock", "query": "dna model laboratory"},
+  {"source": "stock", "query": "elephant close up"},
+  {"source": "stock", "query": "scientist microscope laboratory"},
+  {"source": "stock", "query": "cancer research laboratory"},
+  {"source": "stock", "query": "elephants sunset"}
+ ],
+ "tags": [
+  "why dont elephants get cancer",
+  "elephant cancer resistance",
+  "petos paradox explained",
+  "tp53 gene elephants",
+  "animals that dont get cancer",
+  "cancer biology",
+  "human vs animal biology"
+ ],
+ "sources": [
+  {"url": "https://jamanetwork.com/journals/jama/fullarticle/2456041", "supports": "Abegglen et al. 2015: elephant cancer mortality estimate 4.81% vs 11-25% in humans; ~20 TP53 copies; enhanced apoptosis after DNA damage."},
+  {"url": "https://elifesciences.org/articles/11994", "supports": "Sulak et al. 2016: TP53 retrogenes in elephants contribute to enhanced DNA-damage response."},
+  {"url": "https://royalsocietypublishing.org/doi/10.1098/rstb.2014.0198", "supports": "Peto's paradox: cancer risk does not scale with body size and lifespan across species."}
+ ],
+ "fact_checked_on": "2026-11-28",
+ "fact_check_notes": [
+  "Elephants have ~20 TP53 gene copies (one main gene plus retrogenes), i.e. about 40 alleles; never say 40 genes.",
+  "The under-5% figure is a cancer mortality estimate from zoo elephant data, not proof elephants never get cancer.",
+  "Do not claim elephant cells never repair DNA; the finding is a stronger apoptosis response in lab tests.",
+  "No elephant-derived treatment is an approved human cancer therapy."
+ ]
+}
