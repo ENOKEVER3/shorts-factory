@@ -1,3 +1,133 @@
 {
-  "items": []
+  "items": [
+    {
+      "script_id": "s-006-hiroshima-vs-nature",
+      "run_id": "46278877492",
+      "created_at": "2026-11-29T15:33:23+00:00",
+      "script": {
+        "id": "s-006-hiroshima-vs-nature",
+        "kind": "cinematic",
+        "title": "Hiroshima versus the forces of nature",
+        "theme": "space",
+        "sentences": [
+          "On the sixth of August 1945, an atomic bomb destroyed Hiroshima and killed tens of thousands of people.",
+          "Its blast equalled about fifteen thousand tonnes of TNT.",
+          "It changed history, but it did not change the planet's orbit, climate or magnetic field.",
+          "Nature works on a far larger scale.",
+          "The 1815 Tambora eruption caused a year without a summer across parts of the world.",
+          "A single strong hurricane can release more energy than all the world's weapons combined.",
+          "The real lasting damage of Hiroshima was human, carried by survivors for generations.",
+          "What should we never forget about that day?"
+        ],
+        "visuals": [
+          "a quiet memorial dome standing under a grey sky",
+          "a single small flash of light seen from far away",
+          "calm blue Earth turning slowly in space",
+          "a huge volcanic ash plume rising over the clouds",
+          "snow falling on summer crops in an old farm field",
+          "the swirling eye of a giant hurricane seen from orbit",
+          "paper cranes and candles floating on a dark river at night",
+          "a single white paper crane on dark water"
+        ],
+        "photos": [
+          {
+            "source": "pexels",
+            "query": "quiet memorial dome standing under grey sky"
+          },
+          {
+            "source": "pexels",
+            "query": "single small flash light seen from far away"
+          },
+          {
+            "source": "nasa",
+            "query": "blue marble earth"
+          },
+          {
+            "source": "nasa",
+            "query": "volcano eruption from space"
+          },
+          {
+            "source": "pexels",
+            "query": "snow falling on summer crops old farm field"
+          },
+          {
+            "source": "nasa",
+            "query": "hurricane from space"
+          },
+          {
+            "source": "pexels",
+            "query": "paper cranes candles floating on dark river at night"
+          },
+          {
+            "source": "pexels",
+            "query": "single white paper crane on dark water"
+          }
+        ],
+        "tags": [
+          "Hiroshima",
+          "atomic bomb",
+          "volcano",
+          "history and science"
+        ],
+        "_sources": [
+          "licensed photo (still, animated)",
+          "nearest real picture held",
+          "NASA 3D Earth model (orbit, explanatory time-compressed motion)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)"
+        ],
+        "_credits": [
+          "Photo by Roméo A. on Unsplash",
+          "\"Most Amazing High Definition Image of Earth - Blue Marble 2012\" - NASA (public domain)",
+          "\"Eruption of Kliuchevskoi volcano\" - NASA (public domain)",
+          "Photo by NIR HIMI on Unsplash",
+          "\"Hurricane Matthew from Space\" - NASA (public domain)",
+          "Image by JillWellington on Pixabay",
+          "Image by asundermeier on Pixabay",
+          "Earth mesh and geographic texture: NASA 3D Resources (public domain)"
+        ],
+        "_photo_queries": [
+          {
+            "source": "pexels",
+            "query": "quiet memorial dome standing under grey sky"
+          },
+          {
+            "source": "pexels",
+            "query": "single small flash light seen from far away"
+          },
+          {
+            "source": "nasa",
+            "query": "blue marble earth"
+          },
+          {
+            "source": "nasa",
+            "query": "volcano eruption from space"
+          },
+          {
+            "source": "pexels",
+            "query": "snow falling on summer crops old farm field"
+          },
+          {
+            "source": "nasa",
+            "query": "hurricane from space"
+          },
+          {
+            "source": "pexels",
+            "query": "paper cranes candles floating on dark river at night"
+          },
+          {
+            "source": "pexels",
+            "query": "single white paper crane on dark water"
+          }
+        ],
+        "_photo_seconds": 2.62,
+        "_voice": "kokoro",
+        "_captions": "whisper word timing",
+        "_production_seconds": 65.53
+      }
+    }
+  ]
 }

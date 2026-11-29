@@ -1,30 +1,8 @@
 {
-  "generated_at": "2026-11-28T21:00:37.104572+00:00",
-  "start_date": "2026-11-28",
-  "end_date": "2026-12-27",
+  "generated_at": "2026-11-29T15:33:23.841725+00:00",
+  "start_date": "2026-11-29",
+  "end_date": "2026-12-28",
   "items": [
-    {
-      "date": "2026-11-28",
-      "slot": "afternoon",
-      "hour_utc": 16,
-      "script_id": "v3-034-why-a-battery-breakthrough-needs-more-than-capacity",
-      "title": "Why a battery breakthrough needs more than capacity",
-      "theme": "future-tech",
-      "ending": "Which would you trade first: faster charging or longer battery life?",
-      "ending_type": "question",
-      "status": "ready"
-    },
-    {
-      "date": "2026-11-28",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "c-006-vacuum-body",
-      "title": "What really happens to a human body in space without a suit",
-      "theme": "curiosity",
-      "ending": "Knowing this, would you still take a spacewalk?",
-      "ending_type": "question",
-      "status": "ready"
-    },
     {
       "date": "2026-11-29",
       "slot": "afternoon",
@@ -34,7 +12,7 @@
       "theme": "space",
       "ending": "What should we never forget about that day?",
       "ending_type": "question",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-11-29",
@@ -661,6 +639,28 @@
       "theme": "biology",
       "ending": "For now, the surgeon is still firmly in charge.",
       "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "afternoon",
+      "hour_utc": 16,
+      "script_id": "f-005-spacex-fourth",
+      "title": "Why SpaceX almost died on its fourth launch",
+      "theme": "founders",
+      "ending": "Would you have bet everything on attempt number four?",
+      "ending_type": "question",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "c-023-liver-regrow",
+      "title": "Can humans regrow an organ? Your liver can",
+      "theme": "biology",
+      "ending": "So if the liver can do it, why can't the rest of us? What do you think?",
+      "ending_type": "question",
       "status": "planned"
     }
   ]
