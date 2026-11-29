@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:33:23.841725+00:00",
+  "generated_at": "2026-11-29T18:45:48.862584+00:00",
   "start_date": "2026-11-29",
   "end_date": "2026-12-28",
   "items": [
@@ -23,7 +23,7 @@
       "theme": "planet",
       "ending": "Would you fund better asteroid searches or a faster response spacecraft first?",
       "ending_type": "question",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-11-30",
