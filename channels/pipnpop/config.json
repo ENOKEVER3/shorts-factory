@@ -1,0 +1,23 @@
+{
+  "channel_name": "Pip & Pop",
+  "expected_channel_id": "UCWh0qTM8cB4rHugjUts37kA",
+  "handle": "@pipnpopkids",
+  "publishing_enabled": false,
+  "production_mode": "approved_2d_episode",
+  "generate_scripts": false,
+  "themes": ["kids-adventure"],
+  "category_id": "1",
+  "language": "en",
+  "made_for_kids": true,
+  "privacy_status": "private",
+  "target_duration_seconds": 300,
+  "video": {"width": 1920, "height": 1080, "fps": 24},
+  "season_count": 50,
+  "default_episodes_per_season": 12,
+  "allowed_episodes_per_season": [12, 15, 22],
+  "secrets": {
+    "client_id": "PIPPOP_YT_CLIENT_ID",
+    "client_secret": "PIPPOP_YT_CLIENT_SECRET",
+    "refresh_token": "PIPPOP_YT_REFRESH_TOKEN"
+  }
+}

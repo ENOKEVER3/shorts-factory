@@ -1,0 +1,412 @@
+{
+  "series": "Pip & Pop!",
+  "naming_rules": {
+    "episode_code": "S{season:02d}E{episode:02d}",
+    "youtube_title": "Pip & Pop! 🌟 S{SS}E{EE}: {Episode Title} | Cartoon for Kids",
+    "title_max_chars": 100,
+    "tags_max_chars": 500,
+    "first_three_hashtags": [
+      "#PipAndPop",
+      "#KidsCartoon",
+      "#S{SS}E{EE}"
+    ],
+    "playlist": "Pip & Pop! Season {N}: {Season Name}",
+    "season_sizes": "12 episodes normally; 15 or 22 in special seasons; seasons 1-50",
+    "category": "Film & Animation",
+    "made_for_kids": true,
+    "language": "en"
+  },
+  "seasons": [
+    {
+      "season": 1,
+      "name": "The Whispering Valley",
+      "episode_count": 12,
+      "episodes": [
+        {
+          "code": "S01E01",
+          "season": 1,
+          "episode": 1,
+          "title": "The Lost Star",
+          "youtube_title": "Pip & Pop! 🌟 S01E01: The Lost Star | Cartoon for Kids",
+          "summary": "Pip and Barnaby find Pop, a glowing star creature who fell from the sky.",
+          "description": "Pip and Barnaby find Pop, a glowing star creature who fell from the sky. Watch Pip & Pop! Season 1, Episode 1: The Lost Star 🌟\n\nPip & Pop! is an original 2D animated series about 10-year-old inventor Pip, gentle Barnaby and Pop, a bouncy star creature. Each 5-minute episode is about friendship, curiosity and teamwork.\n\nAll characters, music and sound are original.\n\n#PipAndPop #KidsCartoon #S01E01",
+          "hashtags": [
+            "#PipAndPop",
+            "#KidsCartoon",
+            "#S01E01"
+          ],
+          "tags": [
+            "the lost star",
+            "pip and pop season 1 episode 1",
+            "pip and pop s01e01",
+            "lost star cartoon",
+            "star creature",
+            "pip and pop",
+            "pip and pop cartoon",
+            "kids cartoon",
+            "2d animation",
+            "animation for kids",
+            "5 minute cartoon",
+            "cartoon for kids",
+            "family friendly cartoon",
+            "original cartoon",
+            "bedtime cartoon"
+          ],
+          "playlist": "Pip & Pop! Season 1: The Whispering Valley"
+        },
+        {
+          "code": "S01E02",
+          "season": 1,
+          "episode": 2,
+          "title": "The Bubble Glider",
+          "youtube_title": "Pip & Pop! 🌟 S01E02: The Bubble Glider | Cartoon for Kids",
+          "summary": "Pip's bubble glider floats away with Flick aboard.",
+          "description": "Pip's bubble glider floats away with Flick aboard. Watch Pip & Pop! Season 1, Episode 2: The Bubble Glider 🌟\n\nPip & Pop! is an original 2D animated series about 10-year-old inventor Pip, gentle Barnaby and Pop, a bouncy star creature. Each 5-minute episode is about friendship, curiosity and teamwork.\n\nAll characters, music and sound are original.\n\n#PipAndPop #KidsCartoon #S01E02",
+          "hashtags": [
+            "#PipAndPop",
+            "#KidsCartoon",
+            "#S01E02"
+          ],
+          "tags": [
+            "the bubble glider",
+            "pip and pop season 1 episode 2",
+            "pip and pop s01e02",
+            "bubble cartoon",
+            "flying invention",
+            "pip and pop",
+            "pip and pop cartoon",
+            "kids cartoon",
+            "2d animation",
+            "animation for kids",
+            "5 minute cartoon",
+            "cartoon for kids",
+            "family friendly cartoon",
+            "original cartoon",
+            "bedtime cartoon"
+          ],
+          "playlist": "Pip & Pop! Season 1: The Whispering Valley"
+        },
+        {
+          "code": "S01E03",
+          "season": 1,
+          "episode": 3,
+          "title": "The Singing Crystal",
+          "youtube_title": "Pip & Pop! 🌟 S01E03: The Singing Crystal | Cartoon for Kids",
+          "summary": "A cave crystal's song keeps the valley awake; the friends find harmony.",
+          "description": "A cave crystal's song keeps the valley awake; the friends find harmony. Watch Pip & Pop! Season 1, Episode 3: The Singing Crystal 🌟\n\nPip & Pop! is an original 2D animated series about 10-year-old inventor Pip, gentle Barnaby and Pop, a bouncy star creature. Each 5-minute episode is about friendship, curiosity and teamwork.\n\nAll characters, music and sound are original.\n\n#PipAndPop #KidsCartoon #S01E03",
+          "hashtags": [
+            "#PipAndPop",
+            "#KidsCartoon",
+            "#S01E03"
+          ],
+          "tags": [
+            "the singing crystal",
+            "pip and pop season 1 episode 3",
+            "pip and pop s01e03",
+            "music cartoon",
+            "singing crystal",
+            "pip and pop",
+            "pip and pop cartoon",
+            "kids cartoon",
+            "2d animation",
+            "animation for kids",
+            "5 minute cartoon",
+            "cartoon for kids",
+            "family friendly cartoon",
+            "original cartoon",
+            "bedtime cartoon"
+          ],
+          "playlist": "Pip & Pop! Season 1: The Whispering Valley"
+        },
+        {
+          "code": "S01E04",
+          "season": 1,
+          "episode": 4,
+          "title": "Barnaby's Big Footprint",
+          "youtube_title": "Pip & Pop! 🌟 S01E04: Barnaby's Big Footprint | Cartoon for Kids",
+          "summary": "Barnaby is mistaken for a mythical forest giant.",
+          "description": "Barnaby is mistaken for a mythical forest giant. Watch Pip & Pop! Season 1, Episode 4: Barnaby's Big Footprint 🌟\n\nPip & Pop! is an original 2D animated series about 10-year-old inventor Pip, gentle Barnaby and Pop, a bouncy star creature. Each 5-minute episode is about friendship, curiosity and teamwork.\n\nAll characters, music and sound are original.\n\n#PipAndPop #KidsCartoon #S01E04",
+          "hashtags": [
+            "#PipAndPop",
+            "#KidsCartoon",
+            "#S01E04"
+          ],
+          "tags": [
+            "barnaby's big footprint",
+            "pip and pop season 1 episode 4",
+            "pip and pop s01e04",
+            "forest giant cartoon",
+            "friendship story",
+            "pip and pop",
+            "pip and pop cartoon",
+            "kids cartoon",
+            "2d animation",
+            "animation for kids",
+            "5 minute cartoon",
+            "cartoon for kids",
+            "family friendly cartoon",
+            "original cartoon",
+            "bedtime cartoon"
+          ],
+          "playlist": "Pip & Pop! Season 1: The Whispering Valley"
+        },
+        {
+          "code": "S01E05",
+          "season": 1,
+          "episode": 5,
+          "title": "The Clockwork Sunflower",
+          "youtube_title": "Pip & Pop! 🌟 S01E05: The Clockwork Sunflower | Cartoon for Kids",
+          "summary": "Pip builds a sun-following flower to save a shaded garden.",
+          "description": "Pip builds a sun-following flower to save a shaded garden. Watch Pip & Pop! Season 1, Episode 5: The Clockwork Sunflower 🌟\n\nPip & Pop! is an original 2D animated series about 10-year-old inventor Pip, gentle Barnaby and Pop, a bouncy star creature. Each 5-minute episode is about friendship, curiosity and teamwork.\n\nAll characters, music and sound are original.\n\n#PipAndPop #KidsCartoon #S01E05",
+          "hashtags": [
+            "#PipAndPop",
+            "#KidsCartoon",
+            "#S01E05"
+          ],
+          "tags": [
+            "the clockwork sunflower",
+            "pip and pop season 1 episode 5",
+            "pip and pop s01e05",
+            "garden cartoon",
+            "stem for kids",
+            "pip and pop",
+            "pip and pop cartoon",
+            "kids cartoon",
+            "2d animation",
+            "animation for kids",
+            "5 minute cartoon",
+            "cartoon for kids",
+            "family friendly cartoon",
+            "original cartoon",
+            "bedtime cartoon"
+          ],
+          "playlist": "Pip & Pop! Season 1: The Whispering Valley"
+        },
+        {
+          "code": "S01E06",
+          "season": 1,
+          "episode": 6,
+          "title": "Pop Catches the Hiccups",
+          "youtube_title": "Pip & Pop! 🌟 S01E06: Pop Catches the Hiccups | Cartoon for Kids",
+          "summary": "Every hiccup from Pop sends sparks around the workshop.",
+          "description": "Every hiccup from Pop sends sparks around the workshop. Watch Pip & Pop! Season 1, Episode 6: Pop Catches the Hiccups 🌟\n\nPip & Pop! is an original 2D animated series about 10-year-old inventor Pip, gentle Barnaby and Pop, a bouncy star creature. Each 5-minute episode is about friendship, curiosity and teamwork.\n\nAll characters, music and sound are original.\n\n#PipAndPop #KidsCartoon #S01E06",
+          "hashtags": [
+            "#PipAndPop",
+            "#KidsCartoon",
+            "#S01E06"
+          ],
+          "tags": [
+            "pop catches the hiccups",
+            "pip and pop season 1 episode 6",
+            "pip and pop s01e06",
+            "funny hiccups cartoon",
+            "silly kids episode",
+            "pip and pop",
+            "pip and pop cartoon",
+            "kids cartoon",
+            "2d animation",
+            "animation for kids",
+            "5 minute cartoon",
+            "cartoon for kids",
+            "family friendly cartoon",
+            "original cartoon",
+            "bedtime cartoon"
+          ],
+          "playlist": "Pip & Pop! Season 1: The Whispering Valley"
+        },
+        {
+          "code": "S01E07",
+          "season": 1,
+          "episode": 7,
+          "title": "The Windmill That Wouldn't Stop",
+          "youtube_title": "Pip & Pop! 🌟 S01E07: The Windmill That Wouldn't Stop | Cartoon for Kids",
+          "summary": "A wild windstorm tests Pip's windmill brake.",
+          "description": "A wild windstorm tests Pip's windmill brake. Watch Pip & Pop! Season 1, Episode 7: The Windmill That Wouldn't Stop 🌟\n\nPip & Pop! is an original 2D animated series about 10-year-old inventor Pip, gentle Barnaby and Pop, a bouncy star creature. Each 5-minute episode is about friendship, curiosity and teamwork.\n\nAll characters, music and sound are original.\n\n#PipAndPop #KidsCartoon #S01E07",
+          "hashtags": [
+            "#PipAndPop",
+            "#KidsCartoon",
+            "#S01E07"
+          ],
+          "tags": [
+            "the windmill that wouldn't stop",
+            "pip and pop season 1 episode 7",
+            "pip and pop s01e07",
+            "windmill cartoon",
+            "weather for kids",
+            "pip and pop",
+            "pip and pop cartoon",
+            "kids cartoon",
+            "2d animation",
+            "animation for kids",
+            "5 minute cartoon",
+            "cartoon for kids",
+            "family friendly cartoon",
+            "original cartoon",
+            "bedtime cartoon"
+          ],
+          "playlist": "Pip & Pop! Season 1: The Whispering Valley"
+        },
+        {
+          "code": "S01E08",
+          "season": 1,
+          "episode": 8,
+          "title": "Flick's Shiny Treasure",
+          "youtube_title": "Pip & Pop! 🌟 S01E08: Flick's Shiny Treasure | Cartoon for Kids",
+          "summary": "Flick takes Pip's golden gear, starting a treetop chase.",
+          "description": "Flick takes Pip's golden gear, starting a treetop chase. Watch Pip & Pop! Season 1, Episode 8: Flick's Shiny Treasure 🌟\n\nPip & Pop! is an original 2D animated series about 10-year-old inventor Pip, gentle Barnaby and Pop, a bouncy star creature. Each 5-minute episode is about friendship, curiosity and teamwork.\n\nAll characters, music and sound are original.\n\n#PipAndPop #KidsCartoon #S01E08",
+          "hashtags": [
+            "#PipAndPop",
+            "#KidsCartoon",
+            "#S01E08"
+          ],
+          "tags": [
+            "flick's shiny treasure",
+            "pip and pop season 1 episode 8",
+            "pip and pop s01e08",
+            "treasure cartoon",
+            "sharing lesson",
+            "pip and pop",
+            "pip and pop cartoon",
+            "kids cartoon",
+            "2d animation",
+            "animation for kids",
+            "5 minute cartoon",
+            "cartoon for kids",
+            "family friendly cartoon",
+            "original cartoon",
+            "bedtime cartoon"
+          ],
+          "playlist": "Pip & Pop! Season 1: The Whispering Valley"
+        },
+        {
+          "code": "S01E09",
+          "season": 1,
+          "episode": 9,
+          "title": "The Cloud That Got Stuck",
+          "youtube_title": "Pip & Pop! 🌟 S01E09: The Cloud That Got Stuck | Cartoon for Kids",
+          "summary": "A friendly fog cloud settles over the chimney.",
+          "description": "A friendly fog cloud settles over the chimney. Watch Pip & Pop! Season 1, Episode 9: The Cloud That Got Stuck 🌟\n\nPip & Pop! is an original 2D animated series about 10-year-old inventor Pip, gentle Barnaby and Pop, a bouncy star creature. Each 5-minute episode is about friendship, curiosity and teamwork.\n\nAll characters, music and sound are original.\n\n#PipAndPop #KidsCartoon #S01E09",
+          "hashtags": [
+            "#PipAndPop",
+            "#KidsCartoon",
+            "#S01E09"
+          ],
+          "tags": [
+            "the cloud that got stuck",
+            "pip and pop season 1 episode 9",
+            "pip and pop s01e09",
+            "cloud cartoon",
+            "weather for kids",
+            "pip and pop",
+            "pip and pop cartoon",
+            "kids cartoon",
+            "2d animation",
+            "animation for kids",
+            "5 minute cartoon",
+            "cartoon for kids",
+            "family friendly cartoon",
+            "original cartoon",
+            "bedtime cartoon"
+          ],
+          "playlist": "Pip & Pop! Season 1: The Whispering Valley"
+        },
+        {
+          "code": "S01E10",
+          "season": 1,
+          "episode": 10,
+          "title": "The Bridge of Vines",
+          "youtube_title": "Pip & Pop! 🌟 S01E10: The Bridge of Vines | Cartoon for Kids",
+          "summary": "Crossing the canyon without hurting the living plants.",
+          "description": "Crossing the canyon without hurting the living plants. Watch Pip & Pop! Season 1, Episode 10: The Bridge of Vines 🌟\n\nPip & Pop! is an original 2D animated series about 10-year-old inventor Pip, gentle Barnaby and Pop, a bouncy star creature. Each 5-minute episode is about friendship, curiosity and teamwork.\n\nAll characters, music and sound are original.\n\n#PipAndPop #KidsCartoon #S01E10",
+          "hashtags": [
+            "#PipAndPop",
+            "#KidsCartoon",
+            "#S01E10"
+          ],
+          "tags": [
+            "the bridge of vines",
+            "pip and pop season 1 episode 10",
+            "pip and pop s01e10",
+            "nature cartoon",
+            "problem solving for kids",
+            "pip and pop",
+            "pip and pop cartoon",
+            "kids cartoon",
+            "2d animation",
+            "animation for kids",
+            "5 minute cartoon",
+            "cartoon for kids",
+            "family friendly cartoon",
+            "original cartoon",
+            "bedtime cartoon"
+          ],
+          "playlist": "Pip & Pop! Season 1: The Whispering Valley"
+        },
+        {
+          "code": "S01E11",
+          "season": 1,
+          "episode": 11,
+          "title": "Shadows in the Mist (Part 1)",
+          "youtube_title": "Pip & Pop! 🌟 S01E11: Shadows in the Mist (Part 1) | Cartoon for Kids",
+          "summary": "Mysterious lights appear on Aurora Crag at sunset.",
+          "description": "Mysterious lights appear on Aurora Crag at sunset. Watch Pip & Pop! Season 1, Episode 11: Shadows in the Mist (Part 1) 🌟\n\nPip & Pop! is an original 2D animated series about 10-year-old inventor Pip, gentle Barnaby and Pop, a bouncy star creature. Each 5-minute episode is about friendship, curiosity and teamwork.\n\nAll characters, music and sound are original.\n\n#PipAndPop #KidsCartoon #S01E11",
+          "hashtags": [
+            "#PipAndPop",
+            "#KidsCartoon",
+            "#S01E11"
+          ],
+          "tags": [
+            "shadows in the mist (part 1)",
+            "pip and pop season 1 episode 11",
+            "pip and pop s01e11",
+            "mystery cartoon for kids",
+            "part 1",
+            "pip and pop",
+            "pip and pop cartoon",
+            "kids cartoon",
+            "2d animation",
+            "animation for kids",
+            "5 minute cartoon",
+            "cartoon for kids",
+            "family friendly cartoon",
+            "original cartoon",
+            "bedtime cartoon"
+          ],
+          "playlist": "Pip & Pop! Season 1: The Whispering Valley"
+        },
+        {
+          "code": "S01E12",
+          "season": 1,
+          "episode": 12,
+          "title": "The Sky Lantern Festival (Part 2)",
+          "youtube_title": "Pip & Pop! 🌟 S01E12: The Sky Lantern Festival (Part 2) | Cartoon for Kids",
+          "summary": "Season finale: the whole valley lights the sky together.",
+          "description": "Season finale: the whole valley lights the sky together. Watch Pip & Pop! Season 1, Episode 12: The Sky Lantern Festival (Part 2) 🌟\n\nPip & Pop! is an original 2D animated series about 10-year-old inventor Pip, gentle Barnaby and Pop, a bouncy star creature. Each 5-minute episode is about friendship, curiosity and teamwork.\n\nAll characters, music and sound are original.\n\n#PipAndPop #KidsCartoon #S01E12",
+          "hashtags": [
+            "#PipAndPop",
+            "#KidsCartoon",
+            "#S01E12"
+          ],
+          "tags": [
+            "the sky lantern festival (part 2)",
+            "pip and pop season 1 episode 12",
+            "pip and pop s01e12",
+            "lantern festival cartoon",
+            "season finale",
+            "pip and pop",
+            "pip and pop cartoon",
+            "kids cartoon",
+            "2d animation",
+            "animation for kids",
+            "5 minute cartoon",
+            "cartoon for kids",
+            "family friendly cartoon",
+            "original cartoon",
+            "bedtime cartoon"
+          ],
+          "playlist": "Pip & Pop! Season 1: The Whispering Valley"
+        }
+      ]
+    }
+  ]
+}

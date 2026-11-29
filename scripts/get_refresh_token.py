@@ -2,6 +2,7 @@
 
     pip install google-auth-oauthlib google-api-python-client
     python scripts/get_refresh_token.py path/to/client_secret.json
+    SF_PROFILE=pipnpop python scripts/get_refresh_token.py client_secret.json   # Channel 3
 
 A browser opens -> sign in with the Google account that owns the channel -> pick the
 channel (brand accounts are listed separately) -> allow. The script prints the three
@@ -36,7 +37,11 @@ def main() -> None:
     if len(items) != 1:
         sys.exit("Select exactly one channel and authorize again. No credentials printed.")
     from pathlib import Path
-    config = json.loads((Path(__file__).resolve().parent.parent / "config.json").read_text())
+    import os
+    root = Path(__file__).resolve().parent.parent
+    profile = os.environ.get("SF_PROFILE", "").strip()
+    config_path = root / "channels" / profile / "config.json" if profile else root / "config.json"
+    config = json.loads(config_path.read_text())
     if items[0].get("id") != config.get("expected_channel_id"):
         sys.exit("Wrong channel selected. Choose the new channel and authorize again. No credentials printed.")
     name = items[0]["snippet"]["title"]
