@@ -1,0 +1,46 @@
+{
+  "scene": "scene_07",
+  "frames": 1080,
+  "fps": 24,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "layers": [
+    "background",
+    "Pip",
+    "Pop",
+    "Barnaby",
+    "Flick",
+    "props",
+    "effects"
+  ],
+  "instructions": "[MED-CLOSE DUSK SCENE]\nNight has fallen over the valley. \nA cozy amber lantern burns on Pip’s treehouse deck. \nBarnaby is setting down three steaming mugs of herbal tea on the small wooden table. \nFlick is sound asleep curled inside Pip’s toolbox, snoring soft whistles.\n```\n\n**MUSIC CUE 6:** *\"A Little Lantern Burning\"* (Gentle acoustic guitar reprise, cozy glockenspiel notes, peaceful nocturnal woodwinds).\n\n```text\n[PIP leans against the railing, holding her warm mug, looking up at the sky. \nHigh above, one bright, steady cyan star TWINKLES in an unmistakable rhythm:\n*Wink... Wink-Wink... Wink!*]\n```\n\n**PIP**  \n(Whispering to the sky)  \nGoodnight, Pop.\n\n```text\n[Barnaby steps up beside her, handing her an oatmeal biscuit.]\n```\n\n**BARNABY**  \nSo… about that seed-catapult tomorrow?\n\n**PIP**  \n(Taking a bite, sly grin spreading across her face)  \nI've already updated the schematics. Tomorrow, we build a *glider*.\n\n```text\n[Barnaby chokes on his tea. \nFlick sits bolt upright in the toolbox, ears springing wide open!]\n```\n\n**BARNABY**  \n(Panicked whisper)  \nA *what*?!\n\n```text\n[IRiS OUT on Barnaby’s wide eyes and Pip’s triumphant laugh.\nFlick falls backward into the toolbox with a comic \"CLATTER-BONK!\"]\n```\n\n**SFX:** Drum roll, woodblock tap, and upbeat final brass punch: *\"BA-DA-DUM!\"*\n\n```text\n[FADE TO BLACK]\n[TEXT ON SCREEN: \"PIP & POP WILL RETURN\"]\n```\n\n---\n\n## Production Asset Roster for Episode 01\n\n| Asset Type | Item Name | Application | Description / Notes |\n| :--- | :--- | :--- | :--- |\n| **Rig 01** | `PIP_MASTER_RIG_v1` | OpenToonz | 5.0 heads tall, 8 mouth switches, dynamic red hair clumps. |\n| **Rig 02** | `BARNABY_MASTER_RIG_v1` | OpenToonz | 7.5 heads tall, secondary belly/pack bounce, spectacle drift. |\n| **Rig 03** | `FLICK_MASTER_RIG_v1` | OpenToonz | 2.0 heads tall, squash-and-stretch spine, swappable ear poses. |\n| **Rig 04** | `POP_PARTICLE_RIG_v1` | OpenToonz / Blender | Teardrop glow mesh with 4-frame bloom cycle and star trails. |\n| **BG 01** | `BG_TREEHOUSE_INT` | Krita (4 Planes) | Layered afternoon workshop with window parallax. |\n| **BG 02** | `BG_GLEN_CHASM` | Krita (5 Planes) | Rushing river gorge, tilting log bridge, mossy boulders. |\n| **BG 03** | `BG_STARGAZER_CRAG` | Krita (4 Planes) | Dramatic twilight cliff with animated star-stream matte. |\n| **Audio** | `VO_RECORD_EP01` | Audacity / Kokoro | Clean WAV stems for Pip, Barnaby, and Pop musical chimes. |\n\n---",
+  "camera": [],
+  "dialogue": [
+    {
+      "character": "Pip",
+      "text": "Goodnight, Pop.",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Barnaby",
+      "text": "So… about that seed-catapult tomorrow?",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Pip",
+      "text": "I've already updated the schematics. Tomorrow, we build a *glider*.",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Barnaby",
+      "text": "A *what*?!",
+      "offset": 0,
+      "timing_reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "scene": "scene_02",
+  "frames": 540,
+  "fps": 24,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "layers": [
+    "background",
+    "Pip",
+    "Pop",
+    "Barnaby",
+    "props",
+    "effects"
+  ],
+  "instructions": "[CLOSE UP]\nInside the cup, two enormous, midnight-blue eyes blink open under luminous white eyelashes. \nA tiny, teardrop-shaped body of pulsing starlight sits upright. \nIt shakes its head like a wet puppy, scattering tiny sparkling dust motes.\n```\n\n**POP**  \n(Soft, inquisitive chime)  \n*Bloop? Pip-pip?*\n\n```text\n[OVER-THE-SHOULDER: PIP slowly lowers her wrench, eyes wide with pure wonder.]\n```\n\n**PIP**  \n(Whispering)  \nBarnaby… look.\n\n```text\n[BARNABY leans in. His massive frame blocks the window light. His nose twitches.]\n```\n\n**BARNABY**  \nGreat galloping moss… That’s not an acorn. That’s an actual baby star.\n\n**PIP**  \n(Gently extending an index finger)  \nHi there, little one. Did you drop out of the afternoon clouds?\n\n```text\n[Pop tilts its head, sniffs her finger, and suddenly BOUNCES straight onto Pip's nose! \nPop purrs like a tiny xylophone.]\n```\n\n**POP**  \n(Delighted musical giggle)  \n*Chirrr-chirrr-POOOP!*\n\n**PIP**  \n(Laughing as Pop's glow tickles her nose)  \n\"Pop\"! That’s your name. You’re Pop!\n\n```text",
+  "camera": [],
+  "dialogue": [
+    {
+      "character": "Pop",
+      "text": "Bloop? Pip-pip?",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Pip",
+      "text": "Barnaby… look.",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Barnaby",
+      "text": "Great galloping moss… That’s not an acorn. That’s an actual baby star.",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Pip",
+      "text": "Hi there, little one. Did you drop out of the afternoon clouds?",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Pop",
+      "text": "Chirrr-chirrr-POOOP!",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Pip",
+      "text": "\"Pop\"! That’s your name. You’re Pop!",
+      "offset": 0,
+      "timing_reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "scene": "scene_04",
+  "frames": 972,
+  "fps": 24,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "layers": [
+    "background",
+    "Pip",
+    "Pop",
+    "Barnaby",
+    "Flick",
+    "props",
+    "effects"
+  ],
+  "instructions": "[DYNAMIC SIDE-SCROLLING TRACKING SHOT (PARALLAX)]\nForeground ferns sweep past the lens. Pip marches briskly in front, compass swinging. \nBarnaby trudges behind under an enormous, canvas rucksack packed with teapots and rope. \nPop rides safely inside Pip's front shirt pocket, eyes peeking out excitedly.\n```\n\n**MUSIC CUE 3:** *\"Adventure Bound (March of the Clackers)\"* (Lively marching tempo: bouncy marimba, clapping percussion, bright brass flourishes, and whistle melody).\n\n**BARNABY**  \n(Puffing slightly, checking a leather pocket watch)  \nTwo hours to dusk. Perfectly manageable, assuming nothing unexpected, uninvited, or unhinged happens.\n\n```text\n[SFX: \"RUSTLE-RUSTLE-SNAP!\" in the bushes above.]\n```\n\n**PIP**  \nBarnaby, you know you shouldn't say the word \"unhinged\" out loud in these woods.\n\n```text\n[A brown and marigold blur DROPS from a willow branch. \nFLICK the ferret-scout lands upside-down on Barnaby's hat!]\n```\n\n**FLICK**  \n(Chattering excitedly, whistling like a tea kettle)  \n*Ch-ch-ch-whistle! Yip!*\n\n```text\n[Flick spots Pop glowing in Pip’s pocket. Flick's oversized ears shoot straight up! \nPupils dilate into huge black circles.\nSFX: Cartoon eye-boing sound!]\n```\n\n**FLICK**  \n(Gasping in dramatic silent-movie mime, pointing at Pop)  \n*Oooooooh! SHINY!*\n\n**PIP**  \nFlick! No! He's not a toy, he's a star traveler—!\n\n```text\n[Too late! Flick does a triple-somersault, SNATCHES Pop by the starlight tail, \nand takes off sprinting down the rocky trail on all fours!]\n```\n\n**BARNABY**  \n(Gasping)  \nMy blood pressure!\n\n**PIP**  \nAfter that furball!\n\n```text",
+  "camera": [
+    "DYNAMIC SIDE-SCROLLING TRACKING SHOT (PARALLAX)"
+  ],
+  "dialogue": [
+    {
+      "character": "Barnaby",
+      "text": "Two hours to dusk. Perfectly manageable, assuming nothing unexpected, uninvited, or unhinged happens.",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Pip",
+      "text": "Barnaby, you know you shouldn't say the word \"unhinged\" out loud in these woods.",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Flick",
+      "text": "Ch-ch-ch-whistle! Yip!",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Flick",
+      "text": "Oooooooh! SHINY!",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Pip",
+      "text": "Flick! No! He's not a toy, he's a star traveler—!",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Barnaby",
+      "text": "My blood pressure!",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Pip",
+      "text": "After that furball!",
+      "offset": 0,
+      "timing_reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,906 @@
+{
+  "version": 1,
+  "code": "S01E01",
+  "title": "The Lost Star",
+  "target_duration": 300,
+  "intro_duration": 30,
+  "intro_included": true,
+  "screenplay_approved": false,
+  "assets": [
+    {
+      "id": "character_pip",
+      "category": "character",
+      "name": "Pip master sheet",
+      "brief": "Front, side, back, three-quarter; expressions, walk/run/sit/jump and interactions. Preserve approved design; layer limbs, eyes and mouth in Krita. Do not invent a replacement identity.",
+      "path": "assets/character_pip.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "character_pop",
+      "category": "character",
+      "name": "Pop master sheet",
+      "brief": "Front, side, back, three-quarter; expressions, walk/run/sit/jump and interactions. Preserve approved design; layer limbs, eyes and mouth in Krita. Do not invent a replacement identity.",
+      "path": "assets/character_pop.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "character_barnaby",
+      "category": "character",
+      "name": "Barnaby master sheet",
+      "brief": "Front, side, back, three-quarter; expressions, walk/run/sit/jump and interactions. Preserve approved design; layer limbs, eyes and mouth in Krita. Do not invent a replacement identity.",
+      "path": "assets/character_barnaby.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "character_flick",
+      "category": "character",
+      "name": "Flick master sheet",
+      "brief": "Front, side, back, three-quarter; expressions, walk/run/sit/jump and interactions. Preserve approved design; layer limbs, eyes and mouth in Krita. Do not invent a replacement identity.",
+      "path": "assets/character_flick.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "intro_frame_01",
+      "category": "storyboard",
+      "name": "Valley spark",
+      "brief": "Valley spark \u2014 use approved original designs; keyframe manually.",
+      "path": "assets/intro_frame_01.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "intro_frame_02",
+      "category": "storyboard",
+      "name": "Pip with wrench",
+      "brief": "Pip with wrench \u2014 use approved original designs; keyframe manually.",
+      "path": "assets/intro_frame_02.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "intro_frame_03",
+      "category": "storyboard",
+      "name": "Pop on a bubble",
+      "brief": "Pop on a bubble \u2014 use approved original designs; keyframe manually.",
+      "path": "assets/intro_frame_03.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "intro_frame_04",
+      "category": "storyboard",
+      "name": "Barnaby hug",
+      "brief": "Barnaby hug \u2014 use approved original designs; keyframe manually.",
+      "path": "assets/intro_frame_04.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "intro_frame_05",
+      "category": "storyboard",
+      "name": "Flick dash",
+      "brief": "Flick dash \u2014 use approved original designs; keyframe manually.",
+      "path": "assets/intro_frame_05.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "intro_frame_06",
+      "category": "storyboard",
+      "name": "Friends together",
+      "brief": "Friends together \u2014 use approved original designs; keyframe manually.",
+      "path": "assets/intro_frame_06.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "intro_frame_07",
+      "category": "storyboard",
+      "name": "Final splash logo",
+      "brief": "Final splash logo \u2014 use approved original designs; keyframe manually.",
+      "path": "assets/intro_frame_07.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "bg_valley",
+      "category": "background",
+      "name": "Winter valley meadow",
+      "brief": "Snow-dusted meadow, broad level paths, original Whispering Valley trees, open central acting space, pale sky and warm lantern accents. Original warm colourful 2D art; keep editable layers and review before approval.",
+      "path": "assets/bg_valley.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "bg_workshop",
+      "category": "background",
+      "name": "Christmas workshop interior",
+      "brief": "Cosy wooden workbench, paper invitations, ribbon basket, empty mug, broad window; clear acting space and no exposed flames. Original warm colourful 2D art; keep editable layers and review before approval.",
+      "path": "assets/bg_workshop.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "bg_balcony",
+      "category": "background",
+      "name": "Winter workshop balcony",
+      "brief": "Safe railed wooden balcony, cushion and invitation board, wide snowy valley view; day and dusk perspectives. Original warm colourful 2D art; keep editable layers and review before approval.",
+      "path": "assets/bg_balcony.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "bg_forest",
+      "category": "background",
+      "name": "Snowy woodland path",
+      "brief": "Gentle level woodland path with soft drifts, ribbon trail and layered trees; no cliffs or roads. Original warm colourful 2D art; keep editable layers and review before approval.",
+      "path": "assets/bg_forest.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "bg_tree",
+      "category": "background",
+      "name": "Whispering Christmas Tree",
+      "brief": "Original branching valley tree in level meadow, handmade paper decorations and lanterns; wide, mid and close perspectives, no characters. Original warm colourful 2D art; keep editable layers and review before approval.",
+      "path": "assets/bg_tree.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "prop_tools",
+      "category": "prop",
+      "name": "Wrench and invitation stamps",
+      "brief": "Separate transparent parts. Original warm colourful 2D art; keep editable layers and review before approval.",
+      "path": "assets/prop_tools.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "prop_party",
+      "category": "prop",
+      "name": "Paper star, ribbon, basket and biscuits",
+      "brief": "Original handmade party props, separate transparent PNGs. Original warm colourful 2D art; keep editable layers and review before approval.",
+      "path": "assets/prop_party.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "prop_bubbles",
+      "category": "prop",
+      "name": "Gift bubble and cushion",
+      "brief": "Reusable original bubble effect and plain soft cushion. Original warm colourful 2D art; keep editable layers and review before approval.",
+      "path": "assets/prop_bubbles.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "scene_01_board",
+      "category": "storyboard",
+      "name": "Christmas invitations",
+      "brief": "Pip stamps paper invitations at the workbench. Barnaby carefully folds each one. A tiny glow falls through the open window into an empty mug. Hold the surprise; do not reveal Pop until the next shot. Original warm colourful 2D art; keep editable layers and review before approval.",
+      "path": "assets/scene_01_board.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "scene_02_board",
+      "category": "storyboard",
+      "name": "A star in a teacup",
+      "brief": "Pop peeks from the mug, shy and blinking. Pip puts down the wrench before offering a hand. Pop follows the invitation star with a curious bob; synthesize original bell sounds, not spoken nonsense syllables. Original warm colourful 2D art; keep editable layers and review before approval.",
+      "path": "assets/scene_02_board.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "scene_03_board",
+      "category": "storyboard",
+      "name": "A place for Pop",
+      "brief": "Pip points to the undecorated tree in the meadow. Pop studies the paper star, looks at the sky, then hides shyly behind the invitation. Pip kneels to eye level; invite, never pressure. Original warm colourful 2D art; keep editable layers and review before approval.",
+      "path": "assets/scene_03_board.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "scene_04_board",
+      "category": "storyboard",
+      "name": "Flick\u2019s shiny idea",
+      "brief": "Flick spots a ribbon spool and races onto the snowy path. Pip carries Pop securely. Flick drops the spool; it rolls away trailing ribbon. Keep the chase on a soft, level path with no cliffs or traffic. Original warm colourful 2D art; keep editable layers and review before approval.",
+      "path": "assets/scene_04_board.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "scene_05_board",
+      "category": "storyboard",
+      "name": "The runaway ribbon",
+      "brief": "0\u201335s: the ribbon spool rolls around a snow mound; Flick tumbles gently into a soft drift. Pip tries catching it with an empty basket; it loops around Barnaby\u2019s boots. Surprise close-up: Pop lights the path. 35\u201345s: hold the problem and characters thinking. 45\u201355s: Barnaby steadies the basket while Pip guides the spool and Flick stops pulling. Pop stays safe. End with a shared laugh. Original warm colourful 2D art; keep editable layers and review before approval.",
+      "path": "assets/scene_05_board.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "scene_06_board",
+      "category": "storyboard",
+      "name": "An invitation just for you",
+      "brief": "Pip repairs the creased invitation instead of discarding it. Flick offers the recovered ribbon. Barnaby sets a small cushion beside the workbench. Pop gently lights a paper star. Preserve the approved Pop design; glow is an effect, not an identity change. Original warm colourful 2D art; keep editable layers and review before approval.",
+      "path": "assets/scene_06_board.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "scene_07_board",
+      "category": "storyboard",
+      "name": "One little light",
+      "brief": "Pop settles safely on the cushion beside Pip as the friends look toward the undecorated tree. Establish the next adventure: a delivery bubble is parked under a blanket, not a completed gift machine. End warmly, with no pressure to subscribe or comment. Original warm colourful 2D art; keep editable layers and review before approval.",
+      "path": "assets/scene_07_board.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    }
+  ],
+  "scenes": [
+    {
+      "id": "intro_01",
+      "title": "Valley spark",
+      "start": 0,
+      "duration": 3,
+      "characters": [],
+      "dialogue": [],
+      "instructions": "Valley spark \u2014 use approved original designs; keyframe manually. Winter edition: soft snow, paper stars and warm lanterns. Do not redesign characters. Title lettering is typeset manually, not generated by the image model.",
+      "background": "bg_valley",
+      "storyboard": "intro_frame_01",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide shot"
+      ],
+      "audio": [
+        "Original three-note signature instrumental; spoken callouts optional. Singing chorus requires a separately cleared recording."
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": true
+    },
+    {
+      "id": "intro_02",
+      "title": "Pip with wrench",
+      "start": 3,
+      "duration": 5,
+      "characters": [
+        "Pip"
+      ],
+      "dialogue": [],
+      "instructions": "Pip with wrench \u2014 use approved original designs; keyframe manually. Winter edition: soft snow, paper stars and warm lanterns. Do not redesign characters. Title lettering is typeset manually, not generated by the image model.",
+      "background": "bg_workshop",
+      "storyboard": "intro_frame_02",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide shot"
+      ],
+      "audio": [
+        "Original three-note signature instrumental; spoken callouts optional. Singing chorus requires a separately cleared recording."
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": true
+    },
+    {
+      "id": "intro_03",
+      "title": "Pop on a bubble",
+      "start": 8,
+      "duration": 5,
+      "characters": [
+        "Pop"
+      ],
+      "dialogue": [],
+      "instructions": "Pop on a bubble \u2014 use approved original designs; keyframe manually. Winter edition: soft snow, paper stars and warm lanterns. Do not redesign characters. Title lettering is typeset manually, not generated by the image model.",
+      "background": "bg_valley",
+      "storyboard": "intro_frame_03",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide shot"
+      ],
+      "audio": [
+        "Original three-note signature instrumental; spoken callouts optional. Singing chorus requires a separately cleared recording."
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": true
+    },
+    {
+      "id": "intro_04",
+      "title": "Barnaby hug",
+      "start": 13,
+      "duration": 5,
+      "characters": [
+        "Pip",
+        "Barnaby"
+      ],
+      "dialogue": [],
+      "instructions": "Barnaby hug \u2014 use approved original designs; keyframe manually. Winter edition: soft snow, paper stars and warm lanterns. Do not redesign characters. Title lettering is typeset manually, not generated by the image model.",
+      "background": "bg_valley",
+      "storyboard": "intro_frame_04",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide shot"
+      ],
+      "audio": [
+        "Original three-note signature instrumental; spoken callouts optional. Singing chorus requires a separately cleared recording."
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": true
+    },
+    {
+      "id": "intro_05",
+      "title": "Flick dash",
+      "start": 18,
+      "duration": 5,
+      "characters": [
+        "Flick"
+      ],
+      "dialogue": [],
+      "instructions": "Flick dash \u2014 use approved original designs; keyframe manually. Winter edition: soft snow, paper stars and warm lanterns. Do not redesign characters. Title lettering is typeset manually, not generated by the image model.",
+      "background": "bg_valley",
+      "storyboard": "intro_frame_05",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide shot"
+      ],
+      "audio": [
+        "Original three-note signature instrumental; spoken callouts optional. Singing chorus requires a separately cleared recording."
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": true
+    },
+    {
+      "id": "intro_06",
+      "title": "Friends together",
+      "start": 23,
+      "duration": 3,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby",
+        "Flick"
+      ],
+      "dialogue": [],
+      "instructions": "Friends together \u2014 use approved original designs; keyframe manually. Winter edition: soft snow, paper stars and warm lanterns. Do not redesign characters. Title lettering is typeset manually, not generated by the image model.",
+      "background": "bg_valley",
+      "storyboard": "intro_frame_06",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide shot"
+      ],
+      "audio": [
+        "Original three-note signature instrumental; spoken callouts optional. Singing chorus requires a separately cleared recording."
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": true
+    },
+    {
+      "id": "intro_07",
+      "title": "Final splash logo",
+      "start": 26,
+      "duration": 4,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby",
+        "Flick"
+      ],
+      "dialogue": [],
+      "instructions": "Final splash logo \u2014 use approved original designs; keyframe manually. Winter edition: soft snow, paper stars and warm lanterns. Do not redesign characters. Title lettering is typeset manually, not generated by the image model.",
+      "background": "bg_valley",
+      "storyboard": "intro_frame_07",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide shot"
+      ],
+      "audio": [
+        "Original three-note signature instrumental; spoken callouts optional. Singing chorus requires a separately cleared recording."
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": true
+    },
+    {
+      "id": "scene_01",
+      "title": "Christmas invitations",
+      "start": 30,
+      "duration": 40,
+      "characters": [
+        "Pip",
+        "Barnaby"
+      ],
+      "dialogue": [
+        {
+          "character": "Pip",
+          "text": "Our first Christmas party needs an invitation for every friend!",
+          "offset": 0.0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Barnaby",
+          "text": "And one biscuit for every invitation. For quality testing.",
+          "offset": 7.0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "Barnaby, the biscuits are for the party!",
+          "offset": 14.0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Barnaby",
+          "text": "Then I shall test very slowly.",
+          "offset": 21.0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "Did that invitation just glow?",
+          "offset": 28.0,
+          "timing_reviewed": false
+        }
+      ],
+      "instructions": "Pip stamps paper invitations at the workbench. Barnaby carefully folds each one. A tiny glow falls through the open window into an empty mug. Hold the surprise; do not reveal Pop until the next shot.",
+      "background": "bg_workshop",
+      "storyboard": "scene_01_board",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide establishing, medium acting, close reaction; manual shot breakdown"
+      ],
+      "audio": [
+        "Plucked original workshop melody",
+        "Paper rustle, gentle mug plink"
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": false
+    },
+    {
+      "id": "scene_02",
+      "title": "A star in a teacup",
+      "start": 70,
+      "duration": 35,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby"
+      ],
+      "dialogue": [
+        {
+          "character": "Pip",
+          "text": "Hello, little star. Are you lost?",
+          "offset": 0.0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Barnaby",
+          "text": "There is room here for a small visitor.",
+          "offset": 10.0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "You popped right into our party plans. I will call you Pop!",
+          "offset": 20.0,
+          "timing_reviewed": false
+        }
+      ],
+      "instructions": "Pop peeks from the mug, shy and blinking. Pip puts down the wrench before offering a hand. Pop follows the invitation star with a curious bob; synthesize original bell sounds, not spoken nonsense syllables.",
+      "background": "bg_workshop",
+      "storyboard": "scene_02_board",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide establishing, medium acting, close reaction; manual shot breakdown"
+      ],
+      "audio": [
+        "Soft three-note bell response",
+        "Warm sustained original pad"
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": false
+    },
+    {
+      "id": "scene_03",
+      "title": "A place for Pop",
+      "start": 105,
+      "duration": 40,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby"
+      ],
+      "dialogue": [
+        {
+          "character": "Pip",
+          "text": "We are making a Christmas party for the valley.",
+          "offset": 0.0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Barnaby",
+          "text": "We can help you find your way home first.",
+          "offset": 8.75,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "And if you want to stay, there is a place for you.",
+          "offset": 17.5,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Barnaby",
+          "text": "Finding a friend is a very good beginning.",
+          "offset": 26.25,
+          "timing_reviewed": false
+        }
+      ],
+      "instructions": "Pip points to the undecorated tree in the meadow. Pop studies the paper star, looks at the sky, then hides shyly behind the invitation. Pip kneels to eye level; invite, never pressure.",
+      "background": "bg_balcony",
+      "storyboard": "scene_03_board",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide establishing, medium acting, close reaction; manual shot breakdown"
+      ],
+      "audio": [
+        "Quiet wind, paper flutter",
+        "Gentle hopeful melody"
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": false
+    },
+    {
+      "id": "scene_04",
+      "title": "Flick\u2019s shiny idea",
+      "start": 145,
+      "duration": 40,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby",
+        "Flick"
+      ],
+      "dialogue": [
+        {
+          "character": "Pip",
+          "text": "Flick! That ribbon is for the invitations!",
+          "offset": 0.0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Barnaby",
+          "text": "Perhaps he is measuring the entire valley.",
+          "offset": 11.666666666666666,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "Flick, wait! We can carry it together.",
+          "offset": 23.333333333333332,
+          "timing_reviewed": false
+        }
+      ],
+      "instructions": "Flick spots a ribbon spool and races onto the snowy path. Pip carries Pop securely. Flick drops the spool; it rolls away trailing ribbon. Keep the chase on a soft, level path with no cliffs or traffic.",
+      "background": "bg_forest",
+      "storyboard": "scene_04_board",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide establishing, medium acting, close reaction; manual shot breakdown"
+      ],
+      "audio": [
+        "Bouncy marimba-like draft",
+        "Snow crunch, rolling wooden spool"
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": false
+    },
+    {
+      "id": "scene_05",
+      "title": "The runaway ribbon",
+      "start": 185,
+      "duration": 55,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby",
+        "Flick"
+      ],
+      "dialogue": [
+        {
+          "character": "Pip",
+          "text": "The ribbon has wrapped the basket!",
+          "offset": 0.0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Barnaby",
+          "text": "And my boots. I am beautifully decorated.",
+          "offset": 8.333333333333334,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "Pop, can you show us where it goes?",
+          "offset": 16.666666666666668,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "Now we can see it! But how do we stop it?",
+          "offset": 25.0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Barnaby",
+          "text": "One friend holds. One friend guides.",
+          "offset": 33.333333333333336,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "And one friend stops tugging!",
+          "offset": 41.666666666666664,
+          "timing_reviewed": false
+        }
+      ],
+      "instructions": "0\u201335s: the ribbon spool rolls around a snow mound; Flick tumbles gently into a soft drift. Pip tries catching it with an empty basket; it loops around Barnaby\u2019s boots. Surprise close-up: Pop lights the path. 35\u201345s: hold the problem and characters thinking. 45\u201355s: Barnaby steadies the basket while Pip guides the spool and Flick stops pulling. Pop stays safe. End with a shared laugh.",
+      "background": "bg_valley",
+      "storyboard": "scene_05_board",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide establishing, medium acting, close reaction; manual shot breakdown"
+      ],
+      "audio": [
+        "Playful original chase motif, then pause",
+        "Soft snow poof, basket rattle, small star chimes"
+      ],
+      "promo_score": 20,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": false
+    },
+    {
+      "id": "scene_06",
+      "title": "An invitation just for you",
+      "start": 240,
+      "duration": 35,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby",
+        "Flick"
+      ],
+      "dialogue": [
+        {
+          "character": "Pip",
+          "text": "It is a little wrinkled, but it still says welcome.",
+          "offset": 0.0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Barnaby",
+          "text": "Just like my favourite scarf.",
+          "offset": 7.5,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "This invitation is yours, Pop. You can choose to join us.",
+          "offset": 15.0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "We will get the tree ready together.",
+          "offset": 22.5,
+          "timing_reviewed": false
+        }
+      ],
+      "instructions": "Pip repairs the creased invitation instead of discarding it. Flick offers the recovered ribbon. Barnaby sets a small cushion beside the workbench. Pop gently lights a paper star. Preserve the approved Pop design; glow is an effect, not an identity change.",
+      "background": "bg_workshop",
+      "storyboard": "scene_06_board",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide establishing, medium acting, close reaction; manual shot breakdown"
+      ],
+      "audio": [
+        "Tender original plucked reprise",
+        "Pencil scratch, gentle paper fold"
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": true
+    },
+    {
+      "id": "scene_07",
+      "title": "One little light",
+      "start": 275,
+      "duration": 25,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby",
+        "Flick"
+      ],
+      "dialogue": [
+        {
+          "character": "Barnaby",
+          "text": "One invitation delivered. Many adventures to go.",
+          "offset": 0.0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "Tomorrow, the Bubble Gift Express!",
+          "offset": 6.666666666666667,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "Welcome to our valley, Pop.",
+          "offset": 13.333333333333334,
+          "timing_reviewed": false
+        }
+      ],
+      "instructions": "Pop settles safely on the cushion beside Pip as the friends look toward the undecorated tree. Establish the next adventure: a delivery bubble is parked under a blanket, not a completed gift machine. End warmly, with no pressure to subscribe or comment.",
+      "background": "bg_balcony",
+      "storyboard": "scene_07_board",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide establishing, medium acting, close reaction; manual shot breakdown"
+      ],
+      "audio": [
+        "Three-note signature motif",
+        "Calm evening air"
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": true
+    }
+  ],
+  "audio_tracks": [],
+  "promo": {
+    "duration": 35,
+    "scene_id": "scene_05",
+    "mode": "fit",
+    "cta": "Watch the full adventure on @PipNPopKids"
+  },
+  "schedule": {
+    "episode": "",
+    "short": ""
+  },
+  "timing_note": "Christmas draft: 30s intro + 270s story. Review speech duration and lip-sync; target dates are not enabled schedules.",
+  "campaign": "christmas-2026"
+}

@@ -1,0 +1,41 @@
+{
+  "scene": "scene_03",
+  "frames": 540,
+  "fps": 24,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "layers": [
+    "background",
+    "Pip",
+    "Pop",
+    "Barnaby",
+    "props",
+    "effects"
+  ],
+  "instructions": "[WIDE CRANE SHOT: PIP walks to the balcony rail, cradling Pop in both hands.]\nPop looks up at the sky. High above the horizon, faint daytime clouds drift past \nthe jagged silhouette of \"Stargazer Crag.\" \nPop's glow flickers from warm gold to a dim, worried lavender.\n```\n\n**MUSIC CUE 2:** *\"Longing for the Stars\"* (Tender solo flute melody over soft harp arpeggios).\n\n**POP**  \n(Melancholic bell chime, pointing tiny luminous paws toward the sky)  \n*Awwww-woo-pip…*\n\n**BARNABY**  \n(Stepping out, folding his spectacles into his pocket)  \nThe daylight star-streams only touch Stargazer Crag at dusk. If it isn't back on the high ledge before the first moon rises, the evening wind will blow the stream away for a whole year.\n\n**PIP**  \n(Determination snapping across her face; brows lock, grin returns)  \nThen we don't have all year. We have until sunset. Barnaby! Pack the biscuit reserves! We're hiking the Whispering Glen!\n\n---\n\n### ACT II: THE COMPLICATION & THE CHASE (1:15 – 3:15)\n\n```text",
+  "camera": [
+    "WIDE CRANE SHOT: PIP walks to the balcony rail, cradling Pop in both hands."
+  ],
+  "dialogue": [
+    {
+      "character": "Pop",
+      "text": "Awwww-woo-pip…",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Barnaby",
+      "text": "The daylight star-streams only touch Stargazer Crag at dusk. If it isn't back on the high ledge before the first moon rises, the evening wind will blow the stream away for a whole year.",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Pip",
+      "text": "Then we don't have all year. We have until sunset. Barnaby! Pack the biscuit reserves! We're hiking the Whispering Glen!",
+      "offset": 0,
+      "timing_reviewed": false
+    }
+  ]
+}

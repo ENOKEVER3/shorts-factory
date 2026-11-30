@@ -1,0 +1,41 @@
+{
+  "scene": "scene_01",
+  "frames": 540,
+  "fps": 24,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "layers": [
+    "background",
+    "Pip",
+    "Barnaby",
+    "props",
+    "effects"
+  ],
+  "instructions": "[WIDE ESTABLISHING SHOT]\nSunlight dapples through emerald canopy leaves. A three-story treehouse built of \npolished driftwood, copper funnels, and spinning windmills hums peacefully.\n```\n\n**MUSIC CUE 1:** *\"Morning in the Vale\"* (Brisk acoustic fingerpicked guitar, playful pizzicato cellos, and a gentle woodblock keeping a cheerful 110 BPM walk tempo).\n\n**SFX:** Gentle autumn breeze, distant songbirds, the rhythmic *tick-whirrr-clack* of a wooden windmill vane.\n\n```text\n[CUT TO: INT. WORKSHOP - MID SHOT]\nPIP (10) stands over a workbench littered with gears, acorn caps, and brass calipers. \nHer autumn-red hair is tied back, a stray smudge of charcoal on her left cheek. \nShe taps a brass wrench against her palm.\n```\n\n**PIP**  \n(To herself, eyes gleaming)  \nIf we angle the wind flap by three centimeters… the acorn catapult will launch seeds straight into Mrs. Bramble’s pumpkin patch. Pure genius.\n\n```text\n[PAN RIGHT TO: BARNABY sitting comfortably on a reinforced cedar bench. \nHe wears his denim dungarees and half-moon spectacles, carefully buttering a warm \noatmeal biscuit over an embroidered cloth.]\n```\n\n**BARNABY**  \n(Without looking up, calm baritone)  \nAnd if it angles by four centimeters, it launches straight into my laundry line. Again.\n\n**PIP**  \n(Spinning around, grinning)  \nThat was an aerodynamics test, Barnaby! The pillowcase had remarkably low drag!\n\n```text\n[SFX: Sudden high-pitched, warbling CELESTIAL WHISTLE from outside the window:\n\"WHEEEEEE-BZZZZZZT-CLINK!\"]\n```\n\n**MUSIC CUE:** Music stumbles abruptly on a comic bassoon thud.\n\n```text\n[FAST TRACK IN ON: WINDOW SILL]\nA tiny, glowing cyan streak zooms through the open window, ricochets off a hanging brass kettle—\n[SFX: \"DOOOONG!\"]\n—bounces off Barnaby's biscuit tin—\n[SFX: \"PLINK-PLINK-A-RUMBLE!\"]\n—and lands directly inside Pip’s empty wooden teacup.\n```\n\n```text",
+  "camera": [
+    "WIDE ESTABLISHING SHOT",
+    "CUT TO: INT. WORKSHOP - MID SHOT"
+  ],
+  "dialogue": [
+    {
+      "character": "Pip",
+      "text": "If we angle the wind flap by three centimeters… the acorn catapult will launch seeds straight into Mrs. Bramble’s pumpkin patch. Pure genius.",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Barnaby",
+      "text": "And if it angles by four centimeters, it launches straight into my laundry line. Again.",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Pip",
+      "text": "That was an aerodynamics test, Barnaby! The pillowcase had remarkably low drag!",
+      "offset": 0,
+      "timing_reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,974 @@
+{
+  "version": 1,
+  "code": "S01E01",
+  "title": "The Lost Star",
+  "target_duration": 300,
+  "intro_duration": 30,
+  "intro_included": true,
+  "screenplay_approved": false,
+  "assets": [
+    {
+      "id": "character_pip",
+      "category": "character",
+      "name": "Pip master sheet",
+      "brief": "Front, side, back, three-quarter; expressions, walk/run/sit/jump and interactions. Preserve approved design; layer limbs, eyes and mouth in Krita. Do not invent a replacement identity.",
+      "path": "assets/character_pip.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "character_pop",
+      "category": "character",
+      "name": "Pop master sheet",
+      "brief": "Front, side, back, three-quarter; expressions, walk/run/sit/jump and interactions. Preserve approved design; layer limbs, eyes and mouth in Krita. Do not invent a replacement identity.",
+      "path": "assets/character_pop.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "character_barnaby",
+      "category": "character",
+      "name": "Barnaby master sheet",
+      "brief": "Front, side, back, three-quarter; expressions, walk/run/sit/jump and interactions. Preserve approved design; layer limbs, eyes and mouth in Krita. Do not invent a replacement identity.",
+      "path": "assets/character_barnaby.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "character_flick",
+      "category": "character",
+      "name": "Flick master sheet",
+      "brief": "Front, side, back, three-quarter; expressions, walk/run/sit/jump and interactions. Preserve approved design; layer limbs, eyes and mouth in Krita. Do not invent a replacement identity.",
+      "path": "assets/character_flick.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "bg_valley",
+      "category": "background",
+      "name": "Valley meadow",
+      "brief": "1920×1080 minimum; original layered 2D background with foreground, midground and sky. Keep editable Krita source and matching camera perspectives.",
+      "path": "assets/bg_valley.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "bg_workshop",
+      "category": "background",
+      "name": "Treehouse workshop",
+      "brief": "1920×1080 minimum; original layered 2D background with foreground, midground and sky. Keep editable Krita source and matching camera perspectives.",
+      "path": "assets/bg_workshop.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "bg_balcony",
+      "category": "background",
+      "name": "Workshop balcony, day/night",
+      "brief": "1920×1080 minimum; original layered 2D background with foreground, midground and sky. Keep editable Krita source and matching camera perspectives.",
+      "path": "assets/bg_balcony.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "bg_forest",
+      "category": "background",
+      "name": "Whispering Glen trail",
+      "brief": "1920×1080 minimum; original layered 2D background with foreground, midground and sky. Keep editable Krita source and matching camera perspectives.",
+      "path": "assets/bg_forest.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "bg_chasm",
+      "category": "background",
+      "name": "Hollow log chasm",
+      "brief": "1920×1080 minimum; original layered 2D background with foreground, midground and sky. Keep editable Krita source and matching camera perspectives.",
+      "path": "assets/bg_chasm.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "bg_crag",
+      "category": "background",
+      "name": "Stargazer Crag",
+      "brief": "1920×1080 minimum; original layered 2D background with foreground, midground and sky. Keep editable Krita source and matching camera perspectives.",
+      "path": "assets/bg_crag.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "intro_frame_01",
+      "category": "storyboard",
+      "name": "Valley spark",
+      "brief": "Valley spark — use approved original designs; keyframe manually.",
+      "path": "assets/intro_frame_01.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "intro_frame_02",
+      "category": "storyboard",
+      "name": "Pip with wrench",
+      "brief": "Pip with wrench — use approved original designs; keyframe manually.",
+      "path": "assets/intro_frame_02.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "intro_frame_03",
+      "category": "storyboard",
+      "name": "Pop on a bubble",
+      "brief": "Pop on a bubble — use approved original designs; keyframe manually.",
+      "path": "assets/intro_frame_03.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "intro_frame_04",
+      "category": "storyboard",
+      "name": "Barnaby hug",
+      "brief": "Barnaby hug — use approved original designs; keyframe manually.",
+      "path": "assets/intro_frame_04.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "intro_frame_05",
+      "category": "storyboard",
+      "name": "Flick dash",
+      "brief": "Flick dash — use approved original designs; keyframe manually.",
+      "path": "assets/intro_frame_05.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "intro_frame_06",
+      "category": "storyboard",
+      "name": "Friends together",
+      "brief": "Friends together — use approved original designs; keyframe manually.",
+      "path": "assets/intro_frame_06.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "intro_frame_07",
+      "category": "storyboard",
+      "name": "Final splash logo",
+      "brief": "Final splash logo — use approved original designs; keyframe manually.",
+      "path": "assets/intro_frame_07.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "scene_01_board",
+      "category": "storyboard",
+      "name": "EXT. PIP’S TREEHOUSE WORKSHOP (\"THE GEAR NEST\") — DAY",
+      "brief": "[WIDE ESTABLISHING SHOT]\nSunlight dapples through emerald canopy leaves. A three-story treehouse built of \npolished driftwood, copper funnels, and spinning windmills hums peacefully.\n```\n\n**MUSIC CUE 1:** *\"Morning in the Vale\"* (Brisk acoustic fingerpicked guitar, playful pizzicato cellos, and a gentle woodblock keeping a cheerful 110 BPM walk tempo).\n\n**SFX:** Gentle autumn breeze, distant songbirds, the rhythmic *tick-whirrr-clack* of a wooden windmill vane.\n\n```text\n[CUT TO: INT. WORKSHOP - MID SHOT]\nPIP (10) stands over a workbench littered with gears, acorn caps, and brass calipers. \nHer autumn-red hair is tied back, a stray smudge of charcoal on her left cheek. \nShe taps a brass wrench against her palm.\n```\n\n**PIP**  \n(To herself, eyes gleaming)  \nIf we angle the wind flap by three centimeters… the acorn catapult will launch seeds straight into Mrs. Bramble’s pumpkin patch. Pure genius.\n\n```text\n[PAN RIGHT TO: BARNABY sitting comfortably on a reinforced cedar bench. \nHe wears his denim dungarees and half-moon spectacles, carefully buttering a warm \noatmeal biscuit over an embroidered cloth.]\n```\n\n**BARNABY**  \n(Without looking up, calm baritone)  \nAnd if it angles by four centimeters, it launches straight into my laundry line. Again.\n\n**PIP**  \n(Spinning around, grinning)  \nThat was an aerodynamics test, Barnaby! The pillowcase had remarkably low drag!\n\n```text\n[SFX: Sudden high-pitched, warbling CELESTIAL WHISTLE from outside the window:\n\"WHEEEEEE-BZZZZZZT-CLINK!\"]\n```\n\n**MUSIC CUE:** Music stumbles abruptly on a comic bassoon thud.\n\n```text\n[FAST TRACK IN ON: WINDO",
+      "path": "assets/scene_01_board.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "scene_02_board",
+      "category": "storyboard",
+      "name": "INT. WORKSHOP - CLOSE UP ON TEACUP",
+      "brief": "[CLOSE UP]\nInside the cup, two enormous, midnight-blue eyes blink open under luminous white eyelashes. \nA tiny, teardrop-shaped body of pulsing starlight sits upright. \nIt shakes its head like a wet puppy, scattering tiny sparkling dust motes.\n```\n\n**POP**  \n(Soft, inquisitive chime)  \n*Bloop? Pip-pip?*\n\n```text\n[OVER-THE-SHOULDER: PIP slowly lowers her wrench, eyes wide with pure wonder.]\n```\n\n**PIP**  \n(Whispering)  \nBarnaby… look.\n\n```text\n[BARNABY leans in. His massive frame blocks the window light. His nose twitches.]\n```\n\n**BARNABY**  \nGreat galloping moss… That’s not an acorn. That’s an actual baby star.\n\n**PIP**  \n(Gently extending an index finger)  \nHi there, little one. Did you drop out of the afternoon clouds?\n\n```text\n[Pop tilts its head, sniffs her finger, and suddenly BOUNCES straight onto Pip's nose! \nPop purrs like a tiny xylophone.]\n```\n\n**POP**  \n(Delighted musical giggle)  \n*Chirrr-chirrr-POOOP!*\n\n**PIP**  \n(Laughing as Pop's glow tickles her nose)  \n\"Pop\"! That’s your name. You’re Pop!\n\n```text",
+      "path": "assets/scene_02_board.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "scene_03_board",
+      "category": "storyboard",
+      "name": "INT. WORKSHOP / LOOKOUT BALCONY",
+      "brief": "[WIDE CRANE SHOT: PIP walks to the balcony rail, cradling Pop in both hands.]\nPop looks up at the sky. High above the horizon, faint daytime clouds drift past \nthe jagged silhouette of \"Stargazer Crag.\" \nPop's glow flickers from warm gold to a dim, worried lavender.\n```\n\n**MUSIC CUE 2:** *\"Longing for the Stars\"* (Tender solo flute melody over soft harp arpeggios).\n\n**POP**  \n(Melancholic bell chime, pointing tiny luminous paws toward the sky)  \n*Awwww-woo-pip…*\n\n**BARNABY**  \n(Stepping out, folding his spectacles into his pocket)  \nThe daylight star-streams only touch Stargazer Crag at dusk. If it isn't back on the high ledge before the first moon rises, the evening wind will blow the stream away for a whole year.\n\n**PIP**  \n(Determination snapping across her face; brows lock, grin returns)  \nThen we don't have all year. We have until sunset. Barnaby! Pack the biscuit reserves! We're hiking the Whispering Glen!\n\n---\n\n### ACT II: THE COMPLICATION & THE CHASE (1:15 – 3:15)\n\n```text",
+      "path": "assets/scene_03_board.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "scene_04_board",
+      "category": "storyboard",
+      "name": "EXT. THE WHISPERING GLEN - TRAIL — AFTERNOON",
+      "brief": "[DYNAMIC SIDE-SCROLLING TRACKING SHOT (PARALLAX)]\nForeground ferns sweep past the lens. Pip marches briskly in front, compass swinging. \nBarnaby trudges behind under an enormous, canvas rucksack packed with teapots and rope. \nPop rides safely inside Pip's front shirt pocket, eyes peeking out excitedly.\n```\n\n**MUSIC CUE 3:** *\"Adventure Bound (March of the Clackers)\"* (Lively marching tempo: bouncy marimba, clapping percussion, bright brass flourishes, and whistle melody).\n\n**BARNABY**  \n(Puffing slightly, checking a leather pocket watch)  \nTwo hours to dusk. Perfectly manageable, assuming nothing unexpected, uninvited, or unhinged happens.\n\n```text\n[SFX: \"RUSTLE-RUSTLE-SNAP!\" in the bushes above.]\n```\n\n**PIP**  \nBarnaby, you know you shouldn't say the word \"unhinged\" out loud in these woods.\n\n```text\n[A brown and marigold blur DROPS from a willow branch. \nFLICK the ferret-scout lands upside-down on Barnaby's hat!]\n```\n\n**FLICK**  \n(Chattering excitedly, whistling like a tea kettle)  \n*Ch-ch-ch-whistle! Yip!*\n\n```text\n[Flick spots Pop glowing in Pip’s pocket. Flick's oversized ears shoot straight up! \nPupils dilate into huge black circles.\nSFX: Cartoon eye-boing sound!]\n```\n\n**FLICK**  \n(Gasping in dramatic silent-movie mime, pointing at Pop)  \n*Oooooooh! SHINY!*\n\n**PIP**  \nFlick! No! He's not a toy, he's a star traveler—!\n\n```text\n[Too late! Flick does a triple-somersault, SNATCHES Pop by the starlight tail, \nand takes off sprinting down the rocky trail on all fours!]\n```\n\n**BARNABY**  \n(Gasping)  \nMy blood pressure!\n\n**PIP**  \nAfter that furball!\n\n```text",
+      "path": "assets/scene_04_board.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "scene_05_board",
+      "category": "storyboard",
+      "name": "EXT. THE HOLLOW LOG CHASM",
+      "brief": "[ACTION SEQUENCE - RAPID CUTS]\nFlick darts across a giant fallen redwood spanning a roaring river gorge. \nPop is giggling in Flick's paws, thinking this is an amusement park ride!\n```\n\n**MUSIC CUE 4:** *\"Runaway Ferret Galop\"* (Frantic, fast-paced slapstick orchestral run: xylophones clattering like bones, tuba comedy beats, galloping tambourines).\n\n```text\n[MEDIUM SHOT: FLICK skids to a stop in the center of the log. \nThe log begins to CREAK.\nSFX: Deep wooden groan: \"CRRRRR-RUNCH!\"]\n```\n\n```text\n[INSERT CLOSE-UP: A rusted old logging bolt snaps and pings into the water below!]\n```\n\n```text\n[REVERSE SHOT: The log tilts at a precarious 45-degree angle over the white-water rapids! \nFlick loses his footing, clinging to bark with his front claws, Pop hovering just out of reach.]\n```\n\n**FLICK**  \n(Ears drooping, terrified whimper)  \n*Eeeeeek-yip-yip-yip!*\n\n```text\n[WIDE SHOT: PIP and BARNABY skid to the edge of the chasm.]\n```\n\n**BARNABY**  \n(Freezing)  \nThe bridge is failing! If I step on it, my weight will snap it entirely!\n\n**PIP**  \n(Brain visibly whirring — camera pushes into her eyes)  \nBarnaby, the picnic blanket in your pack! And your spare laundry rope! Quick!\n\n**BARNABY**  \n(Unzipping his pack instantly)  \nLinen or checkered wool?!\n\n**PIP**  \nCheckered wool! Toss the rope around that pine branch above!\n\n```text\n[SLICK ANIMATION SEQUENCE - COOPERATION BEATS:\n1. Barnaby whips the coiled rope over the sturdy branch with pinpoint lumberjack accuracy.\n2. Pip ties the checkered blanket to Barnaby's belt.\n3. Pip grabs the rope tail: \"Barnaby, LEAN BACK!\"]\n```\n\n```text\n[Barnab",
+      "path": "assets/scene_05_board.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "scene_06_board",
+      "category": "storyboard",
+      "name": "EXT. STARGAZER CRAG — SUNSET / TWILIGHT",
+      "brief": "[WIDE PANORAMIC SHOT]\nThe sun is dipping beneath a violet sea of clouds. Golden and magenta light washes \nover the jagged rock ledge. \nIn the deep blue sky above, a glittering river of starlight (The Star-Stream) \nglides gracefully like an ethereal aurora.\n```\n\n**MUSIC CUE 5:** *\"The Luminous River\"* (Wonder-filled, emotional orchestral swell: warm solo oboe, sweeping symphonic strings, shimmering celeste, and choir hum).\n\n```text\n[CLOSE SHOT: Pop floats out of Pip’s hands, rising into the cool evening air. \nPop's body glows brighter and warmer than ever, harmonizing with the sky bells. \nPop turns back toward the trio.]\n```\n\n```text\n[LOW-ANGLE MEDIUM SHOT: Pip, Barnaby, and Flick stand together on the crag edge. \nBarnaby has an arm gently around Pip’s shoulder; Flick is perched contritely on Barnaby’s head.]\n```\n\n**PIP**  \n(Voice softening, eyes bright with bittersweet joy)  \nYou made it, Pop. Your ride is here.\n\n```text\n[Pop floats down, bumps affectionately against Barnaby’s big furry nose. \nBarnaby sniffs and wipes a small tear behind his spectacles.]\n```\n\n**BARNABY**  \n(Sniffling)  \nSafe travels, tiny luminary. Watch out for comets.\n\n```text\n[Pop floats to Flick, nuzzles his nose, and gives Flick’s ear a gentle glowing zap. \nFlick sneezes happily: \"Achoo-yip!\"]\n```\n\n```text\n[Pop finally rests in the palms of Pip’s hands one last time. \nPop presses its forehead against hers. A warm golden circle of light blooms between them.]\n```\n\n**POP**  \n(Resonant, crystalline chord)  \n*Pip… Love-love… Pop.*\n\n**PIP**  \n(Smiling warmly)  \nWhenever you look down at our valley, look for ",
+      "path": "assets/scene_06_board.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "scene_07_board",
+      "category": "storyboard",
+      "name": "EXT. WORKSHOP BALCONY — NIGHT",
+      "brief": "[MED-CLOSE DUSK SCENE]\nNight has fallen over the valley. \nA cozy amber lantern burns on Pip’s treehouse deck. \nBarnaby is setting down three steaming mugs of herbal tea on the small wooden table. \nFlick is sound asleep curled inside Pip’s toolbox, snoring soft whistles.\n```\n\n**MUSIC CUE 6:** *\"A Little Lantern Burning\"* (Gentle acoustic guitar reprise, cozy glockenspiel notes, peaceful nocturnal woodwinds).\n\n```text\n[PIP leans against the railing, holding her warm mug, looking up at the sky. \nHigh above, one bright, steady cyan star TWINKLES in an unmistakable rhythm:\n*Wink... Wink-Wink... Wink!*]\n```\n\n**PIP**  \n(Whispering to the sky)  \nGoodnight, Pop.\n\n```text\n[Barnaby steps up beside her, handing her an oatmeal biscuit.]\n```\n\n**BARNABY**  \nSo… about that seed-catapult tomorrow?\n\n**PIP**  \n(Taking a bite, sly grin spreading across her face)  \nI've already updated the schematics. Tomorrow, we build a *glider*.\n\n```text\n[Barnaby chokes on his tea. \nFlick sits bolt upright in the toolbox, ears springing wide open!]\n```\n\n**BARNABY**  \n(Panicked whisper)  \nA *what*?!\n\n```text\n[IRiS OUT on Barnaby’s wide eyes and Pip’s triumphant laugh.\nFlick falls backward into the toolbox with a comic \"CLATTER-BONK!\"]\n```\n\n**SFX:** Drum roll, woodblock tap, and upbeat final brass punch: *\"BA-DA-DUM!\"*\n\n```text\n[FADE TO BLACK]\n[TEXT ON SCREEN: \"PIP & POP WILL RETURN\"]\n```\n\n---\n\n## Production Asset Roster for Episode 01\n\n| Asset Type | Item Name | Application | Description / Notes |\n| :--- | :--- | :--- | :--- |\n| **Rig 01** | `PIP_MASTER_RIG_v1` | OpenToonz | 5.0 heads tall, 8 mouth switches, ",
+      "path": "assets/scene_07_board.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "prop_tools",
+      "category": "prop",
+      "name": "Wrench, gears and seed catapult",
+      "brief": "Original reusable transparent PNG parts with editable layers; no licensed show designs.",
+      "path": "assets/prop_tools.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "prop_travel",
+      "category": "prop",
+      "name": "Rucksack, blanket, rope and compass",
+      "brief": "Original reusable transparent PNG parts with editable layers; no licensed show designs.",
+      "path": "assets/prop_travel.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "prop_lantern",
+      "category": "prop",
+      "name": "Lantern, mugs and biscuit tin",
+      "brief": "Original reusable transparent PNG parts with editable layers; no licensed show designs.",
+      "path": "assets/prop_lantern.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    },
+    {
+      "id": "prop_bubbles",
+      "category": "prop",
+      "name": "Rainbow bubbles",
+      "brief": "Original reusable transparent PNG parts with editable layers; no licensed show designs.",
+      "path": "assets/prop_bubbles.png",
+      "approved": false,
+      "license_reviewed": false,
+      "license": "",
+      "source": "",
+      "sha256": ""
+    }
+  ],
+  "scenes": [
+    {
+      "id": "intro_01",
+      "title": "Valley spark",
+      "start": 0,
+      "duration": 3,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby",
+        "Flick"
+      ],
+      "dialogue": [],
+      "instructions": "Valley spark — use approved original designs; keyframe manually.",
+      "background": "bg_valley",
+      "storyboard": "intro_frame_01",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide shot"
+      ],
+      "audio": [
+        "Original intro instrumental and licensed chorus recording"
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": true
+    },
+    {
+      "id": "intro_02",
+      "title": "Pip with wrench",
+      "start": 3,
+      "duration": 5,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby",
+        "Flick"
+      ],
+      "dialogue": [],
+      "instructions": "Pip with wrench — use approved original designs; keyframe manually.",
+      "background": "bg_valley",
+      "storyboard": "intro_frame_02",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide shot"
+      ],
+      "audio": [
+        "Original intro instrumental and licensed chorus recording"
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": true
+    },
+    {
+      "id": "intro_03",
+      "title": "Pop on a bubble",
+      "start": 8,
+      "duration": 5,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby",
+        "Flick"
+      ],
+      "dialogue": [],
+      "instructions": "Pop on a bubble — use approved original designs; keyframe manually.",
+      "background": "bg_valley",
+      "storyboard": "intro_frame_03",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide shot"
+      ],
+      "audio": [
+        "Original intro instrumental and licensed chorus recording"
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": true
+    },
+    {
+      "id": "intro_04",
+      "title": "Barnaby hug",
+      "start": 13,
+      "duration": 5,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby",
+        "Flick"
+      ],
+      "dialogue": [],
+      "instructions": "Barnaby hug — use approved original designs; keyframe manually.",
+      "background": "bg_valley",
+      "storyboard": "intro_frame_04",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide shot"
+      ],
+      "audio": [
+        "Original intro instrumental and licensed chorus recording"
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": true
+    },
+    {
+      "id": "intro_05",
+      "title": "Flick dash",
+      "start": 18,
+      "duration": 5,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby",
+        "Flick"
+      ],
+      "dialogue": [],
+      "instructions": "Flick dash — use approved original designs; keyframe manually.",
+      "background": "bg_valley",
+      "storyboard": "intro_frame_05",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide shot"
+      ],
+      "audio": [
+        "Original intro instrumental and licensed chorus recording"
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": true
+    },
+    {
+      "id": "intro_06",
+      "title": "Friends together",
+      "start": 23,
+      "duration": 3,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby",
+        "Flick"
+      ],
+      "dialogue": [],
+      "instructions": "Friends together — use approved original designs; keyframe manually.",
+      "background": "bg_valley",
+      "storyboard": "intro_frame_06",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide shot"
+      ],
+      "audio": [
+        "Original intro instrumental and licensed chorus recording"
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": true
+    },
+    {
+      "id": "intro_07",
+      "title": "Final splash logo",
+      "start": 26,
+      "duration": 4,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby",
+        "Flick"
+      ],
+      "dialogue": [],
+      "instructions": "Final splash logo — use approved original designs; keyframe manually.",
+      "background": "bg_valley",
+      "storyboard": "intro_frame_07",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "Wide shot"
+      ],
+      "audio": [
+        "Original intro instrumental and licensed chorus recording"
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": true
+    },
+    {
+      "id": "scene_01",
+      "title": "EXT. PIP’S TREEHOUSE WORKSHOP (\"THE GEAR NEST\") — DAY",
+      "start": 30.0,
+      "duration": 22.5,
+      "characters": [
+        "Pip",
+        "Barnaby"
+      ],
+      "dialogue": [
+        {
+          "character": "Pip",
+          "text": "If we angle the wind flap by three centimeters… the acorn catapult will launch seeds straight into Mrs. Bramble’s pumpkin patch. Pure genius.",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Barnaby",
+          "text": "And if it angles by four centimeters, it launches straight into my laundry line. Again.",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "That was an aerodynamics test, Barnaby! The pillowcase had remarkably low drag!",
+          "offset": 0,
+          "timing_reviewed": false
+        }
+      ],
+      "instructions": "[WIDE ESTABLISHING SHOT]\nSunlight dapples through emerald canopy leaves. A three-story treehouse built of \npolished driftwood, copper funnels, and spinning windmills hums peacefully.\n```\n\n**MUSIC CUE 1:** *\"Morning in the Vale\"* (Brisk acoustic fingerpicked guitar, playful pizzicato cellos, and a gentle woodblock keeping a cheerful 110 BPM walk tempo).\n\n**SFX:** Gentle autumn breeze, distant songbirds, the rhythmic *tick-whirrr-clack* of a wooden windmill vane.\n\n```text\n[CUT TO: INT. WORKSHOP - MID SHOT]\nPIP (10) stands over a workbench littered with gears, acorn caps, and brass calipers. \nHer autumn-red hair is tied back, a stray smudge of charcoal on her left cheek. \nShe taps a brass wrench against her palm.\n```\n\n**PIP**  \n(To herself, eyes gleaming)  \nIf we angle the wind flap by three centimeters… the acorn catapult will launch seeds straight into Mrs. Bramble’s pumpkin patch. Pure genius.\n\n```text\n[PAN RIGHT TO: BARNABY sitting comfortably on a reinforced cedar bench. \nHe wears his denim dungarees and half-moon spectacles, carefully buttering a warm \noatmeal biscuit over an embroidered cloth.]\n```\n\n**BARNABY**  \n(Without looking up, calm baritone)  \nAnd if it angles by four centimeters, it launches straight into my laundry line. Again.\n\n**PIP**  \n(Spinning around, grinning)  \nThat was an aerodynamics test, Barnaby! The pillowcase had remarkably low drag!\n\n```text\n[SFX: Sudden high-pitched, warbling CELESTIAL WHISTLE from outside the window:\n\"WHEEEEEE-BZZZZZZT-CLINK!\"]\n```\n\n**MUSIC CUE:** Music stumbles abruptly on a comic bassoon thud.\n\n```text\n[FAST TRACK IN ON: WINDOW SILL]\nA tiny, glowing cyan streak zooms through the open window, ricochets off a hanging brass kettle—\n[SFX: \"DOOOONG!\"]\n—bounces off Barnaby's biscuit tin—\n[SFX: \"PLINK-PLINK-A-RUMBLE!\"]\n—and lands directly inside Pip’s empty wooden teacup.\n```\n\n```text",
+      "background": "bg_workshop",
+      "storyboard": "scene_01_board",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "WIDE ESTABLISHING SHOT",
+        "CUT TO: INT. WORKSHOP - MID SHOT"
+      ],
+      "audio": [
+        "*\"Morning in the Vale\"* (Brisk acoustic fingerpicked guitar, playful pizzicato cellos, and a gentle woodblock keeping a cheerful 110 BPM walk tempo).",
+        "Gentle autumn breeze, distant songbirds, the rhythmic *tick-whirrr-clack* of a wooden windmill vane.",
+        "Music stumbles abruptly on a comic bassoon thud."
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": false
+    },
+    {
+      "id": "scene_02",
+      "title": "INT. WORKSHOP - CLOSE UP ON TEACUP",
+      "start": 52.5,
+      "duration": 22.5,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby"
+      ],
+      "dialogue": [
+        {
+          "character": "Pop",
+          "text": "Bloop? Pip-pip?",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "Barnaby… look.",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Barnaby",
+          "text": "Great galloping moss… That’s not an acorn. That’s an actual baby star.",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "Hi there, little one. Did you drop out of the afternoon clouds?",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pop",
+          "text": "Chirrr-chirrr-POOOP!",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "\"Pop\"! That’s your name. You’re Pop!",
+          "offset": 0,
+          "timing_reviewed": false
+        }
+      ],
+      "instructions": "[CLOSE UP]\nInside the cup, two enormous, midnight-blue eyes blink open under luminous white eyelashes. \nA tiny, teardrop-shaped body of pulsing starlight sits upright. \nIt shakes its head like a wet puppy, scattering tiny sparkling dust motes.\n```\n\n**POP**  \n(Soft, inquisitive chime)  \n*Bloop? Pip-pip?*\n\n```text\n[OVER-THE-SHOULDER: PIP slowly lowers her wrench, eyes wide with pure wonder.]\n```\n\n**PIP**  \n(Whispering)  \nBarnaby… look.\n\n```text\n[BARNABY leans in. His massive frame blocks the window light. His nose twitches.]\n```\n\n**BARNABY**  \nGreat galloping moss… That’s not an acorn. That’s an actual baby star.\n\n**PIP**  \n(Gently extending an index finger)  \nHi there, little one. Did you drop out of the afternoon clouds?\n\n```text\n[Pop tilts its head, sniffs her finger, and suddenly BOUNCES straight onto Pip's nose! \nPop purrs like a tiny xylophone.]\n```\n\n**POP**  \n(Delighted musical giggle)  \n*Chirrr-chirrr-POOOP!*\n\n**PIP**  \n(Laughing as Pop's glow tickles her nose)  \n\"Pop\"! That’s your name. You’re Pop!\n\n```text",
+      "background": "bg_workshop",
+      "storyboard": "scene_02_board",
+      "animation": "",
+      "approved": false,
+      "camera": [],
+      "audio": [],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": false
+    },
+    {
+      "id": "scene_03",
+      "title": "INT. WORKSHOP / LOOKOUT BALCONY",
+      "start": 75.0,
+      "duration": 22.5,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby"
+      ],
+      "dialogue": [
+        {
+          "character": "Pop",
+          "text": "Awwww-woo-pip…",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Barnaby",
+          "text": "The daylight star-streams only touch Stargazer Crag at dusk. If it isn't back on the high ledge before the first moon rises, the evening wind will blow the stream away for a whole year.",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "Then we don't have all year. We have until sunset. Barnaby! Pack the biscuit reserves! We're hiking the Whispering Glen!",
+          "offset": 0,
+          "timing_reviewed": false
+        }
+      ],
+      "instructions": "[WIDE CRANE SHOT: PIP walks to the balcony rail, cradling Pop in both hands.]\nPop looks up at the sky. High above the horizon, faint daytime clouds drift past \nthe jagged silhouette of \"Stargazer Crag.\" \nPop's glow flickers from warm gold to a dim, worried lavender.\n```\n\n**MUSIC CUE 2:** *\"Longing for the Stars\"* (Tender solo flute melody over soft harp arpeggios).\n\n**POP**  \n(Melancholic bell chime, pointing tiny luminous paws toward the sky)  \n*Awwww-woo-pip…*\n\n**BARNABY**  \n(Stepping out, folding his spectacles into his pocket)  \nThe daylight star-streams only touch Stargazer Crag at dusk. If it isn't back on the high ledge before the first moon rises, the evening wind will blow the stream away for a whole year.\n\n**PIP**  \n(Determination snapping across her face; brows lock, grin returns)  \nThen we don't have all year. We have until sunset. Barnaby! Pack the biscuit reserves! We're hiking the Whispering Glen!\n\n---\n\n### ACT II: THE COMPLICATION & THE CHASE (1:15 – 3:15)\n\n```text",
+      "background": "bg_balcony",
+      "storyboard": "scene_03_board",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "WIDE CRANE SHOT: PIP walks to the balcony rail, cradling Pop in both hands."
+      ],
+      "audio": [
+        "*\"Longing for the Stars\"* (Tender solo flute melody over soft harp arpeggios)."
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": false
+    },
+    {
+      "id": "scene_04",
+      "title": "EXT. THE WHISPERING GLEN - TRAIL — AFTERNOON",
+      "start": 97.5,
+      "duration": 40.5,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby",
+        "Flick"
+      ],
+      "dialogue": [
+        {
+          "character": "Barnaby",
+          "text": "Two hours to dusk. Perfectly manageable, assuming nothing unexpected, uninvited, or unhinged happens.",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "Barnaby, you know you shouldn't say the word \"unhinged\" out loud in these woods.",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Flick",
+          "text": "Ch-ch-ch-whistle! Yip!",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Flick",
+          "text": "Oooooooh! SHINY!",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "Flick! No! He's not a toy, he's a star traveler—!",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Barnaby",
+          "text": "My blood pressure!",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "After that furball!",
+          "offset": 0,
+          "timing_reviewed": false
+        }
+      ],
+      "instructions": "[DYNAMIC SIDE-SCROLLING TRACKING SHOT (PARALLAX)]\nForeground ferns sweep past the lens. Pip marches briskly in front, compass swinging. \nBarnaby trudges behind under an enormous, canvas rucksack packed with teapots and rope. \nPop rides safely inside Pip's front shirt pocket, eyes peeking out excitedly.\n```\n\n**MUSIC CUE 3:** *\"Adventure Bound (March of the Clackers)\"* (Lively marching tempo: bouncy marimba, clapping percussion, bright brass flourishes, and whistle melody).\n\n**BARNABY**  \n(Puffing slightly, checking a leather pocket watch)  \nTwo hours to dusk. Perfectly manageable, assuming nothing unexpected, uninvited, or unhinged happens.\n\n```text\n[SFX: \"RUSTLE-RUSTLE-SNAP!\" in the bushes above.]\n```\n\n**PIP**  \nBarnaby, you know you shouldn't say the word \"unhinged\" out loud in these woods.\n\n```text\n[A brown and marigold blur DROPS from a willow branch. \nFLICK the ferret-scout lands upside-down on Barnaby's hat!]\n```\n\n**FLICK**  \n(Chattering excitedly, whistling like a tea kettle)  \n*Ch-ch-ch-whistle! Yip!*\n\n```text\n[Flick spots Pop glowing in Pip’s pocket. Flick's oversized ears shoot straight up! \nPupils dilate into huge black circles.\nSFX: Cartoon eye-boing sound!]\n```\n\n**FLICK**  \n(Gasping in dramatic silent-movie mime, pointing at Pop)  \n*Oooooooh! SHINY!*\n\n**PIP**  \nFlick! No! He's not a toy, he's a star traveler—!\n\n```text\n[Too late! Flick does a triple-somersault, SNATCHES Pop by the starlight tail, \nand takes off sprinting down the rocky trail on all fours!]\n```\n\n**BARNABY**  \n(Gasping)  \nMy blood pressure!\n\n**PIP**  \nAfter that furball!\n\n```text",
+      "background": "bg_forest",
+      "storyboard": "scene_04_board",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "DYNAMIC SIDE-SCROLLING TRACKING SHOT (PARALLAX)"
+      ],
+      "audio": [
+        "*\"Adventure Bound (March of the Clackers)\"* (Lively marching tempo: bouncy marimba, clapping percussion, bright brass flourishes, and whistle melody)."
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": false
+    },
+    {
+      "id": "scene_05",
+      "title": "EXT. THE HOLLOW LOG CHASM",
+      "start": 138.0,
+      "duration": 67.5,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby",
+        "Flick"
+      ],
+      "dialogue": [
+        {
+          "character": "Flick",
+          "text": "Eeeeeek-yip-yip-yip!",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Barnaby",
+          "text": "The bridge is failing! If I step on it, my weight will snap it entirely!",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "Barnaby, the picnic blanket in your pack! And your spare laundry rope! Quick!",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Barnaby",
+          "text": "Linen or checkered wool?!",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "Checkered wool! Toss the rope around that pine branch above!",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pop",
+          "text": "TA-DAAAA! Bloop-pop!",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "Good catch, team. Look!",
+          "offset": 0,
+          "timing_reviewed": false
+        }
+      ],
+      "instructions": "[ACTION SEQUENCE - RAPID CUTS]\nFlick darts across a giant fallen redwood spanning a roaring river gorge. \nPop is giggling in Flick's paws, thinking this is an amusement park ride!\n```\n\n**MUSIC CUE 4:** *\"Runaway Ferret Galop\"* (Frantic, fast-paced slapstick orchestral run: xylophones clattering like bones, tuba comedy beats, galloping tambourines).\n\n```text\n[MEDIUM SHOT: FLICK skids to a stop in the center of the log. \nThe log begins to CREAK.\nSFX: Deep wooden groan: \"CRRRRR-RUNCH!\"]\n```\n\n```text\n[INSERT CLOSE-UP: A rusted old logging bolt snaps and pings into the water below!]\n```\n\n```text\n[REVERSE SHOT: The log tilts at a precarious 45-degree angle over the white-water rapids! \nFlick loses his footing, clinging to bark with his front claws, Pop hovering just out of reach.]\n```\n\n**FLICK**  \n(Ears drooping, terrified whimper)  \n*Eeeeeek-yip-yip-yip!*\n\n```text\n[WIDE SHOT: PIP and BARNABY skid to the edge of the chasm.]\n```\n\n**BARNABY**  \n(Freezing)  \nThe bridge is failing! If I step on it, my weight will snap it entirely!\n\n**PIP**  \n(Brain visibly whirring — camera pushes into her eyes)  \nBarnaby, the picnic blanket in your pack! And your spare laundry rope! Quick!\n\n**BARNABY**  \n(Unzipping his pack instantly)  \nLinen or checkered wool?!\n\n**PIP**  \nCheckered wool! Toss the rope around that pine branch above!\n\n```text\n[SLICK ANIMATION SEQUENCE - COOPERATION BEATS:\n1. Barnaby whips the coiled rope over the sturdy branch with pinpoint lumberjack accuracy.\n2. Pip ties the checkered blanket to Barnaby's belt.\n3. Pip grabs the rope tail: \"Barnaby, LEAN BACK!\"]\n```\n\n```text\n[Barnaby braces his giant boots against the shore and leans his heavy frame backward, \nCOUNTER-WEIGHTING the fallen log just as it cracks! \nPip swings across the gap like an agile pendulum, snagging Flick by the scruff of his neck \nand sweeping Pop back into her arms!]\n```\n\n**SFX:** *WHOOSH-SWISH-CATCH!*\n\n```text\n[They all tumble into a soft heap of pine needles on the safe cliff-side. \nPop lands on Pip's forehead, cheering!]\n```\n\n**POP**  \n(Joyful bell chime + trumpet chirp)  \n*TA-DAAAA! Bloop-pop!*\n\n```text\n[Flick peeks out from Barnaby's scarf, thoroughly humbled, offering Pop a sheepish salute.]\n```\n\n**PIP**  \n(Panting, then bursting into a bright laugh)  \nGood catch, team. Look!\n\n---\n\n### ACT III: THE LAUNCH & RESOLUTION (3:15 – 5:00)\n\n```text",
+      "background": "bg_chasm",
+      "storyboard": "scene_05_board",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "ACTION SEQUENCE - RAPID CUTS",
+        "WIDE SHOT: PIP and BARNABY skid to the edge of the chasm."
+      ],
+      "audio": [
+        "*\"Runaway Ferret Galop\"* (Frantic, fast-paced slapstick orchestral run: xylophones clattering like bones, tuba comedy beats, galloping tambourines).",
+        "*WHOOSH-SWISH-CATCH!*"
+      ],
+      "promo_score": 20,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": false
+    },
+    {
+      "id": "scene_06",
+      "title": "EXT. STARGAZER CRAG — SUNSET / TWILIGHT",
+      "start": 205.5,
+      "duration": 49.5,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby",
+        "Flick"
+      ],
+      "dialogue": [
+        {
+          "character": "Pip",
+          "text": "You made it, Pop. Your ride is here.",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Barnaby",
+          "text": "Safe travels, tiny luminary. Watch out for comets.",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pop",
+          "text": "Pip… Love-love… Pop.",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "Whenever you look down at our valley, look for the big treehouse. We’ll leave the lantern on for you.",
+          "offset": 0,
+          "timing_reviewed": false
+        }
+      ],
+      "instructions": "[WIDE PANORAMIC SHOT]\nThe sun is dipping beneath a violet sea of clouds. Golden and magenta light washes \nover the jagged rock ledge. \nIn the deep blue sky above, a glittering river of starlight (The Star-Stream) \nglides gracefully like an ethereal aurora.\n```\n\n**MUSIC CUE 5:** *\"The Luminous River\"* (Wonder-filled, emotional orchestral swell: warm solo oboe, sweeping symphonic strings, shimmering celeste, and choir hum).\n\n```text\n[CLOSE SHOT: Pop floats out of Pip’s hands, rising into the cool evening air. \nPop's body glows brighter and warmer than ever, harmonizing with the sky bells. \nPop turns back toward the trio.]\n```\n\n```text\n[LOW-ANGLE MEDIUM SHOT: Pip, Barnaby, and Flick stand together on the crag edge. \nBarnaby has an arm gently around Pip’s shoulder; Flick is perched contritely on Barnaby’s head.]\n```\n\n**PIP**  \n(Voice softening, eyes bright with bittersweet joy)  \nYou made it, Pop. Your ride is here.\n\n```text\n[Pop floats down, bumps affectionately against Barnaby’s big furry nose. \nBarnaby sniffs and wipes a small tear behind his spectacles.]\n```\n\n**BARNABY**  \n(Sniffling)  \nSafe travels, tiny luminary. Watch out for comets.\n\n```text\n[Pop floats to Flick, nuzzles his nose, and gives Flick’s ear a gentle glowing zap. \nFlick sneezes happily: \"Achoo-yip!\"]\n```\n\n```text\n[Pop finally rests in the palms of Pip’s hands one last time. \nPop presses its forehead against hers. A warm golden circle of light blooms between them.]\n```\n\n**POP**  \n(Resonant, crystalline chord)  \n*Pip… Love-love… Pop.*\n\n**PIP**  \n(Smiling warmly)  \nWhenever you look down at our valley, look for the big treehouse. We’ll leave the lantern on for you.\n\n```text\n[Pop lifts off with a joyful chime, streaks into the twilight air like a shooting star, \nand MERGES cleanly into the glittering river of starlight above. \nThe entire night sky twinkles in rhythmic response: \"PING-GLOW-SHIMMER!\"]\n```\n\n```text",
+      "background": "bg_crag",
+      "storyboard": "scene_06_board",
+      "animation": "",
+      "approved": false,
+      "camera": [
+        "WIDE PANORAMIC SHOT"
+      ],
+      "audio": [
+        "*\"The Luminous River\"* (Wonder-filled, emotional orchestral swell: warm solo oboe, sweeping symphonic strings, shimmering celeste, and choir hum)."
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": true
+    },
+    {
+      "id": "scene_07",
+      "title": "EXT. WORKSHOP BALCONY — NIGHT",
+      "start": 255.0,
+      "duration": 45.0,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby",
+        "Flick"
+      ],
+      "dialogue": [
+        {
+          "character": "Pip",
+          "text": "Goodnight, Pop.",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Barnaby",
+          "text": "So… about that seed-catapult tomorrow?",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Pip",
+          "text": "I've already updated the schematics. Tomorrow, we build a *glider*.",
+          "offset": 0,
+          "timing_reviewed": false
+        },
+        {
+          "character": "Barnaby",
+          "text": "A *what*?!",
+          "offset": 0,
+          "timing_reviewed": false
+        }
+      ],
+      "instructions": "[MED-CLOSE DUSK SCENE]\nNight has fallen over the valley. \nA cozy amber lantern burns on Pip’s treehouse deck. \nBarnaby is setting down three steaming mugs of herbal tea on the small wooden table. \nFlick is sound asleep curled inside Pip’s toolbox, snoring soft whistles.\n```\n\n**MUSIC CUE 6:** *\"A Little Lantern Burning\"* (Gentle acoustic guitar reprise, cozy glockenspiel notes, peaceful nocturnal woodwinds).\n\n```text\n[PIP leans against the railing, holding her warm mug, looking up at the sky. \nHigh above, one bright, steady cyan star TWINKLES in an unmistakable rhythm:\n*Wink... Wink-Wink... Wink!*]\n```\n\n**PIP**  \n(Whispering to the sky)  \nGoodnight, Pop.\n\n```text\n[Barnaby steps up beside her, handing her an oatmeal biscuit.]\n```\n\n**BARNABY**  \nSo… about that seed-catapult tomorrow?\n\n**PIP**  \n(Taking a bite, sly grin spreading across her face)  \nI've already updated the schematics. Tomorrow, we build a *glider*.\n\n```text\n[Barnaby chokes on his tea. \nFlick sits bolt upright in the toolbox, ears springing wide open!]\n```\n\n**BARNABY**  \n(Panicked whisper)  \nA *what*?!\n\n```text\n[IRiS OUT on Barnaby’s wide eyes and Pip’s triumphant laugh.\nFlick falls backward into the toolbox with a comic \"CLATTER-BONK!\"]\n```\n\n**SFX:** Drum roll, woodblock tap, and upbeat final brass punch: *\"BA-DA-DUM!\"*\n\n```text\n[FADE TO BLACK]\n[TEXT ON SCREEN: \"PIP & POP WILL RETURN\"]\n```\n\n---\n\n## Production Asset Roster for Episode 01\n\n| Asset Type | Item Name | Application | Description / Notes |\n| :--- | :--- | :--- | :--- |\n| **Rig 01** | `PIP_MASTER_RIG_v1` | OpenToonz | 5.0 heads tall, 8 mouth switches, dynamic red hair clumps. |\n| **Rig 02** | `BARNABY_MASTER_RIG_v1` | OpenToonz | 7.5 heads tall, secondary belly/pack bounce, spectacle drift. |\n| **Rig 03** | `FLICK_MASTER_RIG_v1` | OpenToonz | 2.0 heads tall, squash-and-stretch spine, swappable ear poses. |\n| **Rig 04** | `POP_PARTICLE_RIG_v1` | OpenToonz / Blender | Teardrop glow mesh with 4-frame bloom cycle and star trails. |\n| **BG 01** | `BG_TREEHOUSE_INT` | Krita (4 Planes) | Layered afternoon workshop with window parallax. |\n| **BG 02** | `BG_GLEN_CHASM` | Krita (5 Planes) | Rushing river gorge, tilting log bridge, mossy boulders. |\n| **BG 03** | `BG_STARGAZER_CRAG` | Krita (4 Planes) | Dramatic twilight cliff with animated star-stream matte. |\n| **Audio** | `VO_RECORD_EP01` | Audacity / Kokoro | Clean WAV stems for Pip, Barnaby, and Pop musical chimes. |\n\n---",
+      "background": "bg_balcony",
+      "storyboard": "scene_07_board",
+      "animation": "",
+      "approved": false,
+      "camera": [],
+      "audio": [
+        "*\"A Little Lantern Burning\"* (Gentle acoustic guitar reprise, cozy glockenspiel notes, peaceful nocturnal woodwinds).",
+        "Drum roll, woodblock tap, and upbeat final brass punch: *\"BA-DA-DUM!\"*"
+      ],
+      "promo_score": 0,
+      "promo_start": 0,
+      "promo_duration": 35,
+      "focal_x": 0.5,
+      "spoiler": true
+    }
+  ],
+  "audio_tracks": [],
+  "promo": {
+    "duration": 35,
+    "scene_id": "scene_05",
+    "mode": "fit",
+    "cta": "Watch the full adventure on @pipnpopkids"
+  },
+  "schedule": {
+    "episode": "",
+    "short": ""
+  },
+  "timing_note": "Draft: 30s intro plus 270s story. Original screenplay is preserved; review dialogue fit before approving."
+}

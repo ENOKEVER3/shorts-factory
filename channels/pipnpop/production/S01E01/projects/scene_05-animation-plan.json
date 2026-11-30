@@ -1,0 +1,67 @@
+{
+  "scene": "scene_05",
+  "frames": 1620,
+  "fps": 24,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "layers": [
+    "background",
+    "Pip",
+    "Pop",
+    "Barnaby",
+    "Flick",
+    "props",
+    "effects"
+  ],
+  "instructions": "[ACTION SEQUENCE - RAPID CUTS]\nFlick darts across a giant fallen redwood spanning a roaring river gorge. \nPop is giggling in Flick's paws, thinking this is an amusement park ride!\n```\n\n**MUSIC CUE 4:** *\"Runaway Ferret Galop\"* (Frantic, fast-paced slapstick orchestral run: xylophones clattering like bones, tuba comedy beats, galloping tambourines).\n\n```text\n[MEDIUM SHOT: FLICK skids to a stop in the center of the log. \nThe log begins to CREAK.\nSFX: Deep wooden groan: \"CRRRRR-RUNCH!\"]\n```\n\n```text\n[INSERT CLOSE-UP: A rusted old logging bolt snaps and pings into the water below!]\n```\n\n```text\n[REVERSE SHOT: The log tilts at a precarious 45-degree angle over the white-water rapids! \nFlick loses his footing, clinging to bark with his front claws, Pop hovering just out of reach.]\n```\n\n**FLICK**  \n(Ears drooping, terrified whimper)  \n*Eeeeeek-yip-yip-yip!*\n\n```text\n[WIDE SHOT: PIP and BARNABY skid to the edge of the chasm.]\n```\n\n**BARNABY**  \n(Freezing)  \nThe bridge is failing! If I step on it, my weight will snap it entirely!\n\n**PIP**  \n(Brain visibly whirring — camera pushes into her eyes)  \nBarnaby, the picnic blanket in your pack! And your spare laundry rope! Quick!\n\n**BARNABY**  \n(Unzipping his pack instantly)  \nLinen or checkered wool?!\n\n**PIP**  \nCheckered wool! Toss the rope around that pine branch above!\n\n```text\n[SLICK ANIMATION SEQUENCE - COOPERATION BEATS:\n1. Barnaby whips the coiled rope over the sturdy branch with pinpoint lumberjack accuracy.\n2. Pip ties the checkered blanket to Barnaby's belt.\n3. Pip grabs the rope tail: \"Barnaby, LEAN BACK!\"]\n```\n\n```text\n[Barnaby braces his giant boots against the shore and leans his heavy frame backward, \nCOUNTER-WEIGHTING the fallen log just as it cracks! \nPip swings across the gap like an agile pendulum, snagging Flick by the scruff of his neck \nand sweeping Pop back into her arms!]\n```\n\n**SFX:** *WHOOSH-SWISH-CATCH!*\n\n```text\n[They all tumble into a soft heap of pine needles on the safe cliff-side. \nPop lands on Pip's forehead, cheering!]\n```\n\n**POP**  \n(Joyful bell chime + trumpet chirp)  \n*TA-DAAAA! Bloop-pop!*\n\n```text\n[Flick peeks out from Barnaby's scarf, thoroughly humbled, offering Pop a sheepish salute.]\n```\n\n**PIP**  \n(Panting, then bursting into a bright laugh)  \nGood catch, team. Look!\n\n---\n\n### ACT III: THE LAUNCH & RESOLUTION (3:15 – 5:00)\n\n```text",
+  "camera": [
+    "ACTION SEQUENCE - RAPID CUTS",
+    "WIDE SHOT: PIP and BARNABY skid to the edge of the chasm."
+  ],
+  "dialogue": [
+    {
+      "character": "Flick",
+      "text": "Eeeeeek-yip-yip-yip!",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Barnaby",
+      "text": "The bridge is failing! If I step on it, my weight will snap it entirely!",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Pip",
+      "text": "Barnaby, the picnic blanket in your pack! And your spare laundry rope! Quick!",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Barnaby",
+      "text": "Linen or checkered wool?!",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Pip",
+      "text": "Checkered wool! Toss the rope around that pine branch above!",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Pop",
+      "text": "TA-DAAAA! Bloop-pop!",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Pip",
+      "text": "Good catch, team. Look!",
+      "offset": 0,
+      "timing_reviewed": false
+    }
+  ]
+}

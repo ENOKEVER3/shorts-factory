@@ -1,0 +1,23 @@
+{
+  "scene": "intro_05",
+  "frames": 120,
+  "fps": 24,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "layers": [
+    "background",
+    "Pip",
+    "Pop",
+    "Barnaby",
+    "Flick",
+    "props",
+    "effects"
+  ],
+  "instructions": "Flick dash — use approved original designs; keyframe manually.",
+  "camera": [
+    "Wide shot"
+  ],
+  "dialogue": []
+}

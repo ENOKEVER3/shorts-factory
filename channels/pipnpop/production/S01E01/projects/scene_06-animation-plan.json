@@ -1,0 +1,48 @@
+{
+  "scene": "scene_06",
+  "frames": 1188,
+  "fps": 24,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "layers": [
+    "background",
+    "Pip",
+    "Pop",
+    "Barnaby",
+    "Flick",
+    "props",
+    "effects"
+  ],
+  "instructions": "[WIDE PANORAMIC SHOT]\nThe sun is dipping beneath a violet sea of clouds. Golden and magenta light washes \nover the jagged rock ledge. \nIn the deep blue sky above, a glittering river of starlight (The Star-Stream) \nglides gracefully like an ethereal aurora.\n```\n\n**MUSIC CUE 5:** *\"The Luminous River\"* (Wonder-filled, emotional orchestral swell: warm solo oboe, sweeping symphonic strings, shimmering celeste, and choir hum).\n\n```text\n[CLOSE SHOT: Pop floats out of Pip’s hands, rising into the cool evening air. \nPop's body glows brighter and warmer than ever, harmonizing with the sky bells. \nPop turns back toward the trio.]\n```\n\n```text\n[LOW-ANGLE MEDIUM SHOT: Pip, Barnaby, and Flick stand together on the crag edge. \nBarnaby has an arm gently around Pip’s shoulder; Flick is perched contritely on Barnaby’s head.]\n```\n\n**PIP**  \n(Voice softening, eyes bright with bittersweet joy)  \nYou made it, Pop. Your ride is here.\n\n```text\n[Pop floats down, bumps affectionately against Barnaby’s big furry nose. \nBarnaby sniffs and wipes a small tear behind his spectacles.]\n```\n\n**BARNABY**  \n(Sniffling)  \nSafe travels, tiny luminary. Watch out for comets.\n\n```text\n[Pop floats to Flick, nuzzles his nose, and gives Flick’s ear a gentle glowing zap. \nFlick sneezes happily: \"Achoo-yip!\"]\n```\n\n```text\n[Pop finally rests in the palms of Pip’s hands one last time. \nPop presses its forehead against hers. A warm golden circle of light blooms between them.]\n```\n\n**POP**  \n(Resonant, crystalline chord)  \n*Pip… Love-love… Pop.*\n\n**PIP**  \n(Smiling warmly)  \nWhenever you look down at our valley, look for the big treehouse. We’ll leave the lantern on for you.\n\n```text\n[Pop lifts off with a joyful chime, streaks into the twilight air like a shooting star, \nand MERGES cleanly into the glittering river of starlight above. \nThe entire night sky twinkles in rhythmic response: \"PING-GLOW-SHIMMER!\"]\n```\n\n```text",
+  "camera": [
+    "WIDE PANORAMIC SHOT"
+  ],
+  "dialogue": [
+    {
+      "character": "Pip",
+      "text": "You made it, Pop. Your ride is here.",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Barnaby",
+      "text": "Safe travels, tiny luminary. Watch out for comets.",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Pop",
+      "text": "Pip… Love-love… Pop.",
+      "offset": 0,
+      "timing_reviewed": false
+    },
+    {
+      "character": "Pip",
+      "text": "Whenever you look down at our valley, look for the big treehouse. We’ll leave the lantern on for you.",
+      "offset": 0,
+      "timing_reviewed": false
+    }
+  ]
+}

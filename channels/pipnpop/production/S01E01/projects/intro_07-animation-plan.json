@@ -1,0 +1,23 @@
+{
+  "scene": "intro_07",
+  "frames": 96,
+  "fps": 24,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "layers": [
+    "background",
+    "Pip",
+    "Pop",
+    "Barnaby",
+    "Flick",
+    "props",
+    "effects"
+  ],
+  "instructions": "Final splash logo — use approved original designs; keyframe manually.",
+  "camera": [
+    "Wide shot"
+  ],
+  "dialogue": []
+}

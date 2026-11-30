@@ -5,19 +5,71 @@
   "publishing_enabled": false,
   "production_mode": "approved_2d_episode",
   "generate_scripts": false,
-  "themes": ["kids-adventure"],
+  "themes": [
+    "kids-adventure"
+  ],
   "category_id": "1",
   "language": "en",
   "made_for_kids": true,
   "privacy_status": "private",
   "target_duration_seconds": 300,
-  "video": {"width": 1920, "height": 1080, "fps": 24},
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
   "season_count": 50,
   "default_episodes_per_season": 12,
-  "allowed_episodes_per_season": [12, 15, 22],
+  "allowed_episodes_per_season": [
+    12,
+    15,
+    22
+  ],
   "secrets": {
     "client_id": "PIPPOP_YT_CLIENT_ID",
     "client_secret": "PIPPOP_YT_CLIENT_SECRET",
     "refresh_token": "PIPPOP_YT_REFRESH_TOKEN"
+  },
+  "weekly_schedule": {
+    "timezone": "Africa/Lagos",
+    "note": "Peak kids viewing: after school on weekdays, mid-morning on weekends. Applied only to approved renders; publishing_enabled stays the gate.",
+    "slots": [
+      {
+        "day": "sunday",
+        "time": "10:00",
+        "kind": "short",
+        "episode_slot": 1
+      },
+      {
+        "day": "monday",
+        "time": "17:00",
+        "kind": "full",
+        "episode_slot": 1
+      },
+      {
+        "day": "tuesday",
+        "time": "17:00",
+        "kind": "short",
+        "episode_slot": 2
+      },
+      {
+        "day": "wednesday",
+        "time": "17:00",
+        "kind": "full",
+        "episode_slot": 2
+      },
+      {
+        "day": "friday",
+        "time": "17:00",
+        "kind": "short",
+        "episode_slot": 3
+      },
+      {
+        "day": "saturday",
+        "time": "10:00",
+        "kind": "full",
+        "episode_slot": 3
+      }
+    ]
   }
 }

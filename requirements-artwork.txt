@@ -1,0 +1,7 @@
+# Optional LOCAL artwork tools only. Not installed by the Shorts workflows.
+diffusers>=0.35,<1
+transformers>=4.44,<5
+accelerate>=1,<2
+safetensors>=0.4,<1
+torch>=2.4,<3
+Pillow>=10,<13
