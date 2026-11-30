@@ -28,6 +28,8 @@ jobs:
       PIPPOP_YT_CLIENT_ID: ${{ secrets.PIPPOP_YT_CLIENT_ID }}
       PIPPOP_YT_CLIENT_SECRET: ${{ secrets.PIPPOP_YT_CLIENT_SECRET }}
       PIPPOP_YT_REFRESH_TOKEN: ${{ secrets.PIPPOP_YT_REFRESH_TOKEN }}
+      PIPPOP_ALT_CLIENT_ID: ${{ secrets.PIPPOP_ALT_CLIENT_ID }}
+      PIPPOP_ALT_CLIENT_SECRET: ${{ secrets.PIPPOP_ALT_CLIENT_SECRET }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -37,10 +39,23 @@ jobs:
       - name: Verify Channel 3 credentials point at @PipNPopKids (read-only)
         run: |
           python - <<'PY'
+          import os
           from src.cartoon_publish import client, BASE
           from src.youtube import verify_channel
           from src.util import load_json
-          print("Verified channel:", verify_channel(client(), load_json(BASE / "config.json")["expected_channel_id"]))
+          expected = load_json(BASE / "config.json")["expected_channel_id"]
+          try:
+              print("Verified channel:", verify_channel(client(), expected))
+          except Exception as exc:
+              print("Primary Channel 3 key pair failed:", exc)
+              if not os.environ.get("PIPPOP_ALT_CLIENT_ID"):
+                  raise
+              os.environ["PIPPOP_YT_CLIENT_ID"] = os.environ["PIPPOP_ALT_CLIENT_ID"]
+              os.environ["PIPPOP_YT_CLIENT_SECRET"] = os.environ["PIPPOP_ALT_CLIENT_SECRET"]
+              print("Verified channel with alternate key pair:", verify_channel(client(), expected))
+              with open(os.environ["GITHUB_ENV"], "a") as env:
+                  env.write("PIPPOP_YT_CLIENT_ID=" + os.environ["PIPPOP_ALT_CLIENT_ID"] + "\n")
+                  env.write("PIPPOP_YT_CLIENT_SECRET=" + os.environ["PIPPOP_ALT_CLIENT_SECRET"] + "\n")
           PY
       - name: Rebuild approved release and upload
         if: inputs.mode == 'publish'
