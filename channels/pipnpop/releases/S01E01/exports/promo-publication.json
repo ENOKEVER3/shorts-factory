@@ -1,0 +1,13 @@
+{
+  "episode_code": "S01E01",
+  "scene_id": "scene_05",
+  "start": 172.0,
+  "duration": 35.0,
+  "end": 207.0,
+  "focal_x": 0.5,
+  "full_episode_url": "https://www.youtube.com/watch?v=1-myLB92s-4",
+  "short_url": "https://www.youtube.com/watch?v=FtpRjuSa49w",
+  "status": "scheduled",
+  "source_sha256": "ae888e566a4693b22aad653c6ecf2d1f1b672931e90a7307b3502080d294b2e8",
+  "short_sha256": "c1c4746ad18c491f6e73ac07ec04f45e0373b6365389b8e04ed33e13aee67208"
+}

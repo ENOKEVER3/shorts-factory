@@ -1,0 +1,16 @@
+{
+  "S01E01": {
+    "episode": {
+      "status": "scheduled",
+      "sha256": "ae888e566a4693b22aad653c6ecf2d1f1b672931e90a7307b3502080d294b2e8",
+      "video_id": "1-myLB92s-4",
+      "url": "https://www.youtube.com/watch?v=1-myLB92s-4"
+    },
+    "short": {
+      "status": "scheduled",
+      "sha256": "c1c4746ad18c491f6e73ac07ec04f45e0373b6365389b8e04ed33e13aee67208",
+      "video_id": "FtpRjuSa49w",
+      "url": "https://www.youtube.com/watch?v=FtpRjuSa49w"
+    }
+  }
+}
