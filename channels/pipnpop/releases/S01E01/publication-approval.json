@@ -1,0 +1,13 @@
+{
+  "code": "S01E01",
+  "hashes": {
+    "manifest": "dce2425048efd879ff0bd1f0cfeffc2ce934c5292940413800f35f46ea89ec63",
+    "episode": "ae888e566a4693b22aad653c6ecf2d1f1b672931e90a7307b3502080d294b2e8",
+    "short": "c1c4746ad18c491f6e73ac07ec04f45e0373b6365389b8e04ed33e13aee67208",
+    "promo": "ba4dc5e8965d271d42beb514f5db20fadf475082d97c19c484218800172adfea",
+    "metadata": "089aac8da817fb813181c64d40bec8fa9525e82c6880a933a339b9074ccfee48"
+  },
+  "quality_reviewed": true,
+  "licenses_reviewed": true,
+  "approved_at": "2026-11-30T23:04:49.249848+00:00"
+}

@@ -60,8 +60,8 @@ def build(manifest: dict, base: Path, art: Path, voices: Path, music: dict[str, 
     for i, s in enumerate(manifest["scenes"]):
         board = safe_file(base, assets[s["storyboard"]]["path"])
         out = base / "animation" / f'{s["id"]}.mp4'
-        run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", str(board), "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo",
-             "-t", str(s["duration"]), "-vf", motion_filter(i, s["duration"]), "-r", "24", "-c:v", "libx264",
+        run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", str(board), "-f", "lavfi", "-i", "anoisesrc=r=48000:color=brown:amplitude=0.2",
+             "-t", str(s["duration"]), "-vf", motion_filter(i, s["duration"]), "-af", "lowpass=f=900,aformat=channel_layouts=stereo", "-r", "24", "-c:v", "libx264",
              "-threads", "2", "-preset", "fast", "-crf", "22", "-pix_fmt", "yuv420p", "-c:a", "aac", str(out)])
         s.update({"animation": str(out.relative_to(base)), "animation_sha256": digest(out), "approved": True,
                   "animation_style": "storyboard motion (camera moves over approved boards)"})

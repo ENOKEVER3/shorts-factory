@@ -280,11 +280,13 @@ def promotional_short(manifest: dict, base: Path) -> Path:
         x = min(1, max(0, float(moment["focal_x"])))
         vf = f"crop=ih*9/16:ih:(iw-ow)*{x}:0,scale=1080:1920"
     else:
-        vf = "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2"
+        # Whole cast stays visible; a blurred copy of the same frame fills the phone screen instead of black bars.
+        vf = ("split[bg][fg];[bg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=24:2,eq=brightness=-0.08[b];"
+              "[fg]scale=1080:-2[f];[b][f]overlay=(W-w)/2:(H-h)/2-160")
     cta = base / "exports/short-cta.txt"
     cta.write_text(f'{manifest["code"]} · {manifest["title"]}\nWatch the full adventure\non @pipnpopkids')
     # Text originates in a file, never interpolated into a filter expression.
-    vf += f",drawtext=textfile='{cta.resolve()}':fontcolor=white:fontsize=44:x=(w-text_w)/2:y=h-420:enable='gte(t,{moment['duration']-5})'"
+    vf += f",drawtext=textfile='{cta.resolve()}':fontcolor=white:fontsize=56:borderw=4:bordercolor=black@0.6:line_spacing=12:x=(w-text_w)/2:y=220:enable='gte(t,{moment['duration']-5})'"
     output = base / "exports/promo-short.mp4"
     run(["ffmpeg", "-y", "-v", "error", "-ss", str(moment["start"]), "-i", str(source), "-t", str(moment["duration"]),
          "-vf", vf, "-c:v", "libx264", "-threads", "2", "-preset", "fast", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", str(output)])
