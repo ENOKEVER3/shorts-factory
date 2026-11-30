@@ -1,30 +1,8 @@
 {
-  "generated_at": "2026-11-29T21:22:28.307238+00:00",
-  "start_date": "2026-11-29",
-  "end_date": "2026-12-28",
+  "generated_at": "2026-11-30T19:09:55.354614+00:00",
+  "start_date": "2026-11-30",
+  "end_date": "2026-12-29",
   "items": [
-    {
-      "date": "2026-11-29",
-      "slot": "afternoon",
-      "hour_utc": 16,
-      "script_id": "s-006-hiroshima-vs-nature",
-      "title": "Hiroshima versus the forces of nature",
-      "theme": "space",
-      "ending": "What should we never forget about that day?",
-      "ending_type": "question",
-      "status": "ready"
-    },
-    {
-      "date": "2026-11-29",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "v3-028-how-an-asteroid-can-be-pushed-off-course",
-      "title": "How an asteroid can be pushed off course",
-      "theme": "planet",
-      "ending": "Would you fund better asteroid searches or a faster response spacecraft first?",
-      "ending_type": "question",
-      "status": "ready"
-    },
     {
       "date": "2026-11-30",
       "slot": "afternoon",
@@ -34,7 +12,7 @@
       "theme": "ai",
       "ending": "Comment what AI word confuses you most.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-11-30",
@@ -660,6 +638,28 @@
       "title": "Can humans regrow an organ? Your liver can",
       "theme": "biology",
       "ending": "So if the liver can do it, why can't the rest of us? What do you think?",
+      "ending_type": "question",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "afternoon",
+      "hour_utc": 16,
+      "script_id": "f-006-dyson-5127",
+      "title": "Why James Dyson built 5,127 failed vacuums",
+      "theme": "founders",
+      "ending": "Could you keep going after five thousand failures?",
+      "ending_type": "question",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "c-025-human-hibernate",
+      "title": "Can humans hibernate like bears?",
+      "theme": "biology",
+      "ending": "Would you sleep for months to reach another planet?",
       "ending_type": "question",
       "status": "planned"
     }
