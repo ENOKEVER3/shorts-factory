@@ -6,3 +6,6 @@ venv/
 client_secret*.json
 token*.json
 .env
+channels/pipnpop/releases/*/exports/*.part*
+channels/pipnpop/releases/*/exports/*.mp4
+channels/pipnpop/releases/*/exports/*.png

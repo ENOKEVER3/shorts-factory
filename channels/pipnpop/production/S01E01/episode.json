@@ -551,8 +551,8 @@
     {
       "id": "scene_01",
       "title": "EXT. PIP’S TREEHOUSE WORKSHOP (\"THE GEAR NEST\") — DAY",
-      "start": 30.0,
-      "duration": 22.5,
+      "start": 30,
+      "duration": 33,
       "characters": [
         "Pip",
         "Barnaby"
@@ -600,8 +600,8 @@
     {
       "id": "scene_02",
       "title": "INT. WORKSHOP - CLOSE UP ON TEACUP",
-      "start": 52.5,
-      "duration": 22.5,
+      "start": 63,
+      "duration": 31,
       "characters": [
         "Pip",
         "Pop",
@@ -661,8 +661,8 @@
     {
       "id": "scene_03",
       "title": "INT. WORKSHOP / LOOKOUT BALCONY",
-      "start": 75.0,
-      "duration": 22.5,
+      "start": 94,
+      "duration": 36,
       "characters": [
         "Pip",
         "Pop",
@@ -708,8 +708,8 @@
     {
       "id": "scene_04",
       "title": "EXT. THE WHISPERING GLEN - TRAIL — AFTERNOON",
-      "start": 97.5,
-      "duration": 40.5,
+      "start": 130,
+      "duration": 42,
       "characters": [
         "Pip",
         "Pop",
@@ -780,8 +780,8 @@
     {
       "id": "scene_05",
       "title": "EXT. THE HOLLOW LOG CHASM",
-      "start": 138.0,
-      "duration": 67.5,
+      "start": 172,
+      "duration": 58,
       "characters": [
         "Pip",
         "Pop",
@@ -854,8 +854,8 @@
     {
       "id": "scene_06",
       "title": "EXT. STARGAZER CRAG — SUNSET / TWILIGHT",
-      "start": 205.5,
-      "duration": 49.5,
+      "start": 230,
+      "duration": 37,
       "characters": [
         "Pip",
         "Pop",
@@ -908,8 +908,8 @@
     {
       "id": "scene_07",
       "title": "EXT. WORKSHOP BALCONY — NIGHT",
-      "start": 255.0,
-      "duration": 45.0,
+      "start": 267,
+      "duration": 33,
       "characters": [
         "Pip",
         "Pop",
