@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:09:55.354614+00:00",
+  "generated_at": "2026-12-01T00:37:03.851238+00:00",
   "start_date": "2026-11-30",
   "end_date": "2026-12-29",
   "items": [
@@ -23,7 +23,7 @@
       "theme": "biology",
       "ending": "Would you prioritize extra years or healthier years if you had to choose?",
       "ending_type": "question",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-01",
