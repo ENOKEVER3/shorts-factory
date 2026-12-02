@@ -1,0 +1,1 @@
+- Puppet engine draws layered characters in code; lip-sync follows voice loudness so it renders on CPU-only runners.

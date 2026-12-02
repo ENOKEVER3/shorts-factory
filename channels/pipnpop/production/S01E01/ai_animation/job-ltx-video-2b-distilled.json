@@ -1,0 +1,563 @@
+{
+  "version": 1,
+  "episode": "S01E01",
+  "model": {
+    "name": "ltx-video-2b-distilled",
+    "role": "first benchmark",
+    "repo": "Lightricks/LTX-Video",
+    "checkpoint": "ltxv-2b-0.9.8-distilled.safetensors",
+    "mode": "image-to-video",
+    "licence_note": "Code is Apache-2.0; weights use Lightricks' own model licence. Check the exact checkpoint card before use.",
+    "fps": 24,
+    "max_frames": 121,
+    "width": 768,
+    "height": 432,
+    "min_vram_gb": 12,
+    "kaggle_target": "T4 16GB (fp16/bf16 + CPU offload)",
+    "verified": false
+  },
+  "shots": [
+    {
+      "id": "scene_02_shot01",
+      "scene": "scene_02",
+      "start": 63.0,
+      "duration": 1.5,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby"
+      ],
+      "background": "bg_workshop",
+      "storyboard": "scene_02_board",
+      "speaker": "Pop",
+      "lines": [
+        {
+          "index": 0,
+          "character": "Pop",
+          "text": "Bloop? Pip-pip?",
+          "start": 0.0,
+          "end": 1.2,
+          "measured": false
+        }
+      ],
+      "prompt": "warm, colourful, expressive 2D children's cartoon, clean bold outlines, soft cel shading, storybook valley palette, gentle lighting, consistent on-model characters. Exactly 3 characters: Pip, a small red-haired inventor girl with goggles and a wrench, freckles, green overalls; Pop, a tiny glowing teardrop-shaped star creature with huge midnight-blue eyes; Barnaby, a large gentle blue bear-like companion with a round belly. Setting: workshop. Pop is speaking with clear mouth movement and matching gestures, saying: \"Bloop? Pip-pip?\"; others react naturally.",
+      "negative_prompt": "extra characters, duplicate characters, two Pips, deformed hands, extra limbs, text, watermark, logo, photorealistic, 3D render, flicker, morphing face, off-model design",
+      "references": [
+        "character_pip",
+        "character_pop",
+        "character_barnaby"
+      ],
+      "init_image": "scene_02_board",
+      "refs": [
+        {
+          "id": "character_pip",
+          "path": "assets/character_pip.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "character_pop",
+          "path": "assets/character_pop.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "character_barnaby",
+          "path": "assets/character_barnaby.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "scene_02_board",
+          "path": "assets/scene_02_board.png",
+          "sha256": "",
+          "approved": false
+        }
+      ],
+      "frames": 33,
+      "fps": 24,
+      "width": 768,
+      "height": 432,
+      "seed": 3501843408
+    },
+    {
+      "id": "scene_02_shot02",
+      "scene": "scene_02",
+      "start": 64.5,
+      "duration": 1.5,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby"
+      ],
+      "background": "bg_workshop",
+      "storyboard": "scene_02_board",
+      "speaker": "Pip",
+      "lines": [
+        {
+          "index": 1,
+          "character": "Pip",
+          "text": "Barnaby… look.",
+          "start": 0.0,
+          "end": 1.2,
+          "measured": false
+        }
+      ],
+      "prompt": "warm, colourful, expressive 2D children's cartoon, clean bold outlines, soft cel shading, storybook valley palette, gentle lighting, consistent on-model characters. Exactly 3 characters: Pip, a small red-haired inventor girl with goggles and a wrench, freckles, green overalls; Pop, a tiny glowing teardrop-shaped star creature with huge midnight-blue eyes; Barnaby, a large gentle blue bear-like companion with a round belly. Setting: workshop. Pip is speaking with clear mouth movement and matching gestures, saying: \"Barnaby… look.\"; others react naturally.",
+      "negative_prompt": "extra characters, duplicate characters, two Pips, deformed hands, extra limbs, text, watermark, logo, photorealistic, 3D render, flicker, morphing face, off-model design",
+      "references": [
+        "character_pip",
+        "character_pop",
+        "character_barnaby"
+      ],
+      "init_image": "scene_02_board",
+      "refs": [
+        {
+          "id": "character_pip",
+          "path": "assets/character_pip.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "character_pop",
+          "path": "assets/character_pop.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "character_barnaby",
+          "path": "assets/character_barnaby.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "scene_02_board",
+          "path": "assets/scene_02_board.png",
+          "sha256": "",
+          "approved": false
+        }
+      ],
+      "frames": 33,
+      "fps": 24,
+      "width": 768,
+      "height": 432,
+      "seed": 1312323665
+    },
+    {
+      "id": "scene_02_shot03",
+      "scene": "scene_02",
+      "start": 66.0,
+      "duration": 4.92,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby"
+      ],
+      "background": "bg_workshop",
+      "storyboard": "scene_02_board",
+      "speaker": "Barnaby",
+      "lines": [
+        {
+          "index": 2,
+          "character": "Barnaby",
+          "text": "Great galloping moss… That’s not an acorn. That’s an actual baby star.",
+          "start": 0.0,
+          "end": 4.62,
+          "measured": false
+        }
+      ],
+      "prompt": "warm, colourful, expressive 2D children's cartoon, clean bold outlines, soft cel shading, storybook valley palette, gentle lighting, consistent on-model characters. Exactly 3 characters: Pip, a small red-haired inventor girl with goggles and a wrench, freckles, green overalls; Pop, a tiny glowing teardrop-shaped star creature with huge midnight-blue eyes; Barnaby, a large gentle blue bear-like companion with a round belly. Setting: workshop. Barnaby is speaking with clear mouth movement and matching gestures, saying: \"Great galloping moss… That’s not an acorn. That’s an actual baby star.\"; others react naturally.",
+      "negative_prompt": "extra characters, duplicate characters, two Pips, deformed hands, extra limbs, text, watermark, logo, photorealistic, 3D render, flicker, morphing face, off-model design",
+      "references": [
+        "character_pip",
+        "character_pop",
+        "character_barnaby"
+      ],
+      "init_image": "scene_02_board",
+      "refs": [
+        {
+          "id": "character_pip",
+          "path": "assets/character_pip.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "character_pop",
+          "path": "assets/character_pop.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "character_barnaby",
+          "path": "assets/character_barnaby.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "scene_02_board",
+          "path": "assets/scene_02_board.png",
+          "sha256": "",
+          "approved": false
+        }
+      ],
+      "frames": 113,
+      "fps": 24,
+      "width": 768,
+      "height": 432,
+      "seed": 1081205254
+    },
+    {
+      "id": "scene_02_shot04",
+      "scene": "scene_02",
+      "start": 70.92,
+      "duration": 4.92,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby"
+      ],
+      "background": "bg_workshop",
+      "storyboard": "scene_02_board",
+      "speaker": "Pip",
+      "lines": [
+        {
+          "index": 3,
+          "character": "Pip",
+          "text": "Hi there, little one. Did you drop out of the afternoon clouds?",
+          "start": 0.0,
+          "end": 4.62,
+          "measured": false
+        }
+      ],
+      "prompt": "warm, colourful, expressive 2D children's cartoon, clean bold outlines, soft cel shading, storybook valley palette, gentle lighting, consistent on-model characters. Exactly 3 characters: Pip, a small red-haired inventor girl with goggles and a wrench, freckles, green overalls; Pop, a tiny glowing teardrop-shaped star creature with huge midnight-blue eyes; Barnaby, a large gentle blue bear-like companion with a round belly. Setting: workshop. Pip is speaking with clear mouth movement and matching gestures, saying: \"Hi there, little one. Did you drop out of the afternoon clouds?\"; others react naturally.",
+      "negative_prompt": "extra characters, duplicate characters, two Pips, deformed hands, extra limbs, text, watermark, logo, photorealistic, 3D render, flicker, morphing face, off-model design",
+      "references": [
+        "character_pip",
+        "character_pop",
+        "character_barnaby"
+      ],
+      "init_image": "scene_02_board",
+      "refs": [
+        {
+          "id": "character_pip",
+          "path": "assets/character_pip.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "character_pop",
+          "path": "assets/character_pop.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "character_barnaby",
+          "path": "assets/character_barnaby.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "scene_02_board",
+          "path": "assets/scene_02_board.png",
+          "sha256": "",
+          "approved": false
+        }
+      ],
+      "frames": 113,
+      "fps": 24,
+      "width": 768,
+      "height": 432,
+      "seed": 1652926445
+    },
+    {
+      "id": "scene_02_shot05",
+      "scene": "scene_02",
+      "start": 75.84,
+      "duration": 1.5,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby"
+      ],
+      "background": "bg_workshop",
+      "storyboard": "scene_02_board",
+      "speaker": "Pop",
+      "lines": [
+        {
+          "index": 4,
+          "character": "Pop",
+          "text": "Chirrr-chirrr-POOOP!",
+          "start": 0.0,
+          "end": 1.2,
+          "measured": false
+        }
+      ],
+      "prompt": "warm, colourful, expressive 2D children's cartoon, clean bold outlines, soft cel shading, storybook valley palette, gentle lighting, consistent on-model characters. Exactly 3 characters: Pip, a small red-haired inventor girl with goggles and a wrench, freckles, green overalls; Pop, a tiny glowing teardrop-shaped star creature with huge midnight-blue eyes; Barnaby, a large gentle blue bear-like companion with a round belly. Setting: workshop. Pop is speaking with clear mouth movement and matching gestures, saying: \"Chirrr-chirrr-POOOP!\"; others react naturally.",
+      "negative_prompt": "extra characters, duplicate characters, two Pips, deformed hands, extra limbs, text, watermark, logo, photorealistic, 3D render, flicker, morphing face, off-model design",
+      "references": [
+        "character_pip",
+        "character_pop",
+        "character_barnaby"
+      ],
+      "init_image": "scene_02_board",
+      "refs": [
+        {
+          "id": "character_pip",
+          "path": "assets/character_pip.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "character_pop",
+          "path": "assets/character_pop.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "character_barnaby",
+          "path": "assets/character_barnaby.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "scene_02_board",
+          "path": "assets/scene_02_board.png",
+          "sha256": "",
+          "approved": false
+        }
+      ],
+      "frames": 33,
+      "fps": 24,
+      "width": 768,
+      "height": 432,
+      "seed": 969519475
+    },
+    {
+      "id": "scene_02_shot06",
+      "scene": "scene_02",
+      "start": 77.34,
+      "duration": 4.16,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby"
+      ],
+      "background": "bg_workshop",
+      "storyboard": "scene_02_board",
+      "speaker": "Pip",
+      "lines": [
+        {
+          "index": 5,
+          "character": "Pip",
+          "text": "\"Pop\"! That’s your name. You’re Pop!",
+          "start": 0.0,
+          "end": 2.31,
+          "measured": false
+        }
+      ],
+      "prompt": "warm, colourful, expressive 2D children's cartoon, clean bold outlines, soft cel shading, storybook valley palette, gentle lighting, consistent on-model characters. Exactly 3 characters: Pip, a small red-haired inventor girl with goggles and a wrench, freckles, green overalls; Pop, a tiny glowing teardrop-shaped star creature with huge midnight-blue eyes; Barnaby, a large gentle blue bear-like companion with a round belly. Setting: workshop. Pip is speaking with clear mouth movement and matching gestures, saying: \"\"Pop\"! That’s your name. You’re Pop!\"; others react naturally.",
+      "negative_prompt": "extra characters, duplicate characters, two Pips, deformed hands, extra limbs, text, watermark, logo, photorealistic, 3D render, flicker, morphing face, off-model design",
+      "references": [
+        "character_pip",
+        "character_pop",
+        "character_barnaby"
+      ],
+      "init_image": "scene_02_board",
+      "refs": [
+        {
+          "id": "character_pip",
+          "path": "assets/character_pip.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "character_pop",
+          "path": "assets/character_pop.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "character_barnaby",
+          "path": "assets/character_barnaby.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "scene_02_board",
+          "path": "assets/scene_02_board.png",
+          "sha256": "",
+          "approved": false
+        }
+      ],
+      "frames": 97,
+      "fps": 24,
+      "width": 768,
+      "height": 432,
+      "seed": 3924175051
+    },
+    {
+      "id": "scene_02_shot07",
+      "scene": "scene_02",
+      "start": 81.5,
+      "duration": 4.17,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby"
+      ],
+      "background": "bg_workshop",
+      "storyboard": "scene_02_board",
+      "speaker": null,
+      "lines": [],
+      "prompt": "warm, colourful, expressive 2D children's cartoon, clean bold outlines, soft cel shading, storybook valley palette, gentle lighting, consistent on-model characters. Exactly 3 characters: Pip, a small red-haired inventor girl with goggles and a wrench, freckles, green overalls; Pop, a tiny glowing teardrop-shaped star creature with huge midnight-blue eyes; Barnaby, a large gentle blue bear-like companion with a round belly. Setting: workshop.",
+      "negative_prompt": "extra characters, duplicate characters, two Pips, deformed hands, extra limbs, text, watermark, logo, photorealistic, 3D render, flicker, morphing face, off-model design",
+      "references": [
+        "character_pip",
+        "character_pop",
+        "character_barnaby"
+      ],
+      "init_image": "scene_02_board",
+      "refs": [
+        {
+          "id": "character_pip",
+          "path": "assets/character_pip.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "character_pop",
+          "path": "assets/character_pop.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "character_barnaby",
+          "path": "assets/character_barnaby.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "scene_02_board",
+          "path": "assets/scene_02_board.png",
+          "sha256": "",
+          "approved": false
+        }
+      ],
+      "frames": 97,
+      "fps": 24,
+      "width": 768,
+      "height": 432,
+      "seed": 4037516065
+    },
+    {
+      "id": "scene_02_shot08",
+      "scene": "scene_02",
+      "start": 85.67,
+      "duration": 4.16,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby"
+      ],
+      "background": "bg_workshop",
+      "storyboard": "scene_02_board",
+      "speaker": null,
+      "lines": [],
+      "prompt": "warm, colourful, expressive 2D children's cartoon, clean bold outlines, soft cel shading, storybook valley palette, gentle lighting, consistent on-model characters. Exactly 3 characters: Pip, a small red-haired inventor girl with goggles and a wrench, freckles, green overalls; Pop, a tiny glowing teardrop-shaped star creature with huge midnight-blue eyes; Barnaby, a large gentle blue bear-like companion with a round belly. Setting: workshop.",
+      "negative_prompt": "extra characters, duplicate characters, two Pips, deformed hands, extra limbs, text, watermark, logo, photorealistic, 3D render, flicker, morphing face, off-model design",
+      "references": [
+        "character_pip",
+        "character_pop",
+        "character_barnaby"
+      ],
+      "init_image": "scene_02_board",
+      "refs": [
+        {
+          "id": "character_pip",
+          "path": "assets/character_pip.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "character_pop",
+          "path": "assets/character_pop.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "character_barnaby",
+          "path": "assets/character_barnaby.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "scene_02_board",
+          "path": "assets/scene_02_board.png",
+          "sha256": "",
+          "approved": false
+        }
+      ],
+      "frames": 97,
+      "fps": 24,
+      "width": 768,
+      "height": 432,
+      "seed": 3353163461
+    },
+    {
+      "id": "scene_02_shot09",
+      "scene": "scene_02",
+      "start": 89.84,
+      "duration": 4.16,
+      "characters": [
+        "Pip",
+        "Pop",
+        "Barnaby"
+      ],
+      "background": "bg_workshop",
+      "storyboard": "scene_02_board",
+      "speaker": null,
+      "lines": [],
+      "prompt": "warm, colourful, expressive 2D children's cartoon, clean bold outlines, soft cel shading, storybook valley palette, gentle lighting, consistent on-model characters. Exactly 3 characters: Pip, a small red-haired inventor girl with goggles and a wrench, freckles, green overalls; Pop, a tiny glowing teardrop-shaped star creature with huge midnight-blue eyes; Barnaby, a large gentle blue bear-like companion with a round belly. Setting: workshop.",
+      "negative_prompt": "extra characters, duplicate characters, two Pips, deformed hands, extra limbs, text, watermark, logo, photorealistic, 3D render, flicker, morphing face, off-model design",
+      "references": [
+        "character_pip",
+        "character_pop",
+        "character_barnaby"
+      ],
+      "init_image": "scene_02_board",
+      "refs": [
+        {
+          "id": "character_pip",
+          "path": "assets/character_pip.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "character_pop",
+          "path": "assets/character_pop.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "character_barnaby",
+          "path": "assets/character_barnaby.png",
+          "sha256": "",
+          "approved": false
+        },
+        {
+          "id": "scene_02_board",
+          "path": "assets/scene_02_board.png",
+          "sha256": "",
+          "approved": false
+        }
+      ],
+      "frames": 97,
+      "fps": 24,
+      "width": 768,
+      "height": 432,
+      "seed": 2850934551
+    }
+  ],
+  "status": "draft",
+  "publish": false
+}

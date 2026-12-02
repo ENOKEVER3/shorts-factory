@@ -1,0 +1,1 @@
+- Pip & Pop AI animation lives in `shorts-factory/channels/pipnpop/animation_engine/`: draft-only jobs for free Kaggle GPU rendering; full-episode export is blocked until a benchmark clip is approved by SHA-256, keeping other channels untouched.
