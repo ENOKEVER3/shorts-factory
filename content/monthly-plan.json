@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:15:21.010091+00:00",
+  "generated_at": "2026-12-03T12:43:28.437584+00:00",
   "start_date": "2026-12-03",
   "end_date": "2027-01-01",
   "items": [
@@ -23,7 +23,7 @@
       "theme": "space",
       "ending": "Have you ever seen one in person?",
       "ending_type": "question",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-04",
