@@ -1,3 +1,133 @@
 {
-  "items": []
+  "items": [
+    {
+      "script_id": "c-007-seawater",
+      "run_id": "47056131634",
+      "created_at": "2026-12-03T07:15:21+00:00",
+      "script": {
+        "id": "c-007-seawater",
+        "kind": "curiosity",
+        "title": "Why drinking seawater makes you thirstier",
+        "theme": "curiosity",
+        "sentences": [
+          "You could be surrounded by ocean and still die of thirst.",
+          "Seawater is roughly three and a half percent salt.",
+          "That is much saltier than your blood.",
+          "Your kidneys can only make urine that's less salty than seawater.",
+          "So to flush out the salt from one cup, your body has to spend more water than you drank.",
+          "Every sip makes you more dehydrated, not less.",
+          "That's why sailors carried fresh water, and lifeboats now carry desalination kits.",
+          "Would you trust a survival plan that relied on rain?"
+        ],
+        "visuals": [
+          "a lone life raft drifting on an endless ocean",
+          "salt crystals on a dark surface",
+          "a drop of blood under a microscope",
+          "an illustrated cutaway of human kidneys",
+          "a glass of seawater beside a smaller empty glass",
+          "a cracked dry desert floor",
+          "an old sailing ship with wooden water barrels",
+          "rain falling onto the ocean"
+        ],
+        "photos": [
+          {
+            "source": "stock",
+            "query": "life raft ocean"
+          },
+          {
+            "source": "stock",
+            "query": "sea salt crystals"
+          },
+          {
+            "source": "stock",
+            "query": "blood cells microscope"
+          },
+          {
+            "source": "pexels",
+            "query": "ocean"
+          },
+          {
+            "source": "stock",
+            "query": "glass of water"
+          },
+          {
+            "source": "stock",
+            "query": "cracked dry earth"
+          },
+          {
+            "source": "stock",
+            "query": "tall ship"
+          },
+          {
+            "source": "stock",
+            "query": "rain on ocean"
+          }
+        ],
+        "tags": [
+          "seawater",
+          "survival",
+          "human body",
+          "dehydration"
+        ],
+        "_sources": [
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)"
+        ],
+        "_credits": [
+          "Photo by Jay Alexander on Unsplash",
+          "Photo by charlesdeluvio on Unsplash",
+          "Photo by National Cancer Institute on Unsplash",
+          "Photo by Matt Hardy on Unsplash",
+          "Photo by mrjn Photography on Unsplash",
+          "Photo by Mike Erskine on Unsplash",
+          "Photo by Austin Neill on Unsplash",
+          "Photo by Ant Rozetsky on Unsplash"
+        ],
+        "_photo_queries": [
+          {
+            "source": "stock",
+            "query": "life raft ocean"
+          },
+          {
+            "source": "stock",
+            "query": "sea salt crystals"
+          },
+          {
+            "source": "stock",
+            "query": "blood cells microscope"
+          },
+          {
+            "source": "pexels",
+            "query": "ocean"
+          },
+          {
+            "source": "stock",
+            "query": "glass of water"
+          },
+          {
+            "source": "stock",
+            "query": "cracked dry earth"
+          },
+          {
+            "source": "stock",
+            "query": "tall ship"
+          },
+          {
+            "source": "stock",
+            "query": "rain on ocean"
+          }
+        ],
+        "_photo_seconds": 1.39,
+        "_voice": "kokoro",
+        "_captions": "whisper word timing",
+        "_production_seconds": 45.61
+      }
+    }
+  ]
 }

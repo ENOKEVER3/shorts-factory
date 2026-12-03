@@ -1,30 +1,8 @@
 {
-  "generated_at": "2026-12-02T11:53:21.888331+00:00",
-  "start_date": "2026-12-02",
-  "end_date": "2026-12-31",
+  "generated_at": "2026-12-03T07:15:21.010091+00:00",
+  "start_date": "2026-12-03",
+  "end_date": "2027-01-01",
   "items": [
-    {
-      "date": "2026-12-02",
-      "slot": "afternoon",
-      "hour_utc": 16,
-      "script_id": "v3-036-what-if-humans-lived-for-200-years",
-      "title": "What if humans lived for 200 years?",
-      "theme": "biology",
-      "ending": "Would you prioritize extra years or healthier years if you had to choose?",
-      "ending_type": "question",
-      "status": "ready"
-    },
-    {
-      "date": "2026-12-02",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "v3-049-what-if-we-built-a-space-elevator",
-      "title": "What if we built a space elevator?",
-      "theme": "future-tech",
-      "ending": "Would you investigate the cable material or debris protection first?",
-      "ending_type": "question",
-      "status": "ready"
-    },
     {
       "date": "2026-12-03",
       "slot": "afternoon",
@@ -34,7 +12,7 @@
       "theme": "curiosity",
       "ending": "Would you trust a survival plan that relied on rain?",
       "ending_type": "question",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-03",
@@ -661,6 +639,28 @@
       "theme": "future-tech",
       "ending": "It sounds wild, but several space agencies are seriously studying it.",
       "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "afternoon",
+      "hour_utc": 16,
+      "script_id": "c-027-teeth-heal",
+      "title": "Why your bones heal but your teeth can't",
+      "theme": "biology",
+      "ending": "If we could regrow teeth, would dentists disappear?",
+      "ending_type": "question",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "c-016-loneliest-island",
+      "title": "Why no one is allowed to live on Bouvet Island",
+      "theme": "curiosity",
+      "ending": "Would you spend one night there?",
+      "ending_type": "question",
       "status": "planned"
     }
   ]
