@@ -117,6 +117,113 @@
         "_captions": "whisper word timing",
         "_production_seconds": 99.16
       }
+    },
+    {
+      "script_id": "v2-005-what-is-machine-learning-the-60-second-v",
+      "run_id": "47405697981",
+      "created_at": "2026-12-04T19:13:49+00:00",
+      "script": {
+        "id": "v2-005-what-is-machine-learning-the-60-second-v",
+        "kind": "explain",
+        "title": "What Is Machine Learning? The 60 Second Version",
+        "sentences": [
+          "Machine learning is how computers learn from examples instead of rules.",
+          "Instead of coding every rule for spotting spam, you show the computer thousands of spam and normal emails.",
+          "It finds the patterns by itself and uses them to judge new emails.",
+          "The same idea powers face unlock, video recommendations and voice assistants.",
+          "The catch is that it only learns what is in the examples.",
+          "If the examples are biased or wrong, the results will be too.",
+          "Comment what AI word confuses you most."
+        ],
+        "tags": [
+          "what is machine learning",
+          "machine learning explained",
+          "ai basics",
+          "tech explained"
+        ],
+        "hashtags": [
+          "#AI",
+          "#AIExplained",
+          "#Tech"
+        ],
+        "theme": "ai",
+        "photos": [
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          }
+        ],
+        "_sources": [
+          "licensed photo (still, animated)",
+          "matching real picture held",
+          "matching real picture held",
+          "matching real picture held",
+          "matching real picture held",
+          "matching real picture held",
+          "matching real picture held"
+        ],
+        "_credits": [
+          "Photo by Andras Vas on Unsplash"
+        ],
+        "_photo_queries": [
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          }
+        ],
+        "_photo_seconds": 0.56,
+        "_voice": "kokoro",
+        "_captions": "whisper word timing",
+        "_production_seconds": 47.61
+      }
     }
   ]
 }

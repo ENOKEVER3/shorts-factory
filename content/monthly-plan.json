@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:50:49.337451+00:00",
+  "generated_at": "2026-12-04T19:13:49.165144+00:00",
   "start_date": "2026-12-04",
   "end_date": "2027-01-02",
   "items": [
@@ -23,7 +23,7 @@
       "theme": "ai",
       "ending": "Comment what AI word confuses you most.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-05",
