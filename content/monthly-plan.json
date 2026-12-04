@@ -1,30 +1,8 @@
 {
-  "generated_at": "2026-12-03T15:57:47.442275+00:00",
-  "start_date": "2026-12-03",
-  "end_date": "2027-01-01",
+  "generated_at": "2026-12-04T14:50:49.337451+00:00",
+  "start_date": "2026-12-04",
+  "end_date": "2027-01-02",
   "items": [
-    {
-      "date": "2026-12-03",
-      "slot": "afternoon",
-      "hour_utc": 16,
-      "script_id": "c-007-seawater",
-      "title": "Why drinking seawater makes you thirstier",
-      "theme": "curiosity",
-      "ending": "Would you trust a survival plan that relied on rain?",
-      "ending_type": "question",
-      "status": "ready"
-    },
-    {
-      "date": "2026-12-03",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "s-007-solar-eclipse-luck",
-      "title": "Why total solar eclipses are a cosmic coincidence",
-      "theme": "space",
-      "ending": "Have you ever seen one in person?",
-      "ending_type": "question",
-      "status": "ready"
-    },
     {
       "date": "2026-12-04",
       "slot": "afternoon",
@@ -34,7 +12,7 @@
       "theme": "planet",
       "ending": "Which would persuade you more: repeated chemistry measurements or a clear artificial signal?",
       "ending_type": "question",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-04",
@@ -661,6 +639,28 @@
       "theme": "curiosity",
       "ending": "Would you spend one night there?",
       "ending_type": "question",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "afternoon",
+      "hour_utc": 16,
+      "script_id": "s036-mining-asteroids-for-treasure",
+      "title": "Mining Asteroids for Treasure",
+      "theme": "planet",
+      "ending": "It is decades away, but the first steps have happened.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "v2-035-what-is-a-chatbot-vs-a-search-engine",
+      "title": "What Is a Chatbot vs a Search Engine?",
+      "theme": "ai",
+      "ending": "Comment what AI word confuses you most.",
+      "ending_type": "payoff",
       "status": "planned"
     }
   ]
