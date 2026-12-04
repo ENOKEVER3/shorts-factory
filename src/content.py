@@ -1,6 +1,7 @@
 """Where scripts come from.
 
-1. content/scripts_founders.json - tech founder rise/fall/comeback stories
+1. content/scripts_next.json    - the refined next batch: search-phrased titles, hook in sentence one
+   content/scripts_founders.json - tech founder rise/fall/comeback stories
    content/scripts_curiosity.json - high-intent curiosity questions, used first
    content/scripts_space.json - cinematic space
    content/scripts_v3.json - curiosity science/AI explainers, used first
@@ -20,6 +21,7 @@ import re
 from . import gemini
 from .util import BASE, PROFILE, ROOT, load_json, log, retry, save_json
 
+BANK_NEXT = ROOT / "content" / "scripts_next.json"
 BANK_SPACE = ROOT / "content" / "scripts_space.json"
 BANK_FOUNDERS = ROOT / "content" / "scripts_founders.json"
 BANK_CURIOSITY = ROOT / "content" / "scripts_curiosity.json"
@@ -59,7 +61,7 @@ def all_scripts() -> list[dict]:
         for p in sorted(GENERATED.glob("*.json")):
             scripts.append(load_json(p))
         return scripts
-    scripts = list(load_json(BANK_FOUNDERS, [])) + list(load_json(BANK_CURIOSITY, [])) + list(load_json(BANK_SPACE, [])) + list(load_json(BANK_V3, [])) + list(load_json(BANK_V2, [])) + list(load_json(BANK, []))
+    scripts = list(load_json(BANK_NEXT, [])) + list(load_json(BANK_FOUNDERS, [])) + list(load_json(BANK_CURIOSITY, [])) + list(load_json(BANK_SPACE, [])) + list(load_json(BANK_V3, [])) + list(load_json(BANK_V2, [])) + list(load_json(BANK, []))
     for p in sorted(GENERATED.glob("*.json")):
         scripts.append(load_json(p))
     return scripts
@@ -106,6 +108,14 @@ def _generate(cfg: dict, past_titles: list[str]) -> dict:
         'Return JSON: {"title": "max 70 chars, no hashtags", "sentences": ["..."], '
         '"tags": ["5-8 short tags"], "hashtags": ["#Science", "..."]}'
     )
+    if cfg.get('channel_name') == 'MAKOKOGW':
+        prompt += (
+            '\nUse natural US English and familiar US units with metric equivalents where useful. '
+            'Use four narrative beats: curiosity hook, specific problem, causal explanation, factual payoff. '
+            'Do not copy another creator or invent danger, deadlines, statistics or search-volume claims. '
+            'NASA and real scientific photographs remain the default visual plan. '
+            'Runtime follows the actual narration; do not force facts into arbitrary timestamps.'
+        )
 
     def call() -> dict:
         s = gemini.text_json(cfg, prompt, temperature=0.9)

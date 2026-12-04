@@ -1,0 +1,59 @@
+import json
+import unittest
+from pathlib import Path
+
+BANK = Path(__file__).resolve().parents[1] / "content" / "scripts_next.json"
+
+
+class NextBatchTest(unittest.TestCase):
+    """The refined batch must stay publishable: search phrasing, a hook up front, real photos only."""
+
+    def setUp(self):
+        self.scripts = json.load(open(BANK))
+
+    def test_batch_is_eight_scripts_with_unique_ids(self):
+        self.assertEqual(len(self.scripts), 8)
+        ids = [s["id"] for s in self.scripts]
+        self.assertEqual(len(set(ids)), 8)
+        self.assertTrue(all(i.startswith("n-") for i in ids))
+
+    def test_every_title_is_a_search_phrase(self):
+        for s in self.scripts:
+            with self.subTest(title=s["title"]):
+                self.assertRegex(s["title"], r"^(Why|What|How|Should|Would) ")
+                self.assertNotIn("#", s["title"])
+                self.assertFalse(s["title"].endswith((".", "?")), "a title must not trail punctuation")
+                self.assertTrue(10 <= len(s["title"]) <= 90)
+
+    def test_first_sentence_is_a_short_hook(self):
+        for s in self.scripts:
+            with self.subTest(script=s["id"]):
+                hook = s["sentences"][0]
+                self.assertLessEqual(len(hook.split()), 20, "the opening line must land in two seconds")
+
+    def test_only_real_photo_sources_are_planned(self):
+        allowed = {"nasa", "stock"}
+        for s in self.scripts:
+            with self.subTest(script=s["id"]):
+                self.assertEqual(len(s["photos"]), len(s["sentences"]))
+                for photo in s["photos"]:
+                    self.assertIsInstance(photo, dict, "every sentence needs an explicit photo plan")
+                    self.assertIn(photo["source"], allowed)
+                    self.assertTrue(photo["query"].strip())
+
+    def test_no_script_ends_on_a_follow_or_subscribe_ask(self):
+        for s in self.scripts:
+            with self.subTest(script=s["id"]):
+                last = s["sentences"][-1].lower()
+                self.assertNotIn("subscribe", last)
+                self.assertNotIn("follow", last)
+
+    def test_themes_are_all_ones_the_channel_posts(self):
+        cfg = json.load(open(BANK.parents[1] / "config.json"))
+        for s in self.scripts:
+            with self.subTest(script=s["id"]):
+                self.assertIn(s["theme"], cfg["themes"])
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,609 @@
+[
+  {
+    "id": "n-001-north-pole-on-the-move",
+    "kind": "explainer",
+    "title": "Why magnetic north keeps moving across the Arctic",
+    "theme": "planet",
+    "sentences": [
+      "Your compass points toward a North Pole that keeps moving.",
+      "That magnetic pole is different from the geographic North Pole, where Earth’s rotation axis meets the surface.",
+      "Deep below us, moving liquid iron in Earth’s outer core generates the magnetic field.",
+      "As that flow changes, the field changes too, shifting magnetic north across the Arctic.",
+      "Navigation systems use the World Magnetic Model to account for that shifting field.",
+      "Your compass tracks Earth’s changing magnetic field, not the geographic North Pole."
+    ],
+    "visuals": [
+      "real compass close-up",
+      "Arctic sea ice and geographic pole context",
+      "Earth photograph, optional reviewed outer-core cutaway",
+      "Arctic landscape with scientific magnetic-model context",
+      "real navigation instruments",
+      "compass against an Arctic horizon"
+    ],
+    "photos": [
+      {
+        "source": "stock",
+        "query": "compass close up"
+      },
+      {
+        "source": "stock",
+        "query": "arctic sea ice aerial"
+      },
+      {
+        "source": "nasa",
+        "query": "earth blue marble"
+      },
+      {
+        "source": "stock",
+        "query": "arctic sea ice"
+      },
+      {
+        "source": "stock",
+        "query": "ship bridge navigation"
+      },
+      {
+        "source": "stock",
+        "query": "compass outdoors"
+      }
+    ],
+    "tags": [
+      "why magnetic north moves",
+      "magnetic north vs geographic north",
+      "earth magnetic field explained",
+      "World Magnetic Model"
+    ],
+    "fact_sources": [
+      {
+        "url": "https://www.ncei.noaa.gov/sites/default/files/2025-08/WWM_Report_2025.pdf",
+        "supports": "World Magnetic Model 2025–2030, magnetic field and pole definitions"
+      }
+    ],
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          5
+        ]
+      }
+    ],
+    "metadata_audience": "US English; no measured search-volume or 90-day ranking claim"
+  },
+  {
+    "id": "n-002-station-that-has-to-be-lifted",
+    "kind": "cinematic",
+    "title": "Why the ISS has to be pushed back up every month",
+    "theme": "space",
+    "sentences": [
+      "The International Space Station is falling, and it has been falling for twenty five years.",
+      "At about four hundred kilometres up there is still thin air, and that air drags on the station every orbit.",
+      "The drag steals speed, and lower speed means a lower orbit.",
+      "Left alone, the station would sink far enough to burn up within a few years.",
+      "So visiting cargo ships light their engines and lift it back up, often several times a month.",
+      "Every reboost buys time, and then the drag starts winning again.",
+      "When the station finally retires, that process will be finished on purpose, with a controlled reentry over the Pacific.",
+      "Would you ride in a building that has to be re-lifted to stay alive?"
+    ],
+    "visuals": [
+      "the space station crossing the lit limb of Earth",
+      "thin blue atmosphere fading to black above a planet",
+      "a trajectory arc dipping slowly toward the sea",
+      "a burning reentry trail over an ocean",
+      "a cargo spacecraft with engines glowing behind the station",
+      "a graph line sawtoothing up and down",
+      "a remote island in the Pacific under a pale sky",
+      "an astronaut looking out of a station window"
+    ],
+    "photos": [
+      {
+        "source": "nasa",
+        "query": "international space station"
+      },
+      {
+        "source": "nasa",
+        "query": "earth blue marble"
+      },
+      {
+        "source": "stock",
+        "query": "night sky long exposure stars"
+      },
+      {
+        "source": "stock",
+        "query": "meteor burning over ocean"
+      },
+      {
+        "source": "nasa",
+        "query": "rocket launch"
+      },
+      {
+        "source": "stock",
+        "query": "line graph on a screen"
+      },
+      {
+        "source": "stock",
+        "query": "remote pacific island ocean"
+      },
+      {
+        "source": "nasa",
+        "query": "astronaut spacewalk"
+      }
+    ],
+    "tags": [
+      "International Space Station",
+      "orbital decay",
+      "reboost",
+      "reentry"
+    ]
+  },
+  {
+    "id": "n-003-no-brakes-at-mars",
+    "kind": "explainer",
+    "title": "Why landing on Mars takes more than a parachute",
+    "theme": "space",
+    "sentences": [
+      "On Mars, a parachute alone cannot land NASA’s Perseverance rover safely.",
+      "The atmosphere helps slow it down, but it is too thin to finish the job.",
+      "First, a heat shield protects the spacecraft as the air slows its high-speed entry.",
+      "Then a supersonic parachute opens, before a rocket-powered descent stage takes over.",
+      "A sky crane lowers the rover on cables for the final touchdown.",
+      "The entire landing runs automatically: by the time Earth hears about entry, Perseverance is already on the ground."
+    ],
+    "visuals": [
+      "real Perseverance rover hardware",
+      "real Mars terrain",
+      "NASA Mars imagery; optional reviewed heat-shield cutaway",
+      "real Mars parachute testing",
+      "NASA Perseverance hardware; optional reviewed sky-crane model",
+      "real mission control and rover images"
+    ],
+    "photos": [
+      {
+        "source": "nasa",
+        "query": "perseverance rover"
+      },
+      {
+        "source": "nasa",
+        "query": "mars surface"
+      },
+      {
+        "source": "nasa",
+        "query": "mars"
+      },
+      {
+        "source": "nasa",
+        "query": "perseverance parachute"
+      },
+      {
+        "source": "nasa",
+        "query": "perseverance rover"
+      },
+      {
+        "source": "nasa",
+        "query": "perseverance rover mars"
+      }
+    ],
+    "tags": [
+      "why landing on mars is difficult",
+      "how perseverance landed on mars",
+      "mars landing explained",
+      "NASA Perseverance",
+      "entry descent and landing"
+    ],
+    "fact_sources": [
+      {
+        "url": "https://science.nasa.gov/resource/perseverance-rovers-entry-descent-and-landing-profile/",
+        "supports": "Perseverance landing sequence, seven-minute EDL and communication delay"
+      },
+      {
+        "url": "https://www.jpl.nasa.gov/news/press_kits/mars_2020/landing/mission/",
+        "supports": "Perseverance mission and landing systems"
+      }
+    ],
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          5
+        ]
+      }
+    ],
+    "metadata_audience": "US English; no measured search-volume or 90-day ranking claim"
+  },
+  {
+    "id": "n-004-the-waiting-list",
+    "kind": "explainer",
+    "title": "Why seventeen people a day die waiting for an organ",
+    "theme": "biology",
+    "sentences": [
+      "In the United States more than one hundred thousand people are waiting for an organ transplant.",
+      "About seventeen of them die every day before a match arrives.",
+      "The shortage is not mainly a lack of willing donors, it is a shortage of usable ones.",
+      "Blood type, body size and tissue type all have to line up, and some combinations are rare.",
+      "A heart survives only about four hours outside a body, so distance decides who receives it.",
+      "Livers last a little longer and kidneys longer still, which reshuffles the order of the list.",
+      "Machines can hold a patient in place, but they cannot replace the organ itself.",
+      "What would change if more families said yes in time?"
+    ],
+    "visuals": [
+      "a long hospital corridor with soft evening light",
+      "a clock face over a waiting room",
+      "a gloved hand holding a transparent organ cooler",
+      "a laboratory bench with typing trays",
+      "a red line drawn across a map between two cities",
+      "a stack of labelled preservation bags",
+      "an intensive care bed with monitors",
+      "a family sitting together in a bright waiting area"
+    ],
+    "photos": [
+      {
+        "source": "stock",
+        "query": "hospital corridor"
+      },
+      {
+        "source": "stock",
+        "query": "waiting room clock"
+      },
+      {
+        "source": "stock",
+        "query": "medical laboratory gloves"
+      },
+      {
+        "source": "stock",
+        "query": "blood test tubes laboratory"
+      },
+      {
+        "source": "stock",
+        "query": "ambulance night city"
+      },
+      {
+        "source": "stock",
+        "query": "medical supplies cold storage"
+      },
+      {
+        "source": "stock",
+        "query": "hospital intensive care monitor"
+      },
+      {
+        "source": "stock",
+        "query": "family sitting together hospital"
+      }
+    ],
+    "tags": [
+      "organ donation",
+      "transplant",
+      "organ shortage",
+      "medicine"
+    ]
+  },
+  {
+    "id": "n-005-mines-cooled-with-ice",
+    "kind": "cinematic",
+    "title": "Why deep gold mines need ice to keep workers cool",
+    "theme": "curiosity",
+    "sentences": [
+      "Some deep gold mines need ice just to keep their workers cool.",
+      "In South Africa, rock temperatures in deep mines can exceed one hundred forty degrees Fahrenheit, or sixty Celsius.",
+      "Ventilation alone cannot remove all that heat, so refrigeration systems send ice or chilled water underground.",
+      "As ice melts, it absorbs heat; large cooling systems then chill the air flowing through the tunnels.",
+      "The surrounding rock keeps releasing heat, so cooling is an ongoing job.",
+      "The deeper challenge is not just reaching the gold, but making the workplace safe enough to mine it."
+    ],
+    "visuals": [
+      "real deep-mine entrance",
+      "real underground rock face, not molten rock",
+      "real refrigeration equipment",
+      "real ventilation fan; optional reviewed cooling cutaway",
+      "real underground ventilation",
+      "real mine headframe"
+    ],
+    "photos": [
+      {
+        "source": "stock",
+        "query": "gold mine headframe"
+      },
+      {
+        "source": "stock",
+        "query": "underground mine tunnel"
+      },
+      {
+        "source": "stock",
+        "query": "industrial refrigeration plant"
+      },
+      {
+        "source": "stock",
+        "query": "industrial ventilation fan"
+      },
+      {
+        "source": "stock",
+        "query": "mine ventilation tunnel"
+      },
+      {
+        "source": "stock",
+        "query": "gold mine headframe"
+      }
+    ],
+    "tags": [
+      "why deep mines need cooling",
+      "how gold mines stay cool",
+      "deep mine cooling explained",
+      "mine refrigeration",
+      "South Africa gold mines"
+    ],
+    "fact_sources": [
+      {
+        "url": "https://www.engineeringnews.co.za/article/sa-mines-benefit-from-sophisticated-cooling-methods-2015-04-03",
+        "supports": "Deep mine rock temperatures and ice/chilled-water cooling, engineering supplier account"
+      },
+      {
+        "url": "https://www.engineeringnews.co.za/article/gold-mine-orders-ice-cooling-system-2014-09-19",
+        "supports": "Ice absorbs heat while melting in mine cooling systems"
+      }
+    ],
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          5
+        ]
+      }
+    ],
+    "metadata_audience": "US English; no measured search-volume or 90-day ranking claim"
+  },
+  {
+    "id": "n-006-the-graveyard-ring",
+    "kind": "explainer",
+    "title": "Why retired satellites get pushed into a space graveyard",
+    "theme": "future-tech",
+    "sentences": [
+      "Satellites that hover above the same spot on Earth all share one narrow ring, thirty six thousand kilometres up.",
+      "That ring is a fixed resource: pack too many objects into it and they start blocking each other's signals.",
+      "So when a satellite runs out of fuel, operators spend the last of it on one final burn.",
+      "The burn lifts the dead craft about three hundred kilometres higher, into a graveyard orbit nobody uses.",
+      "There it can sit for centuries, out of the way of working spacecraft.",
+      "Closer in, low Earth orbit is a different problem, because debris there still falls back and burns up.",
+      "The ring itself cannot be swept clean, because a dead satellite has no fuel left to move with.",
+      "Should we keep stacking satellites in orbit, or start pulling them back down?"
+    ],
+    "visuals": [
+      "a single satellite above a fixed point on Earth",
+      "a crowded ring of dots around a planet",
+      "a small engine firing on a dark satellite",
+      "a higher empty orbit above a busy one",
+      "a silent satellite tumbling in darkness",
+      "a streak of debris burning in blue air",
+      "a dead satellite with folded antennas",
+      "a night sky full of moving satellite trails"
+    ],
+    "photos": [
+      {
+        "source": "nasa",
+        "query": "satellite earth limb"
+      },
+      {
+        "source": "stock",
+        "query": "satellite antenna dish"
+      },
+      {
+        "source": "stock",
+        "query": "rocket engine firing dark"
+      },
+      {
+        "source": "nasa",
+        "query": "satellite"
+      },
+      {
+        "source": "nasa",
+        "query": "deep space"
+      },
+      {
+        "source": "stock",
+        "query": "meteor streak night sky"
+      },
+      {
+        "source": "stock",
+        "query": "satellite solar panel"
+      },
+      {
+        "source": "stock",
+        "query": "star trails night sky"
+      }
+    ],
+    "tags": [
+      "geostationary orbit",
+      "satellites",
+      "space debris",
+      "graveyard orbit"
+    ]
+  },
+  {
+    "id": "n-007-the-moon-is-leaving",
+    "kind": "cinematic",
+    "title": "What would happen if the Moon kept drifting away",
+    "theme": "planet",
+    "sentences": [
+      "The Moon is moving away from us right now, about three and a half centimetres every year.",
+      "We know the number exactly, because lasers bounce off mirrors the Apollo crews left on the surface.",
+      "The drift comes from tides: Earth spins faster than the Moon orbits, and the tidal bulge drags it forward.",
+      "A Moon further away pulls less, so Earth's rotation slows and the day grows longer.",
+      "The change is tiny, about two milliseconds a century, but it adds up over millions of years.",
+      "Far enough out, the Moon would no longer cover the Sun completely, and total eclipses would vanish.",
+      "It also helps steady Earth's tilt, which is why our seasons stay broadly predictable.",
+      "Would life on Earth be different if the Moon had never drifted at all?"
+    ],
+    "visuals": [
+      "the Moon above a dark horizon",
+      "a laser beam crossing the gap to the lunar surface",
+      "ocean bulge stretched toward the Moon",
+      "a clock and a long shadow on the ground",
+      "layers of sedimentary rock in a canyon",
+      "an annular eclipse with a ring of Sun",
+      "Earth's axis tilted toward the Sun",
+      "a night sky with the Moon small and distant"
+    ],
+    "photos": [
+      {
+        "source": "nasa",
+        "query": "moon"
+      },
+      {
+        "source": "nasa",
+        "query": "moon surface"
+      },
+      {
+        "source": "stock",
+        "query": "ocean tide beach"
+      },
+      {
+        "source": "stock",
+        "query": "long shadow sundial"
+      },
+      {
+        "source": "stock",
+        "query": "sedimentary rock layers canyon"
+      },
+      {
+        "source": "nasa",
+        "query": "eclipse"
+      },
+      {
+        "source": "nasa",
+        "query": "earth blue marble"
+      },
+      {
+        "source": "stock",
+        "query": "small moon night sky"
+      }
+    ],
+    "tags": [
+      "Moon",
+      "tidal forces",
+      "lunar laser ranging",
+      "eclipses"
+    ]
+  },
+  {
+    "id": "n-008-storms-that-ground-planes",
+    "kind": "cinematic",
+    "title": "Why a solar storm can ground planes flying over the pole",
+    "theme": "space",
+    "sentences": [
+      "When the Sun throws a storm at Earth, airlines quietly rewrite the routes of planes flying near the poles.",
+      "Near the poles, Earth's magnetic field funnels charged particles down into the air, so the radiation there is worst.",
+      "A strong solar radiation storm can lift crew and passenger exposure to levels that matter on a long flight.",
+      "It also knocks out the radio links polar routes depend on, because those routes have no ground stations below them.",
+      "So operators push flights further south, adding hours of fuel and cost, until the space weather warning lifts.",
+      "The same particles can flip bits in aircraft electronics, a fault engineers call a single event upset.",
+      "Satellites feel it too, and a bad enough storm can blind navigation across a whole region.",
+      "How much of your day quietly depends on the Sun behaving?"
+    ],
+    "visuals": [
+      "an airliner climbing under a green aurora",
+      "field lines funneling particles toward a pole",
+      "a cockpit window with the sky glowing",
+      "a radio mast against a static-filled sky",
+      "a flight path bending south around the Arctic",
+      "a circuit board under a magnifying lamp",
+      "a satellite with its solar wings spread",
+      "a city skyline at dusk with aircraft lights"
+    ],
+    "photos": [
+      {
+        "source": "stock",
+        "query": "aurora over airplane wing"
+      },
+      {
+        "source": "nasa",
+        "query": "sun"
+      },
+      {
+        "source": "stock",
+        "query": "cockpit window sky"
+      },
+      {
+        "source": "stock",
+        "query": "radio antenna tower night"
+      },
+      {
+        "source": "stock",
+        "query": "flight route map arcs"
+      },
+      {
+        "source": "stock",
+        "query": "circuit board macro"
+      },
+      {
+        "source": "nasa",
+        "query": "satellite"
+      },
+      {
+        "source": "stock",
+        "query": "city skyline dusk aircraft"
+      }
+    ],
+    "tags": [
+      "space weather",
+      "solar storm",
+      "aviation",
+      "radiation"
+    ]
+  }
+]

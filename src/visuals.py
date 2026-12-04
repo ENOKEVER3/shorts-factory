@@ -30,7 +30,7 @@ import threading
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from . import providers, gemini, quality
+from . import providers, gemini, quality, documentary
 from .util import log, retry
 
 STYLE = (
@@ -293,9 +293,11 @@ def _pexels(query: str) -> list[tuple[str, str]]:
     key = os.environ.get("PEXELS_API_KEY")
     if not key:
         return []
+    portrait = getattr(_PHOTO_STATE, 'documentary', False)
     data = _get_json("https://api.pexels.com/v1/search?" + urllib.parse.urlencode(
-        {"query": query, "per_page": 10, "orientation": "square"}), {"Authorization": key})
-    return [(p["src"]["large"], f"Photo by {p['photographer']} on Pexels") for p in data.get("photos", [])]
+        {"query": query, "per_page": 10, "orientation": "portrait" if portrait else "square"}), {"Authorization": key})
+    return [(p["src"].get("large2x", p["src"]["large"]) if portrait else p["src"]["large"],
+             f"Photo by {p['photographer']} on Pexels") for p in data.get("photos", [])]
 
 
 def _pixabay(query: str) -> list[tuple[str, str]]:
@@ -353,6 +355,9 @@ def find_photo(photo: dict, dst: Path, used: set[str]) -> str | None:
             except Exception:  # noqa: BLE001
                 continue
             if _valid_image(dst):
+                if getattr(_PHOTO_STATE, 'documentary', False) and not quality.check_image(dst)[0]:
+                    dst.unlink(missing_ok=True)
+                    continue  # try the next subject-matched photo instead of accepting a blurry first result
                 used.add(url)
                 return credit
             dst.unlink(missing_ok=True)
@@ -389,6 +394,7 @@ def _real_photos(script: dict, plan: list, work: Path, cfg: dict) -> list[Path |
     def fetch(item):
         i, photo = item
         _PHOTO_STATE.deadline = deadline
+        _PHOTO_STATE.documentary = documentary.enabled(cfg)
         studio = _pregenerated(script.get("id", ""), i)
         if studio and _valid_image(studio):
             return studio, "studio scene (still, animated)", None

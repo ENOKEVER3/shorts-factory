@@ -9,6 +9,7 @@ import shutil
 from pathlib import Path
 
 from .util import ROOT, log, run
+from . import documentary
 
 PALETTES = [
     ("0x050816", "0x0e7490", "0x22d3ee", "0x1e1b4b"),
@@ -75,7 +76,8 @@ def camera_move(n: int, frames: int) -> str:
     return f"z='1.12':x='{cx}':y='(ih-ih/zoom)*(1-{ease})'"
 
 
-def illustration_chain(segs, pal: tuple[str, ...], fps: int, first_input: int = 1, real_only: bool = False) -> tuple[str, str]:
+def illustration_chain(segs, pal: tuple[str, ...], fps: int, first_input: int = 1, real_only: bool = False,
+                       documentary_style: bool = False) -> tuple[str, str]:
     """Filters that slide each illustration in with a slow zoom. Returns (filters, last label)."""
     parts, last = [], "bg"
     for n, (p, start, end) in enumerate(segs):
@@ -85,18 +87,21 @@ def illustration_chain(segs, pal: tuple[str, ...], fps: int, first_input: int = 
         fades = "" if real_only else (f"fade=t=in:st=0:d={fade:.2f}:alpha=1,"
                                       f"fade=t=out:st={dur - fade:.2f}:d={fade:.2f}:alpha=1,")
         if str(p).endswith(".mp4"):  # pre-animated orbital scene: no Ken Burns, just fade in/out
+            video_scale = (f"scale={FULL_W}:{FULL_H}:force_original_aspect_ratio=decrease:flags=lanczos,"
+                           f"pad={FULL_W}:{FULL_H}:(ow-iw)/2:(oh-ih)/2") if documentary_style else f"scale={FULL_W}:{FULL_H}:flags=lanczos"
             parts.append(
-                f"[{first_input + n}:v]scale={FULL_W}:{FULL_H}:flags=lanczos,fps={fps},format=yuva420p,"
+                f"[{first_input + n}:v]{video_scale},fps={fps},format=yuva420p,"
                 f"{fades}"
                 f"setpts=PTS-STARTPTS+{start:.3f}/TB[im{n}]"
             )
             parts.append(f"[{last}][im{n}]overlay=x=0:y=0:eof_action=pass[ov{n}]")
             last = f"ov{n}"
             continue
+        motion = documentary.camera_move(n, frames) if documentary_style else camera_move(n, frames)
+        finish = "unsharp=5:5:0.25," if documentary_style else "unsharp=5:5:0.6,eq=brightness=-0.04:contrast=1.06:saturation=1.12,vignette=PI/5,"
         parts.append(
             f"[{first_input + n}:v]scale=1620:2880:force_original_aspect_ratio=increase:flags=lanczos,crop=1620:2880,"
-            f"zoompan={camera_move(n, frames)}:d={frames}:s={FULL_W}x{FULL_H}:fps={fps},unsharp=5:5:0.6,"
-            f"eq=brightness=-0.04:contrast=1.06:saturation=1.12,vignette=PI/5,"
+            f"zoompan={motion}:d={frames}:s={FULL_W}x{FULL_H}:fps={fps},{finish}"
             f"format=yuva420p,{fades}"
             f"setpts=PTS-STARTPTS+{start:.3f}/TB[im{n}]"
         )
@@ -111,6 +116,17 @@ def render(narration: Path, ass: Path, out: Path, index: int, cfg: dict, total: 
     w, h, fps = v["width"], v["height"], v["fps"]
     pal = PALETTES[index % len(PALETTES)]
     work = ass.parent
+    documentary_style = documentary.enabled(cfg)
+    if documentary_style:
+        prepared, cache = [], {}
+        for source, start, end in segs:
+            source = Path(source)
+            if source.suffix.lower() != '.mp4':
+                if source not in cache:
+                    cache[source] = documentary.prepare_photo(source, work / f'documentary_{len(cache):02d}.jpg')
+                source = cache[source]
+            prepared.append((source, start, end))
+        segs = prepared
     fonts = work / "fonts"
     if not fonts.exists():
         shutil.copytree(ROOT / "assets" / "fonts", fonts)
@@ -118,7 +134,8 @@ def render(narration: Path, ass: Path, out: Path, index: int, cfg: dict, total: 
     if cfg.get("real_images_only") and not segs:
         raise RuntimeError("No real scene imagery; blocked instead of rendering a drawn background")
     bg = f"color=c=black:s={w}x{h}:r={fps}:d={total:.2f}" if cfg.get("real_images_only") else background_filter(index, pal, total, w, h, fps)
-    ill, base = illustration_chain(list(segs), pal, fps, real_only=bool(cfg.get("real_images_only")))
+    ill, base = illustration_chain(list(segs), pal, fps, real_only=bool(cfg.get("real_images_only")),
+                                   documentary_style=documentary_style)
     vf = (
         f"{bg}[bg];{ill + ';' if ill else ''}color=c={pal[2]}:s={w}x14:r={fps}:d={total:.2f}[bar];"
         f"[{base}][bar]overlay=x='-w+w*t/{total:.2f}':y=H-14:shortest=1,ass={ass.name}:fontsdir=fonts[v]"

@@ -120,7 +120,10 @@ def tags(script: dict) -> list[str]:
     chosen += [t['query'] for t in trends.matches(script)]
     chosen += [re.sub(r"(?<=[a-z])(?=[A-Z])", " ", h[1:]) for h in hashtags(script)]
     import os
-    chosen += CHANNEL_KEYWORDS.get(os.environ.get("SF_PROFILE", "").strip(), CHANNEL_KEYWORDS[""])
+    profile = os.environ.get("SF_PROFILE", "").strip()
+    # MAKOKOGW must not attach space/search terms unrelated to the actual subject.
+    if profile:
+        chosen += CHANNEL_KEYWORDS.get(profile, CHANNEL_KEYWORDS[""])
     result = []
     for tag in chosen:
         if tag and tag.casefold() not in {t.casefold() for t in result}:
@@ -133,8 +136,13 @@ def description(script: dict, cfg: dict) -> str:
     """Lead with the video's actual subject and preserve attribution/disclosure."""
     credits = script.get("_credits") or []
     credit_block = ("\n\nPhoto credits:\n" + "\n".join(f"- {c}" for c in credits)) if credits else ""
+    sources = script.get("fact_sources") or []
+    source_block = ("\n\nScientific sources:\n" + "\n".join(
+        f"- {source['url']}" for source in sources
+        if isinstance(source, dict) and str(source.get('url', '')).startswith('https://')
+    )) if sources and cfg.get('channel_name') == 'MAKOKOGW' else ""
     lead = _clean(title(script))
     if not lead.endswith(("?", ".", "!")):
         question = re.match(r"(why|what)\b", lead, re.IGNORECASE) or re.match(r"how (do|does|did|can|is|are|much|many|long|far)\b", lead, re.IGNORECASE)
         lead += "?" if question else "."
-    return f"{lead} Here is the short answer.\n\n{' '.join(script.get('sentences', []))}\n\n{cfg['description_footer']}{credit_block}\n\n{' '.join(hashtags(script))}"[:4900]
+    return f"{lead} Here is the short answer.\n\n{' '.join(script.get('sentences', []))}\n\n{cfg['description_footer']}{source_block}{credit_block}\n\n{' '.join(hashtags(script))}"[:4900]

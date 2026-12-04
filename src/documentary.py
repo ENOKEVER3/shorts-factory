@@ -1,0 +1,42 @@
+"""MAKOKOGW-only photographic presentation; never invents or replaces scene imagery."""
+from __future__ import annotations
+
+from pathlib import Path
+
+
+def enabled(cfg: dict) -> bool:
+    return cfg.get('channel_name') == 'MAKOKOGW' and cfg.get('real_images_only') is True
+
+
+def prepare_photo(source: Path, destination: Path, size=(1620, 2880)) -> Path:
+    """Keep the full source visible rather than chopping landscape subjects into a portrait.
+
+    Only near-portrait photographs are edge-cropped. Other aspect ratios are fitted over
+    softened edges made from the same photograph. No invented detail or AI upscaling.
+    """
+    from PIL import Image, ImageEnhance, ImageFilter, ImageOps
+
+    width, height = size
+    with Image.open(source) as original:
+        photo = ImageOps.exif_transpose(original).convert('RGB')
+    ratio = photo.width / photo.height
+    target = width / height
+    if abs(ratio / target - 1) <= 0.15:
+        frame = ImageOps.fit(photo, size, method=Image.Resampling.LANCZOS)
+    else:
+        frame = ImageOps.fit(photo, size, method=Image.Resampling.LANCZOS)
+        frame = ImageEnhance.Brightness(frame.filter(ImageFilter.GaussianBlur(width / 45))).enhance(0.45)
+        # Reserve the lower safe area for captions, keep the actual photograph sharp and intact.
+        foreground = ImageOps.contain(photo, (width, int(height * 0.70)), method=Image.Resampling.LANCZOS)
+        y = max(0, int(height * 0.42 - foreground.height / 2))
+        frame.paste(foreground, ((width - foreground.width) // 2, y))
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    frame.save(destination, quality=95, subsampling=0)
+    return destination
+
+
+def camera_move(index: int, frames: int) -> str:
+    """Slow, bounded movement; never claim still-image motion is moving footage."""
+    ease = f'(0.5-0.5*cos(PI*on/{max(frames - 1, 1)}))'
+    zoom = f'1.0+0.035*{ease}' if index % 2 == 0 else f'1.035-0.035*{ease}'
+    return f"z='{zoom}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2'"
