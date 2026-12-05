@@ -5,15 +5,14 @@
     "title": "How a fired 24-year-old built a $30 billion defense company",
     "theme": "founders",
     "sentences": [
-      "Palmer Luckey was born in California in 1992 and was homeschooled.",
+      "Being forced out of Facebook did not end Palmer Luckey’s career; he started a different company.",
       "As a teenager he repaired broken phones and built virtual reality headsets in his parents' garage.",
       "In 2012 his Oculus Rift Kickstarter asked for 250,000 dollars and raised about 2.4 million.",
       "Two years later, Facebook bought Oculus for around two billion dollars.",
       "Then in 2016, a 10,000 dollar political donation turned Silicon Valley against him.",
       "By 2017 he was out of Facebook, at just 24 years old.",
       "That same year he founded Anduril, building autonomous drones and defense software.",
-      "By 2025, Anduril was valued at more than 30 billion dollars.",
-      "Was getting fired the best thing that ever happened to him?"
+      "By 2025, Anduril was valued at more than 30 billion dollars."
     ],
     "visuals": [
       "a teenager soldering electronics in a cluttered garage",
@@ -23,8 +22,7 @@
       "news headlines and angry social media posts on screens",
       "an empty office desk with a cardboard box of belongings",
       "a sleek military drone flying over desert",
-      "a modern factory floor building drones",
-      "a lone man silhouetted in front of a glowing skyline"
+      "a modern factory floor building drones"
     ],
     "photos": [
       {
@@ -55,10 +53,6 @@
       {
         "source": "stock",
         "query": "factory robots"
-      },
-      {
-        "source": "stock",
-        "query": "city skyline night"
       }
     ],
     "tags": [
@@ -67,7 +61,39 @@
       "Anduril",
       "tech founder story",
       "Silicon Valley"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          7
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "f-002-nvidia-dennys",
@@ -75,15 +101,14 @@
     "title": "Why Nvidia was started in a Denny's booth",
     "theme": "founders",
     "sentences": [
-      "In 1993, three engineers sat in a Denny's restaurant in San Jose and planned a chip company.",
+      "Nvidia almost went broke before its chips powered the AI boom.",
       "One of them, Jensen Huang, had once washed dishes and waited tables at Denny's.",
       "Their company, Nvidia, bet that computers would need special chips for graphics.",
       "Its first product flopped, and by 1996 Nvidia was weeks away from running out of money.",
       "Huang cut more than half the staff and bet everything on one new chip, the RIVA 128.",
       "It worked, and Nvidia survived.",
       "Decades later, those same graphics chips turned out to be perfect for training AI.",
-      "In 2025 Nvidia became the first company worth four trillion dollars.",
-      "Where is the next trillion-dollar idea being sketched tonight?"
+      "In 2025 Nvidia became the first company worth four trillion dollars."
     ],
     "visuals": [
       "a retro American diner booth at night",
@@ -93,8 +118,7 @@
       "an engineer holding a single chip under a desk lamp",
       "a 1990s computer showing 3D graphics",
       "rows of glowing servers in a data center",
-      "a stock chart rocketing upward",
-      "a napkin sketch on a diner table"
+      "a stock chart rocketing upward"
     ],
     "photos": [
       {
@@ -125,10 +149,6 @@
       {
         "source": "stock",
         "query": "stock market chart"
-      },
-      {
-        "source": "stock",
-        "query": "coffee napkin sketch"
       }
     ],
     "tags": [
@@ -137,7 +157,40 @@
       "AI chips",
       "tech founder story",
       "startup story"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          7
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim",
+    "hook_revised": "2026-12-05"
   },
   {
     "id": "f-003-airbnb-cereal",
@@ -145,15 +198,14 @@
     "title": "How cereal boxes saved Airbnb",
     "theme": "founders",
     "sentences": [
-      "In 2008, two designers in San Francisco could not pay their rent.",
+      "Airbnb’s founders sold cereal boxes to help keep their struggling company alive.",
       "So they put air mattresses on their floor and rented them to strangers.",
       "That became Airbnb, but almost nobody wanted to invest.",
       "Deep in credit card debt, the founders tried something strange.",
       "During the 2008 election they sold cereal boxes called Obama O's and Cap'n McCain's.",
       "They raised about 30,000 dollars, enough to keep the company alive.",
       "That stunt helped get them into the startup program Y Combinator.",
-      "Today Airbnb has hosted well over a billion guest arrivals.",
-      "What crazy side hustle would you try to save your dream?"
+      "Today Airbnb has hosted well over a billion guest arrivals."
     ],
     "visuals": [
       "a small San Francisco apartment with unpaid bills on the table",
@@ -163,8 +215,7 @@
       "colorful cereal boxes stacked on a kitchen counter",
       "a jar filled with cash",
       "a startup office with founders at laptops",
-      "a world map lit with travel pins",
-      "a sunrise over city rooftops"
+      "a world map lit with travel pins"
     ],
     "photos": [
       {
@@ -198,10 +249,6 @@
       {
         "source": "stock",
         "query": "world map travel"
-      },
-      {
-        "source": "stock",
-        "query": "city rooftops sunrise"
       }
     ],
     "tags": [
@@ -210,7 +257,39 @@
       "Y Combinator",
       "tech founder story",
       "entrepreneur"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          7
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "f-004-jobs-fired",
@@ -218,14 +297,13 @@
     "title": "Why Apple fired Steve Jobs and then begged him back",
     "theme": "founders",
     "sentences": [
-      "In 1985, Steve Jobs was forced out of Apple, the company he had co-founded.",
+      "Apple brought Steve Jobs back by buying the company he built after leaving it.",
       "He was 30 years old and called it devastating.",
       "He started a new computer company called NeXT and bought a small studio that became Pixar.",
       "Meanwhile Apple was losing money and, by 1997, was close to collapse.",
       "So Apple bought NeXT for about 400 million dollars, and Jobs came back.",
       "NeXT's software became the base of macOS and later the iPhone.",
-      "Within ten years, Apple went from near bankruptcy to changing the world with one phone.",
-      "Can losing everything be the start of something bigger?"
+      "Within ten years, Apple went from near bankruptcy to changing the world with one phone."
     ],
     "visuals": [
       "an empty corner office with a nameplate removed",
@@ -234,8 +312,7 @@
       "a graph of falling sales on an office screen",
       "two executives shaking hands over a contract",
       "computer code glowing on a monitor",
-      "a smartphone glowing in a dark room",
-      "a sunrise breaking through storm clouds"
+      "a smartphone glowing in a dark room"
     ],
     "photos": [
       {
@@ -265,10 +342,6 @@
       {
         "source": "stock",
         "query": "smartphone dark"
-      },
-      {
-        "source": "stock",
-        "query": "storm clouds sunrise"
       }
     ],
     "tags": [
@@ -277,7 +350,38 @@
       "NeXT",
       "tech founder story",
       "comeback story"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "f-005-spacex-fourth",
@@ -285,15 +389,14 @@
     "title": "Why SpaceX almost died on its fourth launch",
     "theme": "founders",
     "sentences": [
-      "SpaceX's first rocket, Falcon 1, failed in 2006.",
+      "After three failed Falcon 1 launches, SpaceX had little room for another failure.",
       "It failed again in 2007, and a third time in August 2008.",
       "Elon Musk later said the company only had money for about four attempts.",
       "Tesla was also running out of cash in the middle of a financial crisis.",
       "On September 28, 2008, the fourth Falcon 1 lifted off.",
       "It reached orbit, the first privately developed liquid-fuel rocket to do it.",
       "Months later, NASA gave SpaceX a 1.6 billion dollar cargo contract.",
-      "Today SpaceX launches more rockets than any other organization on Earth.",
-      "Would you have bet everything on attempt number four?"
+      "Today SpaceX launches more rockets than any other organization on Earth."
     ],
     "visuals": [
       "a rocket exploding shortly after liftoff",
@@ -303,8 +406,7 @@
       "a slim rocket lifting off from a tropical island",
       "a rocket stage glowing against the blackness of space",
       "a cargo spacecraft approaching the space station",
-      "a large rocket launching at dawn",
-      "a crowd of engineers cheering in a control room"
+      "a large rocket launching at dawn"
     ],
     "photos": [
       null,
@@ -332,10 +434,6 @@
       {
         "source": "stock",
         "query": "rocket launch dawn"
-      },
-      {
-        "source": "stock",
-        "query": "engineers cheering"
       }
     ],
     "tags": [
@@ -344,7 +442,39 @@
       "Elon Musk",
       "tech founder story",
       "rocket launch"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          7
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "f-006-dyson-5127",
@@ -352,14 +482,13 @@
     "title": "Why James Dyson built 5,127 failed vacuums",
     "theme": "founders",
     "sentences": [
-      "In the late 1970s, James Dyson got angry at his vacuum cleaner.",
+      "A vacuum that kept losing suction pushed James Dyson toward a completely different design.",
       "It kept losing suction because its bag clogged with dust.",
       "He wondered if a spinning cyclone could pull dust out of the air instead.",
       "Over about five years he built 5,127 prototypes, and every one but the last fell short.",
       "He went deep into debt, and big companies refused to license his idea.",
       "So he launched it himself in 1993, under his own name.",
-      "The bagless Dyson became one of Britain's best selling vacuums.",
-      "Could you keep going after five thousand failures?"
+      "The bagless Dyson became one of Britain's best selling vacuums."
     ],
     "visuals": [
       "a frustrated man holding an old vacuum cleaner",
@@ -368,8 +497,7 @@
       "rows of handmade cardboard and plastic prototypes in a workshop",
       "rejection letters piled on a desk",
       "a clear plastic vacuum in a bright showroom",
-      "a busy store shelf full of vacuums",
-      "a single lightbulb glowing in a dark workshop"
+      "a busy store shelf full of vacuums"
     ],
     "photos": [
       {
@@ -396,10 +524,6 @@
       {
         "source": "stock",
         "query": "store shelf"
-      },
-      {
-        "source": "stock",
-        "query": "lightbulb workshop"
       }
     ],
     "tags": [
@@ -408,6 +532,37 @@
       "inventor story",
       "invention",
       "engineering"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   }
 ]

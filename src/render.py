@@ -90,11 +90,11 @@ def illustration_chain(segs, pal: tuple[str, ...], fps: int, first_input: int = 
             video_scale = (f"scale={FULL_W}:{FULL_H}:force_original_aspect_ratio=decrease:flags=lanczos,"
                            f"pad={FULL_W}:{FULL_H}:(ow-iw)/2:(oh-ih)/2") if documentary_style else f"scale={FULL_W}:{FULL_H}:flags=lanczos"
             parts.append(
-                f"[{first_input + n}:v]{video_scale},fps={fps},format=yuva420p,"
+                f"[{first_input + n}:v]trim=duration={dur:.3f},{video_scale},fps={fps},format=yuva420p,"
                 f"{fades}"
                 f"setpts=PTS-STARTPTS+{start:.3f}/TB[im{n}]"
             )
-            parts.append(f"[{last}][im{n}]overlay=x=0:y=0:eof_action=pass[ov{n}]")
+            parts.append(f"[{last}][im{n}]overlay=x=0:y=0:eof_action=pass:enable='between(t,{start:.3f},{end:.3f})'[ov{n}]")
             last = f"ov{n}"
             continue
         motion = documentary.camera_move(n, frames) if documentary_style else camera_move(n, frames)
@@ -111,7 +111,7 @@ def illustration_chain(segs, pal: tuple[str, ...], fps: int, first_input: int = 
     return ";".join(parts), last
 
 
-def render(narration: Path, ass: Path, out: Path, index: int, cfg: dict, total: float, segs=()) -> Path:
+def render(narration: Path, ass: Path, out: Path, index: int, cfg: dict, total: float, segs=(), sound_track: Path | None = None) -> Path:
     v = cfg["video"]
     w, h, fps = v["width"], v["height"], v["fps"]
     pal = PALETTES[index % len(PALETTES)]
@@ -158,11 +158,21 @@ def render(narration: Path, ass: Path, out: Path, index: int, cfg: dict, total: 
     else:
         pad = f"[0:a]apad=whole_dur={total:.2f},highpass=f=70,loudnorm=I=-14:TP=-1.0:LRA=9[a]"
 
+    audio_inputs = []
+    if sound_track is not None:
+        audio_inputs = ['-i', str(sound_track.resolve())]
+        audio_index = 1 + len(segs)
+        pad = pad.replace('[a]', '[bed]') + (
+            f';[bed]asplit=2[mixbed][sfxkey];[{audio_index}:a]apad=whole_dur={total:.2f}[fx];'
+            '[fx][sfxkey]sidechaincompress=threshold=0.025:ratio=5:attack=5:release=150[quietfx];'
+            '[mixbed][quietfx]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]'
+        )
     log(f"Rendering {total:.1f}s video (background style {index % 5}, palette {index % len(PALETTES)})")
     run(
         [
             "ffmpeg", "-y", "-v", "error", "-filter_complex_threads", "2", "-i", str(narration.resolve()),
             *[a for p, _s, _e in segs for a in ("-i", str(Path(p).resolve()))],
+            *audio_inputs,
             "-filter_complex", f"{vf};{pad}",
             "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}",
             "-c:v", "libx264", "-threads", "2", "-preset", cfg["video"].get("preset", "fast"), "-crf", str(cfg["video"].get("crf", 17)), "-profile:v", "high", "-level", "4.2",

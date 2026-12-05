@@ -5,14 +5,13 @@
     "title": "Why spacecraft go to die at Point Nemo",
     "theme": "curiosity",
     "sentences": [
-      "There is a spot in the Pacific Ocean so remote, the nearest humans are often in space.",
+      "At Point Nemo, an astronaut passing overhead can be closer than anyone on land.",
       "It is called Point Nemo, about 2,700 kilometres from the closest land.",
       "When the International Space Station passes overhead, its crew is closer than anyone on Earth.",
       "That loneliness makes it perfect for one job: a graveyard for spacecraft.",
       "Since 1971, hundreds of old satellites and cargo ships have been steered down here.",
       "The Russian space station Mir broke apart and sank in this region in 2001.",
-      "One day, the International Space Station itself is planned to fall here too.",
-      "Would you sail out to the loneliest place on the planet?"
+      "One day, the International Space Station itself is planned to fall here too."
     ],
     "visuals": [
       "a vast empty dark blue ocean under a grey sky",
@@ -21,8 +20,7 @@
       "rusted metal debris resting on a deep sea floor",
       "a cargo spacecraft burning up as a fiery streak in the sky",
       "an old space station breaking apart in flames over the ocean",
-      "the space station silhouetted against the curve of the Earth",
-      "a small sailboat alone on a huge ocean at sunset"
+      "the space station silhouetted against the curve of the Earth"
     ],
     "photos": [
       {
@@ -49,10 +47,6 @@
       {
         "source": "nasa",
         "query": "space station earth limb"
-      },
-      {
-        "source": "stock",
-        "query": "sailboat ocean sunset"
       }
     ],
     "tags": [
@@ -60,7 +54,38 @@
       "spacecraft cemetery",
       "Pacific Ocean",
       "space station"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-002-kola-borehole",
@@ -68,14 +93,13 @@
     "title": "Why humans can't dig deeper than 12 kilometres",
     "theme": "curiosity",
     "sentences": [
-      "The deepest hole humans ever dug is narrower than a dinner plate.",
+      "The deepest borehole did not reach Earth’s mantle; hot rock helped stop it first.",
       "It is the Kola Superdeep Borehole in Russia, about 12.2 kilometres deep.",
       "Scientists expected cool rock, but at the bottom it reached around 180 degrees Celsius.",
       "At that heat and pressure, rock behaved almost like thick plastic and kept closing the hole.",
       "They also found water locked inside the crystals, far deeper than anyone predicted.",
       "After nearly twenty years of drilling, the project stopped in 1992.",
-      "Even this record only scratched about a third of the way through the crust.",
-      "How deep do you think we will ever really go?"
+      "Even this record only scratched about a third of the way through the crust."
     ],
     "visuals": [
       "a tiny rusted metal cap sealing a hole in concrete",
@@ -84,8 +108,7 @@
       "molten looking rock slowly squeezing a narrow tunnel shut",
       "wet sparkling crystals inside dark granite",
       "an abandoned industrial building in the snow",
-      "a cross section of Earth showing thin crust over the mantle",
-      "a drill bit pointing down into darkness"
+      "a cross section of Earth showing thin crust over the mantle"
     ],
     "photos": [
       null,
@@ -106,18 +129,45 @@
         "source": "stock",
         "query": "abandoned factory snow"
       },
-      null,
-      {
-        "source": "stock",
-        "query": "drill bit"
-      }
+      null
     ],
     "tags": [
       "Kola Superdeep Borehole",
       "deepest hole",
       "geology",
       "Earth's crust"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-003-space-cold-sun-hot",
@@ -125,14 +175,13 @@
     "title": "Why space is freezing if the Sun is so hot",
     "theme": "curiosity",
     "sentences": [
-      "The Sun's surface is about 5,500 degrees Celsius, yet space is brutally cold.",
-      "The secret is that heat needs something to travel through.",
-      "On Earth, air and water carry heat from atom to atom.",
-      "Space is almost a perfect vacuum, with nearly nothing to carry it.",
+      "An object in space can heat up in sunlight and cool in shadow without any air around it.",
+      "Heat can travel as radiation through empty space, without any air or water to carry it.",
+      "On Earth, air and water also transfer heat through conduction and convection.",
+      "In a vacuum, those paths are absent, so radiation dominates the exchange of heat.",
       "So sunlight only heats what it hits directly.",
       "That's why the sunny side of the space station can pass 120 degrees, while the shade drops far below freezing.",
-      "Astronauts survive with suits that reflect light and carefully move heat around.",
-      "Hot and freezing at the same time. Which side would you pick?"
+      "Astronauts survive with suits that reflect light and carefully move heat around."
     ],
     "visuals": [
       "the blazing Sun filling the frame",
@@ -141,8 +190,7 @@
       "the black empty void of space with distant stars",
       "sunlight striking one side of a satellite",
       "a space station half in bright sunlight half in shadow",
-      "an astronaut in a white suit during a spacewalk",
-      "the Earth split between day and night"
+      "an astronaut in a white suit during a spacewalk"
     ],
     "photos": [
       {
@@ -172,10 +220,6 @@
       {
         "source": "nasa",
         "query": "spacewalk"
-      },
-      {
-        "source": "nasa",
-        "query": "earth terminator"
       }
     ],
     "tags": [
@@ -184,7 +228,38 @@
       "heat",
       "vacuum",
       "astronauts"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-004-delete-data",
@@ -192,14 +267,13 @@
     "title": "Where your files really go when you press delete",
     "theme": "curiosity",
     "sentences": [
-      "When you delete a file, it usually isn't gone.",
+      "Deleting a file can remove its address before the data itself disappears.",
       "Your computer mostly erases the label that says where the file lives.",
       "The actual data stays on the drive, marked as space that can be reused.",
       "Until something new is written on top, recovery tools can often bring it back.",
       "That's how investigators rescue photos from old memory cards.",
       "Modern solid state drives can clean up deleted blocks on their own, so recovery is harder there.",
-      "To truly wipe a device, use its full reset or encryption before you sell it.",
-      "Did you know your old phone might still remember?"
+      "To truly wipe a device, use its full reset or encryption before you sell it."
     ],
     "visuals": [
       "a hand pressing a delete key on a keyboard",
@@ -208,8 +282,7 @@
       "a magnifying glass revealing faded files",
       "a memory card in a camera on a desk",
       "a close up of a solid state drive circuit board",
-      "a phone showing a factory reset screen",
-      "an old phone in a drawer"
+      "a phone showing a factory reset screen"
     ],
     "photos": [
       {
@@ -239,10 +312,6 @@
       {
         "source": "stock",
         "query": "smartphone settings"
-      },
-      {
-        "source": "stock",
-        "query": "old smartphone"
       }
     ],
     "tags": [
@@ -250,7 +319,38 @@
       "computers",
       "privacy",
       "storage"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-005-undersea-cables",
@@ -258,7 +358,7 @@
     "title": "How the internet crosses the ocean floor",
     "theme": "curiosity",
     "sentences": [
-      "Your messages to another continent most likely don't go through space.",
+      "An international message can cross the ocean floor instead of going through a satellite.",
       "They travel through cables lying on the ocean floor.",
       "Undersea cables carry the vast majority of international internet traffic.",
       "Inside, hair thin glass fibres carry pulses of light across thousands of kilometres.",
@@ -316,7 +416,39 @@
       "internet",
       "fiber optics",
       "technology"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          7
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-006-vacuum-body",
@@ -324,14 +456,13 @@
     "title": "What really happens to a human body in space without a suit",
     "theme": "curiosity",
     "sentences": [
-      "In movies, people in space explode. That is not what happens.",
+      "Without a spacesuit, the danger is not your body instantly exploding.",
       "Your skin is strong enough to hold your body together.",
       "But with no air pressure, the moisture on your tongue and eyes would begin to boil.",
       "The air in your lungs would rush out, so you should never hold your breath.",
       "Your body would swell, but not burst.",
       "Within about fifteen seconds, you would lose consciousness from lack of oxygen.",
-      "In a 1966 NASA test accident, a man exposed to near vacuum survived because pressure returned fast.",
-      "Knowing this, would you still take a spacewalk?"
+      "In a 1966 NASA test accident, a man exposed to near vacuum survived because pressure returned fast."
     ],
     "visuals": [
       "an astronaut floating against a black sky",
@@ -340,8 +471,7 @@
       "air bubbles rushing out into darkness",
       "a slightly swollen spacesuit glove",
       "an astronaut's helmet visor reflecting Earth",
-      "a vintage vacuum chamber test facility",
-      "an astronaut on a spacewalk above Earth"
+      "a vintage vacuum chamber test facility"
     ],
     "photos": [
       {
@@ -371,10 +501,6 @@
       {
         "source": "nasa",
         "query": "vacuum chamber"
-      },
-      {
-        "source": "nasa",
-        "query": "spacewalk earth"
       }
     ],
     "tags": [
@@ -383,7 +509,38 @@
       "vacuum",
       "astronauts",
       "NASA"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-007-seawater",
@@ -391,14 +548,13 @@
     "title": "Why drinking seawater makes you thirstier",
     "theme": "curiosity",
     "sentences": [
-      "You could be surrounded by ocean and still die of thirst.",
+      "Drinking seawater can leave you more dehydrated than not drinking that cup.",
       "Seawater is roughly three and a half percent salt.",
       "That is much saltier than your blood.",
       "Your kidneys can only make urine that's less salty than seawater.",
       "So to flush out the salt from one cup, your body has to spend more water than you drank.",
       "Every sip makes you more dehydrated, not less.",
-      "That's why sailors carried fresh water, and lifeboats now carry desalination kits.",
-      "Would you trust a survival plan that relied on rain?"
+      "That's why sailors carried fresh water, and lifeboats now carry desalination kits."
     ],
     "visuals": [
       "a lone life raft drifting on an endless ocean",
@@ -407,8 +563,7 @@
       "an illustrated cutaway of human kidneys",
       "a glass of seawater beside a smaller empty glass",
       "a cracked dry desert floor",
-      "an old sailing ship with wooden water barrels",
-      "rain falling onto the ocean"
+      "an old sailing ship with wooden water barrels"
     ],
     "photos": [
       {
@@ -435,10 +590,6 @@
       {
         "source": "stock",
         "query": "tall ship"
-      },
-      {
-        "source": "stock",
-        "query": "rain on ocean"
       }
     ],
     "tags": [
@@ -446,7 +597,38 @@
       "survival",
       "human body",
       "dehydration"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-008-hypnic-jerk",
@@ -454,14 +636,13 @@
     "title": "Why you jerk awake just as you fall asleep",
     "theme": "curiosity",
     "sentences": [
-      "You're drifting off, then suddenly your body jolts like you fell off a cliff.",
+      "That falling feeling as you drift off can happen while you are safely lying in bed.",
       "That is called a hypnic jerk, and most people have felt it.",
-      "As you fall asleep, your muscles relax and your brain begins switching off.",
-      "Sometimes the brain misreads that sudden relaxation as falling.",
-      "It fires a quick burst to the muscles, and you wake with a start.",
+      "Your muscles relax as your brain transitions toward sleep, but the brain does not simply switch off.",
+      "The exact cause of the sudden twitch is not fully understood.",
+      "A brief involuntary muscle contraction produces the jolt that can wake you.",
       "Caffeine, stress and tiredness can make it happen more often.",
-      "One popular idea says it's an old reflex from ancestors sleeping in trees, but that's still unproven.",
-      "When was the last time it happened to you?"
+      "The falling sensation is real, but the idea that the brain is rescuing you from a tree remains an unproven explanation."
     ],
     "visuals": [
       "a person lying in bed in a dark blue bedroom",
@@ -470,8 +651,7 @@
       "a figure stepping off a ledge in mist",
       "electric sparks along muscle fibres",
       "a coffee cup on a nightstand at night",
-      "a primate sleeping on a tree branch",
-      "a clock on a bedside table at midnight"
+      "a primate sleeping on a tree branch"
     ],
     "photos": [
       {
@@ -498,10 +678,6 @@
       {
         "source": "stock",
         "query": "monkey sleeping tree"
-      },
-      {
-        "source": "stock",
-        "query": "bedside clock night"
       }
     ],
     "tags": [
@@ -509,7 +685,38 @@
       "brain",
       "hypnic jerk",
       "human body"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-009-jupiter-fall",
@@ -517,14 +724,13 @@
     "title": "What happens if you fall into Jupiter?",
     "theme": "curiosity",
     "sentences": [
-      "Jupiter has no solid surface to land on.",
+      "If you fell into Jupiter, there would be no ordinary solid ground waiting below its clouds.",
       "Falling in, you'd first drop through ammonia clouds at hundreds of kilometres per hour.",
       "Winds there can blow faster than any hurricane on Earth.",
       "As you sink, the pressure rises and the air thickens into a hot, crushing soup.",
       "Deeper still, hydrogen is squeezed until it behaves like a liquid metal.",
       "No probe has ever survived the trip. Galileo's probe lasted under an hour.",
-      "Jupiter is less a planet you stand on, and more a giant you dissolve into.",
-      "Would you rather fall into Jupiter or a black hole?"
+      "Jupiter is less a planet you stand on, and more a giant you dissolve into."
     ],
     "visuals": [
       "Jupiter's swirling striped clouds filling the frame",
@@ -533,8 +739,7 @@
       "deep orange haze getting darker and denser",
       "a glowing metallic ocean deep inside a planet",
       "a small probe descending under a parachute into clouds",
-      "Jupiter beside tiny Earth for scale",
-      "a black hole beside Jupiter"
+      "Jupiter beside tiny Earth for scale"
     ],
     "photos": [
       {
@@ -561,15 +766,45 @@
       {
         "source": "nasa",
         "query": "jupiter earth comparison"
-      },
-      null
+      }
     ],
     "tags": [
       "Jupiter",
       "space",
       "planets",
       "NASA"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-010-fast-charging-80",
@@ -577,24 +812,22 @@
     "title": "Why fast charging slows down after 80 percent",
     "theme": "curiosity",
     "sentences": [
-      "Your phone races to 80 percent, then crawls to 100. That's on purpose.",
-      "Charging pushes lithium ions into the battery, like filling seats in a stadium.",
-      "When most seats are empty, ions can rush in fast.",
-      "As it fills up, the last ions have to squeeze into the few seats left.",
+      "Your phone slows its charging near full on purpose, not because the cable suddenly got lazy.",
+      "Charging moves lithium ions between the battery electrodes, while the control system monitors voltage and temperature.",
+      "Earlier in charging, the cell can accept a relatively high current within its safety limits.",
+      "As the cell approaches its voltage limit, the charging current tapers rather than continuing at full speed.",
       "Forcing them in fast would heat the battery and wear it out.",
       "So the charger slows down to protect it.",
-      "Many phones now offer settings that stop around 80 percent to extend battery life.",
-      "Do you charge to 100 every night?"
+      "Many phones now offer settings that stop around 80 percent to extend battery life."
     ],
     "visuals": [
       "a phone battery icon racing up to 80 percent",
       "glowing particles flowing into a battery cell",
-      "an empty stadium filling quickly with people",
-      "a nearly full stadium with a few empty seats",
+      "Real battery testing equipment; optional reviewed electrode illustration",
+      "Real battery testing equipment; optional reviewed electrode illustration",
       "a hot glowing battery with a warning symbol",
       "a charging cable plugged into a phone",
-      "a phone battery settings screen",
-      "a phone charging on a nightstand at night"
+      "a phone battery settings screen"
     ],
     "photos": [
       {
@@ -607,11 +840,11 @@
       },
       {
         "source": "stock",
-        "query": "stadium crowd"
+        "query": "battery charging laboratory"
       },
       {
         "source": "stock",
-        "query": "stadium seats"
+        "query": "battery charging laboratory"
       },
       {
         "source": "stock",
@@ -624,10 +857,6 @@
       {
         "source": "stock",
         "query": "smartphone settings"
-      },
-      {
-        "source": "stock",
-        "query": "phone charging night"
       }
     ],
     "tags": [
@@ -635,7 +864,38 @@
       "fast charging",
       "smartphone",
       "technology"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-011-lake-vostok",
@@ -643,14 +903,13 @@
     "title": "The lake hidden under 4 kilometres of Antarctic ice",
     "theme": "curiosity",
     "sentences": [
-      "Under the Antarctic ice lies a lake bigger than many countries' largest lakes.",
+      "A lake beneath Antarctica can stay liquid without ever seeing sunlight.",
       "It's called Lake Vostok, buried under about four kilometres of ice.",
       "It has been sealed off from sunlight and air for possibly millions of years.",
       "Heat from the Earth below and the weight of the ice keep it liquid.",
       "In 2012, Russian scientists finally drilled down to touch its surface.",
       "Researchers are looking for microbes that may have lived there in total isolation.",
-      "Places like this help scientists imagine life under the ice of Jupiter's moon Europa.",
-      "Should we open sealed places like this, or leave them untouched?"
+      "Places like this help scientists imagine life under the ice of Jupiter's moon Europa."
     ],
     "visuals": [
       "a flat endless white Antarctic ice sheet",
@@ -659,8 +918,7 @@
       "a cutaway showing warm rock under heavy ice",
       "a research station in Antarctica",
       "microbes glowing under a microscope",
-      "Europa's cracked icy surface",
-      "a scientist standing on the ice at dusk"
+      "Europa's cracked icy surface"
     ],
     "photos": [
       {
@@ -684,10 +942,6 @@
       {
         "source": "nasa",
         "query": "europa"
-      },
-      {
-        "source": "stock",
-        "query": "antarctica"
       }
     ],
     "tags": [
@@ -695,7 +949,38 @@
       "Antarctica",
       "science",
       "Europa"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-012-never-touch",
@@ -703,14 +988,13 @@
     "title": "Why you never actually touch anything",
     "theme": "curiosity",
     "sentences": [
-      "Right now you think you're touching your phone. In a way, you're not.",
+      "Touching a screen does not mean your atoms simply collide like tiny billiard balls.",
       "Everything is made of atoms, wrapped in clouds of electrons.",
-      "Electrons carry negative charge, and like charges push each other away.",
-      "When your finger meets the screen, those electron clouds repel.",
-      "What you feel as touch is that electric push, not atoms crashing together.",
+      "Electrical forces matter, and quantum rules also affect how closely electron states can overlap.",
+      "At contact, the interactions between atoms resist pushing the two surfaces into each other.",
+      "What you feel is a contact force from those interactions, not little solid atoms colliding like marbles.",
       "Physicists add that 'touch' only means atoms getting close enough to interact.",
-      "So you're always resting a tiny distance above the chair you sit on.",
-      "Does that make you feel any different about touching things?"
+      "Touch is still real: the microscopic explanation describes how contact works, not a magical gap that makes chairs unreal."
     ],
     "visuals": [
       "a finger about to touch a phone screen",
@@ -719,8 +1003,7 @@
       "a macro shot of a fingertip on glass",
       "sparks of energy between two surfaces",
       "a physicist writing equations on a chalkboard",
-      "a person sitting on a chair in soft light",
-      "a hand reaching toward another hand"
+      "a person sitting on a chair in soft light"
     ],
     "photos": [
       {
@@ -744,10 +1027,6 @@
       {
         "source": "stock",
         "query": "person sitting chair"
-      },
-      {
-        "source": "stock",
-        "query": "hands reaching"
       }
     ],
     "tags": [
@@ -755,7 +1034,38 @@
       "atoms",
       "science",
       "electrons"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-013-airplane-boneyard",
@@ -763,14 +1073,13 @@
     "title": "Where old airplanes go when they retire",
     "theme": "curiosity",
     "sentences": [
-      "When airlines retire a plane, many end up in the desert.",
+      "A retired airliner can sit in a desert for years without being ready for the scrapyard.",
       "Places like the Mojave in California hold hundreds of parked jets.",
       "Dry air means less rust, so the planes stay in good condition for years.",
       "Some are stored to fly again when demand returns.",
       "Others are stripped for engines, seats and parts worth millions.",
       "The rest are cut up, and the aluminium is recycled.",
-      "Next to Tucson, the US military's boneyard holds thousands of aircraft.",
-      "Would you visit a desert full of sleeping jets?"
+      "Next to Tucson, the US military's boneyard holds thousands of aircraft."
     ],
     "visuals": [
       "rows of white airliners parked in a desert",
@@ -779,8 +1088,7 @@
       "a jet being prepared on a runway",
       "mechanics removing a jet engine",
       "an aircraft being cut apart for scrap",
-      "military aircraft parked in neat desert rows",
-      "a sunset over parked airplanes"
+      "military aircraft parked in neat desert rows"
     ],
     "photos": [
       {
@@ -810,10 +1118,6 @@
       {
         "source": "stock",
         "query": "military aircraft desert"
-      },
-      {
-        "source": "stock",
-        "query": "airplane sunset"
       }
     ],
     "tags": [
@@ -821,7 +1125,38 @@
       "aviation",
       "engineering",
       "boneyard"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-014-time-mountain",
@@ -829,14 +1164,13 @@
     "title": "Why time runs faster on a mountain",
     "theme": "curiosity",
     "sentences": [
-      "Your head is aging slightly faster than your feet.",
+      "A clock higher above Earth can tick slightly faster than one below it.",
       "Einstein predicted that gravity slows down time.",
       "The closer you are to Earth's mass, the slower your clock ticks.",
       "Atomic clocks have measured this difference over a height of just one foot.",
       "On a mountain top, you would age a few billionths of a second faster each day.",
       "GPS satellites have to correct for this, or maps would drift by kilometres every day.",
-      "Time isn't the same everywhere. It depends on where you stand.",
-      "Would you live on a mountain to age faster, or the beach to age slower?"
+      "Time isn't the same everywhere. It depends on where you stand."
     ],
     "visuals": [
       "a person standing with a clock face overlay",
@@ -845,8 +1179,7 @@
       "a precise atomic clock in a laboratory",
       "a hiker on a snowy mountain peak at sunrise",
       "a GPS satellite orbiting Earth",
-      "a clock melting into a landscape",
-      "a beach at sunset beside a mountain"
+      "a clock melting into a landscape"
     ],
     "photos": [
       null,
@@ -870,18 +1203,45 @@
         "source": "nasa",
         "query": "gps satellite"
       },
-      null,
-      {
-        "source": "stock",
-        "query": "beach sunset mountains"
-      }
+      null
     ],
     "tags": [
       "time dilation",
       "Einstein",
       "physics",
       "GPS"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-015-deep-space-silence",
@@ -889,14 +1249,13 @@
     "title": "Why the Voyager probes are still talking to us",
     "theme": "curiosity",
     "sentences": [
-      "Two spacecraft launched in 1977 are still sending messages home.",
+      "Voyager sends home a faint radio signal from far beyond the planets.",
       "Voyager 1 is now more than 24 billion kilometres from Earth, in interstellar space.",
       "Its signal is weaker than a fridge light, yet giant dishes on Earth still catch it.",
       "One message takes almost a full day to arrive, travelling at the speed of light.",
       "On board is a golden record with music, greetings and sounds of our planet.",
       "Engineers keep switching off heaters and instruments to stretch its last power.",
-      "Soon it will go quiet, but it will keep drifting between the stars for billions of years.",
-      "What would you put on a record for aliens?"
+      "Soon it will go quiet, but it will keep drifting between the stars for billions of years."
     ],
     "visuals": [
       "the Voyager spacecraft with its large white dish drifting in black space",
@@ -905,8 +1264,7 @@
       "a beam of light crossing a vast dark gap between Earth and a probe",
       "the gold Voyager record disc glowing",
       "engineers watching screens in a mission control room",
-      "a lone probe drifting toward a field of distant stars",
-      "a golden disc floating in front of the Milky Way"
+      "a lone probe drifting toward a field of distant stars"
     ],
     "photos": [
       {
@@ -933,10 +1291,6 @@
       {
         "source": "nasa",
         "query": "voyager interstellar"
-      },
-      {
-        "source": "nasa",
-        "query": "milky way"
       }
     ],
     "tags": [
@@ -944,7 +1298,38 @@
       "interstellar space",
       "golden record",
       "NASA"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-016-loneliest-island",
@@ -952,14 +1337,13 @@
     "title": "Why no one is allowed to live on Bouvet Island",
     "theme": "curiosity",
     "sentences": [
-      "There is an island so remote, the nearest land is a frozen coast 1,700 kilometres away.",
+      "Bouvet Island is so isolated that getting ashore can be a challenge of its own.",
       "It is called Bouvet Island, and almost all of it is buried under a glacier.",
       "Its cliffs drop straight into the stormy Southern Ocean, so ships can barely land.",
       "In 1964, explorers found an abandoned lifeboat there, and no one knows whose it was.",
       "Today it is a nature reserve, home only to seals and penguins.",
       "Scientists left a small automatic weather station to listen to the wind.",
-      "It may be the most isolated island on Earth.",
-      "Would you spend one night there?"
+      "It may be the most isolated island on Earth."
     ],
     "visuals": [
       "a jagged ice-covered island rising from a grey stormy ocean",
@@ -968,8 +1352,7 @@
       "a weathered wooden lifeboat on a rocky shore",
       "seals and penguins on a black volcanic beach",
       "a small weather station on a snowy ridge",
-      "an island seen from space surrounded by dark ocean",
-      "a tent on a snowy rock under a stormy sky"
+      "an island seen from space surrounded by dark ocean"
     ],
     "photos": [
       {
@@ -999,10 +1382,6 @@
       {
         "source": "nasa",
         "query": "bouvet island landsat"
-      },
-      {
-        "source": "stock",
-        "query": "tent snow storm"
       }
     ],
     "tags": [
@@ -1010,7 +1389,38 @@
       "remote island",
       "most isolated place",
       "Southern Ocean"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-017-space-junk",
@@ -1018,14 +1428,13 @@
     "title": "What happens to old satellites in space",
     "theme": "curiosity",
     "sentences": [
-      "Right now, more than 30,000 pieces of space junk are being tracked around Earth.",
+      "A tiny piece of orbital debris can damage a spacecraft because of its enormous speed.",
       "Some move ten times faster than a bullet.",
       "Even a paint fleck once chipped a window on the International Space Station.",
       "Low satellites slowly fall and burn up in the atmosphere within years.",
       "Higher ones can stay up for centuries, so they get pushed into a graveyard orbit.",
       "In 2009, two satellites collided and created thousands of new fragments.",
-      "Engineers are now testing nets, harpoons and magnets to catch the debris.",
-      "Should every company have to clean up its own satellites?"
+      "Engineers are now testing nets, harpoons and magnets to catch the debris."
     ],
     "visuals": [
       "Earth surrounded by a cloud of tiny glowing dots",
@@ -1034,8 +1443,7 @@
       "a satellite glowing as it burns up in the atmosphere",
       "a satellite drifting far above Earth in a high orbit",
       "two satellites smashing into each other in orbit",
-      "a robotic spacecraft with a net reaching for debris",
-      "a glowing Earth with orbit rings around it"
+      "a robotic spacecraft with a net reaching for debris"
     ],
     "photos": [
       {
@@ -1065,10 +1473,6 @@
       {
         "source": "nasa",
         "query": "debris removal spacecraft"
-      },
-      {
-        "source": "nasa",
-        "query": "earth from orbit night"
       }
     ],
     "tags": [
@@ -1076,7 +1480,38 @@
       "satellites",
       "orbital debris",
       "space station"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-018-mariana-trench",
@@ -1084,14 +1519,13 @@
     "title": "What is at the bottom of the Mariana Trench",
     "theme": "curiosity",
     "sentences": [
-      "The deepest place on Earth is almost 11 kilometres below the ocean surface.",
+      "At the bottom of the Mariana Trench, crushing water pressure does not mean there is no life.",
       "If you dropped Mount Everest in, its peak would still be underwater.",
       "The pressure there is over a thousand times what we feel on land.",
       "Yet when explorers reached the bottom, they found living creatures.",
       "Tiny shrimp-like animals and strange glowing life survive in total darkness.",
       "Sadly, a plastic bag was spotted down there too.",
-      "Only a few dozen people have ever reached this point, fewer than have climbed Everest in a single day.",
-      "Would you go down in a tiny submarine?"
+      "Only a few dozen people have ever reached this point, fewer than have climbed Everest in a single day."
     ],
     "visuals": [
       "a dark blue ocean fading into total blackness",
@@ -1100,8 +1534,7 @@
       "a submersible light shining on a silty sea floor",
       "a glowing deep sea creature in darkness",
       "a plastic bag drifting in a dark deep ocean",
-      "a tiny submarine dwarfed by a vast dark ocean",
-      "a small yellow submarine descending into darkness"
+      "a tiny submarine dwarfed by a vast dark ocean"
     ],
     "photos": [
       {
@@ -1131,10 +1564,6 @@
       {
         "source": "stock",
         "query": "submarine deep ocean"
-      },
-      {
-        "source": "stock",
-        "query": "submarine underwater light"
       }
     ],
     "tags": [
@@ -1142,7 +1571,38 @@
       "deep ocean",
       "Challenger Deep",
       "ocean mystery"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-019-iss-speed",
@@ -1150,14 +1610,13 @@
     "title": "Why astronauts see 16 sunrises every day",
     "theme": "curiosity",
     "sentences": [
-      "Astronauts on the International Space Station see a sunrise every 90 minutes.",
+      "An astronaut can see another sunrise before your next long movie finishes.",
       "That is because the station races around Earth at about 28,000 kilometres per hour.",
       "It could cross the whole Atlantic Ocean in under 15 minutes.",
       "Each orbit, they fly from day into night and back again.",
       "To sleep, they cover the windows and strap into bags on the wall.",
       "Their bodies still follow a 24 hour clock set by mission control.",
-      "From down here, you can spot the station with your own eyes as a fast bright star.",
-      "Have you ever seen it fly over?"
+      "From down here, you can spot the station with your own eyes as a fast bright star."
     ],
     "visuals": [
       "a golden sunrise over the curve of Earth seen from orbit",
@@ -1166,8 +1625,7 @@
       "the line between day and night across Earth",
       "an astronaut sleeping in a bag strapped to a wall",
       "a clock and mission control screens",
-      "a bright streak of light crossing a night sky",
-      "a person looking up at a starry sky"
+      "a bright streak of light crossing a night sky"
     ],
     "photos": [
       {
@@ -1197,10 +1655,6 @@
       {
         "source": "nasa",
         "query": "iss pass night sky"
-      },
-      {
-        "source": "stock",
-        "query": "stargazing night sky"
       }
     ],
     "tags": [
@@ -1208,7 +1662,38 @@
       "astronauts",
       "sunrise from space",
       "ISS"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-020-surtsey",
@@ -1216,14 +1701,13 @@
     "title": "The island scientists won't let anyone visit",
     "theme": "curiosity",
     "sentences": [
-      "In 1963, the ocean near Iceland started to boil.",
+      "Scientists restricted access to a new volcanic island so they could watch life arrive.",
       "An underwater volcano was erupting, and within days a brand new island appeared.",
       "Scientists named it Surtsey and banned almost everyone from going there.",
       "They wanted to watch how life finds an empty land from scratch.",
       "First came seeds on the waves, then birds, insects and plants.",
       "Now more than 60 kinds of plants grow on rock that did not exist before 1963.",
-      "It is one of the youngest pieces of land on the planet.",
-      "Would you want to be one of the few allowed to step on it?"
+      "It is one of the youngest pieces of land on the planet."
     ],
     "visuals": [
       "steam and smoke rising from a dark ocean",
@@ -1232,8 +1716,7 @@
       "a scientist kneeling to examine a small plant on rock",
       "seabirds nesting on volcanic cliffs",
       "green plants growing on black lava rock",
-      "a young island seen from space",
-      "a person standing on a rocky shore looking at an island"
+      "a young island seen from space"
     ],
     "photos": [
       {
@@ -1263,10 +1746,6 @@
       {
         "source": "nasa",
         "query": "iceland island from space"
-      },
-      {
-        "source": "stock",
-        "query": "person rocky shore island"
       }
     ],
     "tags": [
@@ -1274,7 +1753,38 @@
       "new island",
       "volcano",
       "Iceland"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-021-photos-upload",
@@ -1282,14 +1792,13 @@
     "title": "Where your photos really go when you upload them",
     "theme": "curiosity",
     "sentences": [
-      "You take a photo, tap upload, and it feels like it floats into the cloud.",
+      "Your cloud photo ends up on physical storage in a building, not somewhere in the sky.",
       "But the cloud is not in the sky. It is a building full of computers.",
       "Your photo travels as light through fibre cables to a data centre.",
       "There it is split into pieces and written onto hard drives or solid state drives.",
       "Big providers usually keep extra copies, often in more than one location.",
       "So if one drive fails, your photo can be rebuilt from the other pieces.",
-      "These buildings need so much power and cooling that some sit next to rivers or in cold countries.",
-      "So when you delete a photo, how many copies do you think are really gone?"
+      "These buildings need so much power and cooling that some sit next to rivers or in cold countries."
     ],
     "visuals": [
       "a hand holding a phone taking a photo",
@@ -1298,8 +1807,7 @@
       "close up of a hard drive",
       "aerial view of a large data center building",
       "technician replacing a server drive",
-      "cooling towers and pipes in a data center",
-      "person looking at phone gallery"
+      "cooling towers and pipes in a data center"
     ],
     "photos": [
       {
@@ -1329,10 +1837,6 @@
       {
         "source": "stock",
         "query": "data center cooling"
-      },
-      {
-        "source": "stock",
-        "query": "person scrolling phone"
       }
     ],
     "tags": [
@@ -1340,7 +1844,38 @@
       "data center",
       "where photos go",
       "hidden infrastructure"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-022-flush-water",
@@ -1348,14 +1883,13 @@
     "title": "Where your water really goes when you flush",
     "theme": "curiosity",
     "sentences": [
-      "Every time you flush, the water vanishes in seconds. But where does it go?",
+      "The water you flush does not vanish; it begins another journey through hidden pipes.",
       "In most cities it joins a hidden river of pipes under the streets.",
       "Gravity and pump stations push it, sometimes for many kilometres, to a treatment plant.",
       "First, screens pull out wipes, rags and anything that should never have been flushed.",
       "Then huge tanks let heavy solids sink to the bottom.",
       "Next, trillions of bacteria are given air so they can eat much of what is left.",
-      "The cleaned water is usually released into a river or the sea, and some cities reuse it.",
-      "Did you know your flush might end up in someone else's river?"
+      "The cleaned water is usually released into a river or the sea, and some cities reuse it."
     ],
     "visuals": [
       "toilet water swirling",
@@ -1364,8 +1898,7 @@
       "screening machine removing debris",
       "round settling tanks seen from above",
       "bubbling aeration tank",
-      "clean water flowing from an outlet into a river",
-      "river flowing through a city"
+      "clean water flowing from an outlet into a river"
     ],
     "photos": [
       {
@@ -1395,10 +1928,6 @@
       {
         "source": "stock",
         "query": "river water outlet"
-      },
-      {
-        "source": "stock",
-        "query": "city river aerial"
       }
     ],
     "tags": [
@@ -1406,7 +1935,38 @@
       "sewage treatment",
       "where does it go",
       "hidden infrastructure"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-023-liver-regrow",
@@ -1414,14 +1974,13 @@
     "title": "Can humans regrow an organ? Your liver can",
     "theme": "biology",
     "sentences": [
-      "Humans cannot regrow an arm. But one organ inside you can rebuild itself.",
+      "Your liver can restore lost tissue mass without rebuilding its exact original shape.",
       "It is your liver.",
       "Surgeons can remove a large part of a healthy liver, and the rest grows back toward its full size.",
       "It does not regrow its original shape. The remaining lobes swell and multiply their cells.",
       "Much of that regrowth can happen within weeks.",
       "That is why a living person can donate part of their liver to someone else.",
-      "Both pieces can grow, in the donor and in the patient.",
-      "So if the liver can do it, why can't the rest of us? What do you think?"
+      "Both pieces can grow, in the donor and in the patient."
     ],
     "visuals": [
       "anatomy model of a human torso",
@@ -1430,8 +1989,7 @@
       "microscope view of cells",
       "calendar and hospital recovery room",
       "two hospital beds side by side",
-      "doctor reviewing a scan",
-      "scientist looking through a microscope"
+      "doctor reviewing a scan"
     ],
     "photos": [
       {
@@ -1461,10 +2019,6 @@
       {
         "source": "stock",
         "query": "doctor looking at scan"
-      },
-      {
-        "source": "stock",
-        "query": "scientist microscope lab"
       }
     ],
     "tags": [
@@ -1472,7 +2026,38 @@
       "human body",
       "can humans regrow",
       "organ transplant"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-024-cold-battery",
@@ -1480,14 +2065,13 @@
     "title": "Why your phone battery dies faster in the cold",
     "theme": "curiosity",
     "sentences": [
-      "Your phone says 40 percent, you step into the cold, and suddenly it shuts down.",
+      "A phone can shut down in the cold even while its battery still holds charge.",
       "The battery did not lose its charge. It lost its speed.",
       "Inside, lithium ions have to move through a liquid between two layers.",
       "Cold makes that liquid thicker and the chemical reactions slower.",
       "So the battery cannot deliver power fast enough, and the phone protects itself by switching off.",
       "Warm it up, and much of that missing charge often comes back.",
-      "Charging a very cold lithium battery can damage it, which is why phones may refuse to charge.",
-      "Has your phone ever died on you in the cold?"
+      "Charging a very cold lithium battery can damage it, which is why phones may refuse to charge."
     ],
     "visuals": [
       "phone in a gloved hand in snow",
@@ -1496,8 +2080,7 @@
       "frost forming on glass",
       "a black phone screen",
       "hands holding a phone near a warm cup",
-      "phone plugged into charger",
-      "person in winter street looking at phone"
+      "phone plugged into charger"
     ],
     "photos": [
       {
@@ -1527,10 +2110,6 @@
       {
         "source": "stock",
         "query": "phone charging cable"
-      },
-      {
-        "source": "stock",
-        "query": "winter street phone"
       }
     ],
     "tags": [
@@ -1538,7 +2117,38 @@
       "cold weather",
       "why does",
       "lithium ion"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-025-human-hibernate",
@@ -1546,14 +2156,13 @@
     "title": "Can humans hibernate like bears?",
     "theme": "biology",
     "sentences": [
-      "Bears can sleep through winter. Could a human do the same?",
+      "Sleeping through winter like a bear is not a capability humans naturally have.",
       "Right now, no. Humans have no natural hibernation.",
       "But doctors already cool some patients' bodies on purpose to protect the brain after cardiac arrest.",
       "Lowering body temperature slows the body's need for oxygen.",
       "Space agencies are studying whether a hibernation-like state could help astronauts on long missions.",
       "Fewer meals, less waste, and maybe less boredom on the way to Mars.",
-      "The hard part is waking up safely, with strong muscles and bones.",
-      "Would you sleep for months to reach another planet?"
+      "The hard part is waking up safely, with strong muscles and bones."
     ],
     "visuals": [
       "bear sleeping in a den",
@@ -1562,8 +2171,7 @@
       "thermometer showing low temperature",
       "astronaut inside a spacecraft",
       "Mars surface",
-      "astronaut exercising in orbit",
-      "spacecraft heading into deep space"
+      "astronaut exercising in orbit"
     ],
     "photos": [
       {
@@ -1593,10 +2201,6 @@
       {
         "source": "nasa",
         "query": "astronaut exercise iss"
-      },
-      {
-        "source": "nasa",
-        "query": "spacecraft deep space"
       }
     ],
     "tags": [
@@ -1604,7 +2208,38 @@
       "human body",
       "space travel",
       "can humans"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-026-airplane-mode",
@@ -1612,14 +2247,13 @@
     "title": "What airplane mode really does to your phone",
     "theme": "curiosity",
     "sentences": [
-      "Every flight, you are asked to switch on airplane mode. But what does it actually turn off?",
+      "Airplane mode changes which radios your phone uses; it does not switch off the entire phone.",
       "Your phone is constantly talking to cell towers, even when you are not using it.",
       "Airplane mode shuts off that cellular radio, and usually Wi-Fi and Bluetooth too.",
       "At high speed, a phone can keep searching for towers and pushing out signals.",
       "Regulators worried those signals could add interference to radios and cockpit headsets.",
       "Many airlines now let you turn Wi-Fi back on for onboard internet.",
-      "Bonus: with the radios off, your phone charges faster and the battery lasts longer.",
-      "Do you actually switch it on, or not?"
+      "Bonus: with the radios off, your phone charges faster and the battery lasts longer."
     ],
     "visuals": [
       "airplane cabin with passengers",
@@ -1628,8 +2262,7 @@
       "airplane flying above clouds",
       "pilots in a cockpit",
       "person using laptop on a plane",
-      "phone battery icon full",
-      "plane window at sunset"
+      "phone battery icon full"
     ],
     "photos": [
       {
@@ -1659,10 +2292,6 @@
       {
         "source": "stock",
         "query": "phone charging"
-      },
-      {
-        "source": "stock",
-        "query": "airplane window sunset"
       }
     ],
     "tags": [
@@ -1670,7 +2299,38 @@
       "phone settings",
       "how it works",
       "flying"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-027-teeth-heal",
@@ -1678,14 +2338,13 @@
     "title": "Why your bones heal but your teeth can't",
     "theme": "biology",
     "sentences": [
-      "Break a bone and it can heal. Chip a tooth and it stays chipped. Why?",
+      "A broken bone can mend, but a missing piece of tooth enamel does not simply grow back.",
       "Bone is alive. It is packed with cells that tear down and rebuild it all the time.",
       "After a break, the body builds a bridge of new tissue and slowly turns it into bone.",
       "Tooth enamel is the hardest material in your body, but it has no living cells.",
       "The cells that made your enamel are lost once the tooth comes through the gum.",
       "Saliva and fluoride can repair tiny early weak spots, but they cannot rebuild a broken piece.",
-      "Scientists are now testing materials that try to grow enamel-like crystals.",
-      "If we could regrow teeth, would dentists disappear?"
+      "Scientists are now testing materials that try to grow enamel-like crystals."
     ],
     "visuals": [
       "x-ray of a broken arm",
@@ -1694,8 +2353,7 @@
       "close up of a human smile",
       "dental model of a tooth",
       "dentist examining teeth",
-      "scientist in a lab",
-      "dental chair in a clinic"
+      "scientist in a lab"
     ],
     "photos": [
       {
@@ -1725,10 +2383,6 @@
       {
         "source": "stock",
         "query": "scientist lab"
-      },
-      {
-        "source": "stock",
-        "query": "dental chair"
       }
     ],
     "tags": [
@@ -1736,7 +2390,38 @@
       "enamel",
       "human body",
       "why can't"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "c-028-light-switch",
@@ -1744,14 +2429,13 @@
     "title": "Where your electricity really comes from when you flip a switch",
     "theme": "curiosity",
     "sentences": [
-      "You flip a switch and the light is on instantly. But that power was made less than a second ago.",
+      "The instant you switch on a light, a power grid has to keep supply and demand balanced.",
       "Big power grids cannot store much electricity, so it must be made as it is used.",
       "Every second, operators balance power plants against millions of homes.",
       "When everyone boils a kettle at once, extra power has to appear fast.",
       "That power can come from gas, nuclear, hydro, wind or solar, sometimes far away.",
       "It travels at very high voltage, then substations step it down for your street.",
-      "If supply and demand drift too far apart, parts of a grid can black out.",
-      "So who do you think keeps your lights on at 3 a.m.?"
+      "If supply and demand drift too far apart, parts of a grid can black out."
     ],
     "visuals": [
       "hand flipping a light switch",
@@ -1760,8 +2444,7 @@
       "kettle boiling steam",
       "wind turbines and solar panels",
       "electrical substation",
-      "city skyline during a blackout",
-      "city lights at night from above"
+      "city skyline during a blackout"
     ],
     "photos": [
       {
@@ -1791,10 +2474,6 @@
       {
         "source": "stock",
         "query": "city blackout night"
-      },
-      {
-        "source": "nasa",
-        "query": "city lights night from space"
       }
     ],
     "tags": [
@@ -1802,6 +2481,37 @@
       "electricity",
       "hidden infrastructure",
       "how it works"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   }
 ]

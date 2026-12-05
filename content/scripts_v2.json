@@ -102,30 +102,108 @@
     ]
   },
   {
-    "id": "v2-005-what-is-machine-learning-the-60-second-v",
-    "kind": "explain",
-    "title": "What Is Machine Learning? The 60 Second Version",
+    "id": "v2-005-rusty-nail-tetanus-myth",
+    "kind": "explainer",
+    "title": "Why rusty nails do not cause tetanus because of rust",
+    "theme": "biology",
     "sentences": [
-      "Machine learning is how computers learn from examples instead of rules.",
-      "Instead of coding every rule for spotting spam, you show the computer thousands of spam and normal emails.",
-      "It finds the patterns by itself and uses them to judge new emails.",
-      "The same idea powers face unlock, video recommendations and voice assistants.",
-      "The catch is that it only learns what is in the examples.",
-      "If the examples are biased or wrong, the results will be too.",
-      "Comment what AI word confuses you most."
+      "Stepping on a rusty nail doesn't give you tetanus because of the rust.",
+      "The danger is bacterial spores in soil and dust entering the puncture wound.",
+      "In a low-oxygen wound, the bacteria can grow and release a powerful toxin.",
+      "That toxin interferes with nerve signals that normally stop muscles from contracting.",
+      "The result can be lockjaw and painful muscle spasms, not a reaction to rusty metal.",
+      "A clean-looking nail can carry the same risk: the contamination and wound matter, not the color of the metal."
+    ],
+    "visuals": [
+      "Documentary photograph: rusty nail wood; illustrative context, not a depiction of the internal mechanism",
+      "Documentary photograph: garden soil close up; illustrative context, not a depiction of the internal mechanism",
+      "Documentary photograph: medical laboratory microscope; illustrative context, not a depiction of the internal mechanism",
+      "Documentary photograph: neurology examination; illustrative context, not a depiction of the internal mechanism",
+      "Documentary photograph: doctor consultation; illustrative context, not a depiction of the internal mechanism",
+      "Documentary photograph: medical vaccination; illustrative context, not a depiction of the internal mechanism"
+    ],
+    "photos": [
+      {
+        "source": "stock",
+        "query": "rusty nail wood"
+      },
+      {
+        "source": "stock",
+        "query": "garden soil close up"
+      },
+      {
+        "source": "stock",
+        "query": "medical laboratory microscope"
+      },
+      {
+        "source": "stock",
+        "query": "neurology examination"
+      },
+      {
+        "source": "stock",
+        "query": "doctor consultation"
+      },
+      {
+        "source": "stock",
+        "query": "medical vaccination"
+      }
     ],
     "tags": [
-      "what is machine learning",
-      "machine learning explained",
-      "ai basics",
-      "tech explained"
+      "why rusty nails cause tetanus",
+      "tetanus rust myth explained",
+      "Clostridium tetani",
+      "tetanus puncture wound"
     ],
-    "hashtags": [
-      "#AI",
-      "#AIExplained",
-      "#Tech"
+    "fact_sources": [
+      {
+        "url": "https://www.cdc.gov/tetanus/causes/index.html",
+        "supports": "Environmental spores and puncture-wound exposure"
+      },
+      {
+        "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-21-tetanus.html",
+        "supports": "Anaerobic growth and toxin interference with inhibitory nerve signals"
+      },
+      {
+        "url": "https://my.clevelandclinic.org/health/diseases/23582-tetanus-lockjaw",
+        "supports": "Rust is not the cause; toxin, lockjaw and spasms"
+      },
+      {
+        "url": "https://www.cdc.gov/tetanus/about/index.html",
+        "supports": "Prevention and clinical assessment after puncture wounds"
+      }
     ],
-    "theme": "ai"
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          5
+        ]
+      }
+    ],
+    "fact_check_notes": "Not every puncture causes tetanus; no instant symptoms or broken-spine claim. Educational, not a treatment guide. Seek medical assessment after a deep or contaminated puncture and review vaccination status; rust-free metal is not automatically safe. A blood-flow animation alone would not explain inhibition at nerve synapses; any future cutaway needs separate scientific review.",
+    "metadata_audience": "US English; no measured search-volume or 90-day ranking claim",
+    "narrative_style": "cause_effect_4beat",
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "v2-006-phone-storage-full-free-up-space-without",
@@ -1485,13 +1563,12 @@
     "kind": "explain",
     "title": "Can AI Read Your Mind? Brain Computer Interfaces Explained",
     "sentences": [
-      "Brain computer interfaces let people control devices with brain signals.",
+      "A brain implant can decode a trained movement task without reading every private thought.",
       "Sensors on the head or implanted in the brain pick up electrical activity.",
       "AI learns which patterns match intentions, like moving a cursor.",
       "Patients with paralysis have used them to type and control computers.",
       "They cannot read random private thoughts, they need training on specific tasks.",
-      "Most implant systems are still in medical trials.",
-      "Comment what AI word confuses you most."
+      "Most implant systems are still in medical trials."
     ],
     "tags": [
       "brain computer interface",
@@ -1504,6 +1581,36 @@
       "#AIExplained",
       "#Tech"
     ],
-    "theme": "biology"
+    "theme": "biology",
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          5
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   }
 ]

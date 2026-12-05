@@ -12,9 +12,14 @@ import hashlib
 class DocumentaryTest(unittest.TestCase):
     def test_only_makokogw_real_photo_production_gets_new_presentation(self):
         self.assertTrue(documentary.enabled({'channel_name': 'MAKOKOGW', 'real_images_only': True}))
-        self.assertFalse(documentary.enabled({'channel_name': 'Uriel', 'real_images_only': True}))
+        self.assertTrue(documentary.enabled({'channel_name': 'Uriel.', 'real_images_only': True}))
+        self.assertFalse(documentary.enabled({'channel_name': 'Uriel.', 'real_images_only': False}))
         self.assertFalse(documentary.enabled({'channel_name': 'Pip & Pop', 'real_images_only': True}))
         self.assertFalse(documentary.enabled({'channel_name': 'MAKOKOGW', 'real_images_only': False}))
+
+    def test_uriel_profile_config_gets_photo_presentation(self):
+        cfg = json.loads((Path(__file__).resolve().parents[1] / 'channels' / 'uriel' / 'config.json').read_text())
+        self.assertTrue(documentary.enabled(cfg))
 
     def test_landscape_subject_edges_survive_portrait_preparation(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -1,0 +1,74 @@
+{
+  "mars_entry": {
+    "title": "Mars atmospheric entry and protective heat shield",
+    "seconds": 4,
+    "shots": ["Show a generic blunt aeroshell", "Gas markers approach and deflect around the shield", "Detached bow-shock curves identify the heated gas region"],
+    "label": "Scientific illustration — simplified, not to scale",
+    "sources": ["https://science.nasa.gov/resource/perseverance-rovers-entry-descent-and-landing-profile/", "https://science.nasa.gov/mars/facts/"],
+    "review_notes": "Generic aeroshell, not mission CAD or CFD. Shock/compression heating is not merely friction, and the glow is a schematic thermal cue, not measured plasma. No temperature, ablation-rate or landing claim is modeled.",
+    "upcoming_script": "n-003-no-brakes-at-mars",
+    "suggested_sentence_index": 2,
+    "cue_status": "review only; existing explicit cue still requires exact approved clip hash"
+  },
+  "earth_dynamo": {
+    "title": "Earth geodynamo and liquid outer-core circulation",
+    "seconds": 4,
+    "shots": ["Cutaway separates crust, mantle, liquid outer core and solid inner core", "Markers circulate in the conductive liquid outer core", "Schematic external field curves provide context"],
+    "label": "Scientific illustration — simplified, not to scale",
+    "sources": ["https://science.nasa.gov/earth/facts/"],
+    "review_notes": "Mantle and inner core are not the liquid dynamo layer. Flow paths and field lines are explanatory markers, not MHD simulation or a literal bar magnet. Static field curves do not model pole reversal, drift rate or field creation from rest.",
+    "upcoming_script": "n-001-north-pole-on-the-move",
+    "suggested_sentence_index": 2,
+    "cue_status": "review only; existing explicit cue still requires exact approved clip hash"
+  },
+  "submarine_pressure": {
+    "title": "External pressure loading a reinforced submarine hull",
+    "seconds": 4,
+    "shots": ["Show a generic pressure hull and reinforcement rings", "Inward arrows identify external water pressure", "Small exaggerated radial deformation illustrates loading, without collapse"],
+    "label": "Scientific illustration — deformation exaggerated, not to scale",
+    "sources": ["https://www.pmel.noaa.gov/eoi/nemo1998/education/pressure.html"],
+    "review_notes": "Generic hull, not an engineering certification. Six-percent radial deformation is an exaggerated animation choice, never a prediction at 1,000 feet or a collapse threshold. Hull loading is not a substitute for a hatch pressure-equalization demonstration; the current submarine-hatch script stays on photos until a matching hatch asset is reviewed.",
+    "upcoming_script": null,
+    "cue_status": "review only; no bank cue added for the different hatch mechanism"
+  },
+  "cavitation_joint": {
+    "title": "Joint separation and cavity formation",
+    "seconds": 4,
+    "shots": ["Joint surfaces separate without grinding", "A cavity forms in synovial fluid", "Cavity remains visible after the event"],
+    "label": "Scientific illustration — simplified",
+    "sources": ["https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0119470", "https://www.nature.com/articles/s41598-018-22664-4"],
+    "review_notes": "Sound source remains debated; do not present collapse or formation as settled. No proven causal arthritis claim."
+  },
+  "peristalsis_stomach": {
+    "title": "Esophageal peristalsis",
+    "seconds": 4,
+    "shots": ["A bolus enters a compliant esophageal segment", "Coordinated muscle contraction moves along the segment", "Bolus advances with the traveling wave"],
+    "label": "Scientific illustration — simplified",
+    "sources": ["https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation"],
+    "review_notes": "Show esophagus, not stomach acid digesting gum. Gravity is not required; gum transit time varies."
+  },
+  "catalase_foam": {
+    "title": "Catalase releases oxygen from peroxide",
+    "seconds": 4,
+    "shots": ["Catalase remains present as a catalyst", "Peroxide decomposes into water and oxygen", "Oxygen bubbles collect above the liquid"],
+    "label": "Scientific illustration — simplified",
+    "sources": ["https://www.mcgill.ca/oss/article/general-science-you-asked/hydrogen-peroxide-bodys-best-defence-system"],
+    "review_notes": "2 H2O2 → 2 H2O + O2. Foam is not proof of disinfection. Educational chemistry, not wound-care instructions."
+  },
+  "alveoli_expansion": {
+    "title": "Compressed breathing gas expands during ascent",
+    "seconds": 4,
+    "shots": ["Identify compressed-gas scuba context", "Surrounding pressure decreases during ascent", "Open airway vents expanding gas; trapped gas poses injury risk"],
+    "label": "Scientific illustration — simplified",
+    "sources": ["https://dan.org/alert-diver/article/lung-expansion-injuries/"],
+    "review_notes": "No fixed doubling on every ascent, no guaranteed rupture. Not applicable unchanged to breath-hold diving; not a rescue procedure."
+  },
+  "plug_door_pressure": {
+    "title": "Pressure-assisted plug-door sealing",
+    "seconds": 4,
+    "shots": ["Cabin side is identified", "Higher cabin pressure presses an inward-opening plug against its frame", "Mechanical stops and latches remain part of the system"],
+    "label": "Scientific illustration — simplified",
+    "sources": ["https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25/subpart-D/subject-group-ECFR9bfdfe36b332e4a/section-25.783"],
+    "review_notes": "Not every aircraft door uses this geometry. Pressure does not guarantee protection from structural failure."
+  }
+}

@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import json
 import re
+import random
 
 from . import gemini
 from .util import BASE, PROFILE, ROOT, load_json, log, retry, save_json
@@ -67,10 +68,45 @@ def all_scripts() -> list[dict]:
     return scripts
 
 
+CURIOSITY_THEMES = {"biology", "planet", "space", "curiosity"}
+CURIOSITY_TITLE = re.compile(r"^(why|what happens|what would|what if)\b", re.I)
+TEXTBOOK_TITLE = re.compile(r"^(what (is|are)|explained)\b|explained( simply| in under)|the 60 second version", re.I)
+
+
+def curiosity_locked(cfg: dict, s: dict) -> bool:
+    """MAKOKOGW posts only curiosity/survival 4-beat scripts; textbook explainers stay out of the queue."""
+    if PROFILE or cfg.get('channel_name') != 'MAKOKOGW' or cfg.get('curiosity_only', True) is False:
+        return True
+    title = s.get('title', '')
+    if TEXTBOOK_TITLE.search(title):
+        return False
+    if s.get('narrative_style') == 'cause_effect_4beat':
+        return True
+    # Older-format science mysteries ("Why can an octopus regrow an arm?") still qualify.
+    return s.get('theme') in CURIOSITY_THEMES and bool(CURIOSITY_TITLE.search(title))
+
+
 def allowed_scripts(cfg: dict) -> list[dict]:
     """Scripts in the allowed themes, interleaved theme by theme (bank order kept inside a theme)."""
     themes = cfg.get("themes") or list(THEME_TEXT)
-    queues = {t: [s for s in all_scripts() if s.get("theme") == t] for t in themes}
+    pool = [s for s in all_scripts() if curiosity_locked(cfg, s)]
+    queues = {t: [s for s in pool if s.get("theme") == t] for t in themes}
+    if not PROFILE and cfg.get('channel_name') == 'MAKOKOGW':
+        # Existing plans and ready videos retain precedence in plan.build.
+        rng = random.Random(cfg.get('rotation_seed'))
+        for theme, scripts in queues.items():
+            groups = [[s for s in scripts if s.get('narrative_style') == 'cause_effect_4beat'],
+                      [s for s in scripts if s.get('narrative_style') != 'cause_effect_4beat']]
+            for group in groups:
+                rng.shuffle(group)
+            if rng.choice([True, False]):
+                groups.reverse()
+            mixed = []
+            while any(groups):
+                for group in groups:
+                    if group:
+                        mixed.append(group.pop())
+            queues[theme] = mixed
     out: list[dict] = []
     while any(queues.values()):
         for t in themes:

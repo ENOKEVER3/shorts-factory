@@ -137,10 +137,11 @@ def description(script: dict, cfg: dict) -> str:
     credits = script.get("_credits") or []
     credit_block = ("\n\nPhoto credits:\n" + "\n".join(f"- {c}" for c in credits)) if credits else ""
     sources = script.get("fact_sources") or []
-    source_block = ("\n\nScientific sources:\n" + "\n".join(
+    heading = "Sources" if cfg.get('channel_name') == 'Uriel.' else "Scientific sources"
+    source_block = (f"\n\n{heading}:\n" + "\n".join(
         f"- {source['url']}" for source in sources
         if isinstance(source, dict) and str(source.get('url', '')).startswith('https://')
-    )) if sources and cfg.get('channel_name') == 'MAKOKOGW' else ""
+    )) if sources and cfg.get('channel_name') in ('MAKOKOGW', 'Uriel.') else ""
     lead = _clean(title(script))
     if not lead.endswith(("?", ".", "!")):
         question = re.match(r"(why|what)\b", lead, re.IGNORECASE) or re.match(r"how (do|does|did|can|is|are|much|many|long|far)\b", lead, re.IGNORECASE)

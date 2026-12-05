@@ -93,7 +93,7 @@ class ScheduleTests(unittest.TestCase):
     def test_founder_story_then_different_subject(self):
         first = content.next_script(set(), CFG)
         second = content.next_script({first["id"]}, CFG, first["theme"])
-        self.assertEqual(first["id"], "f-001-palmer-luckey")
+        self.assertIn(first['id'], {s['id'] for s in content.all_scripts() if s.get('theme') == 'founders'})
         self.assertNotEqual(second["theme"], "founders")
 
     def test_no_gaming_shorts_are_posted(self):

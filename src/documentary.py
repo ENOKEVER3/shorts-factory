@@ -1,11 +1,14 @@
-"""MAKOKOGW-only photographic presentation; never invents or replaces scene imagery."""
+"""Photographic presentation for real-photo channels (MAKOKOGW, Uriel); never invents imagery."""
 from __future__ import annotations
 
 from pathlib import Path
 
 
+CHANNELS = {'MAKOKOGW', 'Uriel.'}
+
+
 def enabled(cfg: dict) -> bool:
-    return cfg.get('channel_name') == 'MAKOKOGW' and cfg.get('real_images_only') is True
+    return cfg.get('channel_name') in CHANNELS and cfg.get('real_images_only') is True
 
 
 def prepare_photo(source: Path, destination: Path, size=(1620, 2880)) -> Path:

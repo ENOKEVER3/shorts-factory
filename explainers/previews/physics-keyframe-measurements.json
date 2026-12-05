@@ -1,0 +1,120 @@
+{
+  "status": "Drafts; two sampled frames per model, not full rendered clips or approval",
+  "blender": "4.2.9 LTS",
+  "hardware": "sandbox CPU, two Blender threads; no paid service",
+  "scenes": [
+    {
+      "scene": "mars_entry",
+      "width": 540,
+      "height": 960,
+      "fps": 30,
+      "frames": 120,
+      "engine": "cycles",
+      "samples": 16,
+      "look": "polished",
+      "denoise": true,
+      "rendered_frames": 2,
+      "sampled_frames": [
+        20,
+        100
+      ],
+      "render_seconds": 14.31,
+      "moving_objects": [
+        "Incoming gas marker",
+        "Incoming gas marker.001",
+        "Incoming gas marker.002",
+        "Incoming gas marker.003",
+        "Incoming gas marker.004",
+        "Incoming gas marker.005",
+        "Incoming gas marker.006",
+        "Incoming gas marker.007",
+        "Incoming gas marker.008",
+        "Incoming gas marker.009",
+        "Incoming gas marker.010",
+        "Incoming gas marker.011"
+      ],
+      "camera_static": true,
+      "approved": false,
+      "rights": "Original procedural geometry, no external assets",
+      "status": "Two sampled keyframes only; scientific and full-motion review still required",
+      "files": {
+        "still_0020.png": "580308dba7ed8a983da4f3ee6e87302e9f671a132e6bed46f9202cea69ca2593",
+        "mars_entry.blend": "690eaa59c624b779919d235365df389218a42bb59fa6a9f170b7a6ac334f64ae",
+        "still_0100.png": "a9c64c69dc840aa25d3f73fbb354d0668448652abc52351be1a16c83f362776a"
+      }
+    },
+    {
+      "scene": "earth_dynamo",
+      "width": 540,
+      "height": 960,
+      "fps": 30,
+      "frames": 120,
+      "engine": "cycles",
+      "samples": 16,
+      "look": "polished",
+      "denoise": true,
+      "rendered_frames": 2,
+      "sampled_frames": [
+        20,
+        100
+      ],
+      "render_seconds": 17.46,
+      "moving_objects": [
+        "Conducting liquid flow marker",
+        "Conducting liquid flow marker.001",
+        "Conducting liquid flow marker.002",
+        "Conducting liquid flow marker.003",
+        "Conducting liquid flow marker.004",
+        "Conducting liquid flow marker.005",
+        "Conducting liquid flow marker.006",
+        "Conducting liquid flow marker.007",
+        "Conducting liquid flow marker.008",
+        "Conducting liquid flow marker.009"
+      ],
+      "camera_static": true,
+      "approved": false,
+      "rights": "Original procedural geometry, no external assets",
+      "status": "Two sampled keyframes only; scientific and full-motion review still required",
+      "files": {
+        "still_0020.png": "c2007f4d15fa1de97d03d6d4ef2345ee5d99d3bc231eb5c8e7c606c3dc7eb81a",
+        "earth_dynamo.blend": "7fe0fd0e2f872e50c004ce6e9c3df4f2a24d7eb1f711991e219a9e19841d0dbb",
+        "still_0100.png": "3312bf1c752947d2fd5db3f8b0c11ed84050534c2b408e1a5642390ee06712cd"
+      }
+    },
+    {
+      "scene": "submarine_pressure",
+      "width": 540,
+      "height": 960,
+      "fps": 30,
+      "frames": 120,
+      "engine": "cycles",
+      "samples": 16,
+      "look": "polished",
+      "denoise": true,
+      "rendered_frames": 2,
+      "sampled_frames": [
+        20,
+        100
+      ],
+      "render_seconds": 10.33,
+      "moving_objects": [
+        "Generic pressure hull",
+        "Reinforcement ring",
+        "Reinforcement ring.001",
+        "Reinforcement ring.002",
+        "Reinforcement ring.003",
+        "Reinforcement ring.004"
+      ],
+      "camera_static": true,
+      "approved": false,
+      "rights": "Original procedural geometry, no external assets",
+      "status": "Two sampled keyframes only; scientific and full-motion review still required",
+      "files": {
+        "still_0020.png": "9bdf1fc2c292699f9af5b6d1429432154bab1f7dc0987fa1d706597fe44918ed",
+        "submarine_pressure.blend": "640a3ebc68a2bb64a7a9977bb51875f713c19a772291f1b3eee220a417d279d1",
+        "still_0100.png": "f0fe02b7f3830039da81a2dd4fd88fb81afae7b61699a4f39db16fd0a4379306"
+      }
+    }
+  ],
+  "total_successful_sample_seconds": 42.1
+}

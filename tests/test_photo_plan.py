@@ -23,7 +23,7 @@ class PhotoPlan(unittest.TestCase):
         from src import content
         from src.util import CONFIG, ROOT, load_json
         scripts = content.allowed_scripts(load_json(CONFIG)) + load_json(ROOT / "content" / "longform.json")
-        self.assertGreater(len(scripts), 150)
+        self.assertGreater(len(scripts), 100)
         for original in scripts:
             s = dict(original)
             photo_plan.ensure(s)

@@ -5,7 +5,7 @@
     "title": "Why magnetic north keeps moving across the Arctic",
     "theme": "planet",
     "sentences": [
-      "Your compass points toward a North Pole that keeps moving.",
+      "Your compass doesn't point to the North Pole at all; it points to a magnetic one.",
       "That magnetic pole is different from the geographic North Pole, where Earth’s rotation axis meets the surface.",
       "Deep below us, moving liquid iron in Earth’s outer core generates the magnetic field.",
       "As that flow changes, the field changes too, shifting magnetic north across the Arctic.",
@@ -86,7 +86,17 @@
         ]
       }
     ],
-    "metadata_audience": "US English; no measured search-volume or 90-day ranking claim"
+    "metadata_audience": "US English; no measured search-volume or 90-day ranking claim",
+    "narrative_style": "cause_effect_4beat",
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim",
+    "explainer_cues": [
+      {
+        "sentence_index": 2,
+        "scene": "earth_dynamo",
+        "status": "awaiting_reviewed_render"
+      }
+    ],
+    "hook_revised": "2026-12-05"
   },
   {
     "id": "n-002-station-that-has-to-be-lifted",
@@ -94,14 +104,13 @@
     "title": "Why the ISS has to be pushed back up every month",
     "theme": "space",
     "sentences": [
-      "The International Space Station is falling, and it has been falling for twenty five years.",
+      "The space station loses altitude unless spacecraft keep pushing it back up.",
       "At about four hundred kilometres up there is still thin air, and that air drags on the station every orbit.",
       "The drag steals speed, and lower speed means a lower orbit.",
       "Left alone, the station would sink far enough to burn up within a few years.",
       "So visiting cargo ships light their engines and lift it back up, often several times a month.",
       "Every reboost buys time, and then the drag starts winning again.",
-      "When the station finally retires, that process will be finished on purpose, with a controlled reentry over the Pacific.",
-      "Would you ride in a building that has to be re-lifted to stay alive?"
+      "When the station finally retires, that process will be finished on purpose, with a controlled reentry over the Pacific."
     ],
     "visuals": [
       "the space station crossing the lit limb of Earth",
@@ -110,8 +119,7 @@
       "a burning reentry trail over an ocean",
       "a cargo spacecraft with engines glowing behind the station",
       "a graph line sawtoothing up and down",
-      "a remote island in the Pacific under a pale sky",
-      "an astronaut looking out of a station window"
+      "a remote island in the Pacific under a pale sky"
     ],
     "photos": [
       {
@@ -141,10 +149,6 @@
       {
         "source": "stock",
         "query": "remote pacific island ocean"
-      },
-      {
-        "source": "nasa",
-        "query": "astronaut spacewalk"
       }
     ],
     "tags": [
@@ -152,7 +156,38 @@
       "orbital decay",
       "reboost",
       "reentry"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "n-003-no-brakes-at-mars",
@@ -160,7 +195,7 @@
     "title": "Why landing on Mars takes more than a parachute",
     "theme": "space",
     "sentences": [
-      "On Mars, a parachute alone cannot land NASA’s Perseverance rover safely.",
+      "NASA cannot simply drop Perseverance onto Mars under a parachute and hope it lands safely.",
       "The atmosphere helps slow it down, but it is too thin to finish the job.",
       "First, a heat shield protects the spacecraft as the air slows its high-speed entry.",
       "Then a supersonic parachute opens, before a rocket-powered descent stage takes over.",
@@ -246,7 +281,16 @@
         ]
       }
     ],
-    "metadata_audience": "US English; no measured search-volume or 90-day ranking claim"
+    "metadata_audience": "US English; no measured search-volume or 90-day ranking claim",
+    "narrative_style": "cause_effect_4beat",
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim",
+    "explainer_cues": [
+      {
+        "sentence_index": 2,
+        "scene": "mars_entry",
+        "status": "awaiting_reviewed_render"
+      }
+    ]
   },
   {
     "id": "n-004-the-waiting-list",
@@ -254,14 +298,13 @@
     "title": "Why seventeen people a day die waiting for an organ",
     "theme": "biology",
     "sentences": [
-      "In the United States more than one hundred thousand people are waiting for an organ transplant.",
+      "A donated organ can expire before it ever reaches the person waiting for it.",
       "About seventeen of them die every day before a match arrives.",
-      "The shortage is not mainly a lack of willing donors, it is a shortage of usable ones.",
-      "Blood type, body size and tissue type all have to line up, and some combinations are rare.",
+      "The shortage involves donation, organ condition, matching and transport, not one simple lack of willingness.",
+      "Matching depends on the organ, blood group, size and medical factors; some recipients have much harder matches.",
       "A heart survives only about four hours outside a body, so distance decides who receives it.",
       "Livers last a little longer and kidneys longer still, which reshuffles the order of the list.",
-      "Machines can hold a patient in place, but they cannot replace the organ itself.",
-      "What would change if more families said yes in time?"
+      "Machines can support some failing organs, but they do not solve the shortage of transplantable tissue."
     ],
     "visuals": [
       "a long hospital corridor with soft evening light",
@@ -270,8 +313,7 @@
       "a laboratory bench with typing trays",
       "a red line drawn across a map between two cities",
       "a stack of labelled preservation bags",
-      "an intensive care bed with monitors",
-      "a family sitting together in a bright waiting area"
+      "an intensive care bed with monitors"
     ],
     "photos": [
       {
@@ -301,10 +343,6 @@
       {
         "source": "stock",
         "query": "hospital intensive care monitor"
-      },
-      {
-        "source": "stock",
-        "query": "family sitting together hospital"
       }
     ],
     "tags": [
@@ -312,7 +350,39 @@
       "transplant",
       "organ shortage",
       "medicine"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim",
+    "hook_revised": "2026-12-05"
   },
   {
     "id": "n-005-mines-cooled-with-ice",
@@ -320,7 +390,7 @@
     "title": "Why deep gold mines need ice to keep workers cool",
     "theme": "curiosity",
     "sentences": [
-      "Some deep gold mines need ice just to keep their workers cool.",
+      "Some gold mines need ice underground because ventilation alone cannot remove the heat.",
       "In South Africa, rock temperatures in deep mines can exceed one hundred forty degrees Fahrenheit, or sixty Celsius.",
       "Ventilation alone cannot remove all that heat, so refrigeration systems send ice or chilled water underground.",
       "As ice melts, it absorbs heat; large cooling systems then chill the air flowing through the tunnels.",
@@ -406,7 +476,16 @@
         ]
       }
     ],
-    "metadata_audience": "US English; no measured search-volume or 90-day ranking claim"
+    "metadata_audience": "US English; no measured search-volume or 90-day ranking claim",
+    "narrative_style": "cause_effect_4beat",
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim",
+    "explainer_cues": [
+      {
+        "sentence_index": 3,
+        "scene": "mine_cooling",
+        "status": "awaiting_reviewed_render"
+      }
+    ]
   },
   {
     "id": "n-006-the-graveyard-ring",
@@ -414,14 +493,13 @@
     "title": "Why retired satellites get pushed into a space graveyard",
     "theme": "future-tech",
     "sentences": [
-      "Satellites that hover above the same spot on Earth all share one narrow ring, thirty six thousand kilometres up.",
+      "A dying satellite above the equator gets one last job: escape its orbit before the fuel runs out.",
       "That ring is a fixed resource: pack too many objects into it and they start blocking each other's signals.",
-      "So when a satellite runs out of fuel, operators spend the last of it on one final burn.",
-      "The burn lifts the dead craft about three hundred kilometres higher, into a graveyard orbit nobody uses.",
-      "There it can sit for centuries, out of the way of working spacecraft.",
+      "As a satellite approaches retirement, operators reserve fuel for one final maneuver.",
+      "That burn moves it into a higher disposal orbit away from the busy operational ring.",
+      "Moving it out of the way reduces interference and collision risks for working spacecraft.",
       "Closer in, low Earth orbit is a different problem, because debris there still falls back and burns up.",
-      "The ring itself cannot be swept clean, because a dead satellite has no fuel left to move with.",
-      "Should we keep stacking satellites in orbit, or start pulling them back down?"
+      "A satellite that exhausts its fuel before disposal may no longer be able to move into the intended orbit."
     ],
     "visuals": [
       "a single satellite above a fixed point on Earth",
@@ -430,8 +508,7 @@
       "a higher empty orbit above a busy one",
       "a silent satellite tumbling in darkness",
       "a streak of debris burning in blue air",
-      "a dead satellite with folded antennas",
-      "a night sky full of moving satellite trails"
+      "a dead satellite with folded antennas"
     ],
     "photos": [
       {
@@ -461,10 +538,6 @@
       {
         "source": "stock",
         "query": "satellite solar panel"
-      },
-      {
-        "source": "stock",
-        "query": "star trails night sky"
       }
     ],
     "tags": [
@@ -472,7 +545,39 @@
       "satellites",
       "space debris",
       "graveyard orbit"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim",
+    "hook_revised": "2026-12-05"
   },
   {
     "id": "n-007-the-moon-is-leaving",
@@ -480,14 +585,13 @@
     "title": "What would happen if the Moon kept drifting away",
     "theme": "planet",
     "sentences": [
-      "The Moon is moving away from us right now, about three and a half centimetres every year.",
-      "We know the number exactly, because lasers bounce off mirrors the Apollo crews left on the surface.",
+      "The Moon is drifting away, roughly 3.8 centimeters per year, and the reason starts with Earth’s tides.",
+      "Measurements come from lasers bouncing off reflectors left on the lunar surface.",
       "The drift comes from tides: Earth spins faster than the Moon orbits, and the tidal bulge drags it forward.",
-      "A Moon further away pulls less, so Earth's rotation slows and the day grows longer.",
+      "The exchange of angular momentum slows Earth’s rotation while the Moon moves outward.",
       "The change is tiny, about two milliseconds a century, but it adds up over millions of years.",
       "Far enough out, the Moon would no longer cover the Sun completely, and total eclipses would vanish.",
-      "It also helps steady Earth's tilt, which is why our seasons stay broadly predictable.",
-      "Would life on Earth be different if the Moon had never drifted at all?"
+      "It also helps steady Earth's tilt, which is why our seasons stay broadly predictable."
     ],
     "visuals": [
       "the Moon above a dark horizon",
@@ -496,8 +600,7 @@
       "a clock and a long shadow on the ground",
       "layers of sedimentary rock in a canyon",
       "an annular eclipse with a ring of Sun",
-      "Earth's axis tilted toward the Sun",
-      "a night sky with the Moon small and distant"
+      "Earth's axis tilted toward the Sun"
     ],
     "photos": [
       {
@@ -527,10 +630,6 @@
       {
         "source": "nasa",
         "query": "earth blue marble"
-      },
-      {
-        "source": "stock",
-        "query": "small moon night sky"
       }
     ],
     "tags": [
@@ -538,7 +637,38 @@
       "tidal forces",
       "lunar laser ranging",
       "eclipses"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "n-008-storms-that-ground-planes",
@@ -546,14 +676,13 @@
     "title": "Why a solar storm can ground planes flying over the pole",
     "theme": "space",
     "sentences": [
-      "When the Sun throws a storm at Earth, airlines quietly rewrite the routes of planes flying near the poles.",
+      "A storm on the Sun can make an airline change a route across the Arctic.",
       "Near the poles, Earth's magnetic field funnels charged particles down into the air, so the radiation there is worst.",
       "A strong solar radiation storm can lift crew and passenger exposure to levels that matter on a long flight.",
       "It also knocks out the radio links polar routes depend on, because those routes have no ground stations below them.",
       "So operators push flights further south, adding hours of fuel and cost, until the space weather warning lifts.",
       "The same particles can flip bits in aircraft electronics, a fault engineers call a single event upset.",
-      "Satellites feel it too, and a bad enough storm can blind navigation across a whole region.",
-      "How much of your day quietly depends on the Sun behaving?"
+      "Satellites feel it too, and a bad enough storm can blind navigation across a whole region."
     ],
     "visuals": [
       "an airliner climbing under a green aurora",
@@ -562,8 +691,7 @@
       "a radio mast against a static-filled sky",
       "a flight path bending south around the Arctic",
       "a circuit board under a magnifying lamp",
-      "a satellite with its solar wings spread",
-      "a city skyline at dusk with aircraft lights"
+      "a satellite with its solar wings spread"
     ],
     "photos": [
       {
@@ -593,10 +721,6 @@
       {
         "source": "nasa",
         "query": "satellite"
-      },
-      {
-        "source": "stock",
-        "query": "city skyline dusk aircraft"
       }
     ],
     "tags": [
@@ -604,6 +728,233 @@
       "solar storm",
       "aviation",
       "radiation"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
+  },
+  {
+    "id": "n-009-why-space-burps-can-be-wet",
+    "kind": "explainer",
+    "title": "What happens if an astronaut burps in space",
+    "theme": "space",
+    "sentences": [
+      "If an astronaut tries to burp in space, something disgusting can come up with the gas.",
+      "On Earth, gravity helps separate stomach gas from food and liquid.",
+      "The lighter gas collects above the liquid, letting a normal burp release mostly air.",
+      "In microgravity, that separation no longer works the same way.",
+      "So gas coming back up can bring stomach liquid with it: astronauts call this a wet burp.",
+      "It is not that astronauts cannot release gas; the problem is that a burp can bring more than air."
+    ],
+    "visuals": [
+      "Documentary photograph: astronaut international space station; illustrative context, not a depiction of the internal mechanism",
+      "Documentary photograph: drinking water glass; illustrative context, not a depiction of the internal mechanism",
+      "Documentary photograph: air bubbles water; illustrative context, not a depiction of the internal mechanism",
+      "Documentary photograph: astronaut floating international space station; illustrative context, not a depiction of the internal mechanism",
+      "Documentary photograph: astronaut eating space station; illustrative context, not a depiction of the internal mechanism",
+      "Documentary photograph: international space station crew; illustrative context, not a depiction of the internal mechanism"
+    ],
+    "photos": [
+      {
+        "source": "nasa",
+        "query": "astronaut international space station"
+      },
+      {
+        "source": "stock",
+        "query": "drinking water glass"
+      },
+      {
+        "source": "stock",
+        "query": "air bubbles water"
+      },
+      {
+        "source": "nasa",
+        "query": "astronaut floating international space station"
+      },
+      {
+        "source": "nasa",
+        "query": "astronaut eating space station"
+      },
+      {
+        "source": "nasa",
+        "query": "international space station crew"
+      }
+    ],
+    "tags": [
+      "what happens if you burp in space",
+      "astronaut wet burp explained",
+      "microgravity digestion",
+      "can astronauts burp"
+    ],
+    "fact_sources": [
+      {
+        "url": "https://www.livescience.com/space/space-exploration/can-you-burp-in-space",
+        "supports": "Canadian Space Agency medical officer explains gas-liquid separation and wet burps"
+      },
+      {
+        "url": "https://www.sciencealert.com/here-s-the-really-gross-reason-why-you-don-t-want-to-burp-in-space",
+        "supports": "Astronaut and space-food expert accounts of wet burps"
+      }
+    ],
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          5
+        ]
+      }
+    ],
+    "fact_check_notes": "Wet burps can occur, not guaranteed vomiting immediately or an absolute inability to burp. Use microgravity, not absence of gravity. Real NASA photos remain default; any future gas-liquid cutaway requires scientific review and a licensed approved clip.",
+    "metadata_audience": "US English; no measured search-volume or 90-day ranking claim",
+    "narrative_style": "cause_effect_4beat",
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
+  },
+  {
+    "id": "n-010-submarine-hatch-at-1000-feet",
+    "kind": "explainer",
+    "title": "Why you cannot simply open a submarine hatch at 1000 feet",
+    "theme": "curiosity",
+    "sentences": [
+      "At one thousand feet underwater, you cannot simply push open a submarine hatch and swim out.",
+      "The ocean adds roughly one atmosphere of pressure for every thirty three feet of depth.",
+      "At that depth, the water outside pushes with about thirty times the pressure difference from a cabin near surface pressure.",
+      "Across a closed hatch, that pressure difference creates an enormous force holding it shut.",
+      "A purpose-built escape chamber must equalize pressure before its outer hatch can open; an ordinary hatch is not a shortcut.",
+      "Even an open hatch would not make an unprotected ascent safe: opening the door and surviving the trip are different problems."
+    ],
+    "visuals": [
+      "Documentary photograph: submarine hatch; illustrative context, not a depiction of the internal mechanism",
+      "Documentary photograph: underwater ocean; illustrative context, not a depiction of the internal mechanism",
+      "Documentary photograph: submarine interior; illustrative context, not a depiction of the internal mechanism",
+      "Documentary photograph: ship watertight hatch; illustrative context, not a depiction of the internal mechanism",
+      "Documentary photograph: submarine hatch interior; illustrative context, not a depiction of the internal mechanism",
+      "Documentary photograph: ocean surface waves; illustrative context, not a depiction of the internal mechanism"
+    ],
+    "photos": [
+      {
+        "source": "stock",
+        "query": "submarine hatch"
+      },
+      {
+        "source": "stock",
+        "query": "underwater ocean"
+      },
+      {
+        "source": "stock",
+        "query": "submarine interior"
+      },
+      {
+        "source": "stock",
+        "query": "ship watertight hatch"
+      },
+      {
+        "source": "stock",
+        "query": "submarine hatch interior"
+      },
+      {
+        "source": "stock",
+        "query": "ocean surface waves"
+      }
+    ],
+    "tags": [
+      "why submarine hatches cannot open underwater",
+      "submarine water pressure explained",
+      "submarine escape hatch",
+      "ocean pressure at 1000 feet"
+    ],
+    "fact_sources": [
+      {
+        "url": "https://oceanservice.noaa.gov/facts/pressure.html",
+        "supports": "One added atmosphere per 33 feet of seawater; pressure increases with depth"
+      },
+      {
+        "url": "https://www.pmel.noaa.gov/eoi/nemo1998/education/pressure.html",
+        "supports": "Deep-water pressure and reinforced submarine walls"
+      },
+      {
+        "url": "https://navalunderseamuseum.org/wp-content/uploads/2022/03/NUM.2018.024.007-Submarine-Rescue-and-Escape-Overview-Dale-Mole.pdf",
+        "supports": "U.S. Navy overview of escape-chamber pressurization, pressure equalization and ascent hazards; not a modern depth certification"
+      }
+    ],
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          5
+        ]
+      }
+    ],
+    "fact_check_notes": "Assumes a cabin near one atmosphere and a closed hatch exposed to sea pressure. Roughly 31 atmospheres absolute, 30 atmospheres differential at 1000 feet; force depends on hatch area, so no invented total pounds. Escape-system and depth limits vary; not a survival procedure. No claim that water crushes all solid body tissue. Real photos default; pressure cutaways remain review-only.",
+    "metadata_audience": "US English; no measured search-volume or 90-day ranking claim",
+    "narrative_style": "cause_effect_4beat",
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   }
 ]

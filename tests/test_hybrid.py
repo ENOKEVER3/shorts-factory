@@ -40,7 +40,8 @@ class HybridTest(unittest.TestCase):
 
     def test_three_rewrites_keep_four_beats_and_valid_narration(self):
         scripts = json.loads(BANK.read_text())
-        selected = [s for s in scripts if s.get('story_beats')]
+        selected = [s for s in scripts if s['id'] in {
+            'n-001-north-pole-on-the-move', 'n-003-no-brakes-at-mars', 'n-005-mines-cooled-with-ice'}]
         self.assertEqual(len(selected), 3)
         for s in selected:
             self.assertTrue(content._valid(s), s['id'])

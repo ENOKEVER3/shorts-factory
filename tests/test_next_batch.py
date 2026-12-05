@@ -9,12 +9,12 @@ class NextBatchTest(unittest.TestCase):
     """The refined batch must stay publishable: search phrasing, a hook up front, real photos only."""
 
     def setUp(self):
-        self.scripts = json.load(open(BANK))
+        self.scripts = json.loads(BANK.read_text())
 
-    def test_batch_is_eight_scripts_with_unique_ids(self):
-        self.assertEqual(len(self.scripts), 8)
+    def test_batch_is_ten_scripts_with_unique_ids(self):
+        self.assertEqual(len(self.scripts), 10)
         ids = [s["id"] for s in self.scripts]
-        self.assertEqual(len(set(ids)), 8)
+        self.assertEqual(len(set(ids)), 10)
         self.assertTrue(all(i.startswith("n-") for i in ids))
 
     def test_every_title_is_a_search_phrase(self):
@@ -49,7 +49,7 @@ class NextBatchTest(unittest.TestCase):
                 self.assertNotIn("follow", last)
 
     def test_themes_are_all_ones_the_channel_posts(self):
-        cfg = json.load(open(BANK.parents[1] / "config.json"))
+        cfg = json.loads((BANK.parents[1] / "config.json").read_text())
         for s in self.scripts:
             with self.subTest(script=s["id"]):
                 self.assertIn(s["theme"], cfg["themes"])

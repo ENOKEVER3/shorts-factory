@@ -1,0 +1,68 @@
+{
+  "blood_flow": {
+    "sha256": "bd6d4173d4b0811fd2b139b2474fb632238119f3fcf7bd55bf8f3fec3d700e67",
+    "scientific_review": "Owner Dean Enokever3 accepted the six simplified scientific drafts on 2026-12-05 via 'both'; owner acceptance, not independent expert certification.",
+    "rights_review": "Original procedural Blender geometry and materials; no external artwork or assets.",
+    "disclosure": true,
+    "render_seconds": 165.51,
+    "approval_scope": "Existing 540x960 simplified draft only; not future rerenders",
+    "approved_by": "Dean Enokever3",
+    "approved_at": "2026-12-05T08:40:00Z",
+    "visual_limitations": "Low-sample grain and schematic geometry; not exact anatomy or scale."
+  },
+  "cavitation_joint": {
+    "sha256": "c6df297a00ae6966bf2735e6f9e2a75479107ee6c2b703f4f20fde2c3f7e44aa",
+    "scientific_review": "Owner Dean Enokever3 accepted the six simplified scientific drafts on 2026-12-05 via 'both'; owner acceptance, not independent expert certification.",
+    "rights_review": "Original procedural Blender geometry and materials; no external artwork or assets.",
+    "disclosure": true,
+    "render_seconds": 86.75,
+    "approval_scope": "Existing 540x960 simplified draft only; not future rerenders",
+    "approved_by": "Dean Enokever3",
+    "approved_at": "2026-12-05T08:40:00Z",
+    "visual_limitations": "Low-sample grain and schematic geometry; not exact anatomy or scale."
+  },
+  "peristalsis_stomach": {
+    "sha256": "85fdc4406020a359809bdba2c7fd7c902665942ddc85d64c9783fedeec336b30",
+    "scientific_review": "Owner Dean Enokever3 accepted the six simplified scientific drafts on 2026-12-05 via 'both'; owner acceptance, not independent expert certification.",
+    "rights_review": "Original procedural Blender geometry and materials; no external artwork or assets.",
+    "disclosure": true,
+    "render_seconds": 131.42,
+    "approval_scope": "Existing 540x960 simplified draft only; not future rerenders",
+    "approved_by": "Dean Enokever3",
+    "approved_at": "2026-12-05T08:40:00Z",
+    "visual_limitations": "Low-sample grain and schematic geometry; not exact anatomy or scale."
+  },
+  "catalase_foam": {
+    "sha256": "552e7d1bf1bc6d21a29ab25556e6488a84231e6246c0535710ab087293a476f0",
+    "scientific_review": "Owner Dean Enokever3 accepted the six simplified scientific drafts on 2026-12-05 via 'both'; owner acceptance, not independent expert certification.",
+    "rights_review": "Original procedural Blender geometry and materials; no external artwork or assets.",
+    "disclosure": true,
+    "render_seconds": 69.13,
+    "approval_scope": "Existing 540x960 simplified draft only; not future rerenders",
+    "approved_by": "Dean Enokever3",
+    "approved_at": "2026-12-05T08:40:00Z",
+    "visual_limitations": "Low-sample grain and schematic geometry; not exact anatomy or scale."
+  },
+  "alveoli_expansion": {
+    "sha256": "7a0bb9893b5d6b2fcdb8bcd9a70c7cbddc100610a9b120df48e97164a7ee1614",
+    "scientific_review": "Owner Dean Enokever3 accepted the six simplified scientific drafts on 2026-12-05 via 'both'; owner acceptance, not independent expert certification.",
+    "rights_review": "Original procedural Blender geometry and materials; no external artwork or assets.",
+    "disclosure": true,
+    "render_seconds": 70.12,
+    "approval_scope": "Existing 540x960 simplified draft only; not future rerenders",
+    "approved_by": "Dean Enokever3",
+    "approved_at": "2026-12-05T08:40:00Z",
+    "visual_limitations": "Low-sample grain and schematic geometry; not exact anatomy or scale."
+  },
+  "plug_door_pressure": {
+    "sha256": "e516e59d89c0292f37a3c758d3be0530873e66759609a96868b29f92ef098143",
+    "scientific_review": "Owner Dean Enokever3 accepted the six simplified scientific drafts on 2026-12-05 via 'both'; owner acceptance, not independent expert certification.",
+    "rights_review": "Original procedural Blender geometry and materials; no external artwork or assets.",
+    "disclosure": true,
+    "render_seconds": 105.11,
+    "approval_scope": "Existing 540x960 simplified draft only; not future rerenders",
+    "approved_by": "Dean Enokever3",
+    "approved_at": "2026-12-05T08:40:00Z",
+    "visual_limitations": "Low-sample grain and schematic geometry; not exact anatomy or scale."
+  }
+}

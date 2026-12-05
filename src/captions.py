@@ -73,7 +73,7 @@ def build_ass(
     """`words` (optional, from Whisper) gives each script word its spoken time, so every caption
     chunk appears exactly when it is said. Without it, chunk timing is proportional per sentence."""
     z = safe_zone(w, h)
-    documentary_style = kicker == 'MAKOKOGW'
+    documentary_style = kicker in ('MAKOKOGW', 'Uriel.')
     cap_size = 86 if documentary_style else CAP_SIZE
     outline, shadow, spacing = (5, 1, 0) if documentary_style else (8, 4, 1)
     cx, box = (z["left"] + z["right"]) // 2, z["right"] - z["left"]

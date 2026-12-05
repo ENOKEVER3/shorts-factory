@@ -13,7 +13,7 @@ import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from . import align, providers, queue, captions, content, metadata, quality, render, trajectories, tts, visuals, youtube, plan, photo_plan
+from . import align, providers, queue, captions, content, metadata, quality, render, trajectories, tts, visuals, youtube, plan, photo_plan, sfx, explainer_3d
 from .util import STATE_DIR, CONFIG, ROOT, fail, load_json, log, save_json
 
 STATE = STATE_DIR / "posted.json"
@@ -136,8 +136,30 @@ def produce(s: dict, index: int, cfg: dict) -> Path:
         segs = trajectories.animate(s, images, segs, work, cfg)
     else:
         photo_pool.shutdown(wait=True)
+    # Optional enhancements never download assets or run Blender during posting.
+    photographic_segs = segs
+    try:
+        segs = explainer_3d.apply_clips(s, cfg, segs, timeline, total)
+    except Exception as exc:
+        log(f'Cutaway unavailable; preserving photo scenes: {exc}')
+    sound_track = None
+    if sfx.enabled(cfg):
+        try:
+            cues = sfx.events(timeline, words, total, hook=sfx.hook_enabled(cfg))
+            sound_track = sfx.track(cues, total, work / 'sound_effects.wav')
+            s['_sound_cues'] = cues
+        except Exception as exc:
+            log(f'Sound effects unavailable; preserving narration/music: {exc}')
     out = OUT / f"{s['id']}.mp4"
-    render.render(narration, ass, out, index, cfg, total, segs)
+    try:
+        render.render(narration, ass, out, index, cfg, total, segs, sound_track=sound_track)
+    except Exception:
+        if sound_track is None and segs is photographic_segs:
+            raise
+        log('Optional enhancement failed; retrying original photos and narration/music')
+        s['_sound_cues'] = []
+        s.pop('_cutaway', None)
+        render.render(narration, ass, out, index, cfg, total, photographic_segs)
     s["_production_seconds"] = round(time.time() - started, 2)
     log(f"Video assembled in {s['_production_seconds']}s (target: 120s, picture budget {cfg.get('picture_budget_seconds', 20)}s)")
     return out

@@ -5,14 +5,13 @@
     "title": "The day the Sun set telegraph wires on fire",
     "theme": "space",
     "sentences": [
-      "In September 1859, the sky over the Caribbean glowed red and green at midnight.",
+      "A solar storm once made telegraph equipment spark even with some batteries disconnected.",
       "Hours earlier, astronomer Richard Carrington had watched a blinding flash erupt on the Sun.",
       "A wave of charged particles then slammed into Earth's magnetic field.",
       "Telegraph wires sparked, papers caught fire, and some lines worked with their batteries unplugged.",
       "Back then, the damage stayed small, because the world barely ran on electricity.",
       "Today, a storm that strong could overload power grids and blind satellites for days.",
-      "Scientists now watch the Sun around the clock, waiting for the next one.",
-      "Would you be ready if the lights went out for a week?"
+      "Scientists now watch the Sun around the clock, waiting for the next one."
     ],
     "visuals": [
       "glowing red and green aurora over a dark tropical sea at night",
@@ -21,8 +20,7 @@
       "sparks leaping from an old wooden telegraph key in a dim 1850s office",
       "a quiet 1850s town at night lit only by candles and lanterns",
       "a dark city skyline during a blackout under a glowing aurora",
-      "a solar observatory spacecraft orbiting in front of the Sun",
-      "the Sun's glowing surface filling the frame"
+      "a solar observatory spacecraft orbiting in front of the Sun"
     ],
     "photos": [
       {
@@ -46,10 +44,6 @@
       {
         "source": "nasa",
         "query": "solar dynamics observatory"
-      },
-      {
-        "source": "nasa",
-        "query": "sun ultraviolet"
       }
     ],
     "tags": [
@@ -57,7 +51,38 @@
       "solar storm",
       "the Sun",
       "space weather"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "s-002-when-the-sun-dies",
@@ -65,14 +90,13 @@
     "title": "What happens when the Sun finally dies",
     "theme": "space",
     "sentences": [
-      "Every second, the Sun burns through about six hundred million tonnes of hydrogen.",
+      "The Sun will not burn forever, and its ending will change the inner solar system.",
       "It has done this for four and a half billion years, and it is only middle aged.",
       "In roughly five billion years, the fuel in its core will run low.",
       "The Sun will then swell into a red giant, hundreds of times wider than today.",
       "Mercury and Venus will be swallowed, and Earth's oceans will boil away long before that.",
       "Finally, the Sun will shed its outer layers into a glowing cloud of gas.",
-      "What remains will be a white dwarf, about the size of Earth, cooling for trillions of years.",
-      "Does that make our time here feel shorter or longer?"
+      "What remains will be a white dwarf, about the size of Earth, cooling for trillions of years."
     ],
     "visuals": [
       "close-up of the churning, burning surface of the Sun",
@@ -81,8 +105,7 @@
       "an enormous red giant star swallowing the inner planets",
       "a scorched, dry Earth with cracked ground under a huge red sun",
       "a colourful planetary nebula shell of gas in deep space",
-      "a tiny bright white dwarf star glowing in a dark nebula",
-      "the Sun setting over Earth's horizon seen from orbit"
+      "a tiny bright white dwarf star glowing in a dark nebula"
     ],
     "photos": [
       {
@@ -106,10 +129,6 @@
       {
         "source": "nasa",
         "query": "white dwarf"
-      },
-      {
-        "source": "nasa",
-        "query": "sunrise from space station"
       }
     ],
     "tags": [
@@ -117,7 +136,38 @@
       "red giant",
       "white dwarf",
       "astronomy"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "s-003-mars-lost-its-oceans",
@@ -125,24 +175,22 @@
     "title": "Mars once had oceans. Where did they go?",
     "theme": "space",
     "sentences": [
-      "Billions of years ago, Mars may have had rivers, lakes and maybe even an ocean.",
+      "Mars has signs of ancient flowing water, yet its surface is now mostly dry.",
       "NASA rovers have found dried riverbeds, round pebbles and minerals that only form in water.",
       "So what went wrong?",
-      "Mars is small, and its core cooled, so its global magnetic field faded away.",
-      "Without that shield, the solar wind slowly stripped the atmosphere into space.",
+      "As Mars evolved, its ancient global magnetic field faded; the exact history is still under study.",
+      "Atmospheric escape, including loss driven by the solar wind, helped thin the atmosphere over time.",
       "With thinner air, the water froze underground or escaped as vapour.",
-      "Today, Mars is a frozen desert, but its ice could one day help astronauts survive.",
-      "Should humans try to bring water back to Mars?"
+      "Today, Mars is a frozen desert, but its ice could one day help astronauts survive."
     ],
     "visuals": [
       "a blue ocean covering the northern plains of an ancient Mars",
       "a rover on a dusty red slope beside layered rocks",
       "the red, dusty surface of Mars stretching to the horizon",
-      "a cutaway of Mars showing a cold, frozen core",
+      "NASA Mars context; never depict a proven fully frozen core",
       "streams of solar wind peeling gas off a small red planet",
       "white ice in a crater at the Martian pole",
-      "astronaut footprints on red Martian soil",
-      "Mars as a red sphere glowing in black space"
+      "astronaut footprints on red Martian soil"
     ],
     "photos": [
       {
@@ -166,18 +214,45 @@
         "source": "nasa",
         "query": "mars polar ice cap"
       },
-      null,
-      {
-        "source": "nasa",
-        "query": "mars globe"
-      }
+      null
     ],
     "tags": [
       "Mars",
       "Mars water",
       "planets",
       "NASA"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "s-004-venus-hell-planet",
@@ -185,14 +260,13 @@
     "title": "Why Venus became the hottest planet",
     "theme": "space",
     "sentences": [
-      "Venus is almost the same size as Earth, and it may once have had shallow seas.",
+      "Venus is farther from the Sun than Mercury, but its surface is hotter.",
       "Today its surface is hot enough to melt lead, around four hundred and sixty degrees Celsius.",
       "It is even hotter than Mercury, which sits closer to the Sun.",
       "The reason is a runaway greenhouse effect.",
       "As Venus warmed, water evaporated and trapped more heat, which evaporated even more water.",
       "Now its air is mostly carbon dioxide and ninety times heavier than ours.",
-      "Venus is a warning about what extreme heat trapping can do to a whole world.",
-      "Would you ever visit Venus, even in its cooler clouds?"
+      "Venus is a warning about what extreme heat trapping can do to a whole world."
     ],
     "visuals": [
       "Venus and Earth side by side in space",
@@ -201,8 +275,7 @@
       "thick swirling clouds wrapping an entire planet",
       "steam rising from boiling oceans into a darkening sky",
       "a crushed metal probe resting on a hot rocky plain",
-      "Earth's blue atmosphere glowing on the horizon from orbit",
-      "Venus glowing in the night sky"
+      "Earth's blue atmosphere glowing on the horizon from orbit"
     ],
     "photos": [
       {
@@ -226,10 +299,6 @@
       {
         "source": "nasa",
         "query": "earth limb atmosphere"
-      },
-      {
-        "source": "nasa",
-        "query": "venus transit"
       }
     ],
     "tags": [
@@ -237,7 +306,38 @@
       "greenhouse effect",
       "planets",
       "solar system"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "s-005-dinosaur-asteroid",
@@ -245,14 +345,13 @@
     "title": "The asteroid that ended the dinosaurs",
     "theme": "space",
     "sentences": [
-      "Sixty six million years ago, a rock about ten kilometres wide hit what is now Mexico.",
+      "The asteroid impact was only the start: losing sunlight helped collapse food chains afterward.",
       "It struck at around twenty kilometres per second.",
-      "The impact released energy billions of times greater than the atomic bomb dropped on Hiroshima.",
+      "The impact released vastly more energy than a nuclear bomb and devastated the surrounding region.",
       "Rock was blasted into space and rained back down as burning debris.",
       "Soot filled the sky and blocked sunlight, so plants struggled and food chains collapsed.",
       "About three quarters of all species vanished, including the large dinosaurs.",
-      "But small mammals survived, and that opened the path that eventually led to us.",
-      "Is NASA's asteroid watch enough to stop the next one?"
+      "But small mammals survived, and that opened the path that eventually led to us."
     ],
     "visuals": [
       "a giant burning asteroid falling toward an ancient coastline",
@@ -261,8 +360,7 @@
       "glowing debris raining across a dark sky over a forest",
       "a dark grey sky over a dying, ash-covered landscape",
       "dinosaur silhouettes in a dim, ash-filled world",
-      "a tiny mammal peeking out of a burrow at dawn",
-      "Earth seen from space with a small asteroid nearby"
+      "a tiny mammal peeking out of a burrow at dawn"
     ],
     "photos": [
       {
@@ -274,18 +372,45 @@
       null,
       null,
       null,
-      null,
-      {
-        "source": "nasa",
-        "query": "DART asteroid"
-      }
+      null
     ],
     "tags": [
       "asteroid impact",
       "dinosaurs",
       "Chicxulub",
       "Earth history"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "s-006-hiroshima-vs-nature",
@@ -293,14 +418,13 @@
     "title": "Hiroshima versus the forces of nature",
     "theme": "space",
     "sentences": [
-      "On the sixth of August 1945, an atomic bomb destroyed Hiroshima and killed tens of thousands of people.",
+      "A terrible human disaster and a planet-changing natural event are not measured on the same scale.",
       "Its blast equalled about fifteen thousand tonnes of TNT.",
       "It changed history, but it did not change the planet's orbit, climate or magnetic field.",
       "Nature works on a far larger scale.",
       "The 1815 Tambora eruption caused a year without a summer across parts of the world.",
-      "A single strong hurricane can release more energy than all the world's weapons combined.",
-      "The real lasting damage of Hiroshima was human, carried by survivors for generations.",
-      "What should we never forget about that day?"
+      "A strong hurricane releases immense energy through condensation, much of it as heat rather than a single explosive blast.",
+      "The real lasting damage of Hiroshima was human, carried by survivors for generations."
     ],
     "visuals": [
       "a quiet memorial dome standing under a grey sky",
@@ -309,8 +433,7 @@
       "a huge volcanic ash plume rising over the clouds",
       "snow falling on summer crops in an old farm field",
       "the swirling eye of a giant hurricane seen from orbit",
-      "paper cranes and candles floating on a dark river at night",
-      "a single white paper crane on dark water"
+      "paper cranes and candles floating on a dark river at night"
     ],
     "photos": [
       null,
@@ -328,7 +451,6 @@
         "source": "nasa",
         "query": "hurricane from space"
       },
-      null,
       null
     ],
     "tags": [
@@ -336,7 +458,38 @@
       "atomic bomb",
       "volcano",
       "history and science"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "s-007-solar-eclipse-luck",
@@ -344,14 +497,13 @@
     "title": "Why total solar eclipses are a cosmic coincidence",
     "theme": "space",
     "sentences": [
-      "During a total solar eclipse, day turns to night in a few minutes.",
+      "The Moon can cover the Sun because their apparent sizes almost match from Earth.",
       "It works because of a stunning coincidence.",
       "The Sun is about four hundred times wider than the Moon, and about four hundred times farther away.",
       "So from Earth, both look almost exactly the same size.",
       "That lets us see the Sun's corona, its outer atmosphere, normally hidden by its glare.",
       "But the Moon drifts away about four centimetres every year.",
-      "In hundreds of millions of years, it will look too small, and total eclipses will end forever.",
-      "Have you ever seen one in person?"
+      "In hundreds of millions of years, it will look too small, and total eclipses will end forever."
     ],
     "visuals": [
       "the black Moon covering the Sun with a glowing white corona",
@@ -360,8 +512,7 @@
       "the Moon sliding over the Sun's bright disk",
       "delicate streamers of the solar corona spreading into space",
       "the Moon seen from orbit above Earth's horizon",
-      "a thin ring of sunlight around a smaller dark Moon",
-      "crowds looking up at a darkened daytime sky"
+      "a thin ring of sunlight around a smaller dark Moon"
     ],
     "photos": [
       {
@@ -385,15 +536,45 @@
       {
         "source": "nasa",
         "query": "annular eclipse"
-      },
-      null
+      }
     ],
     "tags": [
       "solar eclipse",
       "the Moon",
       "the Sun",
       "astronomy"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "s-008-voyager-golden-record",
@@ -401,14 +582,13 @@
     "title": "Voyager is still talking to us from deep space",
     "theme": "space",
     "sentences": [
-      "In 1977, NASA launched two small spacecraft called Voyager.",
+      "Voyager carries greetings from Earth even though its power to send signals is fading.",
       "They flew past Jupiter, Saturn, Uranus and Neptune, sending back the first close photos.",
       "Each one carries a golden record with sounds, music and greetings from Earth.",
       "Today, both have left the Sun's bubble and entered interstellar space.",
       "Their radio signals take more than twenty hours to reach us.",
       "Their power is fading, and one day they will fall silent.",
-      "But they will keep drifting through the galaxy for billions of years.",
-      "What would you put on a record for aliens?"
+      "But they will keep drifting through the galaxy for billions of years."
     ],
     "visuals": [
       "a rocket lifting off on a pillar of fire",
@@ -417,8 +597,7 @@
       "a lone spacecraft drifting in a field of stars",
       "a giant radio dish pointing at the night sky",
       "a dim spacecraft fading into darkness",
-      "the Milky Way stretched across a starry sky",
-      "a tiny pale blue dot in a beam of light"
+      "the Milky Way stretched across a starry sky"
     ],
     "photos": [
       {
@@ -445,10 +624,6 @@
       {
         "source": "nasa",
         "query": "milky way"
-      },
-      {
-        "source": "nasa",
-        "query": "pale blue dot"
       }
     ],
     "tags": [
@@ -456,7 +631,38 @@
       "NASA",
       "space exploration",
       "interstellar space"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "s-009-saturn-losing-rings",
@@ -464,13 +670,12 @@
     "title": "Saturn is slowly losing its rings",
     "theme": "space",
     "sentences": [
-      "Saturn's rings look permanent, but they are slowly disappearing.",
+      "Saturn’s rings can lose ice to the planet instead of remaining unchanged forever.",
       "They are made of billions of pieces of ice, from tiny grains to chunks the size of houses.",
       "NASA's Cassini spacecraft found that ice is raining down into Saturn's atmosphere.",
       "Gravity and the planet's magnetic field pull the particles in, a little at a time.",
       "Some scientists think the rings could be mostly gone in a few hundred million years.",
-      "That means we live at a lucky moment to see them at their best.",
-      "Would you trade your view of Earth for one of Saturn?"
+      "That means we live at a lucky moment to see them at their best."
     ],
     "visuals": [
       "Saturn with its bright rings in full view",
@@ -478,8 +683,7 @@
       "a spacecraft diving between a planet and its rings",
       "glowing lines of ice falling toward a gas giant",
       "Saturn with faint, thin, fading rings",
-      "Saturn glowing above a dark icy moon",
-      "Saturn's rings seen edge-on as a thin line"
+      "Saturn glowing above a dark icy moon"
     ],
     "photos": [
       {
@@ -499,10 +703,6 @@
       {
         "source": "nasa",
         "query": "saturn moon"
-      },
-      {
-        "source": "nasa",
-        "query": "saturn rings edge"
       }
     ],
     "tags": [
@@ -510,7 +710,37 @@
       "Saturn rings",
       "Cassini",
       "planets"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          5
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "s-010-jupiter-great-red-spot",
@@ -518,13 +748,12 @@
     "title": "Jupiter's giant storm is shrinking",
     "theme": "space",
     "sentences": [
-      "Jupiter has a storm bigger than Earth that has raged for hundreds of years.",
+      "Jupiter’s Great Red Spot has been shrinking, and scientists do not know its eventual fate.",
       "It is called the Great Red Spot, and its winds can top four hundred kilometres per hour.",
       "Old drawings from the eighteen hundreds show it was once far wider.",
       "Today, it is shrinking and becoming rounder.",
       "NASA's Juno spacecraft found the storm reaches hundreds of kilometres deep.",
-      "Nobody knows for sure whether it will vanish or keep fighting for centuries.",
-      "What would you name the next giant storm?"
+      "Nobody knows for sure whether it will vanish or keep fighting for centuries."
     ],
     "visuals": [
       "the giant swirling Great Red Spot on Jupiter",
@@ -532,8 +761,7 @@
       "an old astronomer's sketch of a striped planet",
       "Jupiter's bands with a smaller red oval",
       "a spacecraft with solar panels orbiting Jupiter",
-      "colourful swirling storms on a giant gas planet",
-      "the full face of Jupiter glowing in space"
+      "colourful swirling storms on a giant gas planet"
     ],
     "photos": [
       {
@@ -553,10 +781,6 @@
       {
         "source": "nasa",
         "query": "jupiter storms"
-      },
-      {
-        "source": "nasa",
-        "query": "jupiter"
       }
     ],
     "tags": [
@@ -564,7 +788,37 @@
       "Great Red Spot",
       "Juno",
       "planets"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          5
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "s-011-james-webb-first-light",
@@ -572,14 +826,13 @@
     "title": "What the James Webb telescope is really seeing",
     "theme": "space",
     "sentences": [
-      "When you look at a James Webb image, you are looking back in time.",
+      "A Webb galaxy image shows light that began its journey long before you were born.",
       "Light from distant galaxies takes billions of years to reach us.",
       "So Webb sees some galaxies as they were shortly after the universe began.",
       "It sees in infrared, which passes through dust that blocks normal light.",
       "That is how it reveals newborn stars hiding inside clouds.",
       "Its giant gold mirror sits a million and a half kilometres from Earth.",
-      "Some of these galaxies may already be gone.",
-      "Which question should Webb answer next?"
+      "Some of these galaxies may already be gone."
     ],
     "visuals": [
       "a deep field full of glowing distant galaxies",
@@ -588,8 +841,7 @@
       "towering pillars of gas and dust in a nebula",
       "bright young stars glowing inside a cosmic cloud",
       "a large golden hexagonal telescope mirror",
-      "a faint galaxy fading into darkness",
-      "a spiral galaxy glowing in deep space"
+      "a faint galaxy fading into darkness"
     ],
     "photos": [
       {
@@ -613,18 +865,45 @@
         "source": "nasa",
         "query": "james webb mirror"
       },
-      null,
-      {
-        "source": "nasa",
-        "query": "spiral galaxy webb"
-      }
+      null
     ],
     "tags": [
       "James Webb",
       "JWST",
       "galaxies",
       "NASA"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "s-012-apollo-13",
@@ -632,14 +911,13 @@
     "title": "How Apollo 13 almost didn't come home",
     "theme": "space",
     "sentences": [
-      "In April 1970, three astronauts were flying to the Moon when an oxygen tank exploded.",
+      "Apollo 13’s lunar lander became a lifeboat after the planned Moon landing was abandoned.",
       "Houston, we've had a problem, became one of the most famous lines in history.",
       "The Moon landing was cancelled, and the goal became simply getting home alive.",
       "The crew moved into the small lunar module and used it as a lifeboat.",
       "They rationed water, power and heat while temperatures dropped near freezing.",
       "Engineers on Earth built a fix for carbon dioxide using only items on board.",
-      "After four tense days, the capsule splashed down safely in the Pacific.",
-      "Would you have the nerve to fly that mission?"
+      "After four tense days, the capsule splashed down safely in the Pacific."
     ],
     "visuals": [
       "a damaged spacecraft drifting in space",
@@ -648,8 +926,7 @@
       "astronauts inside a cramped, cold spacecraft cabin",
       "frost on the inside of a spacecraft window",
       "a makeshift filter built from tape, card and hoses",
-      "a space capsule floating under parachutes over the ocean",
-      "Earth rising over the Moon's horizon"
+      "a space capsule floating under parachutes over the ocean"
     ],
     "photos": [
       {
@@ -676,10 +953,6 @@
       {
         "source": "nasa",
         "query": "apollo 13 splashdown"
-      },
-      {
-        "source": "nasa",
-        "query": "earthrise"
       }
     ],
     "tags": [
@@ -687,7 +960,38 @@
       "NASA",
       "space exploration",
       "Moon mission"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "s-013-earth-magnetic-flip",
@@ -695,14 +999,13 @@
     "title": "Earth's magnetic poles have flipped before",
     "theme": "space",
     "sentences": [
-      "Your compass points north, but that has not always been true.",
+      "Earth’s magnetic poles have reversed before, without the planet physically turning upside down.",
       "Deep inside Earth, swirling molten iron creates a magnetic field around the planet.",
       "That field shields us from much of the Sun's harmful radiation.",
       "Rocks on the ocean floor show the poles have swapped places many times.",
       "The last full flip happened about seven hundred and eighty thousand years ago.",
-      "A flip takes centuries, and life survived every one we know of.",
-      "But today, it could disrupt satellites, navigation and power systems.",
-      "Should we be preparing for the next one?"
+      "A reversal can take thousands of years; the geological record does not show a routine mass extinction caused by every reversal.",
+      "But today, it could disrupt satellites, navigation and power systems."
     ],
     "visuals": [
       "a compass needle spinning on a dark background",
@@ -711,8 +1014,7 @@
       "striped volcanic rock on the dark sea floor",
       "ancient humans watching a glowing aurora in the sky",
       "green aurora dancing above a snowy forest",
-      "a satellite orbiting above Earth's glowing horizon",
-      "Earth glowing blue in black space"
+      "a satellite orbiting above Earth's glowing horizon"
     ],
     "photos": [
       null,
@@ -730,10 +1032,6 @@
       {
         "source": "nasa",
         "query": "satellite orbit earth"
-      },
-      {
-        "source": "nasa",
-        "query": "earth from space"
       }
     ],
     "tags": [
@@ -741,7 +1039,38 @@
       "Earth",
       "north pole",
       "geology"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          6
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
     "id": "s-014-rogue-planets",
@@ -749,13 +1078,12 @@
     "title": "Billions of planets have no sun",
     "theme": "space",
     "sentences": [
-      "Not every planet orbits a star.",
+      "A planet can wander between stars without orbiting a sun of its own.",
       "Astronomers believe billions of rogue planets wander the Milky Way alone.",
       "Many were likely flung out of their home systems by the gravity of bigger planets.",
       "With no sunlight, their surfaces would be frozen and dark.",
       "Yet some might keep warm oceans under thick ice, heated from inside.",
-      "NASA's upcoming Roman telescope is designed to find many of them.",
-      "Could life exist on a world with no sun at all?"
+      "NASA's upcoming Roman telescope is designed to find many of them."
     ],
     "visuals": [
       "a dark lonely planet drifting through deep space",
@@ -763,8 +1091,7 @@
       "a small planet being thrown out of a young solar system",
       "an icy, pitch-black planet surface under the stars",
       "a hidden ocean glowing beneath a thick icy crust",
-      "a space telescope pointed at a field of stars",
-      "a dark planet silhouetted against a glowing nebula"
+      "a space telescope pointed at a field of stars"
     ],
     "photos": [
       null,
@@ -781,10 +1108,6 @@
       {
         "source": "nasa",
         "query": "nancy grace roman telescope"
-      },
-      {
-        "source": "nasa",
-        "query": "nebula"
       }
     ],
     "tags": [
@@ -792,6 +1115,36 @@
       "exoplanets",
       "astronomy",
       "space"
-    ]
+    ],
+    "narrative_style": "cause_effect_4beat",
+    "story_beats": [
+      {
+        "beat": "hook",
+        "sentence_indices": [
+          0
+        ]
+      },
+      {
+        "beat": "problem",
+        "sentence_indices": [
+          1
+        ]
+      },
+      {
+        "beat": "mechanism",
+        "sentence_indices": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "beat": "payoff",
+        "sentence_indices": [
+          5
+        ]
+      }
+    ],
+    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   }
 ]
