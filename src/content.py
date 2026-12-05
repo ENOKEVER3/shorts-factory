@@ -1,6 +1,7 @@
 """Where scripts come from.
 
-1. content/scripts_next.json    - the refined next batch: search-phrased titles, hook in sentence one
+1. content/scripts_peril.json   - bodily-limits / physical-peril 4-beat batch
+   content/scripts_next.json    - the refined next batch: search-phrased titles, hook in sentence one
    content/scripts_founders.json - tech founder rise/fall/comeback stories
    content/scripts_curiosity.json - high-intent curiosity questions, used first
    content/scripts_space.json - cinematic space
@@ -22,6 +23,7 @@ import random
 from . import gemini
 from .util import BASE, PROFILE, ROOT, load_json, log, retry, save_json
 
+BANK_PERIL = ROOT / "content" / "scripts_peril.json"
 BANK_NEXT = ROOT / "content" / "scripts_next.json"
 BANK_SPACE = ROOT / "content" / "scripts_space.json"
 BANK_FOUNDERS = ROOT / "content" / "scripts_founders.json"
@@ -62,7 +64,7 @@ def all_scripts() -> list[dict]:
         for p in sorted(GENERATED.glob("*.json")):
             scripts.append(load_json(p))
         return scripts
-    scripts = list(load_json(BANK_NEXT, [])) + list(load_json(BANK_FOUNDERS, [])) + list(load_json(BANK_CURIOSITY, [])) + list(load_json(BANK_SPACE, [])) + list(load_json(BANK_V3, [])) + list(load_json(BANK_V2, [])) + list(load_json(BANK, []))
+    scripts = list(load_json(BANK_PERIL, [])) + list(load_json(BANK_NEXT, [])) + list(load_json(BANK_FOUNDERS, [])) + list(load_json(BANK_CURIOSITY, [])) + list(load_json(BANK_SPACE, [])) + list(load_json(BANK_V3, [])) + list(load_json(BANK_V2, [])) + list(load_json(BANK, []))
     for p in sorted(GENERATED.glob("*.json")):
         scripts.append(load_json(p))
     return scripts
