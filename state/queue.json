@@ -148,6 +148,153 @@
         ],
         "_production_seconds": 45.31
       }
+    },
+    {
+      "script_id": "v3-055-what-if-we-sent-a-probe-to-another-star",
+      "run_id": "47555929485",
+      "created_at": "2026-12-05T18:51:27+00:00",
+      "script": {
+        "id": "v3-055-what-if-we-sent-a-probe-to-another-star",
+        "kind": "whatif",
+        "title": "What if we sent a probe to another star?",
+        "sentences": [
+          "A trip to another star adds distance problems far beyond a journey to another planet.",
+          "Even the nearest stars are separated from us by distances vastly greater than those between planets in our solar system.",
+          "A spacecraft traveling at ordinary interplanetary speeds would face a journey far beyond a normal human lifetime.",
+          "Speculative propulsion concepts explore much higher speeds, but energy, acceleration, shielding, and communication remain major challenges.",
+          "Sending a tiny robotic probe would be a different engineering task from carrying people and keeping them alive.",
+          "Slowing down at the destination could add another problem that a fast flyby mission avoids.",
+          "Discussing such concepts is useful, as long as a proposed approach is not presented as a machine already ready to launch."
+        ],
+        "tags": [
+          "interstellar probe",
+          "travel to another star",
+          "future propulsion",
+          "nearest star travel"
+        ],
+        "hashtags": [
+          "#Science",
+          "#Technology",
+          "#Seunenoch"
+        ],
+        "theme": "future-tech",
+        "narrative_style": "cause_effect_4beat",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "problem",
+            "sentence_indices": [
+              1
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "beat": "payoff",
+            "sentence_indices": [
+              6
+            ]
+          }
+        ],
+        "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim",
+        "photos": [
+          {
+            "source": "pexels",
+            "query": "sent probe another star"
+          },
+          {
+            "source": "pexels",
+            "query": "sent probe another star"
+          },
+          {
+            "source": "pexels",
+            "query": "sent probe another star"
+          },
+          {
+            "source": "pexels",
+            "query": "sent probe another star"
+          },
+          {
+            "source": "pexels",
+            "query": "sent probe another star"
+          },
+          {
+            "source": "pexels",
+            "query": "sent probe another star"
+          },
+          {
+            "source": "pexels",
+            "query": "sent probe another star"
+          }
+        ],
+        "_sources": [
+          "licensed photo (still, animated)",
+          "matching real picture held",
+          "matching real picture held",
+          "matching real picture held",
+          "matching real picture held",
+          "matching real picture held",
+          "matching real picture held"
+        ],
+        "_credits": [
+          "Photo by Casey Horner on Unsplash"
+        ],
+        "_photo_queries": [
+          {
+            "source": "pexels",
+            "query": "sent probe another star"
+          },
+          {
+            "source": "pexels",
+            "query": "sent probe another star"
+          },
+          {
+            "source": "pexels",
+            "query": "sent probe another star"
+          },
+          {
+            "source": "pexels",
+            "query": "sent probe another star"
+          },
+          {
+            "source": "pexels",
+            "query": "sent probe another star"
+          },
+          {
+            "source": "pexels",
+            "query": "sent probe another star"
+          },
+          {
+            "source": "pexels",
+            "query": "sent probe another star"
+          }
+        ],
+        "_photo_seconds": 1.25,
+        "_voice": "kokoro",
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 50.76
+      }
     }
   ]
 }

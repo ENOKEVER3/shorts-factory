@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:37:31.087395+00:00",
+  "generated_at": "2026-12-05T18:51:27.257824+00:00",
   "start_date": "2026-12-05",
   "end_date": "2027-01-03",
   "items": [
@@ -23,7 +23,7 @@
       "theme": "future-tech",
       "ending": "Discussing such concepts is useful, as long as a proposed approach is not presented as a machine already ready to launch.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-06",
