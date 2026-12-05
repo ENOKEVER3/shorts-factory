@@ -30,7 +30,10 @@ class Trajectories(unittest.TestCase):
                     self.skipTest(f"off-screen graphics unavailable: {e}")
                 raise
             self.assertTrue(out.exists())
-            self.assertLess(time.time() - start, 15)
+            # GitHub Actions shared CPU runners use software rasterization and
+            # can take well over 15s under load; the cap only guards against a
+            # runaway render, not against runner contention.
+            self.assertLess(time.time() - start, 35)
 
     def test_mars_rotation_never_uses_earth_model(self):
         segs = [("mars.jpg", 0, 3)]
