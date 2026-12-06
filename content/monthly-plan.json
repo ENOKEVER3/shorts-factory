@@ -1,30 +1,8 @@
 {
-  "generated_at": "2026-12-05T21:21:35.446078+00:00",
-  "start_date": "2026-12-05",
-  "end_date": "2027-01-03",
+  "generated_at": "2026-12-06T15:39:51.888195+00:00",
+  "start_date": "2026-12-06",
+  "end_date": "2027-01-04",
   "items": [
-    {
-      "date": "2026-12-05",
-      "slot": "afternoon",
-      "hour_utc": 16,
-      "script_id": "v3-042-why-an-ai-designed-drug-still-needs-trials",
-      "title": "Why an AI-designed drug still needs trials",
-      "theme": "biology",
-      "ending": "A faster search for candidates is valuable, but it should not be confused with an approved cure.",
-      "ending_type": "payoff",
-      "status": "ready"
-    },
-    {
-      "date": "2026-12-05",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "v3-055-what-if-we-sent-a-probe-to-another-star",
-      "title": "What if we sent a probe to another star?",
-      "theme": "future-tech",
-      "ending": "Discussing such concepts is useful, as long as a proposed approach is not presented as a machine already ready to launch.",
-      "ending_type": "payoff",
-      "status": "ready"
-    },
     {
       "date": "2026-12-06",
       "slot": "afternoon",
@@ -34,7 +12,7 @@
       "theme": "curiosity",
       "ending": "The falling sensation is real, but the idea that the brain is rescuing you from a tree remains an unproven explanation.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-06",
@@ -660,6 +638,28 @@
       "title": "Why a microwave leaves cold spots in food",
       "theme": "curiosity",
       "ending": "The result is not mysterious selective cooking: uneven energy absorption and heat transfer make the final temperature depend on more than the time on the display.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-04",
+      "slot": "afternoon",
+      "hour_utc": 16,
+      "script_id": "v3-043-little-red-dots-mystery-is-not-proof-of-broken-physics",
+      "title": "Little red dots: mystery is not proof of broken physics",
+      "theme": "space",
+      "ending": "A mystery is a reason to investigate competing ideas, not permission to declare that all established cosmology has failed.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-04",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "c-017-space-junk",
+      "title": "What happens to old satellites in space",
+      "theme": "curiosity",
+      "ending": "Engineers are now testing nets, harpoons and magnets to catch the debris.",
       "ending_type": "payoff",
       "status": "planned"
     }

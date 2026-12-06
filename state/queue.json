@@ -1,3 +1,161 @@
 {
-  "items": []
+  "items": [
+    {
+      "script_id": "c-008-hypnic-jerk",
+      "run_id": "47668067257",
+      "created_at": "2026-12-06T15:39:51+00:00",
+      "script": {
+        "id": "c-008-hypnic-jerk",
+        "kind": "curiosity",
+        "title": "Why you jerk awake just as you fall asleep",
+        "theme": "curiosity",
+        "sentences": [
+          "That falling feeling as you drift off can happen while you are safely lying in bed.",
+          "That is called a hypnic jerk, and most people have felt it.",
+          "Your muscles relax as your brain transitions toward sleep, but the brain does not simply switch off.",
+          "The exact cause of the sudden twitch is not fully understood.",
+          "A brief involuntary muscle contraction produces the jolt that can wake you.",
+          "Caffeine, stress and tiredness can make it happen more often.",
+          "The falling sensation is real, but the idea that the brain is rescuing you from a tree remains an unproven explanation."
+        ],
+        "visuals": [
+          "a person lying in bed in a dark blue bedroom",
+          "a person falling through clouds in a dream",
+          "glowing neurons slowly dimming",
+          "a figure stepping off a ledge in mist",
+          "electric sparks along muscle fibres",
+          "a coffee cup on a nightstand at night",
+          "a primate sleeping on a tree branch"
+        ],
+        "photos": [
+          {
+            "source": "stock",
+            "query": "person sleeping bed night"
+          },
+          {
+            "source": "stock",
+            "query": "clouds from above"
+          },
+          {
+            "source": "stock",
+            "query": "neurons"
+          },
+          {
+            "source": "stock",
+            "query": "foggy cliff"
+          },
+          {
+            "source": "pexels",
+            "query": "electric sparks along muscle fibres"
+          },
+          {
+            "source": "stock",
+            "query": "coffee cup night"
+          },
+          {
+            "source": "stock",
+            "query": "monkey sleeping tree"
+          }
+        ],
+        "tags": [
+          "sleep",
+          "brain",
+          "hypnic jerk",
+          "human body"
+        ],
+        "narrative_style": "cause_effect_4beat",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "problem",
+            "sentence_indices": [
+              1
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "beat": "payoff",
+            "sentence_indices": [
+              6
+            ]
+          }
+        ],
+        "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim",
+        "_sources": [
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)"
+        ],
+        "_credits": [
+          "Photo by Greg Pappas on Unsplash",
+          "Photo by Taylor Van Riper on Unsplash",
+          "Photo by Milad Fakurian on Unsplash",
+          "Photo by Andrea Ferrario on Unsplash",
+          "Photo by Nikhita Singhal on Unsplash",
+          "Photo by Phillip Flores on Unsplash",
+          "Photo by alex on Unsplash"
+        ],
+        "_photo_queries": [
+          {
+            "source": "stock",
+            "query": "person sleeping bed night"
+          },
+          {
+            "source": "stock",
+            "query": "clouds from above"
+          },
+          {
+            "source": "stock",
+            "query": "neurons"
+          },
+          {
+            "source": "stock",
+            "query": "foggy cliff"
+          },
+          {
+            "source": "pexels",
+            "query": "electric sparks along muscle fibres"
+          },
+          {
+            "source": "stock",
+            "query": "coffee cup night"
+          },
+          {
+            "source": "stock",
+            "query": "monkey sleeping tree"
+          }
+        ],
+        "_photo_seconds": 2.33,
+        "_voice": "kokoro",
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 40.96
+      }
+    }
+  ]
 }
