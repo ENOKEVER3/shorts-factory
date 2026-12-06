@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:39:51.888195+00:00",
+  "generated_at": "2026-12-06T18:47:16.046660+00:00",
   "start_date": "2026-12-06",
   "end_date": "2027-01-04",
   "items": [
@@ -23,7 +23,7 @@
       "theme": "space",
       "ending": "But they will keep drifting through the galaxy for billions of years.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-07",
