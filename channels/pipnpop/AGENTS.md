@@ -1,0 +1,2 @@
+- Channel 3 Facebook uses only the existing hash-reviewed companion release through facebook_reels.py; retain the current quality, rights and release-time checks because Page publication must not become an approval bypass.
+- Pip & Pop sheet-puppet Shorts live in `shorts-factory/channels/pipnpop/sheet_puppet/`: poses are cut at render time from the original character sheets so designs never drift, and output stays an unpublished draft.

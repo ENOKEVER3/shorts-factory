@@ -1,0 +1,1 @@
+- Facebook publishing is an optional standalone CLI, never imported by YouTube production; Page identity checks and a private hash-bound intent ledger prevent cross-channel writes and automatic replay of uncertain uploads.

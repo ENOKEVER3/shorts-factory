@@ -1,0 +1,1 @@
+- Keep channel 3 Facebook in a disabled-by-default manual workflow with its own Page secrets, existing footage-approval gates and private ledger artifacts; failures must never block YouTube publishing jobs.
