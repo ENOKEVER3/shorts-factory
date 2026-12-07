@@ -1,30 +1,8 @@
 {
-  "generated_at": "2026-12-06T21:22:04.995645+00:00",
-  "start_date": "2026-12-06",
-  "end_date": "2027-01-04",
+  "generated_at": "2026-12-07T23:53:39.666673+00:00",
+  "start_date": "2026-12-07",
+  "end_date": "2027-01-05",
   "items": [
-    {
-      "date": "2026-12-06",
-      "slot": "afternoon",
-      "hour_utc": 16,
-      "script_id": "c-008-hypnic-jerk",
-      "title": "Why you jerk awake just as you fall asleep",
-      "theme": "curiosity",
-      "ending": "The falling sensation is real, but the idea that the brain is rescuing you from a tree remains an unproven explanation.",
-      "ending_type": "payoff",
-      "status": "ready"
-    },
-    {
-      "date": "2026-12-06",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "s-008-voyager-golden-record",
-      "title": "Voyager is still talking to us from deep space",
-      "theme": "space",
-      "ending": "But they will keep drifting through the galaxy for billions of years.",
-      "ending_type": "payoff",
-      "status": "ready"
-    },
     {
       "date": "2026-12-07",
       "slot": "afternoon",
@@ -34,7 +12,7 @@
       "theme": "planet",
       "ending": "The power of astronomy is often in comparing traces left behind, rather than witnessing the original collision directly.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-07",
@@ -660,6 +638,28 @@
       "title": "What happens to old satellites in space",
       "theme": "curiosity",
       "ending": "Engineers are now testing nets, harpoons and magnets to catch the debris.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-05",
+      "slot": "afternoon",
+      "hour_utc": 16,
+      "script_id": "z-012-height",
+      "title": "Why astronauts can get taller in space",
+      "theme": "space",
+      "ending": "The surprising part is that height is not completely fixed: changing the forces on an existing spine can alter its length without ordinary growth.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-05",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "p-070-lost-in-forest",
+      "title": "What to do if you get lost in the woods",
+      "theme": "curiosity",
+      "ending": "When you are lost, staying in one place can help rescuers find you.",
       "ending_type": "payoff",
       "status": "planned"
     }
