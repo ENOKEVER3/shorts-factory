@@ -160,6 +160,155 @@
         ],
         "_production_seconds": 67.94
       }
+    },
+    {
+      "script_id": "v3-060-what-if-we-could-copy-a-human-mind",
+      "run_id": "48128904860",
+      "created_at": "2026-12-08T18:22:18+00:00",
+      "script": {
+        "id": "v3-060-what-if-we-could-copy-a-human-mind",
+        "kind": "whatif",
+        "title": "What if we could copy a human mind?",
+        "sentences": [
+          "A program that imitates your speech is not proof that your mind has been uploaded.",
+          "Mind uploading is speculation, not an established technology that can transfer a person into a computer.",
+          "Even an extremely detailed map of connections would not automatically capture every relevant biological state or process.",
+          "Scientists also do not have a settled test showing that a simulation would possess a person’s subjective experience.",
+          "A program that imitates someone’s speech is a much narrower achievement than reproducing their memories and conscious life.",
+          "The philosophical question of identity would remain even if future engineering reproduced many outward behaviors.",
+          "Separating imitation, brain modeling, and personal continuity keeps an interesting possibility from turning into a false promise."
+        ],
+        "tags": [
+          "mind uploading explained",
+          "brain simulation",
+          "digital consciousness",
+          "future neuroscience"
+        ],
+        "hashtags": [
+          "#Science",
+          "#Technology",
+          "#Seunenoch"
+        ],
+        "theme": "future-tech",
+        "narrative_style": "cause_effect_4beat",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "problem",
+            "sentence_indices": [
+              1
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "beat": "payoff",
+            "sentence_indices": [
+              6
+            ]
+          }
+        ],
+        "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim",
+        "photos": [
+          {
+            "source": "pexels",
+            "query": "copy human mind"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "copy human mind"
+          },
+          {
+            "source": "pexels",
+            "query": "science laboratory"
+          },
+          {
+            "source": "pexels",
+            "query": "copy human mind"
+          },
+          {
+            "source": "pexels",
+            "query": "copy human mind"
+          },
+          {
+            "source": "pexels",
+            "query": "copy human mind"
+          }
+        ],
+        "_sources": [
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "matching real picture held",
+          "licensed photo (still, animated)",
+          "matching real picture held",
+          "matching real picture held",
+          "matching real picture held"
+        ],
+        "_credits": [
+          "Photo by Alina Grubnyak on Unsplash",
+          "Photo by Andras Vas on Unsplash",
+          "Photo by Julia Koblitz on Unsplash"
+        ],
+        "_photo_queries": [
+          {
+            "source": "pexels",
+            "query": "copy human mind"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "copy human mind"
+          },
+          {
+            "source": "pexels",
+            "query": "science laboratory"
+          },
+          {
+            "source": "pexels",
+            "query": "copy human mind"
+          },
+          {
+            "source": "pexels",
+            "query": "copy human mind"
+          },
+          {
+            "source": "pexels",
+            "query": "copy human mind"
+          }
+        ],
+        "_photo_seconds": 0.73,
+        "_voice": "kokoro",
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 50.38
+      }
     }
   ]
 }
