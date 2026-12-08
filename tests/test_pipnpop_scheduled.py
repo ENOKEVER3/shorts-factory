@@ -1,0 +1,117 @@
+from datetime import datetime, timezone
+import json
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import patch
+
+from channels.pipnpop import scheduled as scheduler
+
+
+class ScheduledChannelThreeTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.base = Path(self.tmp.name)
+        self.release = self.base / 'releases' / 'S01E01'
+        self.release.mkdir(parents=True)
+        (self.release / 'publication-approval.json').write_text('{}')
+        self.now = datetime(2026, 12, 7, 12, 17, tzinfo=timezone.utc)
+        self.schedule = {'episode': '2026-12-08T17:00:00+01:00', 'short': '2026-12-08T17:00:00+01:00'}
+        self.write_schedule()
+        (self.base / 'scheduled-releases.json').write_text('["S01E01"]')
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def write_schedule(self):
+        (self.release / 'episode.json').write_text(json.dumps({'schedule': self.schedule}))
+
+    def eligible(self, platform):
+        with patch.object(scheduler, 'BASE', self.base), patch('src.cartoon_publish.verify_approval') as verify:
+            result = scheduler.ready(platform, self.now)
+        return result, verify
+
+    def test_only_channel_three_explicit_queue_is_consumed(self):
+        (self.base / 'scheduled-releases.json').write_text('[]')
+        result, verify = self.eligible('youtube')
+        self.assertEqual(result, [])
+        verify.assert_not_called()
+
+    def test_youtube_future_approved_pair_is_selected_without_schedule_changes(self):
+        original = (self.release / 'episode.json').read_bytes()
+        result, verify = self.eligible('youtube')
+        self.assertEqual(result, [self.release])
+        verify.assert_called_once_with(self.release)
+        self.assertEqual((self.release / 'episode.json').read_bytes(), original)
+
+    def test_missing_approval_never_enters_queue(self):
+        (self.release / 'publication-approval.json').unlink()
+        result, verify = self.eligible('youtube')
+        self.assertEqual(result, [])
+        verify.assert_not_called()
+
+    def test_stale_hash_approval_blocks_selection(self):
+        with patch.object(scheduler, 'BASE', self.base), patch('src.cartoon_publish.verify_approval', side_effect=ValueError('stale hash')):
+            self.assertEqual(scheduler.ready('youtube', self.now), [])
+
+    def test_overdue_youtube_schedule_is_not_silently_rewritten(self):
+        self.schedule['short'] = '2026-12-01T17:00:00+01:00'
+        self.write_schedule()
+        self.assertEqual(self.eligible('youtube')[0], [])
+
+    def test_timezone_required_for_release(self):
+        with self.assertRaises(ValueError):
+            scheduler.timestamp('2026-12-08T17:00:00')
+
+    def test_facebook_cannot_publish_before_reviewed_release(self):
+        result, verify = self.eligible('facebook')
+        self.assertEqual(result, [])
+        verify.assert_not_called()
+
+    def test_facebook_lunch_and_evening_test_windows_in_lagos(self):
+        self.assertEqual(scheduler.facebook_window(self.now), '2026-12-07T12:00:00+00:00')
+        self.assertEqual(scheduler.facebook_window(self.now.replace(hour=18)), '2026-12-07T18:00:00+00:00')
+        self.assertIsNone(scheduler.facebook_window(self.now.replace(hour=14)))
+
+    def test_disabled_schedule_never_reaches_queue_or_network(self):
+        with patch.dict('os.environ', {}, clear=True), patch.object(scheduler, 'ready') as ready:
+            scheduler.run('youtube', now=self.now)
+            scheduler.run('facebook', now=self.now)
+        ready.assert_not_called()
+
+    def test_dry_run_never_publishes_eligible_release(self):
+        with patch.object(scheduler, 'ready', return_value=[self.release]), patch('src.cartoon_publish.publish') as publish:
+            scheduler.run('youtube', dry_run=True, now=self.now)
+        publish.assert_not_called()
+
+    def test_empty_queue_never_starts_upload_or_render(self):
+        with patch.dict('os.environ', {'PIPPOP_YT_SCHEDULE_ENABLED': 'true'}), patch.object(scheduler, 'ready', return_value=[]), patch('src.cartoon_publish.publish') as publish:
+            scheduler.run('youtube', now=self.now)
+        publish.assert_not_called()
+
+    def test_interrupted_run_without_saved_history_blocks_restore(self):
+        with patch.dict('os.environ', {'GITHUB_REPOSITORY': 'owner/repo'}), patch.object(scheduler, 'BASE', self.base), patch.object(scheduler, 'gh_json', side_effect=[{'artifacts': []}, {'workflow_runs': [{'id': 200, 'conclusion': 'cancelled'}]}, {'jobs': [{'name': 'youtube', 'conclusion': 'cancelled'}]}]):
+            with self.assertRaisesRegex(ValueError, 'Interrupted publisher'):
+                scheduler.restore('youtube')
+
+    def test_facebook_failure_does_not_block_successful_youtube_job(self):
+        replies = [{'artifacts': []}, {'workflow_runs': [{'id': 200, 'conclusion': 'failure'}]},
+                   {'jobs': [{'name': 'youtube', 'conclusion': 'success'}, {'name': 'facebook', 'conclusion': 'failure'}]},
+                   {'workflow_runs': []}]
+        with patch.dict('os.environ', {'GITHUB_REPOSITORY': 'owner/repo'}), patch.object(scheduler, 'BASE', self.base), patch.object(scheduler, 'gh_json', side_effect=replies):
+            scheduler.restore('youtube')
+
+    def test_facebook_other_page_is_rejected_before_network(self):
+        with patch.dict('os.environ', {'PIPPOP_FB_SCHEDULE_ENABLED': 'true', 'PIPPOP_FB_PAGE_ID': '123'}), patch.object(scheduler, 'ready', return_value=[self.release]), patch.object(scheduler, 'load_json', return_value={'entries': {}}):
+            with self.assertRaisesRegex(ValueError, 'restricted to Reelaimovies'):
+                scheduler.run('facebook', now=self.now)
+
+    def test_facebook_one_submission_per_window_including_pending(self):
+        entry = {'page_id': '192021378300953', 'started_at': self.now.isoformat(), 'stage': 'initializing'}
+        with patch.dict('os.environ', {'PIPPOP_FB_SCHEDULE_ENABLED': 'true', 'PIPPOP_FB_PAGE_ID': '192021378300953'}), patch.object(scheduler, 'ready', return_value=[self.release]), patch.object(scheduler, 'load_json', return_value={'entries': {'pending': entry}}), patch('src.facebook.Graph') as graph:
+            scheduler.run('facebook', now=self.now)
+        graph.assert_not_called()
+
+
+if __name__ == '__main__':
+    unittest.main()

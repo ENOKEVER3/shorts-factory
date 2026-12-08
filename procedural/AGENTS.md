@@ -1,0 +1,1 @@
+- Keep procedural Three.js style trials outside scheduled rendering and approved scientific assets; deterministic frame capture measures local performance without creating a production dependency.

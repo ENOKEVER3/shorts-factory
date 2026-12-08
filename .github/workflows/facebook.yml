@@ -42,23 +42,8 @@ jobs:
           pip install 'requests>=2.32,<3'
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Restore private channel 3 ledger
-        run: |
-          mkdir -p out/facebook-ledger
-          run_id=$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" \
-            --jq '.artifacts[] | select(.name == "facebook-ledger-pipnpop" and .expired == false) | .workflow_run.id' | sed -n '1p')
-          interrupted=$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/workflows/facebook.yml/runs?per_page=100" \
-            --jq '.workflow_runs[] | select(.conclusion == "failure" or .conclusion == "cancelled" or .conclusion == "timed_out") | .id' | sed -n '1p')
-          if [[ -n "$interrupted" && "$interrupted" -gt "${run_id:-0}" ]]; then
-            echo 'Interrupted publisher without newer saved ledger. Reconcile at Facebook before retrying.'
-            exit 1
-          fi
-          if [[ -n "$run_id" ]]; then
-            gh run download "$run_id" -n facebook-ledger-pipnpop -D out/facebook-ledger
-          else
-            previous=$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" \
-              --jq '.artifacts[] | select(.name == "facebook-ledger-pipnpop") | .id' | sed -n '1p')
-            [[ -z "$previous" ]] || { echo 'Restore expired private ledger before publishing.'; exit 1; }
-          fi
+        id: history
+        run: python -m channels.pipnpop.scheduled --platform facebook --restore-history
       - name: Reassemble existing approved episode for hash validation only
         run: |
           [[ "$CODE" =~ ^[A-Z0-9_-]+$ ]] || exit 1
@@ -69,7 +54,7 @@ jobs:
       - name: Verify current approvals and publish companion only
         run: python -m channels.pipnpop.facebook_reels --code "$CODE" --enable-upload
       - name: Preserve ledger even after uncertain writes
-        if: always()
+        if: always() && steps.history.outcome == 'success'
         uses: actions/upload-artifact@v4
         with:
           name: facebook-ledger-pipnpop

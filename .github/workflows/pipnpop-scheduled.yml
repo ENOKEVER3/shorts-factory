@@ -1,0 +1,101 @@
+name: Channel 3 - scheduled approved exports
+
+on:
+  schedule:
+    # YouTube uploads ahead of exact approved manifest publishAt times.
+    # Facebook test windows: 13:00 / 19:00 Lagos, with catch-up, not proven peaks.
+    - cron: '17 8,12,13,15,18,19 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Check eligible approved releases without publishing
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  youtube:
+    if: vars.PIPPOP_YT_SCHEDULE_ENABLED == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    concurrency:
+      group: pipnpop-publish
+      cancel-in-progress: false
+    env:
+      SF_PROFILE: pipnpop
+      GH_TOKEN: ${{ github.token }}
+      PIPPOP_YT_SCHEDULE_ENABLED: ${{ vars.PIPPOP_YT_SCHEDULE_ENABLED }}
+      PIPPOP_YT_CLIENT_ID: ${{ secrets.PIPPOP_YT_CLIENT_ID }}
+      PIPPOP_YT_CLIENT_SECRET: ${{ secrets.PIPPOP_YT_CLIENT_SECRET }}
+      PIPPOP_YT_REFRESH_TOKEN: ${{ secrets.PIPPOP_YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install 'google-auth>=2.35,<3' 'google-api-python-client>=2.150,<3'
+      - name: Restore private upload history
+        id: history
+        if: github.event_name != 'workflow_dispatch' || !inputs.dry_run
+        run: python -m channels.pipnpop.scheduled --platform youtube --restore-history
+      - name: Upload only completed approved exports at their reviewed release times
+        env:
+          CHECK_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        run: |
+          args=()
+          [[ "$CHECK_ONLY" != 'true' ]] || args+=(--dry-run)
+          python -m channels.pipnpop.scheduled --platform youtube "${args[@]}"
+      - name: Save private journal even after uncertain uploads
+        if: always() && steps.history.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: channel3-youtube-ledger
+          path: channels/pipnpop/state/cartoon-publications.json
+          retention-days: 90
+          if-no-files-found: ignore
+  facebook:
+    if: vars.PIPPOP_FB_SCHEDULE_ENABLED == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    concurrency:
+      group: facebook-pipnpop
+      cancel-in-progress: false
+    env:
+      SF_PROFILE: pipnpop
+      GH_TOKEN: ${{ github.token }}
+      PIPPOP_FB_SCHEDULE_ENABLED: ${{ vars.PIPPOP_FB_SCHEDULE_ENABLED }}
+      PIPPOP_FB_PAGE_ID: ${{ secrets.PIPPOP_FB_PAGE_ID }}
+      PIPPOP_FB_PAGE_ACCESS_TOKEN: ${{ secrets.PIPPOP_FB_PAGE_ACCESS_TOKEN }}
+      FACEBOOK_ACCESSTOKEN: ${{ secrets.FACEBOOK_ACCESSTOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install 'requests>=2.32,<3' 'Pillow>=10'
+      - name: Restore private Page submission history
+        id: history
+        if: github.event_name != 'workflow_dispatch' || !inputs.dry_run
+        run: python -m channels.pipnpop.scheduled --platform facebook --restore-history
+      - name: Publish one approved companion in the current viewing window
+        env:
+          CHECK_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        run: |
+          args=()
+          [[ "$CHECK_ONLY" != 'true' ]] || args+=(--dry-run)
+          python -m channels.pipnpop.scheduled --platform facebook "${args[@]}"
+      - name: Save private Page history even after uncertain writes
+        if: always() && steps.history.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: facebook-ledger-pipnpop
+          path: out/facebook-ledger/ledger.json
+          retention-days: 90
+          if-no-files-found: ignore
