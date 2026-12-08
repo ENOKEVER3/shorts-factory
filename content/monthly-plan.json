@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:53:39.666673+00:00",
+  "generated_at": "2026-12-08T03:02:10.672657+00:00",
   "start_date": "2026-12-07",
   "end_date": "2027-01-05",
   "items": [
@@ -23,7 +23,7 @@
       "theme": "biology",
       "ending": "Growing something that resembles an organ is a different achievement from building one that can reliably sustain a patient.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-08",
