@@ -167,14 +167,11 @@ def gh(*args) -> str:
     return proc.stdout
 
 
-def main() -> None:
-    import argparse
+def crosspost(profile_name: str, run_id: int, ledger_path: Path | None = None) -> None:
     from .util import ROOT
-    parser = argparse.ArgumentParser()
-    parser.add_argument('--profile', choices=PROFILES, required=True)
-    parser.add_argument('--run-id', type=int, required=True)
-    args = parser.parse_args()
-    profile, workflow = PROFILES[args.profile]
+    if profile_name not in PROFILES or run_id <= 0:
+        raise FacebookError('A supported profile and positive source run ID are required.')
+    profile, workflow = PROFILES[profile_name]
     if os.environ.get('SF_PROFILE', '').strip() != profile:
         raise FacebookError('Selected channel and SF_PROFILE differ; refusing cross-channel bank access.')
     if os.environ.get('FB_ENABLED') != 'true':
@@ -184,7 +181,7 @@ def main() -> None:
     if not token or not page_id:
         raise FacebookError('Facebook Page access is not configured; YouTube unaffected.')
     repo = os.environ['GITHUB_REPOSITORY']
-    run = json.loads(gh('api', f'repos/{repo}/actions/runs/{args.run_id}'))
+    run = json.loads(gh('api', f'repos/{repo}/actions/runs/{run_id}'))
     if not (run.get('name') == workflow and run.get('head_branch') == 'main'
             and run.get('conclusion') == 'success' and run.get('event') in ('schedule', 'workflow_dispatch')
             and run.get('head_repository', {}).get('full_name') == repo):
@@ -200,11 +197,11 @@ def main() -> None:
         script = scripts.get(post['script_id'])
         if not script:
             raise FacebookError('Published script is absent from its own channel bank.')
-        directory = ROOT / 'out' / 'facebook' / str(args.run_id) / post['script_id']
+        directory = ROOT / 'out' / 'facebook' / str(run_id) / post['script_id']
         directory.mkdir(parents=True, exist_ok=True)
         name = ('uriel-short-' if profile else 'short-') + str(run['run_number'])
         try:
-            gh('run', 'download', str(args.run_id), '-R', repo, '-n', name, '-D', str(directory))
+            gh('run', 'download', str(run_id), '-R', repo, '-n', name, '-D', str(directory))
         except FacebookError:
             pass
         source = directory / f"{post['script_id']}.mp4"
@@ -228,8 +225,17 @@ def main() -> None:
                             '-show_format', '-of', 'json', str(video)]))
         check_media(info)
         result = publish(video, post, metadata.description(script, cfg), page_id, graph,
-                         ROOT / 'out' / 'facebook-ledger' / 'ledger.json')
+                         ledger_path or ROOT / 'out' / 'facebook-ledger' / 'ledger.json')
         print(f"Facebook outcome: {result['stage']} (published requires confirmed read-back).")
+
+
+def main() -> None:
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--profile', choices=PROFILES, required=True)
+    parser.add_argument('--run-id', type=int, required=True)
+    args = parser.parse_args()
+    crosspost(args.profile, args.run_id)
 
 
 if __name__ == '__main__':

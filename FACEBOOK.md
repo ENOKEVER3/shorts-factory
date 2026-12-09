@@ -1,8 +1,44 @@
-# Facebook Reels — channel 3 only
+# Facebook Reels — isolated Channel 2 and Channel 3 publishers
 
-The owner selected **realaimovies** for **channel 3 (Pip & Pop)**, not MAKOKOGW or
-Uriel. Its numeric Page identity and publishing access are not verified. No live
-Facebook upload or separate production deployment has been performed.
+**Reelaimovies** is the confirmed destination for **Channel 3 (Pip & Pop)**.
+The house-fire Reel was previously published there. On December 8, 2026, the
+owner explicitly confirmed **Uriel (Channel 2)** should post to the **same Page**.
+MAKOKOGW remains excluded.
+The saved hosted Page token returned Meta error 190/subcode 463 (expired) on
+December 8; no new Reel was uploaded during that check. GitHub credentials are
+stored independently and their current validity is not established by this check.
+
+## Uriel: independent cross-posting
+
+`uriel-facebook.yml` listens only to completed successful **Uriel Shorts** runs
+on the trusted main repository. It does not alter `uriel.yml`, render new footage,
+or run within any YouTube job. Only confirmed uploads inside the selected run's
+time range qualify; no-op runs and render-only runs produce no Facebook post.
+It downloads the exact source video from retained private artifacts, normalizes
+a separate audio copy, and checks Facebook media requirements and Page identity.
+
+Set repository variable `URIEL_FB_PAGE_ID=192021378300953` and activate with
+`URIEL_FB_ENABLED=true`. The workflow explicitly uses the same saved Reelaimovies
+Page token, with an optional `URIEL_FB_PAGE_ACCESS_TOKEN` override. It refuses any
+other Page identity. Both Page publishers share the private
+`facebook-ledger-pipnpop` artifact, history restoration and `facebook-pipnpop`
+concurrency lock. Expired or interrupted history blocks replay; Facebook failures
+never block either channel's YouTube job. The workflow is disabled until configured.
+Manual dispatch accepts a successful Uriel source run ID and explicit public
+upload confirmation. Facebook follows confirmed YouTube uploads; this is not a
+claim of measured Facebook viewer-online peaks.
+
+## Owner-authorized scheduled posting
+
+The independent `pipnpop-scheduled.yml` can now be enabled with
+`PIPPOP_FB_SCHEDULE_ENABLED=true` and `PIPPOP_YT_SCHEDULE_ENABLED=true`.
+It only consumes explicitly queued, completed, hash-approved Pip & Pop companion
+releases, never unapproved procedural drafts or old releases selected by accident.
+The manual workflow remains opt-in and shares the same private ledger and lock.
+Provisional Facebook test windows are 13:00 and 19:00 Africa/Lagos, with two-hour
+catch-up; actual audience-online peaks have not been measured. YouTube uses the
+reviewed manifest times. See [scheduling safeguards](channels/pipnpop/SCHEDULING.md).
+The earlier setup history below is not evidence of a currently valid token.
 
 ## What is ready
 
@@ -39,11 +75,12 @@ not Pip & Pop footage and not eligible for this approved-release workflow.
    is approved. Then set it to `true`, and manually run **Facebook Reels - Channel 3
    approved preview only** with the release code and explicit upload confirmation.
    This does not bypass approval or start generation. Confirm the Reel on the Page;
-   submitted is not the same as published. No unattended schedule is enabled yet.
+   submitted is not the same as published. Channel 3's approved-export schedule
+   is separately enabled; an empty approved queue still posts nothing.
 
-The reusable uploader includes an unused, disabled CLI for future channel-1/2
-cross-posting. It is not connected to this Page or their schedules. Do not assign
-realaimovies or channel-3 secrets to those adapters.
+The reusable channel-1 CLI remains unconnected and disabled. Uriel uses only its
+new independent adapter and the owner-confirmed shared destination. Shared Page
+access is intentional; YouTube credentials, schedules and channel banks stay separate.
 
 ## Safeguards and actual limits
 

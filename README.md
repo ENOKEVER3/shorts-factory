@@ -1,12 +1,18 @@
 # Shorts Factory: automatic Shorts on AI, the planet, biology and future tech
 
-Makes and publishes **2 original YouTube Shorts a day for 30 days** using only free tools.
+Makes and publishes **2 original YouTube Shorts a day with no scheduled end date** using free-first tools.
 After setup it runs on GitHub's servers. Your computer can stay off.
+
+**MAKOKOGW and Uriel photographic presentation:** newly rendered Shorts preserve landscape/square subjects instead of aggressive portrait crops, use gentle photo motion and natural colours, and keep smaller captions below the main subject. Portrait stock searches prefer higher-resolution photos; blurry candidates are skipped within the existing search budget. No AI upscaling, new paid services or publishing schedule changes. Pip & Pop retains its separate presentation. Existing queued/published videos are not re-rendered. See [the graphics review](docs/makokogw-graphics-review.md).
+
+**MAKOKOGW curiosity mix:** 120 of 239 bank entries now use original hook → problem → mechanism → payoff narration, including 20 full new science concepts; 119 entries are retained. New selections shuffle within the theme/style rotation while existing planned and ready videos keep their slots. MAKOKOGW and Uriel reuse aligned word timestamps for restrained, free local sound accents. Six Blender draft source templates and ten cutaway briefs are included; no new 3D clip has been rendered or approved. Only separately reviewed, hash-matched clips can replace a mechanism line, with real photos as fallback. See [the cinematic upgrade](docs/cinematic-upgrade.md) and [asset preparation](explainers/README.md). Runtime follows real narration, not a claimed creator formula; there is no measured 90-day ranking or creator-quality guarantee.
+
+**MAKOKOGW intelligence review:** optional offline evidence scoring, source/rights checks, metadata proposals and private analytics-export reports are documented in [src/intelligence/README.md](src/intelligence/README.md). They do not change the current posting schedule, scripts, credentials or other channels, and do not yet fetch live analytics or apply proposals automatically.
 
 ```
 GitHub Actions (15 short check-ins/day, UTC; 2 of them post)
-   -> pick next script (112 pre-written on 4 subjects - AI in technology, the planet, biology, future technology -
-      rotated so two Shorts in a row are never the same subject; optional Gemini free tier after that)
+   -> pick next script (239 bank entries; shuffled new MAKOKOGW selections within theme/style rotation,
+      existing planned/ready precedence preserved; optional Gemini free tier after exhaustion)
    -> Kokoro voice (free/offline), falling back to edge-tts and Piper
    -> animated background (ffmpeg, 5 styles x 6 palettes, nothing downloaded)
    -> one picture per sentence that matches what is said: studio scenes if uploaded, else a real free photo
@@ -22,7 +28,7 @@ GitHub Actions (15 short check-ins/day, UTC; 2 of them post)
 
 ## 1. Honest limits (read this first)
 
-**Pip & Pop (Channel 3):** its separate episode directory, manual animation preparation and approval-gated publishing tools live in `channels/pipnpop/`. The web episode studio exports an editable timeline/artwork pack and approved identity references. Optional local Stable Diffusion generates unapproved concept drafts without service credits; model downloads, hardware and licence review are required, and consistency is not guaranteed. OpenToonz handles manual animation and FFmpeg assembles approved scenes and a source-episode teaser. Automatic publishing remains off. Hosted image/audio generation is not used. See that profile's README for commands, licence review and separate authorization. MAKOKOGW and Uriel are unchanged.
+**Pip & Pop (Channel 3):** its separate episode directory, manual animation preparation and approval-gated publishing tools live in `channels/pipnpop/`. The web episode studio exports an editable timeline/artwork pack and approved identity references. Optional local Stable Diffusion generates unapproved concept drafts without service credits; model downloads, hardware and licence review are required, and consistency is not guaranteed. OpenToonz handles manual animation and FFmpeg assembles approved scenes and a source-episode teaser. Independent [approved-export scheduling](channels/pipnpop/SCHEDULING.md) can be enabled through separate repository variables; the explicit release queue starts empty and no drafts are approved automatically. Hosted image/audio generation is not used. See that profile's README for commands, licence review and separate authorization. MAKOKOGW and Uriel are unchanged.
 
 **Pip & Pop Christmas 2026:** the December party arc targets a December 23 Christmas Day special. S01E01 and S01E07 have full unapproved screenplay/timeline drafts; the intervening episodes are outlines. The connected `src.cartoon_pipeline` local runner initializes workspaces without overwriting them, prepares an original winter music draft, generates optional unapproved local artwork/voices, previews draft dialogue with storyboards, and renders reviewed animated scenes with one actual-source Short. Final publication is separately approval-gated and binds metadata to hashes. Singing chorus, approved artwork and finished OpenToonz animation still require production/review. The browser provides an audio import/mix-cue editor and workspace export; no video is rendered or uploaded in the hosted page. Target dates are not automatic schedules.
 
@@ -237,5 +243,28 @@ The guide site's Optimization and Performance pages are restricted to the approv
 Editing existing videos requires a newly authorized token including `youtube.force-ssl`. Watch time requires enabling **YouTube Analytics API** in Google Cloud and authorizing `yt-analytics.readonly`. Re-run the updated OAuth helper and replace the GitHub `YT_REFRESH_TOKEN` secret; old tokens do not gain scopes automatically. Until then, sync can show available public counts while clearly marking unavailable analytics and update failures.
 
 The dashboard polls after a requested refresh and shows the latest confirmed subscriber count and timestamp, not a continuously streaming estimate. Each successful sync records the last confirmed count for that UTC day. Private `subscriber-history` artifacts carry the history forward (90-day retention per artifact); regular successful syncs preserve older observations inside newer artifacts. If every history artifact expires, continuity is lost. Missing or hidden subscriber counts remain unknown. An existing upload token does not need to change for these counts; editing and watch-time access still require the applicable Google permissions.
+
+### Optional additions: procedural 3D and Facebook
+
+`procedural/README.md` describes an isolated original 15-second greenhouse assembly
+preview using Three.js and browser capture, with measured rendering rather than
+paid AI inference. This is an unapproved visual-style trial, not a replacement for
+the default NASA/real-photo scenes or a dependency of scheduled rendering.
+
+`FACEBOOK.md` describes disabled-by-default independent Facebook Page Reels posting
+to Reelaimovies for Channel 3, plus a separately configured Uriel publisher.
+MAKOKOGW is excluded; the owner confirmed Uriel also uses Reelaimovies. Facebook
+requires a verified Page ID, Page token, publishing permission, explicit activation
+and current footage approval. Its manual workflow only publishes the approved
+companion Short and preserves a private duplicate ledger.
+The separate Channel 3 scheduled workflow preserves the same approval gates;
+Facebook tests 13:00/19:00 Lagos windows, not measured audience peaks. YouTube
+uses exact reviewed manifest release times. Unapproved procedural drafts do not
+enter its explicit release queue; no new animation is generated automatically.
+Meta documents 30 API Reels/Page per rolling 24 hours; access can be revoked and
+runner allowances still apply. Uriel's independent `uriel-facebook.yml` follows
+only confirmed Uriel YouTube uploads, with explicitly shared Page access and
+Page-wide private history; it never changes or blocks the YouTube publishing job. The hosted
+Reelaimovies token was found expired on December 8; no new post is implied.
 
 Views/likes/comments are lifetime counts; watch time and average duration cover a labeled 28-day window ending two days ago to allow reporting delay. The API does not expose Shorts' **Viewed vs swiped away** rate: see it in YouTube Studio, not an invented estimate here. Thumbnails shown are current YouTube thumbnails; select Shorts thumbnails through YouTube's supported app/Studio controls. The web workspace uses Lovable Cloud sign-in and saved edits, subject to its free allowance; ongoing $0 cost is not guaranteed if that allowance is exceeded. No keyword volume, ranking, reach or revenue is guaranteed.

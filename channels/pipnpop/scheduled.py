@@ -95,6 +95,8 @@ def restore(platform: str) -> None:
     artifact = max(live, key=lambda a: a['workflow_run']['id'], default=None)
     saved_run = artifact['workflow_run']['id'] if artifact else 0
     workflows = ['pipnpop-scheduled.yml', 'facebook.yml' if platform == 'facebook' else 'pipnpop-publish.yml']
+    if platform == 'facebook':
+        workflows.append('uriel-facebook.yml')
     # Pagination matters: repeated checks must not hide an older interrupted upload.
     for workflow in workflows:
         page = 1

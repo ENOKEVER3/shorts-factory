@@ -101,6 +101,15 @@ class ScheduledChannelThreeTests(unittest.TestCase):
         with patch.dict('os.environ', {'GITHUB_REPOSITORY': 'owner/repo'}), patch.object(scheduler, 'BASE', self.base), patch.object(scheduler, 'gh_json', side_effect=replies):
             scheduler.restore('youtube')
 
+    def test_uriel_interrupted_write_blocks_shared_facebook_replay(self):
+        replies = [{'artifacts': []}, {'workflow_runs': []}, {'workflow_runs': []},
+                   {'workflow_runs': [{'id': 300, 'conclusion': 'cancelled'}]}]
+        with patch.dict('os.environ', {'GITHUB_REPOSITORY': 'owner/repo'}), \
+             patch.object(scheduler, 'gh_json', side_effect=replies) as fetch:
+            with self.assertRaisesRegex(ValueError, 'Interrupted publisher'):
+                scheduler.restore('facebook')
+        self.assertIn('uriel-facebook.yml/runs', fetch.call_args.args[0])
+
     def test_facebook_other_page_is_rejected_before_network(self):
         with patch.dict('os.environ', {'PIPPOP_FB_SCHEDULE_ENABLED': 'true', 'PIPPOP_FB_PAGE_ID': '123'}), patch.object(scheduler, 'ready', return_value=[self.release]), patch.object(scheduler, 'load_json', return_value={'entries': {}}):
             with self.assertRaisesRegex(ValueError, 'restricted to Reelaimovies'):

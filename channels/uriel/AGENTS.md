@@ -1,0 +1,1 @@
+- Keep Facebook cross-posting in an independent optional workflow; co-publishers targeting the same explicitly configured Page must share its private ledger, history restore and concurrency lock, so failures cannot interrupt YouTube or cause duplicate Page writes.

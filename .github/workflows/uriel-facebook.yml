@@ -1,0 +1,71 @@
+name: Facebook Reels - Uriel
+
+on:
+  workflow_run:
+    workflows: ['Uriel Shorts']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: Successful Uriel Shorts run containing a confirmed YouTube upload
+        required: true
+        type: string
+      enable_upload:
+        description: Publish the exact Uriel video publicly to its configured Facebook Page
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: facebook-pipnpop
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: >-
+      vars.URIEL_FB_ENABLED == 'true' &&
+      ((github.event_name == 'workflow_dispatch' && inputs.enable_upload) ||
+      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_repository.full_name == github.repository))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      SF_PROFILE: uriel
+      GH_TOKEN: ${{ github.token }}
+      SOURCE_RUN: ${{ github.event.workflow_run.id || inputs.run_id }}
+      URIEL_FB_ENABLED: ${{ vars.URIEL_FB_ENABLED }}
+      URIEL_FB_PAGE_ID: ${{ vars.URIEL_FB_PAGE_ID }}
+      # Owner explicitly selected the SAME Reelaimovies Page for channels 2 and 3.
+      URIEL_FB_PAGE_ACCESS_TOKEN: ${{ secrets.URIEL_FB_PAGE_ACCESS_TOKEN || secrets.PIPPOP_FB_PAGE_ACCESS_TOKEN || secrets.FACEBOOK_ACCESSTOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install independent publisher only
+        run: |
+          pip install 'requests>=2.32,<3'
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Check Uriel destination before restoring history
+        run: python -c 'from channels.uriel.facebook_reels import configured_access; configured_access()'
+      - name: Restore private Uriel Facebook history
+        id: history
+        run: python -m channels.uriel.facebook_reels --restore-history
+      - name: Cross-post confirmed Uriel upload only
+        run: |
+          [[ "$SOURCE_RUN" =~ ^[0-9]+$ ]] || exit 1
+          python -m channels.uriel.facebook_reels --run-id "$SOURCE_RUN"
+      - name: Preserve private history even after uncertain writes
+        if: always() && steps.history.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: facebook-ledger-pipnpop
+          path: out/facebook-ledger/ledger.json
+          retention-days: 90
+          if-no-files-found: ignore
