@@ -77,6 +77,16 @@ def gh_json(path: str) -> dict:
     return json.loads(result.stdout)
 
 
+def never_wrote(job: dict) -> bool:
+    """True only when GitHub proves no upload/publish step ever started in this job."""
+    if job.get('conclusion') in ('success', 'skipped'):
+        return True
+    steps = job.get('steps') or []
+    writes = [s for s in steps if any(w in s.get('name', '').lower() for w in ('upload', 'publish'))
+              and not s.get('name', '').lower().startswith(('restore', 'save', 'run pip'))]
+    return bool(writes) and all(s.get('conclusion') == 'skipped' for s in writes)
+
+
 def restore(platform: str) -> None:
     """Carry private history forward; refuse gaps after interrupted publishers."""
     repo = os.environ['GITHUB_REPOSITORY']
@@ -106,11 +116,11 @@ def restore(platform: str) -> None:
                 if run['id'] <= saved_run:
                     continue
                 if run['conclusion'] in ('failure', 'cancelled', 'timed_out'):
+                    jobs = gh_json(f'repos/{repo}/actions/runs/{run["id"]}/jobs?per_page=100')['jobs']
                     if workflow == 'pipnpop-scheduled.yml':
-                        jobs = gh_json(f'repos/{repo}/actions/runs/{run["id"]}/jobs?per_page=100')['jobs']
-                        own = next((job for job in jobs if job['name'] == platform), None)
-                        if own and own['conclusion'] in ('success', 'skipped'):
-                            continue
+                        jobs = [job for job in jobs if job['name'] == platform]
+                    if all(never_wrote(job) for job in jobs) and jobs:
+                        continue
                     raise ValueError('Interrupted publisher without newer private history. Reconcile before retrying.')
             if len(rows) < 100 or (rows and min(r['id'] for r in rows) <= saved_run):
                 break

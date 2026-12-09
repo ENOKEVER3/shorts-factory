@@ -103,12 +103,41 @@ class ScheduledChannelThreeTests(unittest.TestCase):
 
     def test_uriel_interrupted_write_blocks_shared_facebook_replay(self):
         replies = [{'artifacts': []}, {'workflow_runs': []}, {'workflow_runs': []},
-                   {'workflow_runs': [{'id': 300, 'conclusion': 'cancelled'}]}]
+                   {'workflow_runs': [{'id': 300, 'conclusion': 'cancelled'}]},
+                   {'jobs': [{'name': 'post', 'conclusion': 'cancelled', 'steps': [{'name': 'Publish Reel', 'conclusion': 'cancelled'}]}]}]
         with patch.dict('os.environ', {'GITHUB_REPOSITORY': 'owner/repo'}), \
              patch.object(scheduler, 'gh_json', side_effect=replies) as fetch:
             with self.assertRaisesRegex(ValueError, 'Interrupted publisher'):
                 scheduler.restore('facebook')
-        self.assertIn('uriel-facebook.yml/runs', fetch.call_args.args[0])
+        self.assertIn('uriel-facebook.yml/runs', fetch.call_args_list[3].args[0])
+
+    def test_failure_before_upload_step_does_not_block(self):
+        # Old channel-verification failures stopped before any upload started.
+        replies = [{'artifacts': []}, {'workflow_runs': []},
+                   {'workflow_runs': [{'id': 46525892581, 'conclusion': 'failure'}]},
+                   {'jobs': [{'name': 'run', 'conclusion': 'failure', 'steps': [
+                       {'name': 'Verify Channel 3 credentials point at @PipNPopKids (read-only)', 'conclusion': 'failure'},
+                       {'name': 'Rebuild approved release and upload', 'conclusion': 'skipped'}]}]}]
+        with patch.dict('os.environ', {'GITHUB_REPOSITORY': 'owner/repo'}), patch.object(scheduler, 'BASE', self.base), patch.object(scheduler, 'gh_json', side_effect=replies):
+            scheduler.restore('youtube')
+
+    def test_failed_history_restore_in_scheduled_run_does_not_block(self):
+        replies = [{'artifacts': []}, {'workflow_runs': [{'id': 48153173183, 'conclusion': 'failure'}]},
+                   {'jobs': [{'name': 'youtube', 'conclusion': 'failure', 'steps': [
+                       {'name': 'Restore private upload history', 'conclusion': 'failure'},
+                       {'name': 'Upload only completed approved exports at their reviewed release times', 'conclusion': 'skipped'}]}]},
+                   {'workflow_runs': []}]
+        with patch.dict('os.environ', {'GITHUB_REPOSITORY': 'owner/repo'}), patch.object(scheduler, 'BASE', self.base), patch.object(scheduler, 'gh_json', side_effect=replies):
+            scheduler.restore('youtube')
+
+    def test_started_upload_step_still_blocks(self):
+        replies = [{'artifacts': []}, {'workflow_runs': []},
+                   {'workflow_runs': [{'id': 9, 'conclusion': 'cancelled'}]},
+                   {'jobs': [{'name': 'run', 'conclusion': 'cancelled', 'steps': [
+                       {'name': 'Rebuild approved release and upload', 'conclusion': 'cancelled'}]}]}]
+        with patch.dict('os.environ', {'GITHUB_REPOSITORY': 'owner/repo'}), patch.object(scheduler, 'BASE', self.base), patch.object(scheduler, 'gh_json', side_effect=replies):
+            with self.assertRaisesRegex(ValueError, 'Interrupted publisher'):
+                scheduler.restore('youtube')
 
     def test_facebook_other_page_is_rejected_before_network(self):
         with patch.dict('os.environ', {'PIPPOP_FB_SCHEDULE_ENABLED': 'true', 'PIPPOP_FB_PAGE_ID': '123'}), patch.object(scheduler, 'ready', return_value=[self.release]), patch.object(scheduler, 'load_json', return_value={'entries': {}}):
