@@ -1,30 +1,8 @@
 {
-  "generated_at": "2026-12-09T00:10:25.948839+00:00",
-  "start_date": "2026-12-08",
-  "end_date": "2027-01-06",
+  "generated_at": "2026-12-09T20:56:19.589134+00:00",
+  "start_date": "2026-12-09",
+  "end_date": "2027-01-07",
   "items": [
-    {
-      "date": "2026-12-08",
-      "slot": "afternoon",
-      "hour_utc": 16,
-      "script_id": "v3-051-why-lab-grown-organs-need-plumbing",
-      "title": "Why lab-grown organs need plumbing",
-      "theme": "biology",
-      "ending": "Growing something that resembles an organ is a different achievement from building one that can reliably sustain a patient.",
-      "ending_type": "payoff",
-      "status": "ready"
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "v3-060-what-if-we-could-copy-a-human-mind",
-      "title": "What if we could copy a human mind?",
-      "theme": "future-tech",
-      "ending": "Separating imitation, brain modeling, and personal continuity keeps an interesting possibility from turning into a false promise.",
-      "ending_type": "payoff",
-      "status": "ready"
-    },
     {
       "date": "2026-12-09",
       "slot": "afternoon",
@@ -34,7 +12,7 @@
       "theme": "curiosity",
       "ending": "Jupiter is less a planet you stand on, and more a giant you dissolve into.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-09",
@@ -660,6 +638,28 @@
       "title": "Why you cannot outrun a pyroclastic flow",
       "theme": "planet",
       "ending": "With a pyroclastic flow, the only escape is leaving before it starts.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-07",
+      "slot": "afternoon",
+      "hour_utc": 16,
+      "script_id": "n-010-submarine-hatch-at-1000-feet",
+      "title": "Why you cannot simply open a submarine hatch at 1000 feet",
+      "theme": "curiosity",
+      "ending": "Even an open hatch would not make an unprotected ascent safe: opening the door and surviving the trip are different problems.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-07",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "p-020-cold-water-shock",
+      "title": "Why falling into icy water is so dangerous in the first minute",
+      "theme": "planet",
+      "ending": "In icy water, the first minute is about breathing, not swimming.",
       "ending_type": "payoff",
       "status": "planned"
     }

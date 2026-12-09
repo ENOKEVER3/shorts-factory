@@ -1,3 +1,165 @@
 {
-  "items": []
+  "items": [
+    {
+      "script_id": "c-009-jupiter-fall",
+      "run_id": "48402908506",
+      "created_at": "2026-12-09T20:56:19+00:00",
+      "script": {
+        "id": "c-009-jupiter-fall",
+        "kind": "curiosity",
+        "title": "What happens if you fall into Jupiter?",
+        "theme": "curiosity",
+        "sentences": [
+          "If you fell into Jupiter, there would be no ordinary solid ground waiting below its clouds.",
+          "Falling in, you'd first drop through ammonia clouds at hundreds of kilometres per hour.",
+          "Winds there can blow faster than any hurricane on Earth.",
+          "As you sink, the pressure rises and the air thickens into a hot, crushing soup.",
+          "Deeper still, hydrogen is squeezed until it behaves like a liquid metal.",
+          "No probe has ever survived the trip. Galileo's probe lasted under an hour.",
+          "Jupiter is less a planet you stand on, and more a giant you dissolve into."
+        ],
+        "visuals": [
+          "Jupiter's swirling striped clouds filling the frame",
+          "a view diving into creamy ammonia cloud bands",
+          "the Great Red Spot storm swirling",
+          "deep orange haze getting darker and denser",
+          "a glowing metallic ocean deep inside a planet",
+          "a small probe descending under a parachute into clouds",
+          "Jupiter beside tiny Earth for scale"
+        ],
+        "photos": [
+          {
+            "source": "nasa",
+            "query": "jupiter"
+          },
+          {
+            "source": "nasa",
+            "query": "jupiter clouds juno"
+          },
+          {
+            "source": "nasa",
+            "query": "great red spot"
+          },
+          {
+            "source": "nasa",
+            "query": "jupiter atmosphere"
+          },
+          {
+            "source": "pexels",
+            "query": "ocean"
+          },
+          {
+            "source": "nasa",
+            "query": "galileo probe"
+          },
+          {
+            "source": "nasa",
+            "query": "jupiter earth comparison"
+          }
+        ],
+        "tags": [
+          "Jupiter",
+          "space",
+          "planets",
+          "NASA"
+        ],
+        "narrative_style": "cause_effect_4beat",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "problem",
+            "sentence_indices": [
+              1
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "beat": "payoff",
+            "sentence_indices": [
+              6
+            ]
+          }
+        ],
+        "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim",
+        "_sources": [
+          "nearest real picture held",
+          "licensed photo (still, animated)",
+          "nearest real picture held",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "nearest real picture held"
+        ],
+        "_credits": [
+          "\"Intricate Clouds of Jupiter\" - NASA (public domain)",
+          "\"Hubble Captures Vivid Auroras in Jupiter’s Atmosphere\" - NASA (public domain)",
+          "Photo by Matt Hardy on Unsplash",
+          "\"Labeled line drawing of Galileo spacecraft's atmospheric probe\" - NASA (public domain)"
+        ],
+        "_photo_queries": [
+          {
+            "source": "nasa",
+            "query": "jupiter"
+          },
+          {
+            "source": "nasa",
+            "query": "jupiter clouds juno"
+          },
+          {
+            "source": "nasa",
+            "query": "great red spot"
+          },
+          {
+            "source": "nasa",
+            "query": "jupiter atmosphere"
+          },
+          {
+            "source": "pexels",
+            "query": "ocean"
+          },
+          {
+            "source": "nasa",
+            "query": "galileo probe"
+          },
+          {
+            "source": "nasa",
+            "query": "jupiter earth comparison"
+          }
+        ],
+        "_photo_seconds": 2.83,
+        "_voice": "kokoro",
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          },
+          {
+            "effect": "impact",
+            "time": 7.12,
+            "word": "drop",
+            "sentence_index": 1,
+            "timing": "aligned narration"
+          }
+        ],
+        "_production_seconds": 36.17
+      }
+    }
+  ]
 }
