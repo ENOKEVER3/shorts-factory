@@ -160,6 +160,147 @@
         ],
         "_production_seconds": 36.17
       }
+    },
+    {
+      "script_id": "s-009-saturn-losing-rings",
+      "run_id": "48444234210",
+      "created_at": "2026-12-10T00:59:04+00:00",
+      "script": {
+        "id": "s-009-saturn-losing-rings",
+        "kind": "cinematic",
+        "title": "Saturn is slowly losing its rings",
+        "theme": "space",
+        "sentences": [
+          "Saturn’s rings can lose ice to the planet instead of remaining unchanged forever.",
+          "They are made of billions of pieces of ice, from tiny grains to chunks the size of houses.",
+          "NASA's Cassini spacecraft found that ice is raining down into Saturn's atmosphere.",
+          "Gravity and the planet's magnetic field pull the particles in, a little at a time.",
+          "Some scientists think the rings could be mostly gone in a few hundred million years.",
+          "That means we live at a lucky moment to see them at their best."
+        ],
+        "visuals": [
+          "Saturn with its bright rings in full view",
+          "close-up of icy ring particles glittering in sunlight",
+          "a spacecraft diving between a planet and its rings",
+          "glowing lines of ice falling toward a gas giant",
+          "Saturn with faint, thin, fading rings",
+          "Saturn glowing above a dark icy moon"
+        ],
+        "photos": [
+          {
+            "source": "nasa",
+            "query": "saturn cassini"
+          },
+          {
+            "source": "nasa",
+            "query": "saturn rings close"
+          },
+          {
+            "source": "nasa",
+            "query": "cassini grand finale"
+          },
+          {
+            "source": "pexels",
+            "query": "glowing lines ice falling toward gas giant"
+          },
+          {
+            "source": "nasa",
+            "query": "saturn"
+          },
+          {
+            "source": "nasa",
+            "query": "saturn moon"
+          }
+        ],
+        "tags": [
+          "Saturn",
+          "Saturn rings",
+          "Cassini",
+          "planets"
+        ],
+        "narrative_style": "cause_effect_4beat",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "problem",
+            "sentence_indices": [
+              1
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "beat": "payoff",
+            "sentence_indices": [
+              5
+            ]
+          }
+        ],
+        "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim",
+        "_sources": [
+          "licensed photo (still, animated)",
+          "nearest real picture held",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "nearest real picture held",
+          "nearest real picture held"
+        ],
+        "_credits": [
+          "\"Artists Conception of Cassini Saturn Orbit Insertion\" - NASA (public domain)",
+          "\"Cassini End of Mission\" - NASA (public domain)",
+          "Photo by Utku Akça on Unsplash"
+        ],
+        "_photo_queries": [
+          {
+            "source": "nasa",
+            "query": "saturn cassini"
+          },
+          {
+            "source": "nasa",
+            "query": "saturn rings close"
+          },
+          {
+            "source": "nasa",
+            "query": "cassini grand finale"
+          },
+          {
+            "source": "pexels",
+            "query": "glowing lines ice falling toward gas giant"
+          },
+          {
+            "source": "nasa",
+            "query": "saturn"
+          },
+          {
+            "source": "nasa",
+            "query": "saturn moon"
+          }
+        ],
+        "_photo_seconds": 2.18,
+        "_voice": "kokoro",
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 36.5
+      }
     }
   ]
 }
