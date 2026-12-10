@@ -6400,92 +6400,113 @@
     "editorial_revision": "Original bodily-limits / physical-peril 4-beat script"
   },
   {
-    "id": "p-074-goosebumps",
-    "kind": "explainer",
-    "title": "Why you get goosebumps",
-    "theme": "biology",
-    "sentences": [
-      "Goosebumps are a leftover reflex from our hairier ancestors.",
-      "Tiny muscles at the base of each hair contract when you feel cold or emotion.",
-      "In animals with fur, that traps warm air and makes them look bigger.",
-      "In humans, it barely does anything, but the reflex remains.",
-      "Strong music or fear can trigger it too.",
-      "Your body is still trying to fluff up fur you mostly do not have."
-    ],
-    "visuals": [
-      "Documentary photograph: goosebumps skin",
-      "Documentary photograph: cat fur raised",
-      "Documentary photograph: cold person shivering",
-      "Documentary photograph: goosebumps skin",
-      "Documentary photograph: cat fur raised",
-      "Documentary photograph: cold person shivering"
-    ],
-    "photos": [
-      {
-        "source": "stock",
-        "query": "goosebumps skin"
-      },
-      {
-        "source": "stock",
-        "query": "cat fur raised"
-      },
-      {
-        "source": "stock",
-        "query": "cold person shivering"
-      },
-      {
-        "source": "stock",
-        "query": "goosebumps skin"
-      },
-      {
-        "source": "stock",
-        "query": "cat fur raised"
-      },
-      {
-        "source": "stock",
-        "query": "cold person shivering"
-      }
-    ],
-    "tags": [
-      "why do we get goosebumps",
-      "goosebumps evolution",
-      "body reflexes",
-      "human evolution"
-    ],
-    "fact_sources": [],
-    "fact_check_notes": "Bodily-limits batch written 2026-12-05; general-knowledge claims, not individually source-checked. Hedged wording; verify numbers before any long-form reuse.",
-    "story_beats": [
-      {
-        "beat": "hook",
-        "sentence_indices": [
-          0
-        ]
-      },
-      {
-        "beat": "problem",
-        "sentence_indices": [
-          1
-        ]
-      },
-      {
-        "beat": "mechanism",
-        "sentence_indices": [
-          2,
-          3,
-          4
-        ]
-      },
-      {
-        "beat": "payoff",
-        "sentence_indices": [
-          5
-        ]
-      }
-    ],
-    "metadata_audience": "US English; no measured search-volume claim",
-    "narrative_style": "cause_effect_4beat",
-    "editorial_revision": "Original bodily-limits / physical-peril 4-beat script"
-  },
+  "id": "p-074-goosebumps",
+  "kind": "explainer",
+  "title": "Why you get goosebumps",
+  "theme": "biology",
+  "sentences": [
+    "A song can raise bumps on your arms even when the room is warm without anyone touching you.",
+    "The same reaction can happen when you are cold, frightened, excited, or moved by something.",
+    "Your sympathetic nervous system activates tiny muscles attached to hair follicles, pulling the hairs upright and lifting skin.",
+    "In a furry animal, raised hair can help trap insulating air or make the animal appear larger.",
+    "Humans retain the reflex, but our sparse hair provides far less insulation than a thick coat of fur.",
+    "Music and emotional moments can trigger this response too, without a drop in temperature.",
+    "The goosebumps themselves are an automatic reaction, not proof of danger or evidence of anything supernatural.",
+    "Your skin is responding to emotion using machinery that also responds to cold."
+  ],
+  "visuals": [
+    "Documentary photograph: goosebumps skin; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: person listening music headphones; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: goosebumps arm close up; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: cat fur raised; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: human arm hair close up; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: audience concert emotional; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: goosebumps skin; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: person cold outdoors; contextual imagery, not evidence of an invisible mechanism"
+  ],
+  "photos": [
+    {
+      "source": "stock",
+      "query": "goosebumps skin"
+    },
+    {
+      "source": "stock",
+      "query": "person listening music headphones"
+    },
+    {
+      "source": "stock",
+      "query": "goosebumps arm close up"
+    },
+    {
+      "source": "stock",
+      "query": "cat fur raised"
+    },
+    {
+      "source": "stock",
+      "query": "human arm hair close up"
+    },
+    {
+      "source": "stock",
+      "query": "audience concert emotional"
+    },
+    {
+      "source": "stock",
+      "query": "goosebumps skin"
+    },
+    {
+      "source": "stock",
+      "query": "person cold outdoors"
+    }
+  ],
+  "tags": [
+    "goosebumps",
+    "piloerection",
+    "body reflexes",
+    "music chills"
+  ],
+  "fact_sources": [
+    {
+      "url": "https://health.clevelandclinic.org/why-do-you-get-goosebumps",
+      "supports": "Biological mechanism and limitations in this narration"
+    }
+  ],
+  "fact_check_notes": "Educational explanation; no diagnosis or guaranteed remedy. Medical uncertainties retained. Source checked 2026-12-10.",
+  "story_beats": [
+    {
+      "beat": "hook",
+      "sentence_indices": [
+        0
+      ]
+    },
+    {
+      "beat": "problem",
+      "sentence_indices": [
+        1
+      ]
+    },
+    {
+      "beat": "mechanism",
+      "sentence_indices": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "beat": "payoff",
+      "sentence_indices": [
+        7
+      ]
+    }
+  ],
+  "metadata_audience": "US English; no measured search-volume or individual-topic views claim",
+  "narrative_style": "cause_effect_4beat",
+  "editorial_revision": "Occasional longer everyday-body mystery experiment; not a measured performance ranking",
+  "duration_target_seconds": 58,
+  "duration_target_notes": "Editorial target only; actual duration depends on synthesized narration. Existing 10\u201360 second quality gate remains authoritative. No padding or automatic speed changes."
+},
   {
     "id": "p-075-yawning-contagious",
     "kind": "explainer",

@@ -2513,5 +2513,326 @@
       }
     ],
     "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
-  }
+  },
+{
+  "id": "c-026-recorded-voice",
+  "kind": "explainer",
+  "title": "Why your voice sounds different on a recording",
+  "theme": "biology",
+  "sentences": [
+    "Your recorded voice can sound like a stranger, though everyone else recognizes you immediately.",
+    "When you speak, you hear a mixture that a microphone cannot capture in the same way.",
+    "Some sound travels through the air, enters your ear canal, and makes your eardrum vibrate.",
+    "Other vibrations travel through the tissues and bones of your head, reaching the inner ear by another route.",
+    "Those internal vibrations can emphasize lower frequencies, giving your own voice a deeper quality while you are speaking.",
+    "A recording leaves out that internal route, although the microphone and speakers can also change the sound you hear.",
+    "The unfamiliar feeling is not evidence that your voice changed overnight or that something is wrong with your hearing.",
+    "You are hearing closer to the version everyone else already knows."
+  ],
+  "photos": [
+    {
+      "source": "stock",
+      "query": "person speaking microphone"
+    },
+    {
+      "source": "stock",
+      "query": "microphone recording studio"
+    },
+    {
+      "source": "stock",
+      "query": "human ear close up"
+    },
+    {
+      "source": "stock",
+      "query": "person speaking side profile"
+    },
+    {
+      "source": "stock",
+      "query": "person humming"
+    },
+    {
+      "source": "stock",
+      "query": "headphones listening recording"
+    },
+    {
+      "source": "stock",
+      "query": "person listening headphones"
+    },
+    {
+      "source": "stock",
+      "query": "friends conversation"
+    }
+  ],
+  "visuals": [
+    "Documentary photograph: person speaking microphone; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: microphone recording studio; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: human ear close up; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: person speaking side profile; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: person humming; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: headphones listening recording; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: person listening headphones; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: friends conversation; contextual imagery, not evidence of an invisible mechanism"
+  ],
+  "tags": [
+    "recorded voice",
+    "bone conduction",
+    "why my voice sounds different"
+  ],
+  "fact_sources": [
+    {
+      "url": "https://www.u-tokyo.ac.jp/focus/en/features/z1304_00237.html",
+      "supports": "Biological mechanism and limitations in this narration"
+    }
+  ],
+  "fact_check_notes": "Educational explanation; no diagnosis or guaranteed remedy. Medical uncertainties retained. Source checked 2026-12-10.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+    {
+      "beat": "hook",
+      "sentence_indices": [
+        0
+      ]
+    },
+    {
+      "beat": "problem",
+      "sentence_indices": [
+        1
+      ]
+    },
+    {
+      "beat": "mechanism",
+      "sentence_indices": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "beat": "payoff",
+      "sentence_indices": [
+        7
+      ]
+    }
+  ],
+  "editorial_revision": "Occasional longer everyday-body mystery experiment; not a measured performance ranking",
+  "duration_target_seconds": 58,
+  "duration_target_notes": "Editorial target only; actual duration depends on synthesized narration. Existing 10\u201360 second quality gate remains authoritative. No padding or automatic speed changes.",
+  "metadata_audience": "US English; no measured search-volume or individual-topic views claim"
+},
+{
+  "id": "c-027-scar-skin",
+  "kind": "explainer",
+  "title": "Why deep scars usually do not grow hair",
+  "theme": "biology",
+  "sentences": [
+    "A healed cut can leave a smooth line where the surrounding skin grows hair.",
+    "The wound closed, but closing a gap is not the same as rebuilding every original structure.",
+    "Healthy skin contains hair follicles, glands, nerves, and a flexible network of supporting collagen underneath.",
+    "After a deep injury, repair cells lay down collagen to help seal and strengthen the damaged area.",
+    "That scar can have a different structure from the original skin, and destroyed hair follicles are generally not replaced.",
+    "Whether hair remains depends on how deep the injury went and which structures survived, not whether a mark exists.",
+    "Scars can soften and fade, but those changes do not automatically restore the missing follicles or sweat glands.",
+    "Your body repaired the breach, not every original feature."
+  ],
+  "photos": [
+    {
+      "source": "stock",
+      "query": "healed scar skin"
+    },
+    {
+      "source": "stock",
+      "query": "healed surgical scar"
+    },
+    {
+      "source": "stock",
+      "query": "skin hair close up"
+    },
+    {
+      "source": "stock",
+      "query": "healed skin scar close up"
+    },
+    {
+      "source": "stock",
+      "query": "scar arm skin"
+    },
+    {
+      "source": "stock",
+      "query": "skin hair arm close up"
+    },
+    {
+      "source": "stock",
+      "query": "healed surgical scar"
+    },
+    {
+      "source": "stock",
+      "query": "healed scar skin"
+    }
+  ],
+  "visuals": [
+    "Documentary photograph: healed scar skin; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: healed surgical scar; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: skin hair close up; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: healed skin scar close up; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: scar arm skin; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: skin hair arm close up; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: healed surgical scar; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: healed scar skin; contextual imagery, not evidence of an invisible mechanism"
+  ],
+  "tags": [
+    "scar tissue",
+    "hair follicles",
+    "skin healing"
+  ],
+  "fact_sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5792238/",
+      "supports": "Biological mechanism and limitations in this narration"
+    }
+  ],
+  "fact_check_notes": "Educational explanation; no diagnosis or guaranteed remedy. Medical uncertainties retained. Source checked 2026-12-10.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+    {
+      "beat": "hook",
+      "sentence_indices": [
+        0
+      ]
+    },
+    {
+      "beat": "problem",
+      "sentence_indices": [
+        1
+      ]
+    },
+    {
+      "beat": "mechanism",
+      "sentence_indices": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "beat": "payoff",
+      "sentence_indices": [
+        7
+      ]
+    }
+  ],
+  "editorial_revision": "Occasional longer everyday-body mystery experiment; not a measured performance ranking",
+  "duration_target_seconds": 58,
+  "duration_target_notes": "Editorial target only; actual duration depends on synthesized narration. Existing 10\u201360 second quality gate remains authoritative. No padding or automatic speed changes.",
+  "metadata_audience": "US English; no measured search-volume or individual-topic views claim"
+},
+{
+  "id": "c-028-eyelid-twitch",
+  "kind": "explainer",
+  "title": "Why your eyelid keeps twitching",
+  "theme": "biology",
+  "sentences": [
+    "Your eyelid can start fluttering while you are sitting still, and you cannot order it to stop.",
+    "This is often called eyelid myokymia, a small involuntary contraction in the muscle around your eye.",
+    "It often affects one lower eyelid and can feel much more dramatic than it looks to others.",
+    "Fatigue, stress, caffeine, and eye irritation can be associated with these twitches, though there is not always a clear trigger.",
+    "The muscle is moving without a deliberate command, not because your eyeball is trying to jump out of place.",
+    "Most episodes are harmless, but persistent twitching, vision changes, or movement spreading across the face deserves professional evaluation.",
+    "Rest and reducing a known trigger may help, but no single fix works for everyone.",
+    "A tiny muscle can create a distracting sensation."
+  ],
+  "photos": [
+    {
+      "source": "stock",
+      "query": "eye eyelid close up"
+    },
+    {
+      "source": "stock",
+      "query": "human eye close up"
+    },
+    {
+      "source": "stock",
+      "query": "lower eyelid close up"
+    },
+    {
+      "source": "stock",
+      "query": "coffee cup computer desk"
+    },
+    {
+      "source": "stock",
+      "query": "person blinking"
+    },
+    {
+      "source": "stock",
+      "query": "eye exam optometrist"
+    },
+    {
+      "source": "stock",
+      "query": "person resting eyes"
+    },
+    {
+      "source": "stock",
+      "query": "human eye close up"
+    }
+  ],
+  "visuals": [
+    "Documentary photograph: eye eyelid close up; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: human eye close up; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: lower eyelid close up; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: coffee cup computer desk; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: person blinking; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: eye exam optometrist; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: person resting eyes; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: human eye close up; contextual imagery, not evidence of an invisible mechanism"
+  ],
+  "tags": [
+    "eyelid twitch",
+    "myokymia",
+    "eye twitch causes"
+  ],
+  "fact_sources": [
+    {
+      "url": "https://my.clevelandclinic.org/health/diseases/myokymia",
+      "supports": "Biological mechanism and limitations in this narration"
+    }
+  ],
+  "fact_check_notes": "Educational explanation; no diagnosis or guaranteed remedy. Medical uncertainties retained. Source checked 2026-12-10.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+    {
+      "beat": "hook",
+      "sentence_indices": [
+        0
+      ]
+    },
+    {
+      "beat": "problem",
+      "sentence_indices": [
+        1
+      ]
+    },
+    {
+      "beat": "mechanism",
+      "sentence_indices": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "beat": "payoff",
+      "sentence_indices": [
+        7
+      ]
+    }
+  ],
+  "editorial_revision": "Occasional longer everyday-body mystery experiment; not a measured performance ranking",
+  "duration_target_seconds": 58,
+  "duration_target_notes": "Editorial target only; actual duration depends on synthesized narration. Existing 10\u201360 second quality gate remains authoritative. No padding or automatic speed changes.",
+  "metadata_audience": "US English; no measured search-volume or individual-topic views claim"
+}
 ]

@@ -518,99 +518,116 @@
     "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
   },
   {
-    "id": "z-003-brain-freeze",
-    "kind": "explainer",
-    "title": "Why ice cream can give you brain freeze",
-    "theme": "biology",
-    "sentences": [
-      "Ice cream can make your forehead hurt even though the cold is in your mouth.",
-      "A cold stimulus around the roof of the mouth and throat can trigger a brief headache.",
-      "Nearby nerves and changes in blood vessels are involved, although the complete mechanism is not settled.",
-      "Signals can be felt as pain in another location, a phenomenon called referred pain.",
-      "That is why the sensation can seem to come from your head instead of the place the cold touched.",
-      "Your brain has not literally frozen: a short-lived response to cold is being experienced somewhere surprisingly far from your dessert."
-    ],
-    "tags": [
-      "why ice cream can give you brain freeze",
-      "ice cream eating",
-      "science explained"
-    ],
-    "hashtags": [
-      "#Science",
-      "#Shorts"
-    ],
-    "photos": [
-      {
-        "source": "stock",
-        "query": "ice cream eating"
-      },
-      {
-        "source": "stock",
-        "query": "ice cream eating"
-      },
-      {
-        "source": "stock",
-        "query": "ice cream eating"
-      },
-      {
-        "source": "stock",
-        "query": "ice cream eating"
-      },
-      {
-        "source": "stock",
-        "query": "ice cream eating"
-      },
-      {
-        "source": "stock",
-        "query": "ice cream eating"
-      }
-    ],
-    "visuals": [
-      "Real subject-matched photograph of ice cream eating; not evidence of the invisible mechanism",
-      "Real subject-matched photograph of ice cream eating; not evidence of the invisible mechanism",
-      "Real subject-matched photograph of ice cream eating; not evidence of the invisible mechanism",
-      "Real subject-matched photograph of ice cream eating; not evidence of the invisible mechanism",
-      "Real subject-matched photograph of ice cream eating; not evidence of the invisible mechanism",
-      "Real subject-matched photograph of ice cream eating; not evidence of the invisible mechanism"
-    ],
-    "fact_sources": [
-      {
-        "url": "https://my.clevelandclinic.org/health/diseases/21478-brain-freeze",
-        "supports": "Research reference for the physical or biological explanation"
-      }
-    ],
-    "fact_check_notes": "Educational explanation, not a hazardous experiment or survival procedure. Rendered cutaways require separate scientific and rights review.",
-    "narrative_style": "cause_effect_4beat",
-    "story_beats": [
-      {
-        "beat": "hook",
-        "sentence_indices": [
-          0
-        ]
-      },
-      {
-        "beat": "problem",
-        "sentence_indices": [
-          1
-        ]
-      },
-      {
-        "beat": "mechanism",
-        "sentence_indices": [
-          2,
-          3,
-          4
-        ]
-      },
-      {
-        "beat": "payoff",
-        "sentence_indices": [
-          5
-        ]
-      }
-    ],
-    "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim"
-  },
+  "id": "z-003-brain-freeze",
+  "kind": "explainer",
+  "title": "Why ice cream can give you brain freeze",
+  "theme": "biology",
+  "sentences": [
+    "Ice cream can make your forehead hurt even though the cold never touched your forehead.",
+    "That sharp headache is called brain freeze, but your brain is not actually freezing.",
+    "The trigger is cold reaching the roof of your mouth or the back of your throat.",
+    "One leading explanation involves small blood vessels narrowing and then widening, with nearby nerves signaling the change.",
+    "The trigeminal nerve also carries sensation from your face, so the brain can locate that signal in your forehead instead.",
+    "That mismatch is called referred pain, and the complete mechanism of this headache is still debated.",
+    "It usually fades quickly as the cold stimulus ends, unlike many headaches that last longer.",
+    "The surprising part is the location: your dessert touched your mouth, but your warning system pointed elsewhere."
+  ],
+  "tags": [
+    "brain freeze",
+    "ice cream headache",
+    "referred pain"
+  ],
+  "hashtags": [
+    "#Science",
+    "#Shorts"
+  ],
+  "photos": [
+    {
+      "source": "stock",
+      "query": "person eating ice cream"
+    },
+    {
+      "source": "stock",
+      "query": "person holding forehead ice cream"
+    },
+    {
+      "source": "stock",
+      "query": "ice cream spoon mouth"
+    },
+    {
+      "source": "stock",
+      "query": "person eating cold dessert"
+    },
+    {
+      "source": "stock",
+      "query": "person touching forehead"
+    },
+    {
+      "source": "stock",
+      "query": "person holding ice cream cone"
+    },
+    {
+      "source": "stock",
+      "query": "ice cream cone summer"
+    },
+    {
+      "source": "stock",
+      "query": "ice cream eating"
+    }
+  ],
+  "visuals": [
+    "Documentary photograph: person eating ice cream; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: person holding forehead ice cream; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: ice cream spoon mouth; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: person eating cold dessert; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: person touching forehead; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: person holding ice cream cone; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: ice cream cone summer; contextual imagery, not evidence of an invisible mechanism",
+    "Documentary photograph: ice cream eating; contextual imagery, not evidence of an invisible mechanism"
+  ],
+  "fact_sources": [
+    {
+      "url": "https://www.harvardhealth.org/pain/what-causes-ice-cream-headache",
+      "supports": "Biological mechanism and limitations in this narration"
+    }
+  ],
+  "fact_check_notes": "Educational explanation; no diagnosis or guaranteed remedy. Medical uncertainties retained. Source checked 2026-12-10.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+    {
+      "beat": "hook",
+      "sentence_indices": [
+        0
+      ]
+    },
+    {
+      "beat": "problem",
+      "sentence_indices": [
+        1
+      ]
+    },
+    {
+      "beat": "mechanism",
+      "sentence_indices": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "beat": "payoff",
+      "sentence_indices": [
+        7
+      ]
+    }
+  ],
+  "editorial_revision": "Occasional longer everyday-body mystery experiment; not a measured performance ranking",
+  "duration_target_seconds": 58,
+  "duration_target_notes": "Editorial target only; actual duration depends on synthesized narration. Existing 10\u201360 second quality gate remains authoritative. No padding or automatic speed changes.",
+  "metadata_audience": "US English; no measured search-volume or individual-topic views claim"
+},
   {
     "id": "v3-009-why-catching-a-rocket-is-so-hard",
     "kind": "explainer",
