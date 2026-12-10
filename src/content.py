@@ -72,6 +72,13 @@ def all_scripts() -> list[dict]:
 
 CURIOSITY_THEMES = {"biology", "planet", "space", "curiosity"}
 CURIOSITY_TITLE = re.compile(r"^(why|what happens|what would|what if)\b", re.I)
+# Owner-rejected speculative "What if we could/built/sent…" thought experiments stay banked but never queue.
+SPECULATIVE_TITLE = re.compile(r"^what (?:if|would happen if) (we (could|built|sent|tried)\b|fusion power)", re.I)
+ABSTRACT_TECH_TITLE = re.compile(
+    r"lab[- ]grown organs?|bioprint|tissue engineering|brain implants?|"
+    r"quantum computers?|humanoid shape|ai invents|ai needs.*memory|"
+    r"battery breakthrough|fusion gain|robot.*unfamiliar homes", re.I
+)
 TEXTBOOK_TITLE = re.compile(r"^(what (is|are)|explained)\b|explained( simply| in under)|the 60 second version", re.I)
 
 
@@ -80,7 +87,7 @@ def curiosity_locked(cfg: dict, s: dict) -> bool:
     if PROFILE or cfg.get('channel_name') != 'MAKOKOGW' or cfg.get('curiosity_only', True) is False:
         return True
     title = s.get('title', '')
-    if TEXTBOOK_TITLE.search(title):
+    if TEXTBOOK_TITLE.search(title) or SPECULATIVE_TITLE.search(title) or ABSTRACT_TECH_TITLE.search(title):
         return False
     if s.get('narrative_style') == 'cause_effect_4beat':
         return True
@@ -153,12 +160,17 @@ def _generate(cfg: dict, past_titles: list[str]) -> dict:
             'Do not copy another creator or invent danger, deadlines, statistics or search-volume claims. '
             'NASA and real scientific photographs remain the default visual plan. '
             'Runtime follows the actual narration; do not force facts into arbitrary timestamps.'
+            ' Avoid speculative human-mind copying, lab-grown organ engineering, brain implants, '
+            'and abstract AI/technology feasibility lectures. Prefer concrete personal stakes, '
+            'bodily limits, survival, natural-world mysteries and factual cause-and-effect.'
         )
 
     def call() -> dict:
         s = gemini.text_json(cfg, prompt, temperature=0.9)
         if not _valid(s):
             raise ValueError("Gemini script failed validation")
+        if not curiosity_locked(cfg, dict(s, theme=theme)):
+            raise ValueError("Gemini script is outside the channel's approved topic patterns")
         return s
 
     s = retry(call, attempts=4, base_delay=10, label="Gemini script")
