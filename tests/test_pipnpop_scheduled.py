@@ -139,6 +139,31 @@ class ScheduledChannelThreeTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'Interrupted publisher'):
                 scheduler.restore('youtube')
 
+    def test_facebook_setup_failures_do_not_block_shared_history(self):
+        for workflow, steps in (
+            ('facebook.yml', [
+                {'name': 'Install independent publisher prerequisites', 'conclusion': 'failure'},
+                {'name': 'Verify current approvals and publish companion only', 'conclusion': 'skipped'},
+            ]),
+            ('uriel-facebook.yml', [
+                {'name': 'Install independent publisher only', 'conclusion': 'success'},
+                {'name': 'Check Uriel destination before restoring history', 'conclusion': 'failure'},
+                {'name': 'Cross-post confirmed Uriel upload only', 'conclusion': 'skipped'},
+            ]),
+        ):
+            with self.subTest(workflow=workflow):
+                def reply(path):
+                    if '/artifacts?' in path:
+                        return {'artifacts': []}
+                    if '/jobs?' in path:
+                        return {'jobs': [{'name': 'publish', 'conclusion': 'failure', 'steps': steps}]}
+                    return {'workflow_runs': [{'id': 200, 'conclusion': 'failure'}]
+                            if f'/{workflow}/runs?' in path else []}
+                with patch.dict('os.environ', {'GITHUB_REPOSITORY': 'owner/repo'}), \
+                     patch.object(scheduler, 'ROOT', self.base), \
+                     patch.object(scheduler, 'gh_json', side_effect=reply):
+                    scheduler.restore('facebook')
+
     def test_facebook_other_page_is_rejected_before_network(self):
         with patch.dict('os.environ', {'PIPPOP_FB_SCHEDULE_ENABLED': 'true', 'PIPPOP_FB_PAGE_ID': '123'}), patch.object(scheduler, 'ready', return_value=[self.release]), patch.object(scheduler, 'load_json', return_value={'entries': {}}):
             with self.assertRaisesRegex(ValueError, 'restricted to Reelaimovies'):

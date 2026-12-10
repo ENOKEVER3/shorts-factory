@@ -83,7 +83,7 @@ def never_wrote(job: dict) -> bool:
         return True
     steps = job.get('steps') or []
     writes = [s for s in steps if any(w in s.get('name', '').lower() for w in ('upload', 'publish'))
-              and not s.get('name', '').lower().startswith(('restore', 'save', 'run pip'))]
+              and not s.get('name', '').lower().startswith(('restore', 'save', 'run pip', 'install'))]
     return bool(writes) and all(s.get('conclusion') == 'skipped' for s in writes)
 
 
