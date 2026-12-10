@@ -140,6 +140,154 @@
         ],
         "_production_seconds": 36.5
       }
+    },
+    {
+      "script_id": "v3-039-why-going-to-mars-is-not-a-straight-line-trip",
+      "run_id": "48664231623",
+      "created_at": "2026-12-10T22:39:50+00:00",
+      "script": {
+        "id": "v3-039-why-going-to-mars-is-not-a-straight-line-trip",
+        "kind": "explainer",
+        "title": "Why going to Mars is not a straight-line trip",
+        "sentences": [
+          "A Mars spacecraft must meet a moving planet, not aim at a fixed point on a map.",
+          "Earth and Mars are both moving around the Sun, so a spacecraft must aim for a future meeting.",
+          "Its path is shaped by gravity, departure speed, fuel limits, and the time chosen for launch.",
+          "Mission planners trade travel time against energy needs and other constraints rather than seeking one universal route.",
+          "Arriving also matters, because the spacecraft must manage its speed relative to Mars instead of simply crossing its orbit.",
+          "Useful launch opportunities recur as the planets move, but exact mission choices depend on the spacecraft and destination.",
+          "Space navigation is therefore closer to planning a moving rendezvous than drawing a straight road between two dots."
+        ],
+        "tags": [
+          "how to travel to Mars",
+          "Mars transfer orbit",
+          "launch window",
+          "space navigation"
+        ],
+        "hashtags": [
+          "#Science",
+          "#Technology",
+          "#Seunenoch"
+        ],
+        "theme": "planet",
+        "narrative_style": "cause_effect_4beat",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "problem",
+            "sentence_indices": [
+              1
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "beat": "payoff",
+            "sentence_indices": [
+              6
+            ]
+          }
+        ],
+        "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim",
+        "photos": [
+          {
+            "source": "nasa",
+            "query": "mars"
+          },
+          {
+            "source": "nasa",
+            "query": "mars"
+          },
+          {
+            "source": "pexels",
+            "query": "going Mars not straight line trip"
+          },
+          {
+            "source": "pexels",
+            "query": "going Mars not straight line trip"
+          },
+          {
+            "source": "nasa",
+            "query": "mars"
+          },
+          {
+            "source": "pexels",
+            "query": "going Mars not straight line trip"
+          },
+          {
+            "source": "pexels",
+            "query": "going Mars not straight line trip"
+          }
+        ],
+        "_sources": [
+          "licensed photo (still, animated)",
+          "matching real picture held",
+          "licensed photo (still, animated)",
+          "matching real picture held",
+          "matching real picture held",
+          "matching real picture held",
+          "matching real picture held"
+        ],
+        "_credits": [
+          "\"Mars Celebration\" - NASA (public domain)",
+          "Photo by Nicolas Lobos on Unsplash"
+        ],
+        "_photo_queries": [
+          {
+            "source": "nasa",
+            "query": "mars"
+          },
+          {
+            "source": "nasa",
+            "query": "mars"
+          },
+          {
+            "source": "pexels",
+            "query": "going Mars not straight line trip"
+          },
+          {
+            "source": "pexels",
+            "query": "going Mars not straight line trip"
+          },
+          {
+            "source": "nasa",
+            "query": "mars"
+          },
+          {
+            "source": "pexels",
+            "query": "going Mars not straight line trip"
+          },
+          {
+            "source": "pexels",
+            "query": "going Mars not straight line trip"
+          }
+        ],
+        "_photo_seconds": 1.43,
+        "_voice": "kokoro",
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 56.99
+      }
     }
   ]
 }
