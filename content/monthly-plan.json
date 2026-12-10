@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T00:59:04.948613+00:00",
-  "start_date": "2026-12-09",
-  "end_date": "2027-01-07",
+  "generated_at": "2026-12-10T04:17:08.841455+00:00",
+  "start_date": "2026-12-10",
+  "end_date": "2027-01-08",
   "items": [
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "c-009-jupiter-fall",
@@ -15,7 +15,7 @@
       "status": "ready"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "s-009-saturn-losing-rings",
@@ -26,7 +26,7 @@
       "status": "ready"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "v3-039-why-going-to-mars-is-not-a-straight-line-trip",
@@ -37,7 +37,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "v2-059-can-ai-read-your-mind-brain-computer-int",
@@ -48,7 +48,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "c-010-fast-charging-80",
@@ -59,7 +59,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "s-010-jupiter-great-red-spot",
@@ -70,7 +70,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "v3-045-why-solar-storms-affect-technology-on-earth",
@@ -81,7 +81,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "c-011-lake-vostok",
@@ -92,7 +92,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "s-011-james-webb-first-light",
@@ -103,7 +103,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "v3-046-what-if-we-tried-to-terraform-mars",
@@ -114,7 +114,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "c-012-never-touch",
@@ -125,7 +125,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "s-012-apollo-13",
@@ -136,7 +136,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "v3-057-why-carbon-capture-is-not-a-climate-undo-button",
@@ -147,7 +147,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "c-013-airplane-boneyard",
@@ -158,7 +158,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "s-013-earth-magnetic-flip",
@@ -169,7 +169,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "c-014-time-mountain",
@@ -180,7 +180,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "s-014-rogue-planets",
@@ -191,7 +191,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "f-001-palmer-luckey",
@@ -202,7 +202,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "c-023-liver-regrow",
@@ -213,7 +213,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "f-002-nvidia-dennys",
@@ -224,7 +224,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "c-025-human-hibernate",
@@ -235,7 +235,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "f-003-airbnb-cereal",
@@ -246,7 +246,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "c-027-teeth-heal",
@@ -257,7 +257,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "f-004-jobs-fired",
@@ -268,7 +268,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "c-016-loneliest-island",
@@ -279,7 +279,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "f-005-spacex-fourth",
@@ -290,7 +290,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "bio-octopus-regeneration",
@@ -301,7 +301,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "f-006-dyson-5127",
@@ -312,7 +312,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "n-006-the-graveyard-ring",
@@ -323,7 +323,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "z-008-penny",
@@ -334,7 +334,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "n-007-the-moon-is-leaving",
@@ -345,7 +345,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "z-003-brain-freeze",
@@ -356,7 +356,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "z-019-grease",
@@ -367,7 +367,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "bio-elephant-cancer",
@@ -378,7 +378,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "c-024-cold-battery",
@@ -389,7 +389,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "z-005-coffee",
@@ -400,7 +400,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "c-028-light-switch",
@@ -411,7 +411,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "v3-052-a-galaxy-cluster-can-act-like-a-cosmic-lens",
@@ -422,7 +422,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "z-017-helium",
@@ -433,7 +433,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "v3-040-what-if-you-fell-toward-a-black-hole",
@@ -444,7 +444,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "n-001-north-pole-on-the-move",
@@ -455,7 +455,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "c-020-surtsey",
@@ -466,7 +466,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "v3-027-webb-sees-tiny-objects-that-never-became-stars",
@@ -477,7 +477,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "z-009-elevator",
@@ -488,7 +488,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "z-010-quicksand",
@@ -499,7 +499,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "n-009-why-space-burps-can-be-wet",
@@ -510,7 +510,7 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "z-002-knuckles",
@@ -521,7 +521,7 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "z-018-lightning",
@@ -532,7 +532,7 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-02",
+      "date": "2027-01-03",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "n-008-storms-that-ground-planes",
@@ -543,7 +543,7 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-02",
+      "date": "2027-01-03",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "z-004-peroxide",
@@ -554,7 +554,7 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-03",
+      "date": "2027-01-04",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "z-014-venus",
@@ -565,7 +565,7 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-03",
+      "date": "2027-01-04",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "v2-005-rusty-nail-tetanus-myth",
@@ -576,7 +576,7 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-04",
+      "date": "2027-01-05",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "z-016-microwave",
@@ -587,7 +587,7 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-04",
+      "date": "2027-01-05",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "v3-043-little-red-dots-mystery-is-not-proof-of-broken-physics",
@@ -598,7 +598,7 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-05",
+      "date": "2027-01-06",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "c-017-space-junk",
@@ -609,7 +609,7 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-05",
+      "date": "2027-01-06",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "z-012-height",
@@ -620,7 +620,7 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-06",
+      "date": "2027-01-07",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "p-070-lost-in-forest",
@@ -631,7 +631,7 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-06",
+      "date": "2027-01-07",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "p-037-pyroclastic-flow",
@@ -642,7 +642,7 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-07",
+      "date": "2027-01-08",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "n-010-submarine-hatch-at-1000-feet",
@@ -653,7 +653,7 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-07",
+      "date": "2027-01-08",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "p-020-cold-water-shock",
