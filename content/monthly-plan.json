@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:40:27.564725+00:00",
+  "generated_at": "2026-12-11T23:28:15.822268+00:00",
   "start_date": "2026-12-11",
   "end_date": "2027-01-09",
   "items": [
@@ -12,7 +12,7 @@
       "theme": "space",
       "ending": "That means we live at a lucky moment to see them at their best.",
       "ending_type": "payoff",
-      "status": "ready"
+      "status": "published"
     },
     {
       "date": "2026-12-11",
@@ -34,7 +34,7 @@
       "theme": "biology",
       "ending": "Most implant systems are still in medical trials.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-12",

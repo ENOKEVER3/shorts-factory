@@ -147,6 +147,142 @@
         ],
         "_production_seconds": 56.99
       }
+    },
+    {
+      "script_id": "v2-059-can-ai-read-your-mind-brain-computer-int",
+      "run_id": "48897797919",
+      "created_at": "2026-12-11T23:28:15+00:00",
+      "script": {
+        "id": "v2-059-can-ai-read-your-mind-brain-computer-int",
+        "kind": "explain",
+        "title": "Can AI Read Your Mind? Brain Computer Interfaces Explained",
+        "sentences": [
+          "A brain implant can decode a trained movement task without reading every private thought.",
+          "Sensors on the head or implanted in the brain pick up electrical activity.",
+          "AI learns which patterns match intentions, like moving a cursor.",
+          "Patients with paralysis have used them to type and control computers.",
+          "They cannot read random private thoughts, they need training on specific tasks.",
+          "Most implant systems are still in medical trials."
+        ],
+        "tags": [
+          "brain computer interface",
+          "neuralink explained",
+          "future tech",
+          "ai explained"
+        ],
+        "hashtags": [
+          "#AI",
+          "#AIExplained",
+          "#Tech"
+        ],
+        "theme": "biology",
+        "narrative_style": "cause_effect_4beat",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "problem",
+            "sentence_indices": [
+              1
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "beat": "payoff",
+            "sentence_indices": [
+              5
+            ]
+          }
+        ],
+        "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim",
+        "photos": [
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          }
+        ],
+        "_sources": [
+          "licensed photo (still, animated)",
+          "matching real picture held",
+          "matching real picture held",
+          "matching real picture held",
+          "matching real picture held",
+          "matching real picture held"
+        ],
+        "_credits": [
+          "Photo by Andras Vas on Unsplash"
+        ],
+        "_photo_queries": [
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          },
+          {
+            "source": "pexels",
+            "query": "computer"
+          }
+        ],
+        "_photo_seconds": 0.56,
+        "_voice": "kokoro",
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 29.08
+      }
     }
   ]
 }
