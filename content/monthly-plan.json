@@ -1,23 +1,12 @@
 {
-  "generated_at": "2026-12-12T03:29:15.758100+00:00",
-  "start_date": "2026-12-11",
-  "end_date": "2027-01-09",
+  "generated_at": "2026-12-12T06:38:00.264038+00:00",
+  "start_date": "2026-12-12",
+  "end_date": "2027-01-10",
   "items": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "slot": "afternoon",
       "hour_utc": 16,
-      "script_id": "s-009-saturn-losing-rings",
-      "title": "Saturn is slowly losing its rings",
-      "theme": "space",
-      "ending": "That means we live at a lucky moment to see them at their best.",
-      "ending_type": "payoff",
-      "status": "published"
-    },
-    {
-      "date": "2026-12-11",
-      "slot": "evening",
-      "hour_utc": 21,
       "script_id": "v3-039-why-going-to-mars-is-not-a-straight-line-trip",
       "title": "Why going to Mars is not a straight-line trip",
       "theme": "planet",
@@ -27,8 +16,8 @@
     },
     {
       "date": "2026-12-12",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "v2-059-can-ai-read-your-mind-brain-computer-int",
       "title": "Can AI Read Your Mind? Brain Computer Interfaces Explained",
       "theme": "biology",
@@ -37,9 +26,9 @@
       "status": "ready"
     },
     {
-      "date": "2026-12-12",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-13",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "c-010-fast-charging-80",
       "title": "Why fast charging slows down after 80 percent",
       "theme": "curiosity",
@@ -49,8 +38,8 @@
     },
     {
       "date": "2026-12-13",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "s-010-jupiter-great-red-spot",
       "title": "Jupiter's giant storm is shrinking",
       "theme": "space",
@@ -59,9 +48,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-13",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-14",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "v3-045-why-solar-storms-affect-technology-on-earth",
       "title": "Why solar storms affect technology on Earth",
       "theme": "planet",
@@ -71,8 +60,8 @@
     },
     {
       "date": "2026-12-14",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "c-011-lake-vostok",
       "title": "The lake hidden under 4 kilometres of Antarctic ice",
       "theme": "curiosity",
@@ -81,9 +70,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-14",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-15",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "s-011-james-webb-first-light",
       "title": "What the James Webb telescope is really seeing",
       "theme": "space",
@@ -93,8 +82,8 @@
     },
     {
       "date": "2026-12-15",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "c-012-never-touch",
       "title": "Why you never actually touch anything",
       "theme": "curiosity",
@@ -103,9 +92,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-15",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-16",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "s-012-apollo-13",
       "title": "How Apollo 13 almost didn't come home",
       "theme": "space",
@@ -115,8 +104,8 @@
     },
     {
       "date": "2026-12-16",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "v3-057-why-carbon-capture-is-not-a-climate-undo-button",
       "title": "Why carbon capture is not a climate undo button",
       "theme": "planet",
@@ -125,9 +114,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-16",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-17",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "c-013-airplane-boneyard",
       "title": "Where old airplanes go when they retire",
       "theme": "curiosity",
@@ -137,8 +126,8 @@
     },
     {
       "date": "2026-12-17",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "s-013-earth-magnetic-flip",
       "title": "Earth's magnetic poles have flipped before",
       "theme": "space",
@@ -147,9 +136,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-17",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-18",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "c-014-time-mountain",
       "title": "Why time runs faster on a mountain",
       "theme": "curiosity",
@@ -159,8 +148,8 @@
     },
     {
       "date": "2026-12-18",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "s-014-rogue-planets",
       "title": "Billions of planets have no sun",
       "theme": "space",
@@ -169,9 +158,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-18",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-19",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "f-001-palmer-luckey",
       "title": "How a fired 24-year-old built a $30 billion defense company",
       "theme": "founders",
@@ -181,8 +170,8 @@
     },
     {
       "date": "2026-12-19",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "c-023-liver-regrow",
       "title": "Can humans regrow an organ? Your liver can",
       "theme": "biology",
@@ -191,9 +180,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-19",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-20",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "f-002-nvidia-dennys",
       "title": "Why Nvidia was started in a Denny's booth",
       "theme": "founders",
@@ -203,8 +192,8 @@
     },
     {
       "date": "2026-12-20",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "c-025-human-hibernate",
       "title": "Can humans hibernate like bears?",
       "theme": "biology",
@@ -213,9 +202,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-20",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-21",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "f-003-airbnb-cereal",
       "title": "How cereal boxes saved Airbnb",
       "theme": "founders",
@@ -225,8 +214,8 @@
     },
     {
       "date": "2026-12-21",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "c-027-teeth-heal",
       "title": "Why your bones heal but your teeth can't",
       "theme": "biology",
@@ -235,9 +224,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-21",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-22",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "f-004-jobs-fired",
       "title": "Why Apple fired Steve Jobs and then begged him back",
       "theme": "founders",
@@ -247,8 +236,8 @@
     },
     {
       "date": "2026-12-22",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "c-016-loneliest-island",
       "title": "Why no one is allowed to live on Bouvet Island",
       "theme": "curiosity",
@@ -257,9 +246,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-22",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-23",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "f-005-spacex-fourth",
       "title": "Why SpaceX almost died on its fourth launch",
       "theme": "founders",
@@ -269,8 +258,8 @@
     },
     {
       "date": "2026-12-23",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "bio-octopus-regeneration",
       "title": "Why can an octopus regrow an arm, but humans can't?",
       "theme": "biology",
@@ -279,9 +268,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-23",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-24",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "f-006-dyson-5127",
       "title": "Why James Dyson built 5,127 failed vacuums",
       "theme": "founders",
@@ -291,8 +280,8 @@
     },
     {
       "date": "2026-12-24",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "n-006-the-graveyard-ring",
       "title": "Why retired satellites get pushed into a space graveyard",
       "theme": "future-tech",
@@ -301,9 +290,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-24",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-25",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "z-008-penny",
       "title": "Why a falling penny is not a movie bullet",
       "theme": "curiosity",
@@ -313,8 +302,8 @@
     },
     {
       "date": "2026-12-25",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "n-007-the-moon-is-leaving",
       "title": "What would happen if the Moon kept drifting away",
       "theme": "planet",
@@ -323,9 +312,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-25",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-26",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "z-003-brain-freeze",
       "title": "Why ice cream can give you brain freeze",
       "theme": "biology",
@@ -335,8 +324,8 @@
     },
     {
       "date": "2026-12-26",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "z-019-grease",
       "title": "Why water makes a grease fire worse",
       "theme": "curiosity",
@@ -345,9 +334,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-26",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-27",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "bio-elephant-cancer",
       "title": "Why don't elephants get cancer like humans do?",
       "theme": "biology",
@@ -357,8 +346,8 @@
     },
     {
       "date": "2026-12-27",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "c-024-cold-battery",
       "title": "Why your phone battery dies faster in the cold",
       "theme": "curiosity",
@@ -367,9 +356,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-27",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-28",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "z-005-coffee",
       "title": "Does coffee really dehydrate you",
       "theme": "biology",
@@ -379,8 +368,8 @@
     },
     {
       "date": "2026-12-28",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "c-028-light-switch",
       "title": "Where your electricity really comes from when you flip a switch",
       "theme": "curiosity",
@@ -389,9 +378,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-28",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-29",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "v3-052-a-galaxy-cluster-can-act-like-a-cosmic-lens",
       "title": "A galaxy cluster can act like a cosmic lens",
       "theme": "space",
@@ -401,8 +390,8 @@
     },
     {
       "date": "2026-12-29",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "z-017-helium",
       "title": "Why helium can make you pass out",
       "theme": "biology",
@@ -411,9 +400,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-29",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-30",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "v3-040-what-if-you-fell-toward-a-black-hole",
       "title": "What if you fell toward a black hole?",
       "theme": "space",
@@ -423,8 +412,8 @@
     },
     {
       "date": "2026-12-30",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "n-001-north-pole-on-the-move",
       "title": "Why magnetic north keeps moving across the Arctic",
       "theme": "planet",
@@ -433,9 +422,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-30",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-31",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "c-020-surtsey",
       "title": "The island scientists won't let anyone visit",
       "theme": "curiosity",
@@ -445,8 +434,8 @@
     },
     {
       "date": "2026-12-31",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "v3-027-webb-sees-tiny-objects-that-never-became-stars",
       "title": "Webb sees tiny objects that never became stars",
       "theme": "space",
@@ -455,9 +444,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-31",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-01",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "z-009-elevator",
       "title": "Why jumping in a falling elevator would not save you",
       "theme": "curiosity",
@@ -467,8 +456,8 @@
     },
     {
       "date": "2027-01-01",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "z-010-quicksand",
       "title": "Why quicksand is not a bottomless movie trap",
       "theme": "planet",
@@ -477,9 +466,9 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-01",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-02",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "n-009-why-space-burps-can-be-wet",
       "title": "What happens if an astronaut burps in space",
       "theme": "space",
@@ -489,8 +478,8 @@
     },
     {
       "date": "2027-01-02",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "z-002-knuckles",
       "title": "Why cracking knuckles makes a popping sound",
       "theme": "biology",
@@ -499,9 +488,9 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-02",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-03",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "z-018-lightning",
       "title": "Why lightning usually does not injure plane passengers",
       "theme": "curiosity",
@@ -511,8 +500,8 @@
     },
     {
       "date": "2027-01-03",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "n-008-storms-that-ground-planes",
       "title": "Why a solar storm can ground planes flying over the pole",
       "theme": "space",
@@ -521,9 +510,9 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-03",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-04",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "z-004-peroxide",
       "title": "Why hydrogen peroxide fizzes on a cut",
       "theme": "biology",
@@ -533,8 +522,8 @@
     },
     {
       "date": "2027-01-04",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "z-014-venus",
       "title": "Why Venus is hotter than Mercury",
       "theme": "space",
@@ -543,9 +532,9 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-04",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-05",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "v2-005-rusty-nail-tetanus-myth",
       "title": "Why rusty nails do not cause tetanus because of rust",
       "theme": "biology",
@@ -555,8 +544,8 @@
     },
     {
       "date": "2027-01-05",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "z-016-microwave",
       "title": "Why a microwave leaves cold spots in food",
       "theme": "curiosity",
@@ -565,9 +554,9 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-05",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-06",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "v3-043-little-red-dots-mystery-is-not-proof-of-broken-physics",
       "title": "Little red dots: mystery is not proof of broken physics",
       "theme": "space",
@@ -577,8 +566,8 @@
     },
     {
       "date": "2027-01-06",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "c-017-space-junk",
       "title": "What happens to old satellites in space",
       "theme": "curiosity",
@@ -587,9 +576,9 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-06",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-07",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "z-012-height",
       "title": "Why astronauts can get taller in space",
       "theme": "space",
@@ -599,8 +588,8 @@
     },
     {
       "date": "2027-01-07",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "p-070-lost-in-forest",
       "title": "What to do if you get lost in the woods",
       "theme": "curiosity",
@@ -609,9 +598,9 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-07",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-08",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "p-037-pyroclastic-flow",
       "title": "Why you cannot outrun a pyroclastic flow",
       "theme": "planet",
@@ -621,8 +610,8 @@
     },
     {
       "date": "2027-01-08",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "n-010-submarine-hatch-at-1000-feet",
       "title": "Why you cannot simply open a submarine hatch at 1000 feet",
       "theme": "curiosity",
@@ -631,9 +620,9 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-08",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-09",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "p-020-cold-water-shock",
       "title": "Why falling into icy water is so dangerous in the first minute",
       "theme": "planet",
@@ -643,8 +632,8 @@
     },
     {
       "date": "2027-01-09",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "v3-058-webb-sees-stars-hidden-inside-dusty-clouds",
       "title": "Webb sees stars hidden inside dusty clouds",
       "theme": "space",
@@ -653,13 +642,24 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-09",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-10",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "p-001-everest-in-boxers",
       "title": "What happens if you climb Everest in just your underwear",
       "theme": "curiosity",
       "ending": "That is why climbers wear layered down suits: on Everest, exposed skin is a countdown, not a challenge.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-10",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "p-078-sneeze-speed",
+      "title": "Why you should not hold in a sneeze",
+      "theme": "biology",
+      "ending": "That pressure is meant to go out, not back in.",
       "ending_type": "payoff",
       "status": "planned"
     }
