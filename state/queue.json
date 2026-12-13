@@ -154,6 +154,190 @@
         ],
         "_production_seconds": 38.63
       }
+    },
+    {
+      "script_id": "e-002-earth-scale-of-space",
+      "run_id": "49166365987",
+      "created_at": "2026-12-13T21:31:33+00:00",
+      "script": {
+        "id": "e-002-earth-scale-of-space",
+        "kind": "explainer",
+        "title": "How many Earths could fit inside the Sun",
+        "theme": "space",
+        "sentences": [
+          "The Sun's volume is about one point three million times Earth's, but that is a volume comparison, not stacked marbles.",
+          "Jupiter already dwarfs us: its volume is roughly thirteen hundred times Earth's, yet it looks small beside our star.",
+          "Across its diameter, the Sun is roughly one hundred and nine Earths wide, so the scale grows fast in three dimensions.",
+          "Even a huge planet is mostly empty-looking space on a scale drawing of the distances between planets.",
+          "Sunlight needs about eight minutes to cross the distance from the Sun to Earth, travelling faster than anything else.",
+          "Those comparisons describe our own neighbourhood, not a maximum number of objects that space can hold.",
+          "Beyond it are other stars and galaxies, with distances so large that astronomers measure them in light-years.",
+          "Earth feels enormous because we have never lived anywhere bigger."
+        ],
+        "photos": [
+          {
+            "source": "nasa",
+            "query": "sun solar dynamics observatory"
+          },
+          {
+            "source": "nasa",
+            "query": "jupiter cassini"
+          },
+          {
+            "source": "nasa",
+            "query": "sun earth size comparison"
+          },
+          {
+            "source": "nasa",
+            "query": "solar system scale"
+          },
+          {
+            "source": "nasa",
+            "query": "earth sun"
+          },
+          {
+            "source": "nasa",
+            "query": "solar system planets"
+          },
+          {
+            "source": "nasa",
+            "query": "hubble galaxy deep field"
+          },
+          {
+            "source": "nasa",
+            "query": "earth blue marble"
+          }
+        ],
+        "visuals": [
+          "Official NASA imagery: sun solar dynamics observatory; distinguish photographs from labeled scale diagrams and artist concepts.",
+          "Official NASA imagery: jupiter cassini; distinguish photographs from labeled scale diagrams and artist concepts.",
+          "Official NASA imagery: sun earth size comparison; distinguish photographs from labeled scale diagrams and artist concepts.",
+          "Official NASA imagery: solar system scale; distinguish photographs from labeled scale diagrams and artist concepts.",
+          "Official NASA imagery: earth sun; distinguish photographs from labeled scale diagrams and artist concepts.",
+          "Official NASA imagery: solar system planets; distinguish photographs from labeled scale diagrams and artist concepts.",
+          "Official NASA imagery: hubble galaxy deep field; distinguish photographs from labeled scale diagrams and artist concepts.",
+          "Official NASA imagery: earth blue marble; distinguish photographs from labeled scale diagrams and artist concepts."
+        ],
+        "tags": [
+          "how many earths could fit inside the sun",
+          "scale of space",
+          "how big is the sun",
+          "universe size",
+          "scale of space explained"
+        ],
+        "fact_sources": [
+          {
+            "url": "https://sos.noaa.gov/catalog/datasets/solar-system-to-scale-sun-and-planets/",
+            "supports": "Topic background; narration distinguishes estimates, hypotheses and measured facts."
+          }
+        ],
+        "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
+        "narrative_style": "cause_effect_4beat",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "problem",
+            "sentence_indices": [
+              1
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "beat": "payoff",
+            "sentence_indices": [
+              7
+            ]
+          }
+        ],
+        "editorial_batch": "earth-mysteries-50",
+        "duration_target_seconds": 52.5,
+        "duration_target_range_seconds": [
+          50,
+          55
+        ],
+        "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+        "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+        "_sources": [
+          "licensed photo (still, animated)",
+          "nearest real picture held",
+          "nearest real picture held",
+          "nearest real picture held",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)"
+        ],
+        "_credits": [
+          "\" Image of Sun From NASA's Solar Dynamics Observatory\" - NASA (public domain)",
+          "\"NASA Sun Earth\" - NASA (public domain)",
+          "\"Our Solar System Features Eight Planets\" - NASA (public domain)",
+          "\"Hubble Deep Field Image Unveils Myriad Galaxies Back to the Beginning of Time\" - NASA (public domain)",
+          "\"Most Amazing High Definition Image of Earth - Blue Marble 2012\" - NASA (public domain)"
+        ],
+        "_photo_queries": [
+          {
+            "source": "nasa",
+            "query": "sun solar dynamics observatory"
+          },
+          {
+            "source": "nasa",
+            "query": "jupiter cassini"
+          },
+          {
+            "source": "nasa",
+            "query": "sun earth size comparison"
+          },
+          {
+            "source": "nasa",
+            "query": "solar system scale"
+          },
+          {
+            "source": "nasa",
+            "query": "earth sun"
+          },
+          {
+            "source": "nasa",
+            "query": "solar system planets"
+          },
+          {
+            "source": "nasa",
+            "query": "hubble galaxy deep field"
+          },
+          {
+            "source": "nasa",
+            "query": "earth blue marble"
+          }
+        ],
+        "_photo_seconds": 2.03,
+        "_voice": "kokoro",
+        "_narration_seconds": 54.65473922902494,
+        "_duration": 55.45473922902494,
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 63.3
+      }
     }
   ]
 }
