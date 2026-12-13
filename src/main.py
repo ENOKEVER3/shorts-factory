@@ -114,9 +114,16 @@ def produce(s: dict, index: int, cfg: dict) -> Path:
         raise
     s["_voice"] = engine
     v = cfg["video"]
+    if s.get('editorial_batch') == 'earth-mysteries-50' and timeline[-1][1] + 0.8 > v['max_seconds']:
+        photo_pool.shutdown(wait=True, cancel_futures=True)
+        raise ValueError('Narration exceeds the complete-story limit; revise the script, never cut off its ending.')
     if timeline[-1][1] > v["max_seconds"]:
         log("Warning: narration longer than max_seconds; video will be trimmed")
     total = min(timeline[-1][1] + 0.8, float(v["max_seconds"]))
+    if s.get('editorial_batch') == 'earth-mysteries-50':
+        s['_narration_seconds'] = timeline[-1][1]
+        s['_duration'] = total
+        log(f'Measured complete-story duration: {total:.2f}s; editorial target 50–55s.')
     if s.get("chapters"):
         s["_timeline"] = timeline
         s["_duration"] = total
@@ -178,7 +185,7 @@ def pick_script(state: dict, cfg: dict, exclude: set[str]) -> dict | None:
 def prepare(cfg: dict, state: dict, now: datetime) -> None:
     q = queue.prune(queue.load(), {p["script_id"] for p in state["posts"]}, cfg, now)
     monthly = plan.refresh(cfg, state['posts'], q['items'], now)
-    if not queue.needs_more(q, cfg):
+    if not queue.needs_more(q, cfg, {p['script_id'] for p in state['posts']}):
         queue.save(q)
         summary(f"Queue already has {len(q['items'])} ready Shorts. Nothing to prepare.")
         return
@@ -235,13 +242,20 @@ def main() -> None:
 
     # 3. Use a ready Short from the queue, else pick a script to render now
     q = queue.prune(queue.load(), {p["script_id"] for p in state["posts"]}, cfg, now)
-    item = next((it for it in q["items"] if queue.ready_file(it).exists()), None) if not dry else None
-    s = dict(item["script"]) if item else pick_script(state, cfg, {it["script_id"] for it in q["items"]})
+    item = queue.select_ready(q, cfg, {p['script_id'] for p in state['posts']}) if not dry else None
+    # A priority whose artifact is missing can be rendered again, but never republished.
+    excluded = {it['script_id'] for it in q['items']}
+    pending_priority = content.priority_ids(cfg, {p['script_id'] for p in state['posts']})
+    if not item and pending_priority:
+        excluded.discard(pending_priority[0])
+    s = dict(item["script"]) if item else pick_script(state, cfg, excluded)
     wanted = os.environ.get("SCRIPT_ID", "").strip()
     if wanted and force:
-        chosen = next((x for x in content.all_scripts() if x["id"] == wanted), None)
+        if wanted in {p['script_id'] for p in state['posts']}:
+            raise SystemExit('This script has already been published; duplicate upload blocked.')
+        chosen = next((x for x in content.allowed_scripts(cfg) if x["id"] == wanted), None)
         if chosen is None:
-            raise SystemExit(f"Script {wanted} not found.")
+            raise SystemExit(f"Script {wanted} not found or outside this channel's allowed topics.")
         item, s = None, dict(chosen)
     if s is None:
         print("::warning::Script bank is empty and no GEMINI_API_KEY is set. Add scripts or a key to continue.")
@@ -284,8 +298,7 @@ def main() -> None:
          "title": title, "uploaded_at": now.isoformat(timespec="seconds")}
     )
     save_json(STATE, state)
-    if item:
-        q["items"] = [it for it in q["items"] if it["script_id"] != s["id"]]
+    q['items'] = [it for it in q['items'] if it['script_id'] != s['id']]
     queue.save(q)
     summary(f"Published: [{title}](https://youtube.com/shorts/{video_id}) - post #{len(state['posts'])}")
 

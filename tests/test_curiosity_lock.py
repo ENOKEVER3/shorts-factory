@@ -7,8 +7,7 @@ from src import content, sfx
 
 ROOT = Path(__file__).resolve().parents[1]
 CFG = json.loads((ROOT / 'config.json').read_text())
-NEXT_FIVE = ['n-001-north-pole-on-the-move', 'v3-015-why-robots-struggle-with-towels',
-             'n-004-the-waiting-list', 'n-006-the-graveyard-ring', 'f-002-nvidia-dennys']
+NEXT_FIVE = ['n-001-north-pole-on-the-move', 'n-004-the-waiting-list', 'c-022-flush-water']
 
 
 class CuriosityLockTest(unittest.TestCase):
@@ -70,7 +69,7 @@ class CuriosityLockTest(unittest.TestCase):
             {'script_id': 'v3-060-what-if-we-could-copy-a-human-mind'},
             {'script_id': 'c-023-liver-regrow'},
         ]}
-        selected = plan.next_script(old, CFG, set())
+        selected = plan.next_script(old, {**CFG, 'priority_script_ids': []}, set())
         self.assertIsNotNone(selected)
         self.assertEqual(selected['id'], 'c-023-liver-regrow')
 

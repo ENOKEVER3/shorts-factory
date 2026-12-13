@@ -49,6 +49,7 @@ class CuriosityTrioTest(unittest.TestCase):
     def test_replacement_is_planned_without_changing_posting_slots(self):
         cfg = json.loads((ROOT / 'config.json').read_text())
         cfg['rotation_seed'] = 7
+        cfg['priority_script_ids'] = []  # Exercise legacy plan behavior when no owner batch overrides it.
         slots = [dict(slot) for slot in cfg['slots_utc']]
         previous = {'items': [{'script_id': OLD}, {'script_id': IDS[0]}]}
         rows = plan.build(cfg, [], [], datetime(2026, 12, 26, 12, tzinfo=timezone.utc), previous)['items']

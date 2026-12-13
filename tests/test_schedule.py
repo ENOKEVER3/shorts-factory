@@ -77,7 +77,7 @@ class ScheduleTests(unittest.TestCase):
         self.assertNotIn(content.next_script(used, CFG)["id"], used)
 
     def test_only_the_four_chosen_subjects_are_posted(self):
-        self.assertEqual(set(CFG["themes"]), {"founders", "curiosity", "space", "ai", "planet", "biology", "future-tech"})
+        self.assertEqual(set(CFG["themes"]), {"curiosity", "space", "planet", "biology"})
         scripts = content.allowed_scripts(CFG)
         self.assertTrue(all(s.get("theme") in CFG["themes"] for s in scripts))
         ids = {s["id"] for s in scripts}
@@ -87,14 +87,14 @@ class ScheduleTests(unittest.TestCase):
 
     def test_curiosity_shorts_come_first_with_planned_pictures(self):
         first = content.next_script(set(), CFG)
-        self.assertEqual(first["theme"], "founders")
+        self.assertEqual(first['id'], 'e-001-ten-billion-people')
         self.assertTrue(any(p for p in first["photos"]))
 
-    def test_founder_story_then_different_subject(self):
+    def test_priority_story_then_different_subject(self):
         first = content.next_script(set(), CFG)
         second = content.next_script({first["id"]}, CFG, first["theme"])
-        self.assertIn(first['id'], {s['id'] for s in content.all_scripts() if s.get('theme') == 'founders'})
-        self.assertNotEqual(second["theme"], "founders")
+        self.assertEqual(first['theme'], 'planet')
+        self.assertNotEqual(second['theme'], first['theme'])
 
     def test_no_gaming_shorts_are_posted(self):
         self.assertNotIn("gaming", CFG["themes"])
@@ -104,7 +104,7 @@ class ScheduleTests(unittest.TestCase):
         scripts = content.allowed_scripts(CFG)
         for a, b in zip(scripts[:20], scripts[1:21]):
             self.assertNotEqual(a["theme"], b["theme"])
-        first = content.next_script(set(), CFG, last_theme=scripts[0]["theme"])
+        first = content.next_script({scripts[0]['id']}, CFG, last_theme=scripts[0]["theme"])
         self.assertNotEqual(first["theme"], scripts[0]["theme"])
 
     def test_no_repeated_content(self):

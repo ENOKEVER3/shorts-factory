@@ -13,6 +13,9 @@ def build(cfg, posts, queued, now=None, previous=None):
     order = [q['script_id'] for q in queued]
     order += [r['script_id'] for r in (previous or {}).get('items', [])]
     order += list(bank)
+    priority = content.priority_ids(cfg, used)
+    if priority:
+        order = priority + order
     pending = []
     seen = set(used)
     for sid in order:
@@ -31,7 +34,7 @@ def build(cfg, posts, queued, now=None, previous=None):
             else:
                 if not pending: continue
                 # Keep already-rendered videos first; alternate themes for new renders.
-                index = 0 if pending[0]['id'] in queued_ids else next((i for i,s in enumerate(pending) if s.get('theme') != last), 0)
+                index = 0 if pending[0]['id'] in queued_ids or pending[0]['id'] in priority else next((i for i,s in enumerate(pending) if s.get('theme') != last), 0)
                 s = pending.pop(index)
             last = s.get('theme')
             rows.append({'date': date, 'slot': slot['name'], 'hour_utc': slot['start_hour'],
@@ -49,5 +52,8 @@ def refresh(cfg, posts, queued, now=None):
 
 def next_script(plan, cfg, excluded):
     bank = {s['id']: s for s in content.allowed_scripts(cfg)}
+    priority = content.priority_ids(cfg, excluded)
+    if priority:
+        return dict(bank[priority[0]])
     return next((dict(bank[r['script_id']]) for r in plan['items']
                  if r['script_id'] not in excluded and r['script_id'] in bank), None)

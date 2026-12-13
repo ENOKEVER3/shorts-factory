@@ -1,6 +1,7 @@
 """Where scripts come from.
 
-1. content/scripts_peril.json   - bodily-limits / physical-peril 4-beat batch
+1. content/scripts_flagship.json - Earth, space and natural body mysteries
+   content/scripts_peril.json   - bodily-limits / physical-peril 4-beat batch
    content/scripts_next.json    - the refined next batch: search-phrased titles, hook in sentence one
    content/scripts_founders.json - tech founder rise/fall/comeback stories
    content/scripts_curiosity.json - high-intent curiosity questions, used first
@@ -24,6 +25,7 @@ from . import gemini
 from .util import BASE, PROFILE, ROOT, load_json, log, retry, save_json
 
 BANK_PERIL = ROOT / "content" / "scripts_peril.json"
+BANK_FLAGSHIP = ROOT / "content" / "scripts_flagship.json"
 BANK_NEXT = ROOT / "content" / "scripts_next.json"
 BANK_SPACE = ROOT / "content" / "scripts_space.json"
 BANK_FOUNDERS = ROOT / "content" / "scripts_founders.json"
@@ -64,7 +66,7 @@ def all_scripts() -> list[dict]:
         for p in sorted(GENERATED.glob("*.json")):
             scripts.append(load_json(p))
         return scripts
-    scripts = list(load_json(BANK_PERIL, [])) + list(load_json(BANK_NEXT, [])) + list(load_json(BANK_FOUNDERS, [])) + list(load_json(BANK_CURIOSITY, [])) + list(load_json(BANK_SPACE, [])) + list(load_json(BANK_V3, [])) + list(load_json(BANK_V2, [])) + list(load_json(BANK, []))
+    scripts = list(load_json(BANK_FLAGSHIP, [])) + list(load_json(BANK_PERIL, [])) + list(load_json(BANK_NEXT, [])) + list(load_json(BANK_FOUNDERS, [])) + list(load_json(BANK_CURIOSITY, [])) + list(load_json(BANK_SPACE, [])) + list(load_json(BANK_V3, [])) + list(load_json(BANK_V2, [])) + list(load_json(BANK, []))
     for p in sorted(GENERATED.glob("*.json")):
         scripts.append(load_json(p))
     return scripts
@@ -80,6 +82,7 @@ ABSTRACT_TECH_TITLE = re.compile(
     r"battery breakthrough|fusion gain|robot.*unfamiliar homes", re.I
 )
 TEXTBOOK_TITLE = re.compile(r"^(what (is|are)|explained)\b|explained( simply| in under)|the 60 second version", re.I)
+GADGET_TITLE = re.compile(r"\b(usb|computers?|chips?|cpu|gpu|ram|transistor|semiconductor|robots?|ai|chatgpt|smartphones?|processors?|keyboards?|circuit boards?)\b", re.I)
 
 
 def curiosity_locked(cfg: dict, s: dict) -> bool:
@@ -87,6 +90,8 @@ def curiosity_locked(cfg: dict, s: dict) -> bool:
     if PROFILE or cfg.get('channel_name') != 'MAKOKOGW' or cfg.get('curiosity_only', True) is False:
         return True
     title = s.get('title', '')
+    if GADGET_TITLE.search(title):
+        return False
     if TEXTBOOK_TITLE.search(title) or SPECULATIVE_TITLE.search(title) or ABSTRACT_TECH_TITLE.search(title):
         return False
     if s.get('narrative_style') == 'cause_effect_4beat':
@@ -121,11 +126,25 @@ def allowed_scripts(cfg: dict) -> list[dict]:
         for t in themes:
             if queues[t]:
                 out.append(queues[t].pop(0))
-    return out
+    priority = {sid: i for i, sid in enumerate(cfg.get('priority_script_ids', []))} \
+        if not PROFILE and cfg.get('channel_name') == 'MAKOKOGW' else {}
+    return sorted(out, key=lambda s: priority.get(s['id'], len(priority)))
+
+
+def priority_ids(cfg: dict, used_ids: set[str]) -> list[str]:
+    """Owner-ordered, unposted, eligible priorities; never affects another profile."""
+    if PROFILE or cfg.get('channel_name') != 'MAKOKOGW':
+        return []
+    eligible = {s['id'] for s in allowed_scripts(cfg)}
+    return list(dict.fromkeys(sid for sid in cfg.get('priority_script_ids', [])
+                             if sid not in used_ids and sid in eligible))
 
 
 def next_script(used_ids: set[str], cfg: dict, last_theme: str | None = None) -> dict | None:
     fresh = [s for s in allowed_scripts(cfg) if s["id"] not in used_ids]
+    priority = priority_ids(cfg, used_ids)
+    if priority:
+        return next(s for s in fresh if s['id'] == priority[0])
     for s in fresh:
         if s.get("theme") != last_theme:  # never two Shorts in a row on the same subject
             return s
@@ -163,6 +182,9 @@ def _generate(cfg: dict, past_titles: list[str]) -> dict:
             ' Avoid speculative human-mind copying, lab-grown organ engineering, brain implants, '
             'and abstract AI/technology feasibility lectures. Prefer concrete personal stakes, '
             'bodily limits, survival, natural-world mysteries and factual cause-and-effect.'
+            ' No computer, USB, chip, gadget, AI or robotics stories. '
+            'Focus on Earth, planets, cosmic scale and natural biological mysteries. '
+            'Target 50–55 seconds editorially, but measured narration determines the actual duration.'
         )
 
     def call() -> dict:

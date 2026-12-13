@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class CinematicUpgradeTest(unittest.TestCase):
     def test_half_bank_rewrite_plus_three_longer_topics(self):
-        rows = [s for p in (ROOT / 'content').glob('scripts*.json') if p.name != 'scripts_peril.json' for s in json.loads(p.read_text())]
+        rows = [s for p in (ROOT / 'content').glob('scripts*.json') if p.name not in ('scripts_peril.json', 'scripts_flagship.json') for s in json.loads(p.read_text())]
         self.assertEqual(len(rows), 242)  # Original 239 plus three distinct body mysteries.
         self.assertEqual(len({s['id'] for s in rows}), 242)
         self.assertEqual(sum(s.get('narrative_style') == 'cause_effect_4beat' for s in rows), 123)

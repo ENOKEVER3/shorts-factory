@@ -48,11 +48,16 @@ class NextBatchTest(unittest.TestCase):
                 self.assertNotIn("subscribe", last)
                 self.assertNotIn("follow", last)
 
-    def test_themes_are_all_ones_the_channel_posts(self):
+    def test_retired_themes_stay_banked_but_cannot_post(self):
         cfg = json.loads((BANK.parents[1] / "config.json").read_text())
+        from src import content
+        active = {s['id'] for s in content.allowed_scripts(cfg)}
         for s in self.scripts:
             with self.subTest(script=s["id"]):
-                self.assertIn(s["theme"], cfg["themes"])
+                if s['theme'] not in cfg['themes']:
+                    self.assertNotIn(s['id'], active)
+                else:
+                    self.assertTrue(content._valid(s))
 
 
 if __name__ == "__main__":

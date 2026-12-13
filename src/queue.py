@@ -16,7 +16,8 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from .util import STATE_DIR, ROOT, load_json, log, save_json
+from . import content
+from .util import CONFIG, STATE_DIR, ROOT, load_json, log, save_json
 
 QUEUE = STATE_DIR / "queue.json"
 DIR = ROOT / "out" / "queue"
@@ -38,6 +39,7 @@ def prune(q: dict, used: set[str], cfg: dict, now: datetime) -> dict:
     """Drop items already posted or older than artifact retention allows."""
     max_age = timedelta(days=int(cfg.get("queue", {}).get("max_age_days", 10)))
     keep = []
+    eligible = {s['id'] for s in content.allowed_scripts(cfg)} if cfg.get('priority_script_ids') and not content.PROFILE and cfg.get('channel_name') == 'MAKOKOGW' else None
     for it in q["items"]:
         try:
             age = now - datetime.fromisoformat(it["created_at"])
@@ -45,13 +47,28 @@ def prune(q: dict, used: set[str], cfg: dict, now: datetime) -> dict:
             continue
         if it["script_id"] in used or age > max_age:
             continue
+        if eligible is not None and it['script_id'] not in eligible:
+            continue
         keep.append(it)
     q["items"] = keep
     return q
 
 
-def needs_more(q: dict, cfg: dict) -> bool:
-    return len(q["items"]) < int(cfg.get("queue", {}).get("target_ready", 2))
+def needs_more(q: dict, cfg: dict, used: set[str] | None = None) -> bool:
+    priority = content.priority_ids(cfg, used or set())
+    count = sum(it['script_id'] in priority for it in q['items']) if priority else len(q['items'])
+    target = int(cfg.get('queue', {}).get('target_ready', 2))
+    return count < (min(len(priority), target) if priority else target)
+
+
+def select_ready(q: dict, cfg: dict, used: set[str]) -> dict | None:
+    """Defer older ready files while an explicit priority remains, without deleting them."""
+    priority = content.priority_ids(cfg, used)
+    candidates = {it['script_id']: it for it in q['items'] if ready_file(it).exists()}
+    if priority:
+        # Do not let a later prepared priority bypass the first requested story.
+        return candidates.get(priority[0])
+    return next((it for it in q['items'] if it['script_id'] in candidates), None)
 
 
 def ready_file(item: dict) -> Path:
@@ -61,9 +78,16 @@ def ready_file(item: dict) -> Path:
 def fetch() -> None:
     """Download the oldest queued Short. Items whose artifact is gone are dropped."""
     q = load()
+    cfg = load_json(CONFIG, {})
+    priority = content.priority_ids(cfg, {p['script_id'] for p in load_json(STATE_DIR / 'posted.json', {'posts': []})['posts']})
+    if priority:
+        rank = {sid: i for i, sid in enumerate(priority)}
+        q['items'].sort(key=lambda it: rank.get(it['script_id'], len(rank)))
     DIR.mkdir(parents=True, exist_ok=True)
     while q["items"]:
         it = q["items"][0]
+        if priority and it['script_id'] != priority[0]:
+            break  # First requested story must render afresh; retain older artifacts.
         if ready_file(it).exists():
             log(f"Queued Short ready: {it['script_id']}")
             break

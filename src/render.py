@@ -141,6 +141,7 @@ def render(narration: Path, ass: Path, out: Path, index: int, cfg: dict, total: 
         f"[{base}][bar]overlay=x='-w+w*t/{total:.2f}':y=H-14:shortest=1,ass={ass.name}:fontsdir=fonts[v]"
     )
     if cfg.get("music", True):
+        music_volume = float(cfg.get('music_volume', 0.22))
         f1, f2, f3 = CHORDS[index % len(CHORDS)]
         # Cinematic bed: sub-bass drone + slow-swelling chord pad + airy shimmer, then the music
         # ducks under the narrator (sidechain) and blooms in the pauses.
@@ -149,7 +150,7 @@ def render(narration: Path, ass: Path, out: Path, index: int, cfg: dict, total: 
             f"+0.18*sin(2*PI*{f2}*t)*(0.5+0.5*sin(2*PI*0.07*t+1))+0.15*sin(2*PI*{f3}*t)*(0.5+0.5*sin(2*PI*0.09*t+2))"
             f"+0.05*sin(2*PI*{f3 * 2}*t)*(0.5+0.5*sin(2*PI*0.31*t))':s=44100:d={total:.2f},"
             f"lowpass=f=1400,aecho=0.8:0.7:420|780:0.35|0.22,"
-            f"afade=t=in:d=2.5,afade=t=out:st={max(total - 2.5, 0):.2f}:d=2.5,volume=0.22[pad];"
+            f"afade=t=in:d=2.5,afade=t=out:st={max(total - 2.5, 0):.2f}:d=2.5,volume={music_volume}[pad];"
             f"[0:a]apad=whole_dur={total:.2f},highpass=f=70,acompressor=threshold=0.12:ratio=3:attack=5:release=120,"
             f"volume=1.15,asplit=2[nar][key];"
             f"[pad][key]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=450[duck];"
