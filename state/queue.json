@@ -1,142 +1,6 @@
 {
   "items": [
     {
-      "script_id": "v2-059-can-ai-read-your-mind-brain-computer-int",
-      "run_id": "48897797919",
-      "created_at": "2026-12-11T23:28:15+00:00",
-      "script": {
-        "id": "v2-059-can-ai-read-your-mind-brain-computer-int",
-        "kind": "explain",
-        "title": "Can AI Read Your Mind? Brain Computer Interfaces Explained",
-        "sentences": [
-          "A brain implant can decode a trained movement task without reading every private thought.",
-          "Sensors on the head or implanted in the brain pick up electrical activity.",
-          "AI learns which patterns match intentions, like moving a cursor.",
-          "Patients with paralysis have used them to type and control computers.",
-          "They cannot read random private thoughts, they need training on specific tasks.",
-          "Most implant systems are still in medical trials."
-        ],
-        "tags": [
-          "brain computer interface",
-          "neuralink explained",
-          "future tech",
-          "ai explained"
-        ],
-        "hashtags": [
-          "#AI",
-          "#AIExplained",
-          "#Tech"
-        ],
-        "theme": "biology",
-        "narrative_style": "cause_effect_4beat",
-        "story_beats": [
-          {
-            "beat": "hook",
-            "sentence_indices": [
-              0
-            ]
-          },
-          {
-            "beat": "problem",
-            "sentence_indices": [
-              1
-            ]
-          },
-          {
-            "beat": "mechanism",
-            "sentence_indices": [
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "beat": "payoff",
-            "sentence_indices": [
-              5
-            ]
-          }
-        ],
-        "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim",
-        "photos": [
-          {
-            "source": "pexels",
-            "query": "computer"
-          },
-          {
-            "source": "pexels",
-            "query": "computer"
-          },
-          {
-            "source": "pexels",
-            "query": "computer"
-          },
-          {
-            "source": "pexels",
-            "query": "computer"
-          },
-          {
-            "source": "pexels",
-            "query": "computer"
-          },
-          {
-            "source": "pexels",
-            "query": "computer"
-          }
-        ],
-        "_sources": [
-          "licensed photo (still, animated)",
-          "matching real picture held",
-          "matching real picture held",
-          "matching real picture held",
-          "matching real picture held",
-          "matching real picture held"
-        ],
-        "_credits": [
-          "Photo by Andras Vas on Unsplash"
-        ],
-        "_photo_queries": [
-          {
-            "source": "pexels",
-            "query": "computer"
-          },
-          {
-            "source": "pexels",
-            "query": "computer"
-          },
-          {
-            "source": "pexels",
-            "query": "computer"
-          },
-          {
-            "source": "pexels",
-            "query": "computer"
-          },
-          {
-            "source": "pexels",
-            "query": "computer"
-          },
-          {
-            "source": "pexels",
-            "query": "computer"
-          }
-        ],
-        "_photo_seconds": 0.56,
-        "_voice": "kokoro",
-        "_captions": "whisper word timing",
-        "_sound_cues": [
-          {
-            "effect": "whoosh",
-            "time": 0.05,
-            "word": "(hook)",
-            "sentence_index": 0,
-            "timing": "opening hook"
-          }
-        ],
-        "_production_seconds": 29.08
-      }
-    },
-    {
       "script_id": "c-010-fast-charging-80",
       "run_id": "49032320838",
       "created_at": "2026-12-12T22:09:06+00:00",
@@ -289,6 +153,190 @@
           }
         ],
         "_production_seconds": 38.63
+      }
+    },
+    {
+      "script_id": "e-001-ten-billion-people",
+      "run_id": "49099052646",
+      "created_at": "2026-12-13T10:37:14+00:00",
+      "script": {
+        "id": "e-001-ten-billion-people",
+        "kind": "explainer",
+        "title": "What happens to Earth when we reach 10 billion people",
+        "theme": "planet",
+        "sentences": [
+          "Ten billion people would not suddenly break Earth, but feeding them would strain how we use land and water.",
+          "The UN's 2024 central projection peaks at about ten point three billion people in the mid-2080s, then declines slightly.",
+          "More people can mean more food production, but diets and waste also change how much farmland we need.",
+          "Overpumping groundwater can deplete supplies, leaving communities and farms with difficult choices.",
+          "Growing cities replace vegetation with surfaces that store heat, making nights warmer than nearby rural areas.",
+          "These projections are estimates, not a timetable: individual countries can grow or shrink in different ways.",
+          "Consumption per person matters too; different habits leave very different environmental footprints.",
+          "The challenge is not a magic headcount, but how we share resources."
+        ],
+        "photos": [
+          {
+            "source": "nasa",
+            "query": "earth city lights night"
+          },
+          {
+            "source": "nasa",
+            "query": "earth blue marble"
+          },
+          {
+            "source": "stock",
+            "query": "farmland aerial"
+          },
+          {
+            "source": "stock",
+            "query": "irrigation well farm"
+          },
+          {
+            "source": "stock",
+            "query": "city skyline heat haze"
+          },
+          {
+            "source": "stock",
+            "query": "crowd street aerial"
+          },
+          {
+            "source": "nasa",
+            "query": "earth from space sunrise"
+          },
+          {
+            "source": "nasa",
+            "query": "earth blue marble"
+          }
+        ],
+        "visuals": [
+          "Official NASA imagery: earth city lights night. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: earth blue marble. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: farmland aerial. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: irrigation well farm. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: city skyline heat haze. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: crowd street aerial. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: earth from space sunrise. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: earth blue marble. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+        ],
+        "tags": [
+          "what happens to earth when we reach 10 billion people",
+          "10 billion people",
+          "world population",
+          "earth future",
+          "10 billion people explained"
+        ],
+        "fact_sources": [
+          {
+            "url": "https://www.un.org/en/UN-projects-world-population-to-peak-within-this-century",
+            "supports": "Topic background; narration distinguishes estimates, hypotheses and measured facts."
+          }
+        ],
+        "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
+        "narrative_style": "cause_effect_4beat",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "problem",
+            "sentence_indices": [
+              1
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "beat": "payoff",
+            "sentence_indices": [
+              7
+            ]
+          }
+        ],
+        "editorial_batch": "earth-mysteries-50",
+        "duration_target_seconds": 52.5,
+        "duration_target_range_seconds": [
+          50,
+          55
+        ],
+        "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+        "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+        "_sources": [
+          "nearest real picture held",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "nearest real picture held",
+          "matching real picture held"
+        ],
+        "_credits": [
+          "\"Most Amazing High Definition Image of Earth - Blue Marble 2012\" - NASA (public domain)",
+          "Photo by Ivan Bandura on Unsplash",
+          "Image by Ray_Shrewsberry on Pixabay",
+          "Photo by kyle lvpc on Unsplash",
+          "Photo by RODRIGO GONZALEZ on Unsplash"
+        ],
+        "_photo_queries": [
+          {
+            "source": "nasa",
+            "query": "earth city lights night"
+          },
+          {
+            "source": "nasa",
+            "query": "earth blue marble"
+          },
+          {
+            "source": "stock",
+            "query": "farmland aerial"
+          },
+          {
+            "source": "stock",
+            "query": "irrigation well farm"
+          },
+          {
+            "source": "stock",
+            "query": "city skyline heat haze"
+          },
+          {
+            "source": "stock",
+            "query": "crowd street aerial"
+          },
+          {
+            "source": "nasa",
+            "query": "earth from space sunrise"
+          },
+          {
+            "source": "nasa",
+            "query": "earth blue marble"
+          }
+        ],
+        "_photo_seconds": 2.07,
+        "_voice": "kokoro",
+        "_narration_seconds": 55.422766439909296,
+        "_duration": 56.22276643990929,
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 43.88
       }
     }
   ]
