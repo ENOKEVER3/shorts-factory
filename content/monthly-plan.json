@@ -1,23 +1,12 @@
 {
-  "generated_at": "2026-12-14T02:00:28.316770+00:00",
-  "start_date": "2026-12-13",
-  "end_date": "2027-01-11",
+  "generated_at": "2026-12-14T04:28:14.783690+00:00",
+  "start_date": "2026-12-14",
+  "end_date": "2027-01-12",
   "items": [
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "slot": "afternoon",
       "hour_utc": 16,
-      "script_id": "e-001-ten-billion-people",
-      "title": "What happens to Earth when we reach 10 billion people",
-      "theme": "planet",
-      "ending": "The challenge is not a magic headcount, but how we share resources.",
-      "ending_type": "payoff",
-      "status": "published"
-    },
-    {
-      "date": "2026-12-13",
-      "slot": "evening",
-      "hour_utc": 21,
       "script_id": "e-002-earth-scale-of-space",
       "title": "How many Earths could fit inside the Sun",
       "theme": "space",
@@ -27,8 +16,8 @@
     },
     {
       "date": "2026-12-14",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-003-broken-bone-heals",
       "title": "What actually happens inside you when a bone breaks",
       "theme": "biology",
@@ -37,9 +26,9 @@
       "status": "ready"
     },
     {
-      "date": "2026-12-14",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-15",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-006-rogue-planets",
       "title": "Why billions of planets drift through space without a sun",
       "theme": "space",
@@ -49,8 +38,8 @@
     },
     {
       "date": "2026-12-15",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-004-trauma-no-pain",
       "title": "Why some people feel no pain right after a serious injury",
       "theme": "biology",
@@ -59,9 +48,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-15",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-16",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-007-falling-into-jupiter",
       "title": "What happens if you fall into Jupiter",
       "theme": "space",
@@ -71,8 +60,8 @@
     },
     {
       "date": "2026-12-16",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-005-liver-regrows",
       "title": "Why your liver can regrow but your heart cannot",
       "theme": "biology",
@@ -81,9 +70,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-16",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-17",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-008-inner-core-slowing",
       "title": "Why Earth's inner core seems to be slowing down",
       "theme": "planet",
@@ -93,8 +82,8 @@
     },
     {
       "date": "2026-12-17",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-013-neutron-star-spoon",
       "title": "What happens if you bring a spoon of a neutron star to Earth",
       "theme": "space",
@@ -103,9 +92,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-17",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-18",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-009-boiling-river",
       "title": "Why a river in the Amazon is hot enough to boil",
       "theme": "planet",
@@ -115,8 +104,8 @@
     },
     {
       "date": "2026-12-18",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-014-solar-storm",
       "title": "What happens to Earth when a giant solar storm hits",
       "theme": "space",
@@ -125,9 +114,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-18",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-19",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-010-deepest-hole",
       "title": "Why scientists stopped digging the deepest hole on Earth",
       "theme": "planet",
@@ -137,8 +126,8 @@
     },
     {
       "date": "2026-12-19",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-016-moon-leaving",
       "title": "Why the Moon is slowly drifting away from Earth",
       "theme": "space",
@@ -147,9 +136,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-19",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-20",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-011-lake-natron",
       "title": "Why animals turn to stone-like statues at this lake",
       "theme": "planet",
@@ -159,8 +148,8 @@
     },
     {
       "date": "2026-12-20",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-018-hiccups",
       "title": "Why you get hiccups and why they suddenly stop",
       "theme": "biology",
@@ -169,9 +158,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-20",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-21",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-012-mariana-pressure",
       "title": "What happens to your body at the bottom of the ocean",
       "theme": "planet",
@@ -181,8 +170,8 @@
     },
     {
       "date": "2026-12-21",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-019-yawning-contagious",
       "title": "Why a stranger's yawn can make you yawn",
       "theme": "biology",
@@ -191,9 +180,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-21",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-22",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-015-earth-stopped-spinning",
       "title": "What happens if Earth suddenly stopped spinning",
       "theme": "planet",
@@ -203,8 +192,8 @@
     },
     {
       "date": "2026-12-22",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-022-lightning",
       "title": "What happens to your body when lightning strikes",
       "theme": "biology",
@@ -213,9 +202,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-22",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-23",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-017-ozone-hole",
       "title": "Why the ozone hole is actually healing",
       "theme": "planet",
@@ -225,8 +214,8 @@
     },
     {
       "date": "2026-12-23",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-023-sun-light-age",
       "title": "Why sunlight you see today is thousands of years old",
       "theme": "space",
@@ -235,9 +224,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-23",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-24",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-020-earth-oxygen",
       "title": "Where the oxygen you breathe actually comes from",
       "theme": "planet",
@@ -247,8 +236,8 @@
     },
     {
       "date": "2026-12-24",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-024-mars-sunset-blue",
       "title": "Why sunsets on Mars are blue",
       "theme": "space",
@@ -257,9 +246,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-24",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-25",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-021-sky-blue",
       "title": "Why the sky is blue but sunsets are red",
       "theme": "planet",
@@ -269,8 +258,8 @@
     },
     {
       "date": "2026-12-25",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-025-black-hole-fall",
       "title": "What happens if you fall into a black hole",
       "theme": "space",
@@ -279,9 +268,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-25",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-26",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-026-earth-water-older",
       "title": "Why the water you drink is older than the Sun",
       "theme": "planet",
@@ -291,8 +280,8 @@
     },
     {
       "date": "2026-12-26",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-029-icy-water",
       "title": "What happens to your body when you fall into icy water",
       "theme": "biology",
@@ -301,9 +290,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-26",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-27",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-027-tree-network",
       "title": "Why trees in a forest may be secretly connected",
       "theme": "planet",
@@ -313,8 +302,8 @@
     },
     {
       "date": "2026-12-27",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-030-venus-day",
       "title": "Why a day on Venus is longer than its year",
       "theme": "space",
@@ -323,9 +312,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-27",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-28",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-028-sahara-green",
       "title": "Why the Sahara Desert was once green",
       "theme": "planet",
@@ -335,8 +324,8 @@
     },
     {
       "date": "2026-12-28",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-031-saturn-float",
       "title": "Why Saturn could float in a giant bathtub",
       "theme": "space",
@@ -345,9 +334,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-28",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-29",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-032-everest-growing",
       "title": "Why Mount Everest is still getting taller",
       "theme": "planet",
@@ -357,8 +346,8 @@
     },
     {
       "date": "2026-12-29",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-034-skin-replaced",
       "title": "How your skin's surface continually renews itself",
       "theme": "biology",
@@ -367,9 +356,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-29",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-30",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-033-dead-sea-float",
       "title": "Why floating is easier in the Dead Sea",
       "theme": "planet",
@@ -379,8 +368,8 @@
     },
     {
       "date": "2026-12-30",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-035-stomach-acid",
       "title": "Why your stomach acid does not digest your stomach",
       "theme": "biology",
@@ -389,9 +378,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-30",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2026-12-31",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-037-dust-sahara-amazon",
       "title": "Why the Sahara Desert feeds the Amazon rainforest",
       "theme": "planet",
@@ -401,8 +390,8 @@
     },
     {
       "date": "2026-12-31",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-036-tardigrades",
       "title": "Why tardigrades can survive in space",
       "theme": "biology",
@@ -411,9 +400,9 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-31",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-01",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-038-light-years-past",
       "title": "Why looking at stars means looking into the past",
       "theme": "space",
@@ -423,8 +412,8 @@
     },
     {
       "date": "2027-01-01",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-039-earth-tilt-seasons",
       "title": "Why we have seasons, and it is not distance from the Sun",
       "theme": "planet",
@@ -433,9 +422,9 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-01",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-02",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-040-dreams-forget",
       "title": "Why you forget most of your dreams",
       "theme": "biology",
@@ -445,8 +434,8 @@
     },
     {
       "date": "2027-01-02",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-041-moon-dust-smell",
       "title": "What the Moon actually smells like",
       "theme": "space",
@@ -455,9 +444,9 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-02",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-03",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-042-earth-magnetic-flip",
       "title": "Why Earth's magnetic poles sometimes flip",
       "theme": "planet",
@@ -467,8 +456,8 @@
     },
     {
       "date": "2027-01-03",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-043-goosebumps-music",
       "title": "Why music can give you chills",
       "theme": "biology",
@@ -477,9 +466,9 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-03",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-04",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-044-volcano-cools-earth",
       "title": "Why a giant volcano can cool the whole planet",
       "theme": "planet",
@@ -489,8 +478,8 @@
     },
     {
       "date": "2027-01-04",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-045-sneeze-speed",
       "title": "Why your eyes usually close when you sneeze",
       "theme": "biology",
@@ -499,9 +488,9 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-04",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-05",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-046-oceans-unexplored",
       "title": "Why we know more about Mars than our own ocean floor",
       "theme": "planet",
@@ -511,8 +500,8 @@
     },
     {
       "date": "2027-01-05",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-047-milky-way-andromeda",
       "title": "What could happen if the Milky Way meets Andromeda",
       "theme": "space",
@@ -521,9 +510,9 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-05",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-06",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-049-antarctica-meteorites",
       "title": "Why Antarctica is the best place on Earth to find meteorites",
       "theme": "planet",
@@ -533,8 +522,8 @@
     },
     {
       "date": "2027-01-06",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "e-048-body-atoms-stars",
       "title": "Why the atoms in your body were made in stars",
       "theme": "space",
@@ -543,9 +532,9 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-06",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-07",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "e-050-heart-beats-lifetime",
       "title": "How many times your heart beats in a lifetime",
       "theme": "biology",
@@ -555,8 +544,8 @@
     },
     {
       "date": "2027-01-07",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "c-010-fast-charging-80",
       "title": "Why fast charging slows down after 80 percent",
       "theme": "curiosity",
@@ -565,9 +554,9 @@
       "status": "ready"
     },
     {
-      "date": "2027-01-07",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-08",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "s-010-jupiter-great-red-spot",
       "title": "Jupiter's giant storm is shrinking",
       "theme": "space",
@@ -577,8 +566,8 @@
     },
     {
       "date": "2027-01-08",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "v3-045-why-solar-storms-affect-technology-on-earth",
       "title": "Why solar storms affect technology on Earth",
       "theme": "planet",
@@ -587,9 +576,9 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-08",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-09",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "c-011-lake-vostok",
       "title": "The lake hidden under 4 kilometres of Antarctic ice",
       "theme": "curiosity",
@@ -599,8 +588,8 @@
     },
     {
       "date": "2027-01-09",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "s-011-james-webb-first-light",
       "title": "What the James Webb telescope is really seeing",
       "theme": "space",
@@ -609,9 +598,9 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-09",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-10",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "c-012-never-touch",
       "title": "Why you never actually touch anything",
       "theme": "curiosity",
@@ -621,8 +610,8 @@
     },
     {
       "date": "2027-01-10",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "s-012-apollo-13",
       "title": "How Apollo 13 almost didn't come home",
       "theme": "space",
@@ -631,9 +620,9 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-10",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-11",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "v3-057-why-carbon-capture-is-not-a-climate-undo-button",
       "title": "Why carbon capture is not a climate undo button",
       "theme": "planet",
@@ -643,8 +632,8 @@
     },
     {
       "date": "2027-01-11",
-      "slot": "afternoon",
-      "hour_utc": 16,
+      "slot": "evening",
+      "hour_utc": 21,
       "script_id": "c-013-airplane-boneyard",
       "title": "Where old airplanes go when they retire",
       "theme": "curiosity",
@@ -653,14 +642,25 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-11",
-      "slot": "evening",
-      "hour_utc": 21,
+      "date": "2027-01-12",
+      "slot": "afternoon",
+      "hour_utc": 16,
       "script_id": "s-013-earth-magnetic-flip",
       "title": "Earth's magnetic poles have flipped before",
       "theme": "space",
       "ending": "But today, it could disrupt satellites, navigation and power systems.",
       "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-12",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "bio-elephant-cancer",
+      "title": "Why don't elephants get cancer like humans do?",
+      "theme": "biology",
+      "ending": "So if self-destructing cells protect elephants, what would that same switch cost a human body?",
+      "ending_type": "question",
       "status": "planned"
     }
   ]
