@@ -123,7 +123,8 @@ def render(narration: Path, ass: Path, out: Path, index: int, cfg: dict, total: 
             source = Path(source)
             if source.suffix.lower() != '.mp4':
                 if source not in cache:
-                    cache[source] = documentary.prepare_photo(source, work / f'documentary_{len(cache):02d}.jpg')
+                    cache[source] = documentary.prepare_photo(source, work / f'documentary_{len(cache):02d}.jpg',
+                        framing='cover' if cfg.get('channel_name') == 'Uriel.' else 'preserve')
                 source = cache[source]
             prepared.append((source, start, end))
         segs = prepared

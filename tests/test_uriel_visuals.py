@@ -1,0 +1,52 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from PIL import Image
+from src import documentary, visuals
+from channels.uriel.visual_plan import resolve
+
+
+class UrielVisuals(unittest.TestCase):
+    def test_full_screen_landscape_has_no_small_foreground_or_blurred_margins(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            image = Image.new('RGB', (800, 400), (220, 80, 40))
+            image.save(root / 'source.png')
+            documentary.prepare_photo(root / 'source.png', root / 'frame.jpg', (540, 960), framing='cover')
+            with Image.open(root / 'frame.jpg') as frame:
+                self.assertEqual(frame.size, (540, 960))
+                for xy in [(0, 0), (539, 959), (270, 480)]:
+                    self.assertGreater(frame.getpixel(xy)[0], 210)
+
+    def test_legacy_rotation_follows_each_sentence(self):
+        bank = json.loads((Path(__file__).resolve().parents[1] / 'channels/uriel/scripts.json').read_text())
+        script = next(s for s in bank if s['id'] == 'u-046')
+        plan = resolve(script, list(zip(script['visuals'], script['photos'])))
+        self.assertEqual(plan[0][1]['query'], 'airport cargo')
+        self.assertEqual(plan[1][1]['query'], 'jewelry')
+        self.assertEqual(plan[6][1]['query'], 'courthouse')
+        self.assertEqual(plan[8][1]['query'], 'cinema')
+
+    def test_unrelated_stock_result_rejected_only_for_uriel(self):
+        with patch.object(visuals._PHOTO_STATE, 'strict_subject', True, create=True):
+            self.assertFalse(visuals._candidate_matches('airport cargo', 'People at a beach'))
+            self.assertFalse(visuals._candidate_matches('airport cargo', 'An airport lobby'))
+            self.assertTrue(visuals._candidate_matches('airport cargo', 'Cargo containers at an airport'))
+        with patch.object(visuals._PHOTO_STATE, 'strict_subject', False, create=True):
+            self.assertTrue(visuals._candidate_matches('airport cargo', ''))
+
+    def test_missing_scene_never_holds_unrelated_picture_for_uriel(self):
+        script = {'id': 'u-test', 'title': 'T', 'sentences': ['Airport.', 'Prison.'],
+                  'photos': [{'source': 'stock', 'query': q} for q in ['airport', 'prison']]}
+        def fetch(photo, dst, used):
+            if photo['query'] == 'prison':
+                return None
+            dst.write_bytes(b'test'); return 'stock'
+        with tempfile.TemporaryDirectory() as tmp, patch.object(visuals, '_pregenerated', return_value=None), \
+                patch.object(visuals, 'find_photo', side_effect=fetch), \
+                patch.object(visuals.quality, 'check_image', return_value=(True, '')):
+            with self.assertRaisesRegex(RuntimeError, 'Uriel scenes 2'):
+                visuals.illustrate(script, Path(tmp), 0, {'channel_name': 'Uriel.', 'real_images_only': True})

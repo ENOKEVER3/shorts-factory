@@ -297,7 +297,8 @@ def _pexels(query: str) -> list[tuple[str, str]]:
     data = _get_json("https://api.pexels.com/v1/search?" + urllib.parse.urlencode(
         {"query": query, "per_page": 10, "orientation": "portrait" if portrait else "square"}), {"Authorization": key})
     return [(p["src"].get("large2x", p["src"]["large"]) if portrait else p["src"]["large"],
-             f"Photo by {p['photographer']} on Pexels") for p in data.get("photos", [])]
+             f"Photo by {p['photographer']} on Pexels") for p in data.get("photos", [])
+            if _candidate_matches(query, p.get('alt', ''))]
 
 
 def _pixabay(query: str) -> list[tuple[str, str]]:
@@ -306,7 +307,8 @@ def _pixabay(query: str) -> list[tuple[str, str]]:
         return []
     data = _get_json("https://pixabay.com/api/?" + urllib.parse.urlencode(
         {"key": key, "q": query, "image_type": "photo", "safesearch": "true", "per_page": 10}))
-    return [(h["largeImageURL"], f"Image by {h['user']} on Pixabay") for h in data.get("hits", [])]
+    return [(h["largeImageURL"], f"Image by {h['user']} on Pixabay") for h in data.get("hits", [])
+            if _candidate_matches(query, h.get('tags', ''))]
 
 
 def _unsplash(query: str) -> list[tuple[str, str]]:
@@ -317,6 +319,10 @@ def _unsplash(query: str) -> list[tuple[str, str]]:
         {"query": query, "per_page": 10, "content_filter": "high"}), {"Authorization": f"Client-ID {key}"})
     out = []
     for p in data.get("results", []):
+        text = ' '.join([p.get('alt_description') or '', p.get('description') or '',
+                         ' '.join(t.get('title', '') for t in p.get('tags', []))])
+        if not _candidate_matches(query, text):
+            continue
         try:  # Unsplash API rule: report each photo we use as a download
             _get_json(p["links"]["download_location"], {"Authorization": f"Client-ID {key}"})
         except Exception:  # noqa: BLE001
@@ -325,6 +331,20 @@ def _unsplash(query: str) -> list[tuple[str, str]]:
         if len(out) >= 3:
             break
     return out
+
+
+def _candidate_matches(query: str, description: str) -> bool:
+    """Uriel rejects unlabelled/unrelated stock results; other profiles stay unchanged.
+
+    Metadata matching is a conservative filter, not proof of historical authenticity.
+    """
+    if not getattr(_PHOTO_STATE, 'strict_subject', False):
+        return True
+    stop = {'a', 'an', 'the', 'of', 'in', 'on', 'at', 'and', 'with', 'photo', 'photograph'}
+    def terms(text):
+        return {w.rstrip('s') for w in re.findall(r'[a-z0-9]+', text.lower()) if w not in stop}
+    wanted = terms(query)
+    return bool(wanted) and wanted.issubset(terms(description))
 
 
 def find_photo(photo: dict, dst: Path, used: set[str]) -> str | None:
@@ -388,13 +408,18 @@ def _real_photos(script: dict, plan: list, work: Path, cfg: dict) -> list[Path |
     """Four parallel, cached searches; no AI calls or card creation in real-only mode."""
     started = time.monotonic()
     deadline = started + min(float(cfg.get("picture_budget_seconds", 20)), 20)
-    requests = [matching_photo(s, v, p, script["title"])
+    strict = cfg.get('channel_name') == 'Uriel.'
+    if strict:
+        from channels.uriel.visual_plan import resolve
+        plan = resolve(script, plan)
+    requests = [dict(p) if strict and p and p.get('query') else matching_photo(s, v, p, script["title"])
                 for s, (v, p) in zip(script["sentences"], plan)]
 
     def fetch(item):
         i, photo = item
         _PHOTO_STATE.deadline = deadline
         _PHOTO_STATE.documentary = documentary.enabled(cfg)
+        _PHOTO_STATE.strict_subject = strict
         studio = _pregenerated(script.get("id", ""), i)
         if studio and _valid_image(studio):
             return studio, "studio scene (still, animated)", None
@@ -431,6 +456,10 @@ def _real_photos(script: dict, plan: list, work: Path, cfg: dict) -> list[Path |
     real = [k for k, x in enumerate(out) if x is not None]
     if not real:
         raise RuntimeError("No matching real photo for any scene; Short held, never replaced with a drawn card.")
+    if strict and len(real) != len(out):
+        missing = ', '.join(str(i + 1) for i, path in enumerate(out) if path is None)
+        script['_photo_queries'] = requests
+        raise RuntimeError(f"Uriel scenes {missing} have no matching photo; held instead of showing unrelated imagery")
     for k, x in enumerate(out):
         if x is None:
             near = min(real, key=lambda r: (abs(r - k), r > k))

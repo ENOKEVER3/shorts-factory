@@ -11,11 +11,12 @@ def enabled(cfg: dict) -> bool:
     return cfg.get('channel_name') in CHANNELS and cfg.get('real_images_only') is True
 
 
-def prepare_photo(source: Path, destination: Path, size=(1620, 2880)) -> Path:
-    """Keep the full source visible rather than chopping landscape subjects into a portrait.
+def prepare_photo(source: Path, destination: Path, size=(1620, 2880), framing='preserve') -> Path:
+    """Prepare EXIF-correct portrait photos with explicit framing.
 
-    Only near-portrait photographs are edge-cropped. Other aspect ratios are fitted over
-    softened edges made from the same photograph. No invented detail or AI upscaling.
+    The default preserves landscape subjects over softened edges. Uriel's cover mode
+    fills the frame by centre-cropping, without blurred margins or stretching.
+    No invented detail or AI upscaling.
     """
     from PIL import Image, ImageEnhance, ImageFilter, ImageOps
 
@@ -24,7 +25,7 @@ def prepare_photo(source: Path, destination: Path, size=(1620, 2880)) -> Path:
         photo = ImageOps.exif_transpose(original).convert('RGB')
     ratio = photo.width / photo.height
     target = width / height
-    if abs(ratio / target - 1) <= 0.15:
+    if framing == 'cover' or abs(ratio / target - 1) <= 0.15:
         frame = ImageOps.fit(photo, size, method=Image.Resampling.LANCZOS)
     else:
         frame = ImageOps.fit(photo, size, method=Image.Resampling.LANCZOS)
