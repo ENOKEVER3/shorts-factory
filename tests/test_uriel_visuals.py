@@ -38,6 +38,39 @@ class UrielVisuals(unittest.TestCase):
         with patch.object(visuals._PHOTO_STATE, 'strict_subject', False, create=True):
             self.assertTrue(visuals._candidate_matches('airport cargo', ''))
 
+    def test_fingerprint_story_ridges_are_not_court_records_or_magnifying_glasses(self):
+        bank = json.loads((Path(__file__).resolve().parents[1] / 'channels/uriel/scripts.json').read_text())
+        script = next(s for s in bank if s['id'] == 'u-041')
+        plan = resolve(script, list(zip(script['visuals'], script['photos'])))
+        self.assertEqual([p['query'] for _, p in plan],
+                         ['fingerprint'] * 7 + ['computer', 'fingerprint'])
+        self.assertEqual(plan[3][1]['query'], 'fingerprint')
+
+    def test_database_millions_are_not_money_in_other_legacy_stories(self):
+        sentence = 'Computer databases search millions of records.'
+        plan = [('Computer', {'source': 'stock', 'query': 'computer'})] * 6
+        script = {'title': 'How examiners search records', 'sentences': [sentence] * 6}
+        self.assertEqual(resolve(script, plan), plan)
+        script['sentences'] = ['The thieves stole millions of dollars.'] * 6
+        self.assertEqual(resolve(script, plan)[0][1]['query'], 'banknotes')
+
+    def test_investigation_query_is_a_concrete_subject_not_court_records(self):
+        script = {'title': 'An investigation', 'sentences': ['Police investigators questioned witnesses.'] * 6}
+        plan = [('Old', {'source': 'stock', 'query': 'court records'})] * 6
+        self.assertEqual(resolve(script, plan)[0][1]['query'], 'police')
+
+    def test_curated_fingerprint_plans_are_preserved(self):
+        script = {'title': 'Why fingerprints are unique', 'sentences': ['Fingerprint evidence.'] * 6}
+        plan = [('Reviewed', {'source': 'stock', 'query': q})
+                for q in ['fingerprint', 'laboratory', 'computer', 'microscope', 'hand', 'scanner']]
+        self.assertEqual(resolve(script, plan), plan)
+
+    def test_fingerprint_metadata_still_rejects_unrelated_photos(self):
+        with patch.object(visuals._PHOTO_STATE, 'strict_subject', True, create=True):
+            self.assertTrue(visuals._candidate_matches('fingerprint', 'A fingerprint on glass'))
+            self.assertFalse(visuals._candidate_matches('fingerprint', 'Court documents and a magnifying glass'))
+            self.assertFalse(visuals._candidate_matches('computer', 'Banknotes and dollar bills'))
+
     def test_missing_scene_never_holds_unrelated_picture_for_uriel(self):
         script = {'id': 'u-test', 'title': 'T', 'sentences': ['Airport.', 'Prison.'],
                   'photos': [{'source': 'stock', 'query': q} for q in ['airport', 'prison']]}

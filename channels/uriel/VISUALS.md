@@ -7,6 +7,11 @@ with restrained motion, not moving footage or reconstructed crime scenes.
 
 Legacy scripts that cycle three generic queries are resolved using concrete
 subjects in each sentence. Existing more detailed scene plans stay intact.
+Fingerprint stories keep ridge/evidence scenes on fingerprints and database
+scenes on computers. A database's millions of records never select banknotes;
+money queries require financial words. Generic investigations select police,
+not the poorly indexed compound query "court records". Provider subject
+matching remains strict; these corrections are not permission to show unrelated photos.
 Pexels descriptions, Unsplash descriptions/tags and Pixabay tags must contain
 the selected query's subject terms. Missing descriptions or unrelated results
 are rejected. These checks improve relevance but are not visual-semantic proof

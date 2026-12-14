@@ -15,7 +15,7 @@ SUBJECTS = (
     (r'tunnel|underground|dig|dug', 'underground tunnel'),
     (r'grille|window|concrete|vent', 'concrete wall'),
     (r'jewel|diamond|gem', 'jewelry'),
-    (r'cash|money|banknote|millions', 'banknotes'),
+    (r'\b(?:cash|money|banknotes?|dollars?|pounds?)\b', 'banknotes'),
     (r'cargo', 'airport cargo'),
     (r'airport|flight|plane', 'airport'),
     (r'power|street light|electric', 'street lights'),
@@ -28,8 +28,21 @@ SUBJECTS = (
     (r'boat|ship|sail', 'ship'),
     (r'border|country|countries|travel', 'border'),
     (r'film|movie|goodfellas', 'cinema'),
-    (r'investigat|suspect|witness|insider|organised crime|killed|died', 'court records'),
+    (r'investigat|suspect|witness|insider|organised crime|killed|died', 'police'),
 )
+
+
+def _context_query(script, sentence):
+    """Resolve ambiguous evidence words within a known fingerprint story.
+
+    Ridges, records and millions describe fingerprints/database scale here,
+    not court documents or money. Never relax the provider subject filter.
+    """
+    if re.search(r'\bfingerprints?\b', script.get('title', ''), re.I):
+        if re.search(r'\b(?:computer|databases?)\b', sentence, re.I):
+            return 'computer'
+        return 'fingerprint'
+    return None
 
 
 def resolve(script, plan):
@@ -39,7 +52,8 @@ def resolve(script, plan):
         return plan
     resolved = []
     for sentence, (visual, photo) in zip(script['sentences'], plan):
-        query = next((q for pattern, q in SUBJECTS if re.search(pattern, sentence, re.I)), None)
+        query = _context_query(script, sentence) or next(
+            (q for pattern, q in SUBJECTS if re.search(pattern, sentence, re.I)), None)
         # No guess when a concrete subject cannot be resolved: retain the explicit plan.
         if query:
             resolved.append((f'Illustrative real photo: {query}', {'source': 'stock', 'query': query}))

@@ -1,2 +1,3 @@
 - Keep Facebook cross-posting in an independent optional workflow; co-publishers targeting the same explicitly configured Page must share its private ledger, history restore and concurrency lock, so failures cannot interrupt YouTube or cause duplicate Page writes.
 - Future Uriel renders use edge-to-edge portrait photos, repair legacy repeating plans via visual_plan.py, and reject missing subject matches instead of holding unrelated photos; published history and other profiles stay untouched.
+- Resolve ambiguous legacy evidence queries using story context before generic keywords; never weaken provider subject checks to make a render pass.
