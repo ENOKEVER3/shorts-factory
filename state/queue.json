@@ -1,161 +1,6 @@
 {
   "items": [
     {
-      "script_id": "c-010-fast-charging-80",
-      "run_id": "49032320838",
-      "created_at": "2026-12-12T22:09:06+00:00",
-      "script": {
-        "id": "c-010-fast-charging-80",
-        "kind": "curiosity",
-        "title": "Why fast charging slows down after 80 percent",
-        "theme": "curiosity",
-        "sentences": [
-          "Your phone slows its charging near full on purpose, not because the cable suddenly got lazy.",
-          "Charging moves lithium ions between the battery electrodes, while the control system monitors voltage and temperature.",
-          "Earlier in charging, the cell can accept a relatively high current within its safety limits.",
-          "As the cell approaches its voltage limit, the charging current tapers rather than continuing at full speed.",
-          "Forcing them in fast would heat the battery and wear it out.",
-          "So the charger slows down to protect it.",
-          "Many phones now offer settings that stop around 80 percent to extend battery life."
-        ],
-        "visuals": [
-          "a phone battery icon racing up to 80 percent",
-          "glowing particles flowing into a battery cell",
-          "Real battery testing equipment; optional reviewed electrode illustration",
-          "Real battery testing equipment; optional reviewed electrode illustration",
-          "a hot glowing battery with a warning symbol",
-          "a charging cable plugged into a phone",
-          "a phone battery settings screen"
-        ],
-        "photos": [
-          {
-            "source": "stock",
-            "query": "phone charging"
-          },
-          {
-            "source": "stock",
-            "query": "battery cell"
-          },
-          {
-            "source": "stock",
-            "query": "battery charging laboratory"
-          },
-          {
-            "source": "stock",
-            "query": "battery charging laboratory"
-          },
-          {
-            "source": "stock",
-            "query": "battery"
-          },
-          {
-            "source": "stock",
-            "query": "charging cable"
-          },
-          {
-            "source": "stock",
-            "query": "smartphone settings"
-          }
-        ],
-        "tags": [
-          "battery",
-          "fast charging",
-          "smartphone",
-          "technology"
-        ],
-        "narrative_style": "cause_effect_4beat",
-        "story_beats": [
-          {
-            "beat": "hook",
-            "sentence_indices": [
-              0
-            ]
-          },
-          {
-            "beat": "problem",
-            "sentence_indices": [
-              1
-            ]
-          },
-          {
-            "beat": "mechanism",
-            "sentence_indices": [
-              2,
-              3,
-              4,
-              5
-            ]
-          },
-          {
-            "beat": "payoff",
-            "sentence_indices": [
-              6
-            ]
-          }
-        ],
-        "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim",
-        "_sources": [
-          "licensed photo (still, animated)",
-          "licensed photo (still, animated)",
-          "licensed photo (still, animated)",
-          "matching real picture held",
-          "nearest real picture held",
-          "licensed photo (still, animated)",
-          "licensed photo (still, animated)"
-        ],
-        "_credits": [
-          "Photo by Shiwa ID on Unsplash",
-          "Photo by Roberto Sorin on Unsplash",
-          "Image by Ralphs_Fotos on Pixabay",
-          "Photo by Homemade Media on Unsplash",
-          "Photo by Rami Al-zayat on Unsplash"
-        ],
-        "_photo_queries": [
-          {
-            "source": "stock",
-            "query": "phone charging"
-          },
-          {
-            "source": "stock",
-            "query": "battery cell"
-          },
-          {
-            "source": "stock",
-            "query": "battery charging laboratory"
-          },
-          {
-            "source": "stock",
-            "query": "battery charging laboratory"
-          },
-          {
-            "source": "stock",
-            "query": "battery"
-          },
-          {
-            "source": "stock",
-            "query": "charging cable"
-          },
-          {
-            "source": "stock",
-            "query": "smartphone settings"
-          }
-        ],
-        "_photo_seconds": 1.95,
-        "_voice": "kokoro",
-        "_captions": "whisper word timing",
-        "_sound_cues": [
-          {
-            "effect": "whoosh",
-            "time": 0.05,
-            "word": "(hook)",
-            "sentence_index": 0,
-            "timing": "opening hook"
-          }
-        ],
-        "_production_seconds": 38.63
-      }
-    },
-    {
       "script_id": "e-002-earth-scale-of-space",
       "run_id": "49166365987",
       "created_at": "2026-12-13T21:31:33+00:00",
@@ -523,6 +368,161 @@
           }
         ],
         "_production_seconds": 48.88
+      }
+    },
+    {
+      "script_id": "c-010-fast-charging-80",
+      "run_id": "49032320838",
+      "created_at": "2026-12-12T22:09:06+00:00",
+      "script": {
+        "id": "c-010-fast-charging-80",
+        "kind": "curiosity",
+        "title": "Why fast charging slows down after 80 percent",
+        "theme": "curiosity",
+        "sentences": [
+          "Your phone slows its charging near full on purpose, not because the cable suddenly got lazy.",
+          "Charging moves lithium ions between the battery electrodes, while the control system monitors voltage and temperature.",
+          "Earlier in charging, the cell can accept a relatively high current within its safety limits.",
+          "As the cell approaches its voltage limit, the charging current tapers rather than continuing at full speed.",
+          "Forcing them in fast would heat the battery and wear it out.",
+          "So the charger slows down to protect it.",
+          "Many phones now offer settings that stop around 80 percent to extend battery life."
+        ],
+        "visuals": [
+          "a phone battery icon racing up to 80 percent",
+          "glowing particles flowing into a battery cell",
+          "Real battery testing equipment; optional reviewed electrode illustration",
+          "Real battery testing equipment; optional reviewed electrode illustration",
+          "a hot glowing battery with a warning symbol",
+          "a charging cable plugged into a phone",
+          "a phone battery settings screen"
+        ],
+        "photos": [
+          {
+            "source": "stock",
+            "query": "phone charging"
+          },
+          {
+            "source": "stock",
+            "query": "battery cell"
+          },
+          {
+            "source": "stock",
+            "query": "battery charging laboratory"
+          },
+          {
+            "source": "stock",
+            "query": "battery charging laboratory"
+          },
+          {
+            "source": "stock",
+            "query": "battery"
+          },
+          {
+            "source": "stock",
+            "query": "charging cable"
+          },
+          {
+            "source": "stock",
+            "query": "smartphone settings"
+          }
+        ],
+        "tags": [
+          "battery",
+          "fast charging",
+          "smartphone",
+          "technology"
+        ],
+        "narrative_style": "cause_effect_4beat",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "problem",
+            "sentence_indices": [
+              1
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "beat": "payoff",
+            "sentence_indices": [
+              6
+            ]
+          }
+        ],
+        "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim",
+        "_sources": [
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "matching real picture held",
+          "nearest real picture held",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)"
+        ],
+        "_credits": [
+          "Photo by Shiwa ID on Unsplash",
+          "Photo by Roberto Sorin on Unsplash",
+          "Image by Ralphs_Fotos on Pixabay",
+          "Photo by Homemade Media on Unsplash",
+          "Photo by Rami Al-zayat on Unsplash"
+        ],
+        "_photo_queries": [
+          {
+            "source": "stock",
+            "query": "phone charging"
+          },
+          {
+            "source": "stock",
+            "query": "battery cell"
+          },
+          {
+            "source": "stock",
+            "query": "battery charging laboratory"
+          },
+          {
+            "source": "stock",
+            "query": "battery charging laboratory"
+          },
+          {
+            "source": "stock",
+            "query": "battery"
+          },
+          {
+            "source": "stock",
+            "query": "charging cable"
+          },
+          {
+            "source": "stock",
+            "query": "smartphone settings"
+          }
+        ],
+        "_photo_seconds": 1.95,
+        "_voice": "kokoro",
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 38.63
       }
     }
   ]
