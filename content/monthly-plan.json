@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:31:33.617741+00:00",
+  "generated_at": "2026-12-14T02:00:28.316770+00:00",
   "start_date": "2026-12-13",
   "end_date": "2027-01-11",
   "items": [
@@ -34,7 +34,7 @@
       "theme": "biology",
       "ending": "Your skeleton is not stone; it is a living tissue that rebuilds itself after damage.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-14",
