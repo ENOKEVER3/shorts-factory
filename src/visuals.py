@@ -352,9 +352,10 @@ def find_photo(photo: dict, dst: Path, used: set[str]) -> str | None:
     sources = [_nasa] if photo.get("source") == "nasa" else []
     if photo.get("source") != "nasa":
         sources += [_pexels, _unsplash, _pixabay]
-    for source in sources:
+    # Same-subject alternates (Uriel plans only) run after every source misses the precise query.
+    for query, source in [(q, s) for q in [photo["query"], *photo.get("alternates", [])] for s in sources]:
         try:
-            results = source(photo["query"])
+            results = source(query)
         except Exception as exc:  # noqa: BLE001
             log(f"Photo search {source.__name__} failed ({exc})")
             continue

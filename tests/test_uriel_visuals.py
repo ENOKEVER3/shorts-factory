@@ -50,7 +50,7 @@ class UrielVisuals(unittest.TestCase):
         sentence = 'Computer databases search millions of records.'
         plan = [('Computer', {'source': 'stock', 'query': 'computer'})] * 6
         script = {'title': 'How examiners search records', 'sentences': [sentence] * 6}
-        self.assertEqual(resolve(script, plan), plan)
+        self.assertEqual([p['query'] for _, p in resolve(script, plan)], ['computer'] * 6)
         script['sentences'] = ['The thieves stole millions of dollars.'] * 6
         self.assertEqual(resolve(script, plan)[0][1]['query'], 'banknotes')
 
@@ -83,3 +83,36 @@ class UrielVisuals(unittest.TestCase):
                 patch.object(visuals.quality, 'check_image', return_value=(True, '')):
             with self.assertRaisesRegex(RuntimeError, 'Uriel scenes 2'):
                 visuals.illustrate(script, Path(tmp), 0, {'channel_name': 'Uriel.', 'real_images_only': True})
+
+    def test_facial_recognition_story_shows_faces_computers_police_and_crowds(self):
+        bank = json.loads((Path(__file__).resolve().parents[1] / 'channels/uriel/scripts.json').read_text())
+        script = next(s for s in bank if s['id'] == 'u-043')
+        plan = resolve(script, list(zip(script['visuals'], script['photos'])))
+        self.assertEqual([p['query'] for _, p in plan],
+                         ['portrait', 'computer', 'computer', 'portrait', 'portrait', 'portrait',
+                          'police', 'police', 'crowd', 'portrait'])
+        self.assertEqual(plan[0][1]['alternates'], ['face', 'person'])
+
+    def test_alternate_is_used_only_after_precise_query_misses_and_stays_strict(self):
+        searched = []
+        def source(query):
+            searched.append(query)
+            return [('https://example.test/face.jpg', 'credit')] if query == 'face' else []
+        photo = {'source': 'stock', 'query': 'portrait', 'alternates': ['face', 'person']}
+        with tempfile.TemporaryDirectory() as tmp, patch.object(visuals, '_pexels', source), \
+                patch.object(visuals, '_unsplash', source), patch.object(visuals, '_pixabay', source), \
+                patch.object(visuals, 'PHOTO_CACHE', Path(tmp) / 'cache'), \
+                patch.object(visuals, '_valid_image', return_value=True), \
+                patch.object(visuals.urllib.request, 'urlopen') as opened:
+            opened.return_value.__enter__.return_value.read.return_value = b'jpg'
+            self.assertEqual(visuals.find_photo(photo, Path(tmp) / 'out.jpg', set()), 'credit')
+        self.assertEqual(searched, ['portrait'] * 3 + ['face'])
+        with patch.object(visuals._PHOTO_STATE, 'strict_subject', True, create=True):
+            self.assertFalse(visuals._candidate_matches('face', 'Banknotes on a table'))
+
+    def test_legacy_multiword_query_gets_same_subject_alternates_only(self):
+        script = {'title': 'A story', 'sentences': ['Nothing here.'] * 6}
+        plan = [('Old', {'source': 'stock', 'query': 'facial recognition screen'})] * 6
+        self.assertEqual(resolve(script, plan)[0][1]['alternates'], ['face', 'portrait'])
+        plan = [('Old', {'source': 'stock', 'query': 'parachute'})] * 6
+        self.assertNotIn('alternates', resolve(script, plan)[0][1])

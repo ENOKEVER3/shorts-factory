@@ -32,17 +32,91 @@ SUBJECTS = (
 )
 
 
-def _context_query(script, sentence):
-    """Resolve ambiguous evidence words within a known fingerprint story.
+# Broader, well-indexed wording for the same subject, tried only after the precise
+# query finds nothing. Each alternate still passes the strict provider subject check.
+ALTERNATES = {
+    'portrait': ['face', 'person'],
+    'computer': ['laptop', 'technology'],
+    'crowd': ['people'],
+    'security camera': ['surveillance', 'camera'],
+    'dna laboratory': ['dna', 'laboratory'],
+    'airport cargo': ['cargo'],
+    'underground tunnel': ['tunnel'],
+    'concrete wall': ['wall'],
+    'street lights': ['street'],
+    'prison cell': ['prison', 'jail'],
+    'prison': ['jail'],
+    'art museum': ['museum', 'painting'],
+    'mobile phone': ['smartphone', 'phone'],
+    'banknotes': ['money', 'cash'],
+    'jewelry': ['jewellery', 'diamond'],
+    'courthouse': ['court', 'justice'],
+    'airport': ['airplane'],
+    'ship': ['boat'],
+    'cinema': ['film'],
+    'police': ['police officer', 'police car'],
+}
 
-    Ridges, records and millions describe fingerprints/database scale here,
-    not court documents or money. Never relax the provider subject filter.
+# Multi-word legacy queries rarely appear whole in free photo labels.
+LEGACY_ALTERNATES = (
+    (r'facial recognition|face', ['face', 'portrait']),
+    (r'screen|code|blockchain|email|server|floppy|computer|laptop', ['computer', 'laptop']),
+    (r'microscope', ['microscope', 'laboratory']),
+    (r'x-ray', ['x-ray']),
+    (r'skeleton', ['skeleton']),
+    (r'\blab\b|laboratory|forensic', ['laboratory']),
+    (r'safe deposit|vault', ['vault', 'safe']),
+    (r'courtroom|courthouse', ['courthouse', 'court']),
+    (r'police', ['police']),
+    (r'bank', ['bank']),
+    (r'handwriting|signature', ['handwriting', 'signature']),
+    (r'hotel', ['hotel']),
+    (r'forest|cabin', ['forest']),
+    (r'apartment', ['apartment', 'building']),
+    (r'paris|eiffel', ['paris']),
+    (r'\bmap\b|gps', ['map']),
+    (r'airport', ['airport']),
+    (r'museum', ['museum']),
+    (r'prison', ['prison']),
+    (r'financial|finance', ['finance', 'bank']),
+    (r'skyline|city', ['skyline', 'city']),
+    (r'wanted', ['police']),
+    (r'ankle monitor', ['handcuffs']),
+)
+
+
+def _context_query(script, sentence):
+    """Resolve ambiguous words using the story's known subject.
+
+    Ridges, records and millions describe fingerprints/database scale in a
+    fingerprint story, not court documents or money. Faces, patterns and data
+    in a facial-recognition story are faces, not screens. Never relax the
+    provider subject filter.
     """
-    if re.search(r'\bfingerprints?\b', script.get('title', ''), re.I):
+    title = script.get('title', '')
+    if re.search(r'\bfingerprints?\b', title, re.I):
         if re.search(r'\b(?:computer|databases?)\b', sentence, re.I):
             return 'computer'
         return 'fingerprint'
+    if re.search(r'\bfacial recognition\b', title, re.I):
+        if re.search(r'\bcrowds?\b', sentence, re.I):
+            return 'crowd'
+        if re.search(r'\bpolice\b', sentence, re.I):
+            return 'police'
+        if re.search(r'\b(?:software|databases?|algorithms?|computers?)\b', sentence, re.I):
+            return 'computer'
+        return 'portrait'
     return None
+
+
+def _with_alternates(photo):
+    """Attach same-subject fallbacks; unknown single-word queries stay untouched."""
+    query = photo.get('query', '')
+    extra = list(ALTERNATES.get(query, []))
+    if not extra and ' ' in query:
+        extra = next((list(a) for pattern, a in LEGACY_ALTERNATES if re.search(pattern, query, re.I)), [])
+    extra = [q for q in dict.fromkeys(extra) if q != query]
+    return {**photo, 'alternates': extra} if extra else photo
 
 
 def resolve(script, plan):
@@ -56,7 +130,7 @@ def resolve(script, plan):
             (q for pattern, q in SUBJECTS if re.search(pattern, sentence, re.I)), None)
         # No guess when a concrete subject cannot be resolved: retain the explicit plan.
         if query:
-            resolved.append((f'Illustrative real photo: {query}', {'source': 'stock', 'query': query}))
+            resolved.append((f'Illustrative real photo: {query}', _with_alternates({'source': 'stock', 'query': query})))
         else:
-            resolved.append((visual, photo))
+            resolved.append((visual, _with_alternates(photo) if photo and photo.get('source') != 'nasa' else photo))
     return resolved

@@ -17,6 +17,11 @@ the selected query's subject terms. Missing descriptions or unrelated results
 are rejected. These checks improve relevance but are not visual-semantic proof
 or proof that a photo depicts the actual historical event.
 
+Facial-recognition stories show faces, computers, police and crowds per
+sentence. When the precise query finds nothing, the search tries a short list
+of broader words for the same subject (`alternates`, for example portrait ->
+face); every alternate passes the same strict label check.
+
 If a sentence lacks a matching real image, the render is held with the missing
 scene numbers; it must not borrow an unrelated neighbouring image. Supply a
 reviewed sentence-specific image under `content/scenes/<script_id>/scene_XX.*`
