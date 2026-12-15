@@ -106,7 +106,7 @@ def restore(platform: str) -> None:
     saved_run = artifact['workflow_run']['id'] if artifact else 0
     workflows = ['pipnpop-scheduled.yml', 'facebook.yml' if platform == 'facebook' else 'pipnpop-publish.yml']
     if platform == 'facebook':
-        workflows.append('uriel-facebook.yml')
+        workflows += ['uriel-facebook.yml', 'pipnpop-builds.yml']
     # Pagination matters: repeated checks must not hide an older interrupted upload.
     for workflow in workflows:
         page = 1
@@ -117,7 +117,7 @@ def restore(platform: str) -> None:
                     continue
                 if run['conclusion'] in ('failure', 'cancelled', 'timed_out'):
                     jobs = gh_json(f'repos/{repo}/actions/runs/{run["id"]}/jobs?per_page=100')['jobs']
-                    if workflow == 'pipnpop-scheduled.yml':
+                    if workflow in ('pipnpop-scheduled.yml', 'pipnpop-builds.yml'):
                         jobs = [job for job in jobs if job['name'] == platform]
                     if all(never_wrote(job) for job in jobs) and jobs:
                         continue

@@ -1,0 +1,127 @@
+import hashlib
+import json
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import MagicMock, patch
+
+from channels.pipnpop.builds import publish as builds
+
+
+def info(width=720, height=1280, duration=24, audio=True):
+    streams = [{'codec_type': 'video', 'width': width, 'height': height}]
+    if audio:
+        streams.append({'codec_type': 'audio'})
+    return {'streams': streams, 'format': {'duration': str(duration)}}
+
+
+class BuildReelTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        self.folder = self.root / 'tree'
+        self.folder.mkdir()
+        (self.folder / 'reel.mp4.part00').write_bytes(b'approved ')
+        (self.folder / 'reel.mp4.part01').write_bytes(b'reel')
+        self.meta = {'slug': 'tree', 'approved': True, 'approval': 'owner asked',
+                     'sha256': hashlib.sha256(b'approved reel').hexdigest(), 'made_for_kids': False,
+                     'title': 'A build', 'description': 'd', 'tags': ['a']}
+        self.save()
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def save(self):
+        (self.folder / 'build.json').write_text(json.dumps(self.meta))
+
+    def test_real_treehouse_build_is_registered_and_not_made_for_kids(self):
+        _, meta = builds.load_build('treehouse-penthouse')
+        self.assertIs(meta['made_for_kids'], False)
+        self.assertEqual(meta['sha256'], '67d2796e8e0cb836661b40ba10e9fb2346902f12e9bd84bb7be79930cb098470')
+
+    def test_unapproved_build_is_refused(self):
+        self.meta['approved'] = False
+        self.save()
+        with self.assertRaisesRegex(builds.BuildError, 'approval'):
+            builds.load_build('tree', self.root)
+
+    def test_made_for_kids_build_is_refused(self):
+        self.meta['made_for_kids'] = True
+        self.save()
+        with self.assertRaisesRegex(builds.BuildError, 'made_for_kids'):
+            builds.load_build('tree', self.root)
+
+    def test_name_cannot_escape_builds_folder(self):
+        with self.assertRaises(builds.BuildError):
+            builds.load_build('../releases/S01E01', self.root)
+
+    def test_approved_bytes_are_reassembled(self):
+        video = builds.assemble(self.folder, self.meta, self.root / 'work')
+        self.assertEqual(video.read_bytes(), b'approved reel')
+
+    def test_changed_reel_is_blocked_and_removed(self):
+        (self.folder / 'reel.mp4.part01').write_bytes(b'other')
+        with self.assertRaisesRegex(builds.BuildError, 'changed after approval'):
+            builds.assemble(self.folder, self.meta, self.root / 'work')
+        self.assertFalse((self.root / 'work' / 'reel.mp4').exists())
+
+    def test_horizontal_video_is_never_posted(self):
+        builds.check_vertical(info())
+        with self.assertRaisesRegex(builds.BuildError, 'vertical'):
+            builds.check_vertical(info(1920, 1080))
+
+    def test_silent_or_overlong_reel_is_refused(self):
+        with self.assertRaises(builds.BuildError):
+            builds.check_vertical(info(audio=False))
+        with self.assertRaises(builds.BuildError):
+            builds.check_vertical(info(duration=75))
+
+    def test_check_mode_never_uploads_to_youtube(self):
+        with patch.object(builds, 'channel_client', return_value=(MagicMock(), 'UC')), \
+             patch.object(builds, 'existing_titles', return_value=set()), \
+             patch('src.youtube.upload') as upload:
+            self.assertEqual(builds.post_youtube(self.meta, Path('x.mp4'), False), 'checked')
+        upload.assert_not_called()
+
+    def test_same_title_already_on_channel_is_not_uploaded_twice(self):
+        with patch.object(builds, 'channel_client', return_value=(MagicMock(), 'UC')), \
+             patch.object(builds, 'existing_titles', return_value={'A build'}), \
+             patch('src.youtube.upload') as upload:
+            self.assertEqual(builds.post_youtube(self.meta, Path('x.mp4'), True), 'duplicate')
+        upload.assert_not_called()
+
+    def test_youtube_upload_is_public_and_confirmed_on_channel_three(self):
+        yt = MagicMock()
+        yt.videos().list().execute.return_value = {'items': [{'snippet': {'channelId': 'UC'},
+                                                              'status': {'privacyStatus': 'public', 'madeForKids': False}}]}
+        with patch.object(builds, 'channel_client', return_value=(yt, 'UC')), \
+             patch.object(builds, 'existing_titles', return_value=set()), \
+             patch('src.youtube.upload', return_value='vid') as upload:
+            self.assertEqual(builds.post_youtube(self.meta, Path('x.mp4'), True), 'vid')
+        self.assertEqual(upload.call_args.args[5]['privacy_status'], 'public')
+        self.assertEqual(upload.call_args.args[5]['expected_channel_id'], 'UC')
+
+    def test_upload_on_another_channel_is_reported_not_accepted(self):
+        yt = MagicMock()
+        yt.videos().list().execute.return_value = {'items': [{'snippet': {'channelId': 'OTHER'}, 'status': {}}]}
+        with patch.object(builds, 'channel_client', return_value=(yt, 'UC')), \
+             patch.object(builds, 'existing_titles', return_value=set()), \
+             patch('src.youtube.upload', return_value='vid'):
+            with self.assertRaises(builds.BuildError):
+                builds.post_youtube(self.meta, Path('x.mp4'), True)
+
+    def test_facebook_only_goes_to_reelaimovies(self):
+        env = {'PIPPOP_FB_ENABLED': 'true', 'PIPPOP_FB_PAGE_ID': '456', 'FACEBOOK_ACCESSTOKEN': 'test-only'}
+        with patch.dict('os.environ', env, clear=True), patch('src.facebook.publish') as send:
+            with self.assertRaisesRegex(builds.BuildError, 'Reelaimovies'):
+                builds.post_facebook(self.meta, Path('x.mp4'), True, self.root)
+        send.assert_not_called()
+
+    def test_facebook_switch_off_posts_nothing(self):
+        with patch.dict('os.environ', {}, clear=True), patch('src.facebook.publish') as send:
+            self.assertEqual(builds.post_facebook(self.meta, Path('x.mp4'), True, self.root), 'disabled')
+        send.assert_not_called()
+
+
+if __name__ == '__main__':
+    unittest.main()
