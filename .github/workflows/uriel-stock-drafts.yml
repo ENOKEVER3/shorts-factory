@@ -30,8 +30,13 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - name: Verify existing media tools
-        run: ffprobe -version
+      - name: Prepare free media inspection tools on the temporary runner
+        run: |
+          if ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          ffprobe -version
       - uses: actions/cache@v4
         with:
           path: ~/.cache/shorts-factory/stock-video
