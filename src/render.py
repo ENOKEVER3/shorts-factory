@@ -77,7 +77,7 @@ def camera_move(n: int, frames: int) -> str:
 
 
 def illustration_chain(segs, pal: tuple[str, ...], fps: int, first_input: int = 1, real_only: bool = False,
-                       documentary_style: bool = False) -> tuple[str, str]:
+                       documentary_style: bool = False, stock_video_style: bool = False) -> tuple[str, str]:
     """Filters that slide each illustration in with a slow zoom. Returns (filters, last label)."""
     parts, last = [], "bg"
     for n, (p, start, end) in enumerate(segs):
@@ -87,8 +87,14 @@ def illustration_chain(segs, pal: tuple[str, ...], fps: int, first_input: int = 
         fades = "" if real_only else (f"fade=t=in:st=0:d={fade:.2f}:alpha=1,"
                                       f"fade=t=out:st={dur - fade:.2f}:d={fade:.2f}:alpha=1,")
         if str(p).endswith(".mp4"):  # pre-animated orbital scene: no Ken Burns, just fade in/out
-            video_scale = (f"scale={FULL_W}:{FULL_H}:force_original_aspect_ratio=decrease:flags=lanczos,"
-                           f"pad={FULL_W}:{FULL_H}:(ow-iw)/2:(oh-ih)/2") if documentary_style else f"scale={FULL_W}:{FULL_H}:flags=lanczos"
+            if stock_video_style:
+                video_scale = (f"scale={FULL_W}:{FULL_H}:force_original_aspect_ratio=increase:flags=lanczos,"
+                               f"crop={FULL_W}:{FULL_H},setsar=1")
+            elif documentary_style:
+                video_scale = (f"scale={FULL_W}:{FULL_H}:force_original_aspect_ratio=decrease:flags=lanczos,"
+                               f"pad={FULL_W}:{FULL_H}:(ow-iw)/2:(oh-ih)/2")
+            else:
+                video_scale = f"scale={FULL_W}:{FULL_H}:flags=lanczos"
             parts.append(
                 f"[{first_input + n}:v]trim=duration={dur:.3f},{video_scale},fps={fps},format=yuva420p,"
                 f"{fades}"
@@ -117,6 +123,7 @@ def render(narration: Path, ass: Path, out: Path, index: int, cfg: dict, total: 
     pal = PALETTES[index % len(PALETTES)]
     work = ass.parent
     documentary_style = documentary.enabled(cfg)
+    stock_video_style = cfg.get('channel_name') == 'Uriel.' and bool(cfg.get('stock_video', {}).get('enabled'))
     if documentary_style:
         prepared, cache = [], {}
         for source, start, end in segs:
@@ -136,7 +143,7 @@ def render(narration: Path, ass: Path, out: Path, index: int, cfg: dict, total: 
         raise RuntimeError("No real scene imagery; blocked instead of rendering a drawn background")
     bg = f"color=c=black:s={w}x{h}:r={fps}:d={total:.2f}" if cfg.get("real_images_only") else background_filter(index, pal, total, w, h, fps)
     ill, base = illustration_chain(list(segs), pal, fps, real_only=bool(cfg.get("real_images_only")),
-                                   documentary_style=documentary_style)
+                                   documentary_style=documentary_style, stock_video_style=stock_video_style)
     vf = (
         f"{bg}[bg];{ill + ';' if ill else ''}color=c={pal[2]}:s={w}x14:r={fps}:d={total:.2f}[bar];"
         f"[{base}][bar]overlay=x='-w+w*t/{total:.2f}':y=H-14:shortest=1,ass={ass.name}:fontsdir=fonts[v]"
@@ -173,7 +180,9 @@ def render(narration: Path, ass: Path, out: Path, index: int, cfg: dict, total: 
     run(
         [
             "ffmpeg", "-y", "-v", "error", "-filter_complex_threads", "2", "-i", str(narration.resolve()),
-            *[a for p, _s, _e in segs for a in ("-i", str(Path(p).resolve()))],
+            *[a for p, _s, _e in segs for a in
+              ((*(['-stream_loop', '-1'] if stock_video_style and Path(p).suffix.lower() == '.mp4' else []),
+                '-i', str(Path(p).resolve())))],
             *audio_inputs,
             "-filter_complex", f"{vf};{pad}",
             "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}",

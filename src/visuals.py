@@ -421,6 +421,11 @@ def _real_photos(script: dict, plan: list, work: Path, cfg: dict) -> list[Path |
         _PHOTO_STATE.deadline = deadline
         _PHOTO_STATE.documentary = documentary.enabled(cfg)
         _PHOTO_STATE.strict_subject = strict
+        if strict and cfg.get('stock_video', {}).get('enabled'):
+            from channels.uriel.stock_video import reviewed_clip
+            clip = reviewed_clip(script, i)
+            if clip:
+                return clip[0], "reviewed illustrative stock video (not case evidence)", clip[1]
         studio = _pregenerated(script.get("id", ""), i)
         if studio and _valid_image(studio):
             return studio, "studio scene (still, animated)", None
@@ -433,19 +438,21 @@ def _real_photos(script: dict, plan: list, work: Path, cfg: dict) -> list[Path |
         jobs, futures = {}, []
         for i, photo in enumerate(requests):
             studio = _pregenerated(script.get("id", ""), i)
-            key = ("studio", i) if studio else json.dumps(photo, sort_keys=True)
+            key = ("scene", i) if studio or (strict and cfg.get('stock_video', {}).get('enabled')) else json.dumps(photo, sort_keys=True)
             if key not in jobs:
                 jobs[key] = pool.submit(fetch, (i, photo))
             futures.append(jobs[key])
         results = [job.result() for job in futures]
     out, sources, credits, seen, accepted = [], [], [], [], {}
     for i, (path, source, credit) in enumerate(results):
-        if path and quality.check_image(path, seen)[0]:
+        is_clip = path and Path(path).suffix.lower() == '.mp4'
+        if path and (is_clip or quality.check_image(path, seen)[0]):
             out.append(path)
             sources.append(source)
             if credit:
                 credits.append(credit)
-            accepted[json.dumps(requests[i], sort_keys=True)] = path
+            if not is_clip:
+                accepted[json.dumps(requests[i], sort_keys=True)] = path
         elif requests[i] and json.dumps(requests[i], sort_keys=True) in accepted:
             # Hold only the same physical subject; Earth must never explain a missing asteroid.
             out.append(accepted[json.dumps(requests[i], sort_keys=True)])

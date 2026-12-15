@@ -1,0 +1,199 @@
+"""Free stock footage discovery and hash-reviewed, sentence-specific reuse.
+
+Search is an explicit offline command, never a scheduled publishing dependency.
+Stock footage is illustrative B-roll, not evidence of a historical crime.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import os
+import subprocess
+import time
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+from src.util import ROOT
+
+LICENSES = {
+    'pexels': 'https://www.pexels.com/license/',
+    'pixabay': 'https://pixabay.com/service/license-summary/',
+}
+MAX_BYTES = 40_000_000
+
+
+def _public_url(url: str, domains: tuple[str, ...]) -> bool:
+    parsed = urllib.parse.urlsplit(url)
+    host = parsed.hostname or ''
+    return parsed.scheme == 'https' and not parsed.username and not parsed.password and any(
+        host == d or host.endswith('.' + d) for d in domains)
+
+
+def _matches(query: str, text: str) -> bool:
+    import re
+    terms = lambda s: {w.rstrip('s') for w in re.findall(r'[a-z0-9]+', s.lower())}
+    wanted = terms(query)
+    return bool(wanted) and wanted.issubset(terms(text))
+
+
+def candidates(provider: str, query: str, data: dict) -> list[dict]:
+    """Accept tagged live-action portrait files; never trust search rank alone."""
+    out = []
+    for item in data.get('videos' if provider == 'pexels' else 'hits', []):
+        page = item.get('url' if provider == 'pexels' else 'pageURL', '')
+        text = item.get('tags', '') if provider == 'pixabay' else ' '.join([
+            item.get('description', ''), item.get('title', ''),
+            urllib.parse.unquote(urllib.parse.urlsplit(page).path).replace('-', ' ')])
+        if not _matches(query, text) or (provider == 'pixabay' and item.get('type') != 'film'):
+            continue
+        files = item.get('video_files', []) if provider == 'pexels' else list(item.get('videos', {}).values())
+        files = [f for f in files if f.get('height', 0) > f.get('width', 0) >= 540
+                 and f.get('height', 0) <= 2560
+                 and _public_url(f.get('link', f.get('url', '')), ('pexels.com', 'pixabay.com'))
+                 and (provider != 'pexels' or f.get('file_type') == 'video/mp4')]
+        if not files or not _public_url(page, (provider + '.com',)):
+            continue
+        f = min(files, key=lambda x: x['width'] * x['height'])
+        out.append({'provider': provider, 'query': query, 'source_page': page,
+                    'license_url': LICENSES[provider], 'description': text,
+                    'creator': (item.get('user') or {}).get('name', '') if provider == 'pexels' else item.get('user', ''),
+                    'download_url': f.get('link', f.get('url', ''))})
+    return out[:2]
+
+
+def search(provider: str, query: str, cache: Path) -> list[dict]:
+    key = os.environ.get('PEXELS_API_KEY' if provider == 'pexels' else 'PIXABAY_API_KEY')
+    if not key:
+        return []
+    cache.mkdir(parents=True, exist_ok=True)
+    dst = cache / (hashlib.sha256((provider + ':' + query).encode()).hexdigest() + '.json')
+    if dst.exists() and time.time() - dst.stat().st_mtime < 86400:
+        return candidates(provider, query, json.loads(dst.read_text()))
+    headers = {'User-Agent': 'shorts-factory/1.0'}
+    if provider == 'pexels':
+        url = 'https://api.pexels.com/v1/videos/search?' + urllib.parse.urlencode(
+            {'query': query, 'orientation': 'portrait', 'per_page': 10})
+        headers['Authorization'] = key
+    else:
+        url = 'https://pixabay.com/api/videos/?' + urllib.parse.urlencode(
+            {'key': key, 'q': query, 'video_type': 'film', 'safesearch': 'true', 'per_page': 10})
+    # Do not log URLs: Pixabay puts its private key in the query string.
+    with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=10) as response:
+        data = json.loads(response.read(2_000_000))
+    dst.write_text(json.dumps(data))
+    return candidates(provider, query, data)
+
+
+def download(candidate: dict, dst: Path) -> str:
+    url = candidate['download_url']
+    if not _public_url(url, ('pexels.com', 'pixabay.com')):
+        raise ValueError('Unsupported stock media host')
+    try:
+        with urllib.request.urlopen(url, timeout=20) as response:
+            if not _public_url(response.geturl(), ('pexels.com', 'pixabay.com')):
+                raise ValueError('Unsupported redirect')
+            data = response.read(MAX_BYTES + 1)
+        if len(data) > MAX_BYTES:
+            raise ValueError('Stock clip exceeds 40 MB limit')
+        dst.write_bytes(data)
+        if not valid_clip(dst):
+            raise ValueError('Invalid or undersized portrait video')
+        return hashlib.sha256(data).hexdigest()
+    except Exception:
+        dst.unlink(missing_ok=True)
+        raise
+
+
+def valid_clip(path: Path) -> bool:
+    try:
+        result = subprocess.run(['ffprobe', '-v', 'error', '-show_streams', '-show_format',
+                                 '-of', 'json', str(path)], capture_output=True, text=True, timeout=10, check=True)
+        data = json.loads(result.stdout)
+        stream = next(s for s in data['streams'] if s.get('codec_type') == 'video')
+        return (stream['height'] > stream['width'] >= 540
+                and 0.5 <= float(data['format']['duration']) <= 180
+                and path.stat().st_size <= MAX_BYTES)
+    except (OSError, ValueError, KeyError, StopIteration, subprocess.SubprocessError):
+        return False
+
+
+def reviewed_clip(script: dict, index: int, root: Path | None = None) -> tuple[Path, str] | None:
+    directory = (root or ROOT / 'content' / 'stock-video') / script['id']
+    manifest = directory / 'review.json'
+    if not manifest.exists():
+        return None
+    try:
+        records = json.loads(manifest.read_text())
+        if not isinstance(records, list):
+            return None
+        for record in records:
+            if not isinstance(record, dict):
+                continue
+            provider = record.get('provider')
+            if record.get('scene') != index + 1 or record.get('sentence') != script['sentences'][index]:
+                continue
+            if (provider not in LICENSES or record.get('license_url') != LICENSES[provider]
+                    or not _public_url(record.get('source_page', ''), (provider + '.com',))
+                    or not record.get('creator') or not record.get('reviewed_by')
+                    or any(record.get(k) is not True for k in
+                           ('approved', 'subject_matches', 'commercial_use_checked', 'people_context_checked'))):
+                continue
+            # Resolve only a local basename, never an arbitrary path from a manifest.
+            name = record.get('file', '')
+            if not name or Path(name).name != name or not name.endswith('.mp4'):
+                continue
+            path = directory / name
+            if path.is_symlink() or not path.is_file() or path.stat().st_size > MAX_BYTES:
+                continue
+            if hashlib.sha256(path.read_bytes()).hexdigest() != record.get('sha256') or not valid_clip(path):
+                continue
+            credit = (f"Illustrative stock footage by {record['creator']} on {provider.title()}: "
+                      f"{record['source_page']} | {record['license_url']} (not case evidence)")
+            return path, credit
+    except (OSError, ValueError, TypeError, KeyError):
+        return None
+    return None
+
+
+def main():
+    parser = argparse.ArgumentParser(description='Download a small draft shortlist; never publish or approve it.')
+    parser.add_argument('--script', required=True)
+    parser.add_argument('--scene', required=True, type=int, help='One-based sentence number')
+    parser.add_argument('--out', required=True, type=Path)
+    args = parser.parse_args()
+    from channels.uriel.visual_plan import resolve
+    bank = json.loads((ROOT / 'channels/uriel/scripts.json').read_text())
+    script = next(s for s in bank if s['id'] == args.script)
+    if not 1 <= args.scene <= len(script['sentences']):
+        parser.error('Scene is outside this script')
+    plan = resolve(script, list(zip(script['visuals'], script['photos'])))
+    photo = plan[args.scene - 1][1]
+    args.out.mkdir(parents=True, exist_ok=True)
+    manifest = args.out / 'review.json'
+    if manifest.exists():
+        parser.error('Use a new output folder; existing reviews must not be overwritten')
+    records = []
+    for provider in LICENSES:
+        try:
+            results = search(provider, photo['query'], Path.home() / '.cache/shorts-factory/stock-video')
+        except Exception:
+            print(f'{provider}: unavailable; no quota retries or paid fallback')
+            continue
+        for candidate in results:
+            dst = args.out / f'scene_{args.scene:02d}_{provider}_{len(records):02d}.mp4'
+            try:
+                digest = download(candidate, dst)
+            except Exception:
+                continue
+            records.append({**{k: v for k, v in candidate.items() if k != 'download_url'},
+                'scene': args.scene, 'sentence': script['sentences'][args.scene - 1],
+                'file': dst.name, 'sha256': digest, 'approved': False, 'reviewed_by': '',
+                'subject_matches': False, 'commercial_use_checked': False, 'people_context_checked': False})
+    manifest.write_text(json.dumps(records, indent=2))
+    print(f'{len(records)} unapproved draft candidates; watch and check licences before approval.')
+
+
+if __name__ == '__main__':
+    main()

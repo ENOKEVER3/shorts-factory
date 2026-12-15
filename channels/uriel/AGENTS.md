@@ -2,3 +2,4 @@
 - Future Uriel renders use edge-to-edge portrait photos, repair legacy repeating plans via visual_plan.py, and reject missing subject matches instead of holding unrelated photos; published history and other profiles stay untouched.
 - Resolve ambiguous legacy evidence queries using story context before generic keywords; never weaken provider subject checks to make a render pass.
 - When a precise Uriel query may be missing from free photo labels, add same-subject `alternates` in visual_plan.py; each alternate passes the same strict check, so stories stop being held without admitting unrelated pictures.
+- Stock footage discovery is offline in stock_video.py; live reuse requires sentence/hash-bound rights and subject review, with matched-photo fallback, so free B-roll cannot misidentify stock people as case participants or block posting on search quotas.

@@ -1,0 +1,53 @@
+name: Uriel - free stock footage drafts
+
+on:
+  workflow_dispatch:
+    inputs:
+      script_id:
+        description: "Uriel story ID (for example u-043)"
+        required: true
+        type: string
+        default: u-043
+      scene:
+        description: "Narration sentence number, starting at 1"
+        required: true
+        type: string
+        default: "2"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: uriel-stock-draft-search
+  cancel-in-progress: false
+
+jobs:
+  shortlist:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Verify existing media tools
+        run: ffprobe -version
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/shorts-factory/stock-video
+          key: uriel-stock-search-${{ github.run_id }}
+          restore-keys: uriel-stock-search-
+      - name: Shortlist one scene (no rendering, approval or publication)
+        env:
+          SCRIPT_ID: ${{ inputs.script_id }}
+          SCENE: ${{ inputs.scene }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: |
+          python -m channels.uriel.stock_video --script "$SCRIPT_ID" --scene "$SCENE" --out out/stock-drafts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: uriel-stock-drafts-${{ github.run_id }}
+          path: out/stock-drafts/
+          retention-days: 7
+          if-no-files-found: error
