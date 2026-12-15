@@ -11,15 +11,68 @@ from src import render, visuals
 
 
 class StockVideoTests(unittest.TestCase):
-    def test_only_portrait_subject_matched_live_action_is_shortlisted(self):
+    def test_only_subject_matched_live_action_is_shortlisted(self):
         item = {'type': 'film', 'tags': 'security camera', 'pageURL': 'https://pixabay.com/videos/security-camera-1/',
                 'user': 'Author', 'videos': {'medium': {'url': 'https://cdn.pixabay.com/video/clip.mp4',
                                                      'width': 720, 'height': 1280}}}
         self.assertEqual(len(stock_video.candidates('pixabay', 'security camera', {'hits': [item]})), 1)
         for changes in ({'tags': 'beach'}, {'type': 'animation'}, {'pageURL': 'https://evil.test/clip'}):
             self.assertEqual(stock_video.candidates('pixabay', 'security camera', {'hits': [{**item, **changes}]}), [])
-        item['videos']['medium']['width'] = 1920
-        self.assertEqual(stock_video.candidates('pixabay', 'security camera', {'hits': [item]}), [])
+
+    def test_hd_landscape_is_accepted_for_centre_crop_but_low_resolution_is_not(self):
+        def hit(n, files):
+            return {'type': 'film', 'tags': 'police car', 'pageURL': f'https://pixabay.com/videos/police-{n}/',
+                    'user': 'Author', 'videos': {k: {'url': f'https://cdn.pixabay.com/video/{n}_{k}.mp4',
+                                                    'width': w, 'height': h, 'size': size}
+                                                 for k, (w, h, size) in files.items()}}
+        wide = hit(1, {'large': (3840, 2160, 90_000_000), 'medium': (1920, 1080, 9_000_000), 'tiny': (640, 360, 500_000)})
+        tall = hit(2, {'medium': (1080, 1920, 9_000_000)})
+        small = hit(3, {'tiny': (640, 360, 500_000)})
+        found = stock_video.candidates('pixabay', 'police', {'hits': [small, wide, tall]})
+        self.assertEqual([c['download_url'].rsplit('/', 1)[1] for c in found], ['2_medium.mp4', '1_medium.mp4'])
+
+    def test_auto_clip_rotates_repeated_subjects_and_never_raises(self):
+        found = [{'download_url': f'https://cdn.pixabay.com/video/{n}.mp4', 'creator': 'Ann',
+                  'source_page': f'https://pixabay.com/videos/{n}/', 'license_url': stock_video.LICENSES['pixabay']}
+                 for n in range(2)]
+        with tempfile.TemporaryDirectory() as tmp, patch.dict('os.environ', {'PIXABAY_API_KEY': 'x'}, clear=True), \
+                patch.object(stock_video, 'search', side_effect=lambda p, q, c, limit=2: found if p == 'pixabay' else []), \
+                patch.object(stock_video, 'valid_clip', return_value=True), \
+                patch.object(stock_video, 'download', side_effect=lambda c, dst, d=None: dst.write_bytes(b'x')) as dl:
+            far = stock_video.time.monotonic() + 60
+            first = stock_video.auto_clip(['police'], 0, far, Path(tmp))
+            second = stock_video.auto_clip(['police'], 1, far, Path(tmp))
+            self.assertNotEqual(first[0], second[0])
+            self.assertIn('not case evidence', first[1])
+            self.assertEqual(stock_video.auto_clip(['police'], 0, far, Path(tmp))[0], first[0])
+            self.assertEqual(dl.call_count, 2)  # the third request reused the cached file
+            self.assertIsNone(stock_video.auto_clip(['police'], 0, stock_video.time.monotonic() - 1, Path(tmp)))
+        with tempfile.TemporaryDirectory() as tmp, patch.object(stock_video, 'search', side_effect=OSError('quota')):
+            self.assertIsNone(stock_video.auto_clip(['police'], 0, stock_video.time.monotonic() + 60, Path(tmp)))
+
+    def test_automatic_footage_is_uriel_only_and_misses_keep_matched_photos(self):
+        script = {'id': 'u-test', 'title': 'T', 'sentences': ['A camera.', 'A police car.', 'A camera again.'],
+                  'photos': [{'query': 'camera', 'source': 'stock'}, {'query': 'police', 'source': 'stock'},
+                             {'query': 'camera', 'source': 'stock'}]}
+        calls = []
+        def fake(queries, ordinal, deadline, cache=None):
+            calls.append((queries[0], ordinal))
+            return (Path(tmp) / f'{queries[0]}{ordinal}.mp4', f'{queries[0]} credit') if queries[0] == 'camera' else None
+        with tempfile.TemporaryDirectory() as tmp, patch.object(stock_video, 'reviewed_clip', return_value=None), \
+                patch.object(stock_video, 'auto_clip', side_effect=fake), \
+                patch.object(visuals, '_pregenerated', return_value=None), \
+                patch.object(visuals, 'find_photo', return_value='photo credit'), \
+                patch.object(visuals.quality, 'check_image', return_value=(True, 'ok')):
+            cfg = {'channel_name': 'Uriel.', 'real_images_only': True, 'stock_video': {'enabled': True, 'auto': True}}
+            out = visuals.illustrate(script, Path(tmp), 0, cfg)
+            self.assertEqual([p.suffix for p in out], ['.mp4', '.jpg', '.mp4'])
+            self.assertNotEqual(out[0], out[2])
+            self.assertEqual(sorted(calls), [('camera', 0), ('camera', 1), ('police', 0)])
+            self.assertEqual(script['_credits'], ['camera credit', 'photo credit'])
+            calls.clear()
+            visuals.illustrate(script, Path(tmp), 0, {**cfg, 'channel_name': 'MAKOKOGW'})
+            visuals.illustrate(script, Path(tmp), 0, {**cfg, 'stock_video': {'enabled': True}})
+            self.assertEqual(calls, [])
 
     def test_cached_search_does_not_call_provider_within_24_hours(self):
         with tempfile.TemporaryDirectory() as tmp, patch.dict('os.environ', {'PIXABAY_API_KEY': 'test-only'}), \

@@ -81,7 +81,9 @@ jobs:
       - name: Cache matched real photos
         uses: actions/cache@v4
         with:
-          path: ~/.cache/shorts-factory/photos
+          path: |
+            ~/.cache/shorts-factory/photos
+            ~/.cache/shorts-factory/stock-video
           key: real-photos-uriel-v1-${{ github.run_id }}
           restore-keys: real-photos-uriel-v1-
 

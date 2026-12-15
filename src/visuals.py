@@ -416,16 +416,37 @@ def _real_photos(script: dict, plan: list, work: Path, cfg: dict) -> list[Path |
     requests = [dict(p) if strict and p and p.get('query') else matching_photo(s, v, p, script["title"])
                 for s, (v, p) in zip(script["sentences"], plan)]
 
+    # Uriel only: moving footage first, inside its own budget, so a slow clip never starves the photo fallback.
+    clips: dict[int, tuple] = {}
+    stock = cfg.get('stock_video', {}) if strict else {}
+    if stock.get('enabled'):
+        from channels.uriel.stock_video import auto_clip, reviewed_clip
+        wanted, repeats = [], {}
+        for i, photo in enumerate(requests):
+            clip = reviewed_clip(script, i)
+            if clip:
+                clips[i] = (clip[0], "reviewed illustrative stock video (not case evidence)", clip[1])
+            elif stock.get('auto') and photo and photo.get('query') and photo.get('source', 'stock') in ('stock', 'pexels', 'pixabay'):
+                queries = [photo['query'], *photo.get('alternates', [])]
+                repeats[photo['query']] = repeats.get(photo['query'], -1) + 1
+                wanted.append((i, queries, repeats[photo['query']]))
+        if wanted:
+            clip_deadline = time.monotonic() + min(float(stock.get('budget_seconds', 90)), 180)
+            with ThreadPoolExecutor(max_workers=4) as pool:
+                found = list(pool.map(lambda w: auto_clip(w[1], w[2], clip_deadline), wanted))
+            for (i, _q, _n), clip in zip(wanted, found):
+                if clip:
+                    clips[i] = (clip[0], "illustrative stock video (not case evidence)", clip[1])
+            log(f"Moving footage matched for {len(clips)} of {len(requests)} scenes; the rest use matched photos")
+        deadline = time.monotonic() + min(float(cfg.get("picture_budget_seconds", 20)), 20)
+
     def fetch(item):
         i, photo = item
         _PHOTO_STATE.deadline = deadline
         _PHOTO_STATE.documentary = documentary.enabled(cfg)
         _PHOTO_STATE.strict_subject = strict
-        if strict and cfg.get('stock_video', {}).get('enabled'):
-            from channels.uriel.stock_video import reviewed_clip
-            clip = reviewed_clip(script, i)
-            if clip:
-                return clip[0], "reviewed illustrative stock video (not case evidence)", clip[1]
+        if i in clips:
+            return clips[i]
         studio = _pregenerated(script.get("id", ""), i)
         if studio and _valid_image(studio):
             return studio, "studio scene (still, animated)", None
@@ -438,7 +459,7 @@ def _real_photos(script: dict, plan: list, work: Path, cfg: dict) -> list[Path |
         jobs, futures = {}, []
         for i, photo in enumerate(requests):
             studio = _pregenerated(script.get("id", ""), i)
-            key = ("scene", i) if studio or (strict and cfg.get('stock_video', {}).get('enabled')) else json.dumps(photo, sort_keys=True)
+            key = ("scene", i) if studio or i in clips else json.dumps(photo, sort_keys=True)
             if key not in jobs:
                 jobs[key] = pool.submit(fetch, (i, photo))
             futures.append(jobs[key])

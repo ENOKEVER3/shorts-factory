@@ -71,7 +71,8 @@
   "real_images_only": true,
   "stock_video": {
     "enabled": true,
-    "review_required": true
+    "auto": true,
+    "budget_seconds": 90
   },
   "picture_budget_seconds": 20
 }

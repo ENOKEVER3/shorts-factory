@@ -1,6 +1,7 @@
-"""Free stock footage discovery and hash-reviewed, sentence-specific reuse.
+"""Free stock footage: subject-matched automatic B-roll plus hash-reviewed reuse.
 
-Search is an explicit offline command, never a scheduled publishing dependency.
+Rendering asks `auto_clip` for a strictly tag-matched clip inside a time budget;
+every miss returns None so the caller keeps its matched-photo path.
 Stock footage is illustrative B-roll, not evidence of a historical crime.
 """
 from __future__ import annotations
@@ -38,8 +39,13 @@ def _matches(query: str, text: str) -> bool:
     return bool(wanted) and wanted.issubset(terms(text))
 
 
-def candidates(provider: str, query: str, data: dict) -> list[dict]:
-    """Accept tagged live-action portrait files; never trust search rank alone."""
+def _usable(width: int, height: int) -> bool:
+    """Portrait needs 540 px of width; landscape needs 720 px of height to survive a 9:16 centre crop."""
+    return (height > width >= 540 or width >= height >= 720) and max(width, height) <= 2560
+
+
+def candidates(provider: str, query: str, data: dict, limit: int = 2) -> list[dict]:
+    """Accept tagged live-action files (portrait first); never trust search rank alone."""
     out = []
     for item in data.get('videos' if provider == 'pexels' else 'hits', []):
         page = item.get('url' if provider == 'pexels' else 'pageURL', '')
@@ -49,57 +55,65 @@ def candidates(provider: str, query: str, data: dict) -> list[dict]:
         if not _matches(query, text) or (provider == 'pixabay' and item.get('type') != 'film'):
             continue
         files = item.get('video_files', []) if provider == 'pexels' else list(item.get('videos', {}).values())
-        files = [f for f in files if f.get('height', 0) > f.get('width', 0) >= 540
-                 and f.get('height', 0) <= 2560
+        files = [f for f in files if _usable(f.get('width', 0), f.get('height', 0))
+                 and f.get('size', 0) <= MAX_BYTES
                  and _public_url(f.get('link', f.get('url', '')), ('pexels.com', 'pixabay.com'))
                  and (provider != 'pexels' or f.get('file_type') == 'video/mp4')]
         if not files or not _public_url(page, (provider + '.com',)):
             continue
-        f = min(files, key=lambda x: x['width'] * x['height'])
+        # Nearest to a 1080 px short side: sharp after the crop without oversized downloads.
+        f = min(files, key=lambda x: (abs(min(x['width'], x['height']) - 1080), x['width'] * x['height']))
         out.append({'provider': provider, 'query': query, 'source_page': page,
                     'license_url': LICENSES[provider], 'description': text,
                     'creator': (item.get('user') or {}).get('name', '') if provider == 'pexels' else item.get('user', ''),
+                    'portrait': f['height'] > f['width'],
                     'download_url': f.get('link', f.get('url', ''))})
-    return out[:2]
+    out.sort(key=lambda c: not c['portrait'])
+    return out[:limit]
 
 
-def search(provider: str, query: str, cache: Path) -> list[dict]:
+def search(provider: str, query: str, cache: Path, limit: int = 2) -> list[dict]:
     key = os.environ.get('PEXELS_API_KEY' if provider == 'pexels' else 'PIXABAY_API_KEY')
     if not key:
         return []
     cache.mkdir(parents=True, exist_ok=True)
     dst = cache / (hashlib.sha256((provider + ':' + query).encode()).hexdigest() + '.json')
     if dst.exists() and time.time() - dst.stat().st_mtime < 86400:
-        return candidates(provider, query, json.loads(dst.read_text()))
+        return candidates(provider, query, json.loads(dst.read_text()), limit)
     headers = {'User-Agent': 'shorts-factory/1.0'}
     if provider == 'pexels':
         url = 'https://api.pexels.com/v1/videos/search?' + urllib.parse.urlencode(
-            {'query': query, 'orientation': 'portrait', 'per_page': 10})
+            {'query': query, 'per_page': 30})
         headers['Authorization'] = key
     else:
         url = 'https://pixabay.com/api/videos/?' + urllib.parse.urlencode(
-            {'key': key, 'q': query, 'video_type': 'film', 'safesearch': 'true', 'per_page': 10})
+            {'key': key, 'q': query, 'video_type': 'film', 'safesearch': 'true', 'per_page': 30})
     # Do not log URLs: Pixabay puts its private key in the query string.
     with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=10) as response:
         data = json.loads(response.read(2_000_000))
     dst.write_text(json.dumps(data))
-    return candidates(provider, query, data)
+    return candidates(provider, query, data, limit)
 
 
-def download(candidate: dict, dst: Path) -> str:
+def download(candidate: dict, dst: Path, deadline: float | None = None) -> str:
     url = candidate['download_url']
     if not _public_url(url, ('pexels.com', 'pixabay.com')):
         raise ValueError('Unsupported stock media host')
     try:
-        with urllib.request.urlopen(url, timeout=20) as response:
+        data = bytearray()
+        with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'shorts-factory/1.0'}),
+                                    timeout=20) as response:
             if not _public_url(response.geturl(), ('pexels.com', 'pixabay.com')):
                 raise ValueError('Unsupported redirect')
-            data = response.read(MAX_BYTES + 1)
-        if len(data) > MAX_BYTES:
-            raise ValueError('Stock clip exceeds 40 MB limit')
+            while chunk := response.read(1_000_000):
+                data += chunk
+                if len(data) > MAX_BYTES:
+                    raise ValueError('Stock clip exceeds 40 MB limit')
+                if deadline is not None and time.monotonic() > deadline:
+                    raise TimeoutError('Stock clip download exceeded the footage budget')
         dst.write_bytes(data)
         if not valid_clip(dst):
-            raise ValueError('Invalid or undersized portrait video')
+            raise ValueError('Invalid or undersized video')
         return hashlib.sha256(data).hexdigest()
     except Exception:
         dst.unlink(missing_ok=True)
@@ -112,11 +126,45 @@ def valid_clip(path: Path) -> bool:
                                  '-of', 'json', str(path)], capture_output=True, text=True, timeout=10, check=True)
         data = json.loads(result.stdout)
         stream = next(s for s in data['streams'] if s.get('codec_type') == 'video')
-        return (stream['height'] > stream['width'] >= 540
+        return (_usable(int(stream['width']), int(stream['height']))
                 and 0.5 <= float(data['format']['duration']) <= 180
                 and path.stat().st_size <= MAX_BYTES)
     except (OSError, ValueError, KeyError, StopIteration, subprocess.SubprocessError):
         return False
+
+
+def auto_clip(queries: list[str], ordinal: int, deadline: float, cache: Path | None = None) -> tuple[Path, str] | None:
+    """Subject-matched clip for one sentence, or None so the caller keeps its matched photo.
+
+    `ordinal` rotates through candidates so repeated subjects show different footage.
+    Never raises: quotas, outages and budget overruns must not hold a Short.
+    """
+    cache = cache or Path.home() / '.cache/shorts-factory/stock-video'
+    for query in queries:
+        for provider in LICENSES:
+            if time.monotonic() >= deadline:
+                return None
+            try:
+                found = search(provider, query, cache, limit=8)
+            except Exception:
+                continue
+            for candidate in found[ordinal % len(found):] + found[:ordinal % len(found)] if found else []:
+                if time.monotonic() >= deadline:
+                    return None
+                clips = cache / 'clips'
+                clips.mkdir(parents=True, exist_ok=True)
+                dst = clips / (hashlib.sha256(candidate['download_url'].encode()).hexdigest() + '.mp4')
+                try:
+                    if not (dst.exists() and valid_clip(dst)):
+                        tmp = dst.with_name(f'{dst.stem}.{os.getpid()}.{ordinal}.part.mp4')
+                        download(candidate, tmp, deadline)
+                        tmp.replace(dst)
+                except Exception:
+                    continue
+                return dst, (f"Illustrative stock footage by {candidate['creator'] or 'a contributor'} on "
+                             f"{provider.title()}: {candidate['source_page']} | {candidate['license_url']} "
+                             f"(not case evidence)")
+    return None
 
 
 def reviewed_clip(script: dict, index: int, root: Path | None = None) -> tuple[Path, str] | None:

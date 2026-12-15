@@ -1,12 +1,25 @@
 # Future Uriel photo rendering
 
-## Moving stock footage (video-first, review-required)
+## Moving stock footage (automatic, subject-matched)
 
-Uriel now prefers a reviewed stock MP4 for the exact narration sentence over a
-still photo. Unavailable or unreviewed clips retain the existing subject-matched
-photo path; missing subject photos still hold a render. No scheduled search,
-paid provider, AI illustration or unrelated-video substitution is introduced.
-MAKOKOGW, Pip & Pop, existing ready videos and posting windows are unchanged.
+Uriel now shows moving stock footage for each narration sentence whenever a free
+provider has a clip whose own labels contain every word of the scene subject
+(the same strict rule as photos, including same-subject `alternates`).
+`stock_video.auto` in `config.json` turns this on; `budget_seconds` (90) caps the
+whole footage search. HD landscape footage (720 px or taller) is accepted and
+centre-cropped to full-screen 9:16; portrait clips are preferred when present.
+Repeated subjects rotate through different clips. Any miss, quota error, slow
+download or missing key keeps the matched photo for that sentence, so footage
+can never hold a Short. A hash-reviewed clip in `content/stock-video/` still
+wins over an automatic one. Clips and searches are cached between runs.
+
+Automatic matching relies on provider labels: it cannot prove a clip explains
+the sentence, and nobody watches the clip before posting. Descriptions credit
+each clip and say it is illustrative, not case evidence. Watch new uploads and
+add a reviewed clip (below) or narrow the query in `visual_plan.py` where a
+match is weak. MAKOKOGW, Pip & Pop, ready videos and posting windows are unchanged.
+
+### Optional manual review of a specific scene
 
 Shortlist one scene explicitly, using the existing free provider keys:
 
@@ -25,7 +38,7 @@ python -m channels.uriel.stock_video --script u-043 --scene 2 --out out/u-043-sc
 
 This searches only one concrete subject on Pexels/Pixabay, caches responses for
 24 hours, downloads at most two candidates per provider (40 MB each), and writes
-an **unapproved** `review.json`. It only accepts portrait live-action footage
+an **unapproved** `review.json`. It only accepts live-action footage
 with matching subject metadata. A search rank or matching tags cannot prove that
 a clip explains a mechanism; watch the entire candidate against the sentence.
 
