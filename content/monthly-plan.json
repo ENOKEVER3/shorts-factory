@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:28:14.783690+00:00",
+  "generated_at": "2026-12-15T01:37:26.699130+00:00",
   "start_date": "2026-12-14",
   "end_date": "2027-01-12",
   "items": [
@@ -12,7 +12,7 @@
       "theme": "space",
       "ending": "Earth feels enormous because we have never lived anywhere bigger.",
       "ending_type": "payoff",
-      "status": "ready"
+      "status": "published"
     },
     {
       "date": "2026-12-14",
@@ -34,7 +34,7 @@
       "theme": "space",
       "ending": "Somewhere out there, a frozen world has never seen a sunrise.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-15",

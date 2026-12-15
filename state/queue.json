@@ -340,6 +340,200 @@
         ],
         "_production_seconds": 38.63
       }
+    },
+    {
+      "script_id": "e-006-rogue-planets",
+      "run_id": "49439576717",
+      "created_at": "2026-12-15T01:37:26+00:00",
+      "script": {
+        "id": "e-006-rogue-planets",
+        "kind": "explainer",
+        "title": "Why billions of planets drift through space without a sun",
+        "theme": "space",
+        "sentences": [
+          "Some planets have no sun at all, and drift through the dark between stars.",
+          "They likely formed around a star and were flung out by gravitational tugs from larger neighbours.",
+          "Without starlight, they are nearly impossible to see directly.",
+          "Astronomers catch them when they pass in front of a distant star, briefly bending and brightening its light.",
+          "Surveys suggest the Milky Way may hold billions of these wanderers, possibly more than there are stars.",
+          "A large one could keep warmth deep inside from leftover formation heat and radioactive decay.",
+          "NASA's Nancy Grace Roman Space Telescope is designed to count many more of them.",
+          "Unlike a moon seen beside a bright planet, a rogue world supplies almost no visible light of its own.",
+          "Somewhere out there, a frozen world has never seen a sunrise."
+        ],
+        "photos": [
+          {
+            "source": "nasa",
+            "query": "rogue planet illustration"
+          },
+          {
+            "source": "nasa",
+            "query": "planetary system formation"
+          },
+          {
+            "source": "nasa",
+            "query": "dark starfield"
+          },
+          {
+            "source": "nasa",
+            "query": "gravitational lensing"
+          },
+          {
+            "source": "nasa",
+            "query": "milky way galaxy"
+          },
+          {
+            "source": "nasa",
+            "query": "planet interior"
+          },
+          {
+            "source": "nasa",
+            "query": "nancy grace roman space telescope"
+          },
+          {
+            "source": "nasa",
+            "query": "nancy grace roman space telescope"
+          },
+          {
+            "source": "nasa",
+            "query": "dark planet starfield"
+          }
+        ],
+        "visuals": [
+          "Official NASA imagery: rogue planet illustration. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: planetary system formation. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: dark starfield. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: gravitational lensing. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: milky way galaxy. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: planet interior. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: nancy grace roman space telescope. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: nancy grace roman space telescope. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: dark planet starfield. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+        ],
+        "tags": [
+          "why billions of planets drift through space without a sun",
+          "rogue planets",
+          "free floating planet",
+          "nasa roman",
+          "rogue planets explained"
+        ],
+        "fact_sources": [
+          {
+            "url": "https://science.nasa.gov/exoplanets/",
+            "supports": "Topic background; narration distinguishes estimates, hypotheses and measured facts."
+          }
+        ],
+        "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
+        "narrative_style": "cause_effect_4beat",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "problem",
+            "sentence_indices": [
+              1
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "beat": "payoff",
+            "sentence_indices": [
+              8
+            ]
+          }
+        ],
+        "editorial_batch": "earth-mysteries-50",
+        "duration_target_seconds": 52.5,
+        "duration_target_range_seconds": [
+          50,
+          55
+        ],
+        "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+        "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+        "_sources": [
+          "nearest real picture held",
+          "nearest real picture held",
+          "nearest real picture held",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "nearest real picture held",
+          "licensed photo (still, animated)",
+          "matching real picture held",
+          "nearest real picture held"
+        ],
+        "_credits": [
+          "\"Gravitational Lensing Graphic\" - NASA (public domain)",
+          "\"Tracing the growth of Milky Way-like galaxies\" - NASA (public domain)",
+          "\"Dr. Nancy Grace Roman visits James Webb Space Telescope (JWST) a\" - NASA (public domain)"
+        ],
+        "_photo_queries": [
+          {
+            "source": "nasa",
+            "query": "rogue planet illustration"
+          },
+          {
+            "source": "nasa",
+            "query": "planetary system formation"
+          },
+          {
+            "source": "nasa",
+            "query": "dark starfield"
+          },
+          {
+            "source": "nasa",
+            "query": "gravitational lensing"
+          },
+          {
+            "source": "nasa",
+            "query": "milky way galaxy"
+          },
+          {
+            "source": "nasa",
+            "query": "planet interior"
+          },
+          {
+            "source": "nasa",
+            "query": "nancy grace roman space telescope"
+          },
+          {
+            "source": "nasa",
+            "query": "nancy grace roman space telescope"
+          },
+          {
+            "source": "nasa",
+            "query": "dark planet starfield"
+          }
+        ],
+        "_photo_seconds": 1.65,
+        "_voice": "kokoro",
+        "_narration_seconds": 50.27210884353741,
+        "_duration": 51.07210884353741,
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 44.62
+      }
     }
   ]
 }
