@@ -60,7 +60,7 @@ def _valid(s: dict) -> bool:
         and isinstance(s.get("sentences"), list)
         and 5 <= len(s["sentences"]) <= 11
         and all(isinstance(x, str) and 3 <= len(x) <= 220 for x in s["sentences"])
-        and 60 <= len(" ".join(s["sentences"]).split()) <= 150
+        and 60 <= len(" ".join(s["sentences"]).split()) <= 160  # about 55 seconds of narration
     )
 
 

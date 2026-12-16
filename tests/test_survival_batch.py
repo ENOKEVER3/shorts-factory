@@ -25,7 +25,7 @@ class SurvivalBatchTest(unittest.TestCase):
                 self.assertEqual(s['theme'], 'curiosity')
                 self.assertEqual(s['editorial_batch'], 'everyday-survival')
                 self.assertEqual(s['duration_target_range_seconds'], [50, 55])
-                self.assertTrue(125 <= len(' '.join(s['sentences']).split()) <= 142)
+                self.assertTrue(140 <= len(' '.join(s['sentences']).split()) <= 160)  # first render: 138 words measured 47.6s
                 self.assertLessEqual(len(s['sentences'][0].split()), 20)
                 self.assertEqual(len(s['photos']), len(s['sentences']))
                 self.assertEqual(len(s['visuals']), len(s['sentences']))

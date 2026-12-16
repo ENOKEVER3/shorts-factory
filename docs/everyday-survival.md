@@ -8,7 +8,7 @@
 
 ## Timing, sound and pictures
 
-Scripts have 132–142 words in eight or nine lines for a 50–55 second editorial target. Runtime is measured from the synthesized narration, not guaranteed by word count; because the last line carries the safety step, a narration beyond the 58-second cap fails the render instead of being trimmed. The existing quiet cinematic bed (`music_volume` 0.16) and caption/quality gates apply unchanged. Each sentence has its own real-photo search; pictures are illustrative context, not a record of a specific incident, and nobody has reviewed the retrieved images in advance.
+Scripts have 140–160 words in eight or nine lines for a 50–55 second editorial target; the first render (138 words) measured 47.6 seconds, so the batch was lengthened and the bank's word cap raised from 150 to 160. Runtime is measured from the synthesized narration, not guaranteed by word count; because the last line carries the safety step, a narration beyond the 58-second cap fails the render instead of being trimmed. The existing quiet cinematic bed (`music_volume` 0.16) and caption/quality gates apply unchanged. Each sentence has its own real-photo search; pictures are illustrative context, not a record of a specific incident, and nobody has reviewed the retrieved images in advance.
 
 ## Safety review
 
