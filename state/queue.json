@@ -1,345 +1,6 @@
 {
   "items": [
     {
-      "script_id": "e-007-falling-into-jupiter",
-      "run_id": "49720888502",
-      "created_at": "2026-12-16T04:48:38+00:00",
-      "script": {
-        "id": "e-007-falling-into-jupiter",
-        "kind": "explainer",
-        "title": "What happens if you fall into Jupiter",
-        "theme": "space",
-        "sentences": [
-          "Jupiter has no surface to land on, so a probe falling in would just keep sinking.",
-          "First it would cross bands of ammonia clouds whipped by winds of hundreds of kilometres an hour.",
-          "Deeper down, the pressure and heat climb until the gas slowly thickens like a hot ocean.",
-          "In 1995, NASA's Galileo probe parachuted in and kept transmitting for about fifty-eight minutes before going silent.",
-          "Further in, hydrogen is squeezed so hard it is thought to become a liquid metal that conducts electricity.",
-          "That metallic layer likely drives Jupiter's magnetic field, the strongest of any planet in our solar system.",
-          "Any falling object would be crushed and melted long before reaching the planet's deep core.",
-          "You do not land on Jupiter; Jupiter slowly absorbs you."
-        ],
-        "photos": [
-          {
-            "source": "nasa",
-            "query": "jupiter juno"
-          },
-          {
-            "source": "nasa",
-            "query": "jupiter clouds juno"
-          },
-          {
-            "source": "nasa",
-            "query": "jupiter great red spot"
-          },
-          {
-            "source": "nasa",
-            "query": "galileo probe jupiter"
-          },
-          {
-            "source": "nasa",
-            "query": "jupiter interior"
-          },
-          {
-            "source": "nasa",
-            "query": "jupiter aurora"
-          },
-          {
-            "source": "nasa",
-            "query": "jupiter juno closeup"
-          },
-          {
-            "source": "nasa",
-            "query": "jupiter full disk"
-          }
-        ],
-        "visuals": [
-          "Official NASA imagery: jupiter juno. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-          "Official NASA imagery: jupiter clouds juno. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-          "Official NASA imagery: jupiter great red spot. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-          "Official NASA imagery: galileo probe jupiter. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-          "Official NASA imagery: jupiter interior. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-          "Official NASA imagery: jupiter aurora. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-          "Official NASA imagery: jupiter juno closeup. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-          "Official NASA imagery: jupiter full disk. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
-        ],
-        "tags": [
-          "what happens if you fall into jupiter",
-          "falling into jupiter",
-          "jupiter",
-          "gas giant",
-          "falling into jupiter explained"
-        ],
-        "fact_sources": [
-          {
-            "url": "https://science.nasa.gov/jupiter/facts/",
-            "supports": "Topic background; narration distinguishes estimates, hypotheses and measured facts."
-          }
-        ],
-        "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
-        "narrative_style": "cause_effect_4beat",
-        "story_beats": [
-          {
-            "beat": "hook",
-            "sentence_indices": [
-              0
-            ]
-          },
-          {
-            "beat": "problem",
-            "sentence_indices": [
-              1
-            ]
-          },
-          {
-            "beat": "mechanism",
-            "sentence_indices": [
-              2,
-              3,
-              4,
-              5,
-              6
-            ]
-          },
-          {
-            "beat": "payoff",
-            "sentence_indices": [
-              7
-            ]
-          }
-        ],
-        "editorial_batch": "earth-mysteries-50",
-        "duration_target_seconds": 52.5,
-        "duration_target_range_seconds": [
-          50,
-          55
-        ],
-        "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
-        "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
-        "_sources": [
-          "licensed photo (still, animated)",
-          "licensed photo (still, animated)",
-          "nearest real picture held",
-          "licensed photo (still, animated)",
-          "licensed photo (still, animated)",
-          "licensed photo (still, animated)",
-          "nearest real picture held",
-          "nearest real picture held"
-        ],
-        "_credits": [
-          "\"Juno Images Jupiter's Dark Side\" - NASA (public domain)",
-          "\"Intricate Clouds of Jupiter\" - NASA (public domain)",
-          "\"Labeled line drawing of Galileo spacecraft's atmospheric probe\" - NASA (public domain)",
-          "\"Jupiter Interior Graphic\" - NASA (public domain)",
-          "\"Hubble Captures Vivid Auroras in Jupiter’s Atmosphere\" - NASA (public domain)"
-        ],
-        "_photo_queries": [
-          {
-            "source": "nasa",
-            "query": "jupiter juno"
-          },
-          {
-            "source": "nasa",
-            "query": "jupiter clouds juno"
-          },
-          {
-            "source": "nasa",
-            "query": "jupiter great red spot"
-          },
-          {
-            "source": "nasa",
-            "query": "galileo probe jupiter"
-          },
-          {
-            "source": "nasa",
-            "query": "jupiter interior"
-          },
-          {
-            "source": "nasa",
-            "query": "jupiter aurora"
-          },
-          {
-            "source": "nasa",
-            "query": "jupiter juno closeup"
-          },
-          {
-            "source": "nasa",
-            "query": "jupiter full disk"
-          }
-        ],
-        "_photo_seconds": 1.18,
-        "_voice": "kokoro",
-        "_narration_seconds": 49.36405895691609,
-        "_duration": 50.16405895691609,
-        "_captions": "whisper word timing",
-        "_sound_cues": [
-          {
-            "effect": "whoosh",
-            "time": 0.05,
-            "word": "(hook)",
-            "sentence_index": 0,
-            "timing": "opening hook"
-          }
-        ],
-        "_production_seconds": 47.33
-      }
-    },
-    {
-      "script_id": "c-010-fast-charging-80",
-      "run_id": "49032320838",
-      "created_at": "2026-12-12T22:09:06+00:00",
-      "script": {
-        "id": "c-010-fast-charging-80",
-        "kind": "curiosity",
-        "title": "Why fast charging slows down after 80 percent",
-        "theme": "curiosity",
-        "sentences": [
-          "Your phone slows its charging near full on purpose, not because the cable suddenly got lazy.",
-          "Charging moves lithium ions between the battery electrodes, while the control system monitors voltage and temperature.",
-          "Earlier in charging, the cell can accept a relatively high current within its safety limits.",
-          "As the cell approaches its voltage limit, the charging current tapers rather than continuing at full speed.",
-          "Forcing them in fast would heat the battery and wear it out.",
-          "So the charger slows down to protect it.",
-          "Many phones now offer settings that stop around 80 percent to extend battery life."
-        ],
-        "visuals": [
-          "a phone battery icon racing up to 80 percent",
-          "glowing particles flowing into a battery cell",
-          "Real battery testing equipment; optional reviewed electrode illustration",
-          "Real battery testing equipment; optional reviewed electrode illustration",
-          "a hot glowing battery with a warning symbol",
-          "a charging cable plugged into a phone",
-          "a phone battery settings screen"
-        ],
-        "photos": [
-          {
-            "source": "stock",
-            "query": "phone charging"
-          },
-          {
-            "source": "stock",
-            "query": "battery cell"
-          },
-          {
-            "source": "stock",
-            "query": "battery charging laboratory"
-          },
-          {
-            "source": "stock",
-            "query": "battery charging laboratory"
-          },
-          {
-            "source": "stock",
-            "query": "battery"
-          },
-          {
-            "source": "stock",
-            "query": "charging cable"
-          },
-          {
-            "source": "stock",
-            "query": "smartphone settings"
-          }
-        ],
-        "tags": [
-          "battery",
-          "fast charging",
-          "smartphone",
-          "technology"
-        ],
-        "narrative_style": "cause_effect_4beat",
-        "story_beats": [
-          {
-            "beat": "hook",
-            "sentence_indices": [
-              0
-            ]
-          },
-          {
-            "beat": "problem",
-            "sentence_indices": [
-              1
-            ]
-          },
-          {
-            "beat": "mechanism",
-            "sentence_indices": [
-              2,
-              3,
-              4,
-              5
-            ]
-          },
-          {
-            "beat": "payoff",
-            "sentence_indices": [
-              6
-            ]
-          }
-        ],
-        "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim",
-        "_sources": [
-          "licensed photo (still, animated)",
-          "licensed photo (still, animated)",
-          "licensed photo (still, animated)",
-          "matching real picture held",
-          "nearest real picture held",
-          "licensed photo (still, animated)",
-          "licensed photo (still, animated)"
-        ],
-        "_credits": [
-          "Photo by Shiwa ID on Unsplash",
-          "Photo by Roberto Sorin on Unsplash",
-          "Image by Ralphs_Fotos on Pixabay",
-          "Photo by Homemade Media on Unsplash",
-          "Photo by Rami Al-zayat on Unsplash"
-        ],
-        "_photo_queries": [
-          {
-            "source": "stock",
-            "query": "phone charging"
-          },
-          {
-            "source": "stock",
-            "query": "battery cell"
-          },
-          {
-            "source": "stock",
-            "query": "battery charging laboratory"
-          },
-          {
-            "source": "stock",
-            "query": "battery charging laboratory"
-          },
-          {
-            "source": "stock",
-            "query": "battery"
-          },
-          {
-            "source": "stock",
-            "query": "charging cable"
-          },
-          {
-            "source": "stock",
-            "query": "smartphone settings"
-          }
-        ],
-        "_photo_seconds": 1.95,
-        "_voice": "kokoro",
-        "_captions": "whisper word timing",
-        "_sound_cues": [
-          {
-            "effect": "whoosh",
-            "time": 0.05,
-            "word": "(hook)",
-            "sentence_index": 0,
-            "timing": "opening hook"
-          }
-        ],
-        "_production_seconds": 38.63
-      }
-    },
-    {
       "script_id": "e-005-liver-regrows",
       "run_id": "49855951947",
       "created_at": "2026-12-16T17:14:51+00:00",
@@ -523,6 +184,161 @@
           }
         ],
         "_production_seconds": 56.09
+      }
+    },
+    {
+      "script_id": "c-010-fast-charging-80",
+      "run_id": "49032320838",
+      "created_at": "2026-12-12T22:09:06+00:00",
+      "script": {
+        "id": "c-010-fast-charging-80",
+        "kind": "curiosity",
+        "title": "Why fast charging slows down after 80 percent",
+        "theme": "curiosity",
+        "sentences": [
+          "Your phone slows its charging near full on purpose, not because the cable suddenly got lazy.",
+          "Charging moves lithium ions between the battery electrodes, while the control system monitors voltage and temperature.",
+          "Earlier in charging, the cell can accept a relatively high current within its safety limits.",
+          "As the cell approaches its voltage limit, the charging current tapers rather than continuing at full speed.",
+          "Forcing them in fast would heat the battery and wear it out.",
+          "So the charger slows down to protect it.",
+          "Many phones now offer settings that stop around 80 percent to extend battery life."
+        ],
+        "visuals": [
+          "a phone battery icon racing up to 80 percent",
+          "glowing particles flowing into a battery cell",
+          "Real battery testing equipment; optional reviewed electrode illustration",
+          "Real battery testing equipment; optional reviewed electrode illustration",
+          "a hot glowing battery with a warning symbol",
+          "a charging cable plugged into a phone",
+          "a phone battery settings screen"
+        ],
+        "photos": [
+          {
+            "source": "stock",
+            "query": "phone charging"
+          },
+          {
+            "source": "stock",
+            "query": "battery cell"
+          },
+          {
+            "source": "stock",
+            "query": "battery charging laboratory"
+          },
+          {
+            "source": "stock",
+            "query": "battery charging laboratory"
+          },
+          {
+            "source": "stock",
+            "query": "battery"
+          },
+          {
+            "source": "stock",
+            "query": "charging cable"
+          },
+          {
+            "source": "stock",
+            "query": "smartphone settings"
+          }
+        ],
+        "tags": [
+          "battery",
+          "fast charging",
+          "smartphone",
+          "technology"
+        ],
+        "narrative_style": "cause_effect_4beat",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "problem",
+            "sentence_indices": [
+              1
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "beat": "payoff",
+            "sentence_indices": [
+              6
+            ]
+          }
+        ],
+        "editorial_revision": "Original curiosity/cause-effect rewrite; no creator copying or measured ranking claim",
+        "_sources": [
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "matching real picture held",
+          "nearest real picture held",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)"
+        ],
+        "_credits": [
+          "Photo by Shiwa ID on Unsplash",
+          "Photo by Roberto Sorin on Unsplash",
+          "Image by Ralphs_Fotos on Pixabay",
+          "Photo by Homemade Media on Unsplash",
+          "Photo by Rami Al-zayat on Unsplash"
+        ],
+        "_photo_queries": [
+          {
+            "source": "stock",
+            "query": "phone charging"
+          },
+          {
+            "source": "stock",
+            "query": "battery cell"
+          },
+          {
+            "source": "stock",
+            "query": "battery charging laboratory"
+          },
+          {
+            "source": "stock",
+            "query": "battery charging laboratory"
+          },
+          {
+            "source": "stock",
+            "query": "battery"
+          },
+          {
+            "source": "stock",
+            "query": "charging cable"
+          },
+          {
+            "source": "stock",
+            "query": "smartphone settings"
+          }
+        ],
+        "_photo_seconds": 1.95,
+        "_voice": "kokoro",
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 38.63
       }
     }
   ]
