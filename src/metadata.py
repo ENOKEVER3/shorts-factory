@@ -62,6 +62,9 @@ def hashtags(script: dict) -> list[str]:
             if re.search(pattern, text, re.IGNORECASE) and tag not in selected:
                 selected.append(tag)
     crime = script.get("theme") in CRIME_THEMES
+    if script.get("kind") == "survival":
+        # Everyday survival stories: topic words like "escape" or "cable" must not pull crime or tech tags.
+        selected = ["#SurvivalTips", "#SafetyTips"]
     theme = THEMES.get(script.get("theme"), "#TrueCrime" if crime else "#Science")
     if crime:
         selected = [t for t in selected if "Science" not in t]

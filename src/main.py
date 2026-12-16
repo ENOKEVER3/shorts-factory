@@ -114,13 +114,13 @@ def produce(s: dict, index: int, cfg: dict) -> Path:
         raise
     s["_voice"] = engine
     v = cfg["video"]
-    if s.get('editorial_batch') == 'earth-mysteries-50' and timeline[-1][1] + 0.8 > v['max_seconds']:
+    if s.get('editorial_batch') in content.COMPLETE_STORY_BATCHES and timeline[-1][1] + 0.8 > v['max_seconds']:
         photo_pool.shutdown(wait=True, cancel_futures=True)
         raise ValueError('Narration exceeds the complete-story limit; revise the script, never cut off its ending.')
     if timeline[-1][1] > v["max_seconds"]:
         log("Warning: narration longer than max_seconds; video will be trimmed")
     total = min(timeline[-1][1] + 0.8, float(v["max_seconds"]))
-    if s.get('editorial_batch') == 'earth-mysteries-50':
+    if s.get('editorial_batch') in content.COMPLETE_STORY_BATCHES:
         s['_narration_seconds'] = timeline[-1][1]
         s['_duration'] = total
         log(f'Measured complete-story duration: {total:.2f}s; editorial target 50–55s.')

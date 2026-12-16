@@ -9,7 +9,8 @@ from unittest.mock import patch
 from src import content, main, plan, queue
 ROOT = Path(__file__).resolve().parents[1]
 CFG = json.loads((ROOT/'config.json').read_text())
-FIRST = 'e-001-ten-billion-people'
+FIRST = CFG['priority_script_ids'][0]  # owner's current first priority
+FLAGSHIP_FIRST = 'e-001-ten-billion-people'
 
 class FlagshipPriorityTest(unittest.TestCase):
     def test_fifty_distinct_natural_stories_have_complete_visual_plans(self):
@@ -17,7 +18,9 @@ class FlagshipPriorityTest(unittest.TestCase):
         self.assertEqual(len(rows),50)
         self.assertEqual(len({s['id'] for s in rows}),50)
         self.assertEqual(len({s['title'] for s in rows}),50)
-        self.assertEqual(set(CFG['priority_script_ids']),{s['id'] for s in rows})
+        self.assertLessEqual({s['id'] for s in rows},set(CFG['priority_script_ids']))
+        order=[i for i in CFG['priority_script_ids'] if i.startswith('e-')]
+        self.assertEqual(order[0],FLAGSHIP_FIRST)
         for s in rows:
             with self.subTest(script=s['id']):
                 self.assertTrue(content._valid(s))

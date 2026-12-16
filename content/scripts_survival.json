@@ -1,0 +1,2269 @@
+[
+ {
+  "id": "sv-001-sinking-car-door",
+  "kind": "survival",
+  "title": "Why you cannot open the door of a sinking car",
+  "theme": "curiosity",
+  "sentences": [
+   "If your car plunges into water, the door you reach for first is the one thing that will not open.",
+   "Water outside presses on that door with hundreds of pounds of force.",
+   "Many people wait for the cabin to fill, but by then they are holding their last breath.",
+   "A car usually floats for somewhere between thirty seconds and two minutes, and that short window is your real escape.",
+   "So forget the door and forget the phone: unbuckle your seat belt, then open or break a side window straight away.",
+   "Side windows are usually tempered glass that a small rescue tool can shatter; the windshield is far tougher.",
+   "Help children out first, oldest before youngest, then climb out through the window yourself.",
+   "In a sinking car the door is a trap, and the window is the way out."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "car underwater"
+   },
+   {
+    "source": "stock",
+    "query": "car door water"
+   },
+   {
+    "source": "stock",
+    "query": "flooded car interior"
+   },
+   {
+    "source": "stock",
+    "query": "car floating river"
+   },
+   {
+    "source": "stock",
+    "query": "seat belt buckle"
+   },
+   {
+    "source": "stock",
+    "query": "car side window"
+   },
+   {
+    "source": "stock",
+    "query": "rescue swimmer"
+   },
+   {
+    "source": "stock",
+    "query": "car window open"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: car underwater. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car door water. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: flooded car interior. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car floating river. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: seat belt buckle. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car side window. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: rescue swimmer. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car window open. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why you cannot open the door of a sinking car",
+   "sinking car escape",
+   "car in water",
+   "how to escape a sinking car",
+   "sinking car escape explained"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.weather.gov/safety/flood-turn-around-dont-drown",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established road-safety and emergency guidance; figures are approximate and vary by vehicle, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     7
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+ },
+ {
+  "id": "sv-002-brakes-fail-downhill",
+  "kind": "survival",
+  "title": "What to do if your brakes fail going downhill",
+  "theme": "curiosity",
+  "sentences": [
+   "Your foot hits the brake on a long downhill road, and the pedal sinks straight to the floor.",
+   "Most people stamp harder or yank the handbrake, and at speed that can spin the car.",
+   "Brakes usually fail from lost fluid pressure or from overheating.",
+   "First pump the pedal quickly several times, because that can rebuild enough pressure to slow you.",
+   "Then shift down one gear at a time, so the engine itself drags the speed lower.",
+   "Apply the parking brake slowly and steadily, and release it a little if the back of the car starts to slide.",
+   "Keep the engine running, switch on your hazard lights, and aim for an uphill escape lane or an open shoulder.",
+   "When the brakes fail, the car can still be slowed, but only by a driver who stays calm."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "brake pedal"
+   },
+   {
+    "source": "stock",
+    "query": "mountain road car"
+   },
+   {
+    "source": "stock",
+    "query": "brake disc"
+   },
+   {
+    "source": "stock",
+    "query": "driver foot pedal"
+   },
+   {
+    "source": "stock",
+    "query": "gear shift"
+   },
+   {
+    "source": "stock",
+    "query": "handbrake"
+   },
+   {
+    "source": "stock",
+    "query": "runaway truck ramp"
+   },
+   {
+    "source": "stock",
+    "query": "steering wheel hands"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: brake pedal. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: mountain road car. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: brake disc. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: driver foot pedal. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: gear shift. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: handbrake. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: runaway truck ramp. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: steering wheel hands. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "what to do if your brakes fail going downhill",
+   "brake failure",
+   "brakes fail what to do",
+   "downhill driving",
+   "brake failure explained"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Brake_fade",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established road-safety and emergency guidance; figures are approximate and vary by vehicle, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     7
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+ },
+ {
+  "id": "sv-003-hydroplaning",
+  "kind": "survival",
+  "title": "Why braking makes hydroplaning worse",
+  "theme": "curiosity",
+  "sentences": [
+   "On a wet highway your steering suddenly goes light, as if the car were floating.",
+   "It is: the tires are riding on a thin film of water instead of the road, and that is hydroplaning.",
+   "Tire grooves pump water aside, but with enough speed and standing water they cannot keep up.",
+   "It can begin at around thirty-five miles an hour, and worn or underinflated tires let go even sooner.",
+   "Slamming the brakes or jerking the wheel is the instinct, and it is what spins the car once the grip returns.",
+   "Instead, ease your foot off the accelerator and keep the wheel pointed gently where you want to go.",
+   "Within a second or two the tires cut back down to the pavement and control comes back.",
+   "In heavy rain, slow down and switch off cruise control: the cure is patience, not brakes."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "wet highway rain"
+   },
+   {
+    "source": "stock",
+    "query": "car tire water"
+   },
+   {
+    "source": "stock",
+    "query": "tire tread"
+   },
+   {
+    "source": "stock",
+    "query": "worn tire"
+   },
+   {
+    "source": "stock",
+    "query": "car rain spray"
+   },
+   {
+    "source": "stock",
+    "query": "steering wheel rain"
+   },
+   {
+    "source": "stock",
+    "query": "wet road"
+   },
+   {
+    "source": "stock",
+    "query": "rain windshield driving"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: wet highway rain. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car tire water. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: tire tread. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: worn tire. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car rain spray. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: steering wheel rain. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: wet road. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: rain windshield driving. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why braking makes hydroplaning worse",
+   "hydroplaning",
+   "driving in rain",
+   "aquaplaning",
+   "hydroplaning explained"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Aquaplaning",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established road-safety and emergency guidance; figures are approximate and vary by vehicle, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     7
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+ },
+ {
+  "id": "sv-004-stalled-on-train-tracks",
+  "kind": "survival",
+  "title": "Why you should run toward the train if your car stalls on the tracks",
+  "theme": "curiosity",
+  "sentences": [
+   "If your car stalls on a railway crossing, the safest direction to run is toward the oncoming train.",
+   "It sounds backwards, and most people sprint straight down the track, away from it.",
+   "But a freight train can need a mile or more to stop, so it is going to hit the car.",
+   "The impact throws metal and glass forward, in the same direction the train is travelling.",
+   "So get everyone out, leave everything, and move away from the rails at an angle, toward the direction the train is coming from.",
+   "That takes you clear of the track and behind the flying wreckage.",
+   "If no train is in sight, call the number on the blue emergency sign at the crossing so trains can be warned.",
+   "A car can be replaced, and the debris always travels with the train."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "railroad crossing"
+   },
+   {
+    "source": "stock",
+    "query": "railway tracks"
+   },
+   {
+    "source": "stock",
+    "query": "freight train"
+   },
+   {
+    "source": "stock",
+    "query": "train locomotive"
+   },
+   {
+    "source": "stock",
+    "query": "railroad crossing car"
+   },
+   {
+    "source": "stock",
+    "query": "train tracks gravel"
+   },
+   {
+    "source": "stock",
+    "query": "railroad crossing sign"
+   },
+   {
+    "source": "stock",
+    "query": "train passing crossing"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: railroad crossing. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: railway tracks. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: freight train. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: train locomotive. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: railroad crossing car. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: train tracks gravel. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: railroad crossing sign. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: train passing crossing. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why you should run toward the train if your car stalls on the tracks",
+   "car stuck on train tracks",
+   "railroad crossing safety",
+   "train crossing",
+   "car stuck on train tracks explained"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://oli.org/",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established road-safety and emergency guidance; figures are approximate and vary by vehicle, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     7
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+ },
+ {
+  "id": "sv-005-flooded-road",
+  "kind": "survival",
+  "title": "Why one foot of water can float your car",
+  "theme": "curiosity",
+  "sentences": [
+   "It takes only one foot of moving water to carry a small car off the road.",
+   "Drivers trust the weight of the vehicle, but water only has to lift it slightly to take control.",
+   "Every foot the water rises pushes up on the car with roughly fifteen hundred pounds of buoyant force.",
+   "Once the tires lose their grip on the road, the current steers, and two feet of rushing water can sweep away most SUVs and pickups.",
+   "You also cannot see what is under the surface, and the road itself may already be washed out.",
+   "In the United States, more than half of flood drownings happen in vehicles.",
+   "If water covers the road, stop and turn around, even if the car ahead made it through.",
+   "A detour costs minutes, and floodwater does not care how heavy your car is."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "flooded road"
+   },
+   {
+    "source": "stock",
+    "query": "car driving flood"
+   },
+   {
+    "source": "stock",
+    "query": "flood water car"
+   },
+   {
+    "source": "stock",
+    "query": "flooded street truck"
+   },
+   {
+    "source": "stock",
+    "query": "road washed out"
+   },
+   {
+    "source": "stock",
+    "query": "flood rescue"
+   },
+   {
+    "source": "stock",
+    "query": "road closed flood"
+   },
+   {
+    "source": "stock",
+    "query": "flooded highway"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: flooded road. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car driving flood. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: flood water car. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: flooded street truck. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: road washed out. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: flood rescue. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: road closed flood. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: flooded highway. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why one foot of water can float your car",
+   "driving through flood water",
+   "flooded road",
+   "turn around dont drown",
+   "driving through flood water explained"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.weather.gov/safety/flood-turn-around-dont-drown",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established road-safety and emergency guidance; figures are approximate and vary by vehicle, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     7
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+ },
+ {
+  "id": "sv-006-elevator-cable-snaps",
+  "kind": "survival",
+  "title": "What really happens if an elevator cable snaps",
+  "theme": "curiosity",
+  "sentences": [
+   "In the movies, one snapped cable sends the elevator plunging to the basement.",
+   "In real life that almost never happens, and jumping would not save you anyway.",
+   "A passenger elevator hangs from several steel ropes, and each one alone is strong enough to hold the full car.",
+   "If the car moves too fast, a governor trips safety brakes that clamp onto the guide rails, an idea Elisha Otis demonstrated in the eighteen fifties.",
+   "As for the jump, you fall as fast as the car, and your legs can cancel only a tiny fraction of that speed.",
+   "Most serious elevator injuries involve doors, gaps and people climbing out, not falling cars.",
+   "If a car ever jolts, stay low and hold the handrail.",
+   "The cable is the part people fear, but the brakes are the part that matters."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "elevator interior"
+   },
+   {
+    "source": "stock",
+    "query": "elevator buttons"
+   },
+   {
+    "source": "stock",
+    "query": "elevator cables"
+   },
+   {
+    "source": "stock",
+    "query": "elevator shaft"
+   },
+   {
+    "source": "stock",
+    "query": "person jumping"
+   },
+   {
+    "source": "stock",
+    "query": "elevator doors"
+   },
+   {
+    "source": "stock",
+    "query": "elevator handrail"
+   },
+   {
+    "source": "stock",
+    "query": "elevator machinery"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: elevator interior. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: elevator buttons. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: elevator cables. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: elevator shaft. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person jumping. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: elevator doors. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: elevator handrail. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: elevator machinery. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "what really happens if an elevator cable snaps",
+   "elevator cable snap",
+   "elevator safety",
+   "falling elevator",
+   "elevator cable snap explained"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Elevator",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established road-safety and emergency guidance; figures are approximate and vary by vehicle, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     7
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+ },
+ {
+  "id": "sv-007-stuck-elevator",
+  "kind": "survival",
+  "title": "Why you should never climb out of a stuck elevator",
+  "theme": "curiosity",
+  "sentences": [
+   "The elevator stops between floors, the doors open a crack, and the hallway floor is at chest height.",
+   "Climbing out feels like the obvious move, and it is how people are killed in stuck elevators.",
+   "The car can start moving again without warning while you are halfway through the gap.",
+   "Below that gap is the open shaft, and a slip sends you under the car instead of onto the landing.",
+   "Staying inside is far safer: elevator cars are not airtight, so you will not run out of air.",
+   "Press the alarm button, use the emergency phone or your own, and say which floor you are near.",
+   "Then sit away from the doors and wait for technicians or firefighters, who secure the car first.",
+   "A stuck elevator is uncomfortable, but the only dangerous part is the exit you make yourself."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "elevator doors"
+   },
+   {
+    "source": "stock",
+    "query": "elevator interior"
+   },
+   {
+    "source": "stock",
+    "query": "elevator doors open"
+   },
+   {
+    "source": "stock",
+    "query": "elevator shaft"
+   },
+   {
+    "source": "stock",
+    "query": "elevator ceiling"
+   },
+   {
+    "source": "stock",
+    "query": "elevator emergency button"
+   },
+   {
+    "source": "stock",
+    "query": "firefighters building"
+   },
+   {
+    "source": "stock",
+    "query": "elevator lobby"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: elevator doors. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: elevator interior. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: elevator doors open. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: elevator shaft. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: elevator ceiling. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: elevator emergency button. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: firefighters building. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: elevator lobby. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why you should never climb out of a stuck elevator",
+   "stuck in an elevator",
+   "elevator safety",
+   "trapped in elevator",
+   "stuck in an elevator explained"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Elevator",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established road-safety and emergency guidance; figures are approximate and vary by vehicle, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     7
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+ },
+ {
+  "id": "sv-008-sleeping-in-running-car",
+  "kind": "survival",
+  "title": "Why sleeping in a running car can kill you",
+  "theme": "curiosity",
+  "sentences": [
+   "Falling asleep in a parked car with the engine running can kill you without ever waking you.",
+   "The danger is carbon monoxide, a gas in exhaust that has no colour, no smell and no taste.",
+   "In a closed garage, beside a wall or snowbank, or with a leaking exhaust, that gas can seep into the cabin.",
+   "Your red blood cells grab carbon monoxide over two hundred times more readily than oxygen, crowding the oxygen out.",
+   "The early signs are headache, dizziness and sleepiness, which a tired driver easily mistakes for needing a nap.",
+   "A sleeping person feels none of it.",
+   "If you must rest, switch the engine off, park in the open air and use blankets instead of the heater.",
+   "Never run an engine inside a garage, even with the door open."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "person sleeping in car"
+   },
+   {
+    "source": "stock",
+    "query": "car exhaust pipe"
+   },
+   {
+    "source": "stock",
+    "query": "car in garage"
+   },
+   {
+    "source": "stock",
+    "query": "red blood cells"
+   },
+   {
+    "source": "stock",
+    "query": "tired driver"
+   },
+   {
+    "source": "stock",
+    "query": "car parked night"
+   },
+   {
+    "source": "stock",
+    "query": "blanket car"
+   },
+   {
+    "source": "stock",
+    "query": "garage door"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: person sleeping in car. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car exhaust pipe. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car in garage. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: red blood cells. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: tired driver. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car parked night. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: blanket car. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: garage door. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why sleeping in a running car can kill you",
+   "carbon monoxide in car",
+   "sleeping in car",
+   "carbon monoxide poisoning",
+   "carbon monoxide in car explained"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established road-safety and emergency guidance; figures are approximate and vary by vehicle, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     7
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+ },
+ {
+  "id": "sv-009-tire-blowout",
+  "kind": "survival",
+  "title": "Why you should not brake during a tire blowout",
+  "theme": "curiosity",
+  "sentences": [
+   "A tire bursts at seventy miles an hour with a bang, and the car lurches hard to one side.",
+   "Every instinct says to stamp on the brake, and that is the move that causes spins and rollovers.",
+   "A blown tire drags like an anchor on one corner, so the car pulls toward it.",
+   "Hard braking makes that uneven drag far stronger, while a sharp steering correction can tip a tall vehicle.",
+   "Instead, grip the wheel firmly with both hands and keep the car pointing straight down your lane.",
+   "Hold the accelerator steady for a moment, then ease off gradually and let the flat tire slow you down.",
+   "Only at low speed should you brake gently, signal and roll onto the shoulder.",
+   "Most blowouts begin with low pressure, so a monthly tire check prevents the bang in the first place."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "flat tire highway"
+   },
+   {
+    "source": "stock",
+    "query": "car braking"
+   },
+   {
+    "source": "stock",
+    "query": "burst tire"
+   },
+   {
+    "source": "stock",
+    "query": "shredded tire road"
+   },
+   {
+    "source": "stock",
+    "query": "hands steering wheel"
+   },
+   {
+    "source": "stock",
+    "query": "highway driving"
+   },
+   {
+    "source": "stock",
+    "query": "car road shoulder"
+   },
+   {
+    "source": "stock",
+    "query": "tire pressure gauge"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: flat tire highway. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car braking. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: burst tire. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: shredded tire road. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hands steering wheel. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: highway driving. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car road shoulder. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: tire pressure gauge. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why you should not brake during a tire blowout",
+   "tire blowout",
+   "tire blowout what to do",
+   "highway driving safety",
+   "tire blowout explained"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.nhtsa.gov/equipment/tires",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established road-safety and emergency guidance; figures are approximate and vary by vehicle, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     7
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+ },
+ {
+  "id": "sv-010-hood-flies-open",
+  "kind": "survival",
+  "title": "What to do if your hood flies open while driving",
+  "theme": "curiosity",
+  "sentences": [
+   "At highway speed your hood snaps upward and slams against the windshield, and the road ahead disappears.",
+   "Panic braking is the natural reaction, and it invites the traffic behind to hit you.",
+   "It usually happens because the hood was not fully latched, and rushing air lifts it like a sail.",
+   "You are not completely blind: there is normally a gap between the dashboard and the raised hood.",
+   "Lean down and look through that gap, or lean toward the side window and use the lane lines to stay straight.",
+   "Switch on your hazard lights, ease off the accelerator, and slow down smoothly instead of suddenly.",
+   "Check your mirrors, move to the shoulder, and stop well away from traffic.",
+   "After any work under the hood, press it shut and tug it upward, because a half-closed latch is how this starts."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "car hood open"
+   },
+   {
+    "source": "stock",
+    "query": "highway traffic"
+   },
+   {
+    "source": "stock",
+    "query": "car hood latch"
+   },
+   {
+    "source": "stock",
+    "query": "car dashboard windshield"
+   },
+   {
+    "source": "stock",
+    "query": "car side window road"
+   },
+   {
+    "source": "stock",
+    "query": "hazard lights car"
+   },
+   {
+    "source": "stock",
+    "query": "car road shoulder"
+   },
+   {
+    "source": "stock",
+    "query": "mechanic closing hood"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: car hood open. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: highway traffic. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car hood latch. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car dashboard windshield. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car side window road. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hazard lights car. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car road shoulder. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: mechanic closing hood. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "what to do if your hood flies open while driving",
+   "car hood flies open",
+   "driving emergency",
+   "hood latch",
+   "car hood flies open explained"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.nhtsa.gov/road-safety",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established road-safety and emergency guidance; figures are approximate and vary by vehicle, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     7
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+ },
+ {
+  "id": "sv-011-truck-blind-spots",
+  "kind": "survival",
+  "title": "Why you should never linger beside a big truck",
+  "theme": "curiosity",
+  "sentences": [
+   "If you cannot see a truck driver's face in the mirror, that driver cannot see you at all.",
+   "Many people cruise beside a big rig or close behind it, assuming the high cab sees everything.",
+   "A large truck has blind spots on all four sides, reaching about twenty feet in front and thirty feet behind.",
+   "The left blind spot covers one lane, and the right one stretches across two.",
+   "A loaded truck at highway speed can need nearly two football fields to stop.",
+   "So pass on the left, pass promptly, and pull back in only when you can see the whole truck in your mirror.",
+   "Never squeeze past on the right of a truck that is signalling a turn, because it swings wide first.",
+   "Around a truck, the safest place is wherever the driver can actually see you."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "truck mirror"
+   },
+   {
+    "source": "stock",
+    "query": "truck highway"
+   },
+   {
+    "source": "stock",
+    "query": "semi truck"
+   },
+   {
+    "source": "stock",
+    "query": "truck highway lanes"
+   },
+   {
+    "source": "stock",
+    "query": "truck braking"
+   },
+   {
+    "source": "stock",
+    "query": "car overtaking truck"
+   },
+   {
+    "source": "stock",
+    "query": "truck turning"
+   },
+   {
+    "source": "stock",
+    "query": "truck driver cab"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: truck mirror. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: truck highway. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: semi truck. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: truck highway lanes. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: truck braking. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car overtaking truck. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: truck turning. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: truck driver cab. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why you should never linger beside a big truck",
+   "truck blind spots",
+   "driving near trucks",
+   "semi truck no zone",
+   "truck blind spots explained"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.fmcsa.dot.gov/ourroads/tips-driving-safely-around-large-trucks-or-buses",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established road-safety and emergency guidance; figures are approximate and vary by vehicle, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     7
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+ },
+ {
+  "id": "sv-012-escalator-trap",
+  "kind": "survival",
+  "title": "How an escalator can trap a shoe",
+  "theme": "curiosity",
+  "sentences": [
+   "An escalator looks harmless, yet thousands of people are hurt on them every year.",
+   "Most riders stand at the edge, letting soft shoes, loose laces or long hems brush the side panel.",
+   "The steps are moving but the side walls are not, so anything soft pressed into that gap can be dragged in.",
+   "The same thing can happen at the top and bottom, where the steps slide under a metal comb plate.",
+   "Soft foam shoes on small children are a common culprit.",
+   "So stand in the middle of the step, hold the handrail, and step clearly over the comb at the end.",
+   "Tie loose laces, hold children by the hand, and never let them sit or play on the steps.",
+   "If something does get caught, press the red emergency stop button at the top or bottom of the escalator."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "escalator"
+   },
+   {
+    "source": "stock",
+    "query": "shoes escalator"
+   },
+   {
+    "source": "stock",
+    "query": "escalator steps"
+   },
+   {
+    "source": "stock",
+    "query": "escalator top"
+   },
+   {
+    "source": "stock",
+    "query": "child shoes"
+   },
+   {
+    "source": "stock",
+    "query": "escalator handrail"
+   },
+   {
+    "source": "stock",
+    "query": "child holding hand"
+   },
+   {
+    "source": "stock",
+    "query": "escalator mall"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: escalator. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: shoes escalator. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: escalator steps. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: escalator top. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: child shoes. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: escalator handrail. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: child holding hand. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: escalator mall. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "how an escalator can trap a shoe",
+   "escalator safety",
+   "escalator accident",
+   "escalator shoe",
+   "escalator safety explained"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Escalator",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established road-safety and emergency guidance; figures are approximate and vary by vehicle, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     7
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+ },
+ {
+  "id": "sv-013-subway-tracks",
+  "kind": "survival",
+  "title": "What to do if you fall onto subway tracks",
+  "theme": "curiosity",
+  "sentences": [
+   "If you ever fall onto subway tracks, the train is not the only thing down there that can kill you.",
+   "People scramble for the platform edge, which can be chest high and hard to climb.",
+   "Beside the running rails, many systems have a third rail carrying around six hundred volts or more.",
+   "Touching it can be fatal, so stay off anything that looks like an extra rail.",
+   "If no train is coming, walk carefully to the platform end, where there are usually steps or a ladder.",
+   "If a train is coming, move away from it along the track and shout, so people on the platform can signal the driver.",
+   "Some stations have a refuge space under the platform edge, but many do not.",
+   "And if you only dropped something, leave it and tell staff, because nothing is worth the third rail."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "subway tracks"
+   },
+   {
+    "source": "stock",
+    "query": "subway platform edge"
+   },
+   {
+    "source": "stock",
+    "query": "subway rails"
+   },
+   {
+    "source": "stock",
+    "query": "subway tunnel"
+   },
+   {
+    "source": "stock",
+    "query": "subway platform"
+   },
+   {
+    "source": "stock",
+    "query": "subway train arriving"
+   },
+   {
+    "source": "stock",
+    "query": "subway station"
+   },
+   {
+    "source": "stock",
+    "query": "subway staff"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: subway tracks. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: subway platform edge. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: subway rails. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: subway tunnel. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: subway platform. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: subway train arriving. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: subway station. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: subway staff. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "what to do if you fall onto subway tracks",
+   "fall on subway tracks",
+   "subway safety",
+   "third rail",
+   "fall on subway tracks explained"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Third_rail",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established road-safety and emergency guidance; figures are approximate and vary by vehicle, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     7
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+ },
+ {
+  "id": "sv-014-road-rage-follower",
+  "kind": "survival",
+  "title": "What to do if an angry driver follows you",
+  "theme": "curiosity",
+  "sentences": [
+   "A driver you annoyed two miles back is now glued to your bumper, flashing and following every turn.",
+   "The instinct is to brake hard, shout back or pull over, and each of those can turn anger into violence.",
+   "An enraged person is flooded with adrenaline, and eye contact or gestures read as a challenge.",
+   "So do not look at them, do not respond, and give them every chance to pass.",
+   "Keep your doors locked, and at lights leave enough space to see the tires of the car ahead, so you can pull away.",
+   "Do not drive home, because that shows them where you live.",
+   "Head for a police station or a busy, well-lit place, and call the emergency number on the way.",
+   "You cannot win a fight with an angry stranger, but you can refuse to give them one."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "car rear view mirror"
+   },
+   {
+    "source": "stock",
+    "query": "angry driver"
+   },
+   {
+    "source": "stock",
+    "query": "driver shouting"
+   },
+   {
+    "source": "stock",
+    "query": "driver calm"
+   },
+   {
+    "source": "stock",
+    "query": "traffic light cars"
+   },
+   {
+    "source": "stock",
+    "query": "suburban house street"
+   },
+   {
+    "source": "stock",
+    "query": "police station"
+   },
+   {
+    "source": "stock",
+    "query": "car driving night"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: car rear view mirror. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: angry driver. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: driver shouting. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: driver calm. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: traffic light cars. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: suburban house street. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: police station. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car driving night. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "what to do if an angry driver follows you",
+   "road rage",
+   "road rage what to do",
+   "aggressive driver",
+   "road rage explained"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://exchange.aaa.com/safety/driving-advice/aggressive-driving/",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established road-safety and emergency guidance; figures are approximate and vary by vehicle, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     7
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+ },
+ {
+  "id": "sv-015-stranded-snow-car",
+  "kind": "survival",
+  "title": "How to survive being stranded in your car in a snowstorm",
+  "theme": "curiosity",
+  "sentences": [
+   "Stuck in a snowstorm, the two obvious ideas are to walk for help and to keep the heater running.",
+   "Both have killed people who would have survived by doing less.",
+   "In blowing snow you can lose sight of your car within yards, and the vehicle is the shelter rescuers can find.",
+   "And if snow blocks the exhaust pipe, carbon monoxide backs up into the cabin with no smell to warn you.",
+   "So stay with the car, and run the engine for only about ten minutes each hour.",
+   "Before each run, clear snow from the tailpipe and open a window slightly, away from the wind.",
+   "Tie something bright to the antenna, keep moving your arms and legs, and take turns sleeping if you are not alone.",
+   "In a blizzard the car is your shelter, as long as its exhaust has somewhere to go."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "car stuck snow"
+   },
+   {
+    "source": "stock",
+    "query": "blizzard road"
+   },
+   {
+    "source": "stock",
+    "query": "snowstorm car"
+   },
+   {
+    "source": "stock",
+    "query": "car exhaust snow"
+   },
+   {
+    "source": "stock",
+    "query": "car snow night"
+   },
+   {
+    "source": "stock",
+    "query": "snow covered car"
+   },
+   {
+    "source": "stock",
+    "query": "winter car interior"
+   },
+   {
+    "source": "stock",
+    "query": "snow plow road"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: car stuck snow. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: blizzard road. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: snowstorm car. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car exhaust snow. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car snow night. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: snow covered car. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: winter car interior. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: snow plow road. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "how to survive being stranded in your car in a snowstorm",
+   "stranded in car snow",
+   "winter storm survival",
+   "blizzard car safety",
+   "stranded in car snow explained"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.weather.gov/safety/winter-during",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established road-safety and emergency guidance; figures are approximate and vary by vehicle, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     7
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+ },
+ {
+  "id": "sv-016-pedestrian-at-night",
+  "kind": "survival",
+  "title": "Why drivers cannot see you at night",
+  "theme": "curiosity",
+  "sentences": [
+   "At night you can see a car coming from far away, so you assume the driver can see you too.",
+   "That assumption is wrong, and about three out of four pedestrian deaths happen in the dark.",
+   "You are looking at two bright headlights, while the driver is searching for a dim shape at the edge of the beam.",
+   "In low beams, a person in dark clothing may only become visible at about fifty-five feet.",
+   "At forty miles an hour a car needs well over a hundred feet to react and stop, so the driver sees you too late.",
+   "White clothing roughly triples that distance, and reflective material can be seen from hundreds of feet away.",
+   "So wear something reflective, carry a light, and cross where the street is lit.",
+   "Until a driver actually slows for you, assume you are invisible."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "pedestrian night street"
+   },
+   {
+    "source": "stock",
+    "query": "crosswalk night"
+   },
+   {
+    "source": "stock",
+    "query": "car headlights night"
+   },
+   {
+    "source": "stock",
+    "query": "person dark clothing night"
+   },
+   {
+    "source": "stock",
+    "query": "car braking night"
+   },
+   {
+    "source": "stock",
+    "query": "reflective vest night"
+   },
+   {
+    "source": "stock",
+    "query": "runner reflective night"
+   },
+   {
+    "source": "stock",
+    "query": "pedestrian crossing"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: pedestrian night street. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: crosswalk night. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car headlights night. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person dark clothing night. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car braking night. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: reflective vest night. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: runner reflective night. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: pedestrian crossing. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why drivers cannot see you at night",
+   "pedestrian safety at night",
+   "walking at night",
+   "night visibility",
+   "pedestrian safety at night explained"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.nhtsa.gov/road-safety/pedestrian-safety",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established road-safety and emergency guidance; figures are approximate and vary by vehicle, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     7
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+ },
+ {
+  "id": "sv-017-electric-car-battery-fire",
+  "kind": "survival",
+  "title": "Why electric car battery fires are so hard to put out",
+  "theme": "curiosity",
+  "sentences": [
+   "When an electric car battery catches fire, a normal extinguisher barely slows it down.",
+   "People treat it like any car fire and try to fight it.",
+   "Inside the pack are thousands of cells, and when one is damaged or overheats it can enter thermal runaway.",
+   "The cell heats itself, vents flammable gas and pushes its neighbours over the edge, one after another.",
+   "Because the reaction makes its own heat deep inside a sealed pack, smothering the flames does not stop it.",
+   "Fire crews may need thousands of gallons of water to cool it, and a pack can reignite hours or even days later.",
+   "These fires are uncommon, but popping, hissing or smoke from under the car are the warning signs.",
+   "If you notice them, pull over, get everyone out, move at least a hundred feet away and call the fire service."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "electric car charging"
+   },
+   {
+    "source": "stock",
+    "query": "car fire"
+   },
+   {
+    "source": "stock",
+    "query": "electric car battery"
+   },
+   {
+    "source": "stock",
+    "query": "battery cells"
+   },
+   {
+    "source": "stock",
+    "query": "car fire smoke"
+   },
+   {
+    "source": "stock",
+    "query": "firefighters car fire"
+   },
+   {
+    "source": "stock",
+    "query": "smoke under car"
+   },
+   {
+    "source": "stock",
+    "query": "fire truck"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: electric car charging. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car fire. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: electric car battery. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: battery cells. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car fire smoke. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: firefighters car fire. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: smoke under car. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: fire truck. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why electric car battery fires are so hard to put out",
+   "electric car fire",
+   "battery fire",
+   "thermal runaway",
+   "electric car fire explained"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.ntsb.gov/safety/safety-studies/Pages/HWY19SP002.aspx",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established road-safety and emergency guidance; figures are approximate and vary by vehicle, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     7
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+ },
+ {
+  "id": "sv-018-burning-car-hood",
+  "kind": "survival",
+  "title": "Why you should never open the hood of a burning car",
+  "theme": "curiosity",
+  "sentences": [
+   "Smoke pours from under your hood, and the urge to lift it and look is almost automatic.",
+   "If it is a fire, opening the hood can turn a small flame into a fireball in your face.",
+   "A fire in a closed engine bay is short of air, and lifting the hood feeds it fresh oxygen.",
+   "Steam from an overheated engine is different: white, thin, and often sweet-smelling from coolant.",
+   "Smoke from a fire is darker and smells of burning plastic, rubber or oil.",
+   "Even with steam, never open a hot radiator cap, because pressurised coolant can erupt and scald you.",
+   "Either way, pull over, switch off the engine and get everyone out; if you suspect fire, move a hundred feet away and call for help.",
+   "A car can be replaced, so leave the hood shut and let the firefighters open it."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "car smoke hood"
+   },
+   {
+    "source": "stock",
+    "query": "car fire"
+   },
+   {
+    "source": "stock",
+    "query": "car engine fire"
+   },
+   {
+    "source": "stock",
+    "query": "car overheating steam"
+   },
+   {
+    "source": "stock",
+    "query": "black smoke car"
+   },
+   {
+    "source": "stock",
+    "query": "radiator cap"
+   },
+   {
+    "source": "stock",
+    "query": "people roadside car"
+   },
+   {
+    "source": "stock",
+    "query": "firefighters car"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: car smoke hood. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car fire. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car engine fire. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car overheating steam. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: black smoke car. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: radiator cap. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: people roadside car. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: firefighters car. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why you should never open the hood of a burning car",
+   "car fire what to do",
+   "car overheating",
+   "engine fire",
+   "car fire what to do explained"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.usfa.fema.gov/prevention/vehicle-fires/",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established road-safety and emergency guidance; figures are approximate and vary by vehicle, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     7
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+ },
+ {
+  "id": "sv-019-dutch-reach",
+  "kind": "survival",
+  "title": "Why you should open your car door with the wrong hand",
+  "theme": "curiosity",
+  "sentences": [
+   "One small habit when you open a car door can save a cyclist's life.",
+   "Most drivers park, glance ahead and push the door open with the hand nearest to it.",
+   "A cyclist passing at fifteen miles an hour then finds a metal door in front of them with no room to stop.",
+   "These crashes are called doorings, and they can throw a rider into the door or out into moving traffic.",
+   "The fix comes from the Netherlands and is known as the Dutch Reach.",
+   "Reach across your body and open the door with your far hand, the right hand if you sit on the left.",
+   "That reach turns your shoulders and head, so you naturally check the mirror and look back before the door moves.",
+   "It costs nothing, takes a second, and makes looking back automatic."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "car door open"
+   },
+   {
+    "source": "stock",
+    "query": "parked cars street"
+   },
+   {
+    "source": "stock",
+    "query": "cyclist city street"
+   },
+   {
+    "source": "stock",
+    "query": "bicycle traffic"
+   },
+   {
+    "source": "stock",
+    "query": "amsterdam cyclists"
+   },
+   {
+    "source": "stock",
+    "query": "hand car door handle"
+   },
+   {
+    "source": "stock",
+    "query": "car side mirror"
+   },
+   {
+    "source": "stock",
+    "query": "cyclist bike lane"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: car door open. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: parked cars street. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: cyclist city street. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: bicycle traffic. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: amsterdam cyclists. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hand car door handle. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car side mirror. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: cyclist bike lane. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why you should open your car door with the wrong hand",
+   "dutch reach",
+   "car door cyclist",
+   "dooring",
+   "dutch reach explained"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.dutchreach.org/",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established road-safety and emergency guidance; figures are approximate and vary by vehicle, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     7
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+ },
+ {
+  "id": "sv-020-wrong-way-driver",
+  "kind": "survival",
+  "title": "What to do if a wrong-way driver is coming at you",
+  "theme": "curiosity",
+  "sentences": [
+   "Headlights are coming straight toward you on your side of a divided highway.",
+   "Most people freeze, or swerve left toward the median, and that is often exactly where the other car is.",
+   "Wrong-way crashes are rare, but they are usually head-on and far deadlier than other highway crashes.",
+   "Most happen at night, and many involve an impaired driver.",
+   "That driver often believes they are in the slow lane, which is actually your fast lane beside the median.",
+   "So at night, avoid the far-left lane when you can, and look well down the road.",
+   "If you see lights coming at you, slow down, move right, and go all the way onto the shoulder if you must.",
+   "Sound the horn, flash your lights, and report it once you are safe.",
+   "Against a wrong-way driver, the right side of the road is your best chance."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "headlights highway night"
+   },
+   {
+    "source": "stock",
+    "query": "highway median night"
+   },
+   {
+    "source": "stock",
+    "query": "wrong way sign"
+   },
+   {
+    "source": "stock",
+    "query": "highway night"
+   },
+   {
+    "source": "stock",
+    "query": "highway lanes night"
+   },
+   {
+    "source": "stock",
+    "query": "highway night driving"
+   },
+   {
+    "source": "stock",
+    "query": "highway shoulder"
+   },
+   {
+    "source": "stock",
+    "query": "car horn steering wheel"
+   },
+   {
+    "source": "stock",
+    "query": "highway night traffic"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: headlights highway night. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: highway median night. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: wrong way sign. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: highway night. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: highway lanes night. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: highway night driving. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: highway shoulder. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car horn steering wheel. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: highway night traffic. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "what to do if a wrong-way driver is coming at you",
+   "wrong way driver",
+   "wrong way driver what to do",
+   "highway safety",
+   "wrong way driver explained"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.ntsb.gov/safety/safety-studies/Pages/SIR1201.aspx",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established road-safety and emergency guidance; figures are approximate and vary by vehicle, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+ }
+]

@@ -85,15 +85,16 @@ class ScheduleTests(unittest.TestCase):
         self.assertNotIn("v2-003-why-is-my-phone-battery-draining-so-fast-quick-fixes", ids)
         self.assertFalse(any(s.get("kind") in ("ai-fix", "tool", "fix") for s in scripts))
 
-    def test_curiosity_shorts_come_first_with_planned_pictures(self):
+    def test_owner_priority_comes_first_with_planned_pictures(self):
         first = content.next_script(set(), CFG)
-        self.assertEqual(first['id'], 'e-001-ten-billion-people')
+        self.assertEqual(first['id'], CFG['priority_script_ids'][0])
         self.assertTrue(any(p for p in first["photos"]))
 
-    def test_priority_story_then_different_subject(self):
-        first = content.next_script(set(), CFG)
-        second = content.next_script({first["id"]}, CFG, first["theme"])
-        self.assertEqual(first['theme'], 'planet')
+    def test_after_owner_priorities_next_story_is_a_different_subject(self):
+        # The owner asked for the survival batch back to back; normal rotation still alternates subjects.
+        used = set(CFG['priority_script_ids'])
+        first = content.next_script(used, CFG)
+        second = content.next_script(used | {first["id"]}, CFG, first["theme"])
         self.assertNotEqual(second['theme'], first['theme'])
 
     def test_no_gaming_shorts_are_posted(self):
@@ -101,11 +102,13 @@ class ScheduleTests(unittest.TestCase):
         self.assertFalse(any(s.get("theme") == "gaming" for s in content.all_scripts()))
 
     def test_two_shorts_in_a_row_are_different_subjects(self):
-        scripts = content.allowed_scripts(CFG)
-        for a, b in zip(scripts[:20], scripts[1:21]):
-            self.assertNotEqual(a["theme"], b["theme"])
-        first = content.next_script({scripts[0]['id']}, CFG, last_theme=scripts[0]["theme"])
-        self.assertNotEqual(first["theme"], scripts[0]["theme"])
+        # Outside the owner's explicit back-to-back priorities, consecutive picks differ in subject.
+        used, last = set(CFG['priority_script_ids']), None
+        for _ in range(20):
+            pick = content.next_script(used, CFG, last_theme=last)
+            self.assertNotEqual(pick["theme"], last)
+            used.add(pick["id"])
+            last = pick["theme"]
 
     def test_no_repeated_content(self):
         titles = [s["title"].lower() for s in content.all_scripts()]
