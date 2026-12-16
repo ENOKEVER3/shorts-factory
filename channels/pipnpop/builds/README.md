@@ -18,7 +18,17 @@ only checks the file and the sign-in. With it on:
 - Facebook: Reelaimovies Page only, through the shared private Page history, so
   an uncertain upload is never repeated.
 
-Nothing here is scheduled, renders video or approves footage. Pip & Pop cartoon
+## Posting at the MAKOKOGW times
+
+Owner decision, 2026-12-16: approved build reels post on Pip & Pop YouTube at exactly
+the MAKOKOGW posting times until this channel's own viewer peaks are known. The
+workflow carries the same start times as `shorts.yml`; a scheduled run posts the next
+build listed in `queue.json`, at most one per MAKOKOGW window (windows are read from
+the root `config.json`), and does nothing once every queued title is on the channel.
+The queue refuses any entry without a recorded approval and matching file hash.
+Scheduled runs never post to Facebook; that stays a manual run.
+
+Nothing here renders video or approves footage. Pip & Pop cartoon
 releases, their journal and their made-for-kids rule are untouched. A channel-level
 "made for kids" setting in YouTube Studio overrides the per-video choice.
 

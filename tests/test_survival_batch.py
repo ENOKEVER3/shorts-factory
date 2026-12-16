@@ -122,19 +122,20 @@ class SurvivalBatchTest(unittest.TestCase):
                     self.assertTrue(text.endswith(' '.join(metadata.hashtags(s))))
                     self.assertLessEqual(text.count('#'), 15)  # more than 15 hashtags and YouTube ignores them all
 
-    def test_posts_at_united_states_midday_and_night(self):
-        from datetime import datetime, timezone
-        slots = {s['name']: (s['start_hour'], s['end_hour']) for s in CFG['slots_utc']}
-        self.assertEqual(slots, {'midday': (17, 21), 'night': (24, 28)})  # 12-4 p.m. and 7-11 p.m. US Eastern
-        at = lambda h, m=0: datetime(2026, 12, 16 + (h >= 24), h % 24, m, tzinfo=timezone.utc)
-        self.assertEqual(main.plan_post(CFG, [], at(17, 23))[0], 'midday')
-        self.assertIsNone(main.plan_post(CFG, [], at(12, 23))[0])
-        self.assertIsNone(main.plan_post(CFG, [], at(22))[0])
-        first = [{'date': '2026-12-16', 'slot': 'midday', 'uploaded_at': at(17, 30).isoformat()}]
-        self.assertEqual(main.plan_post(CFG, first, at(24, 13))[0], 'night')
+    def test_posts_at_the_same_times_as_makokogw(self):
+        from datetime import datetime, timedelta, timezone
         import re
-        hours = sorted({int(h) for h in re.findall(r'cron: "\d+ (\d+) \* \* \*"', WORKFLOW)})
-        self.assertEqual(hours, [0, 1, 2, 3, 17, 18, 19, 20])
+        hours = lambda cfg: [(s['start_hour'], s['end_hour']) for s in cfg['slots_utc']]
+        self.assertEqual(hours(CFG), hours(MAIN))
+        self.assertEqual(CFG['day_rollover_hour_utc'], MAIN['day_rollover_hour_utc'])
+        crons = lambda text: re.findall(r'cron: "([^"]+)"', text)
+        self.assertEqual(crons(WORKFLOW), crons((ROOT / '.github' / 'workflows' / 'shorts.yml').read_text()))
+        (first_start, _), (second_start, _) = hours(CFG)
+        at = lambda h, m=0: datetime(2026, 12, 16, tzinfo=timezone.utc) + timedelta(hours=h, minutes=m)
+        self.assertEqual(main.plan_post(CFG, [], at(first_start, 17))[0], 'midday')
+        self.assertIsNone(main.plan_post(CFG, [], at(first_start - 1))[0])
+        first = [{'date': '2026-12-16', 'slot': 'midday', 'uploaded_at': at(first_start, 30).isoformat()}]
+        self.assertEqual(main.plan_post(CFG, first, at(second_start, 7))[0], 'night')
 
     def test_other_channels_keep_their_own_brand(self):
         with patch.object(metadata.trends, 'matches', return_value=[]):

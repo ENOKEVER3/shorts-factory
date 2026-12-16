@@ -122,6 +122,55 @@ class BuildReelTests(unittest.TestCase):
             self.assertEqual(builds.post_facebook(self.meta, Path('x.mp4'), True, self.root), 'disabled')
         send.assert_not_called()
 
+class BuildQueueTests(unittest.TestCase):
+    """Owner, 2026-12-16: the approved 3D reels post at the MAKOKOGW posting times."""
+    CFG = {'day_rollover_hour_utc': 4, 'slots_utc': [{'name': 'afternoon', 'start_hour': 12, 'end_hour': 18},
+                                                     {'name': 'evening', 'start_hour': 21, 'end_hour': 28}]}
+    METAS = [{'slug': 'a', 'title': 'A'}, {'slug': 'b', 'title': 'B'}]
+
+    def at(self, hour, minute=0, day=16):
+        from datetime import datetime, timezone
+        return datetime(2026, 12, day + hour // 24, hour % 24, minute, tzinfo=timezone.utc)
+
+    def test_one_reel_per_posting_window_in_queue_order(self):
+        self.assertIsNone(builds.due(self.METAS, {}, self.CFG, self.at(11))[0])
+        self.assertIsNone(builds.due(self.METAS, {}, self.CFG, self.at(19))[0])
+        self.assertEqual(builds.due(self.METAS, {}, self.CFG, self.at(12, 17))[0]['slug'], 'a')
+        posted = {'A': '2026-12-16T12:20:00Z'}
+        self.assertIsNone(builds.due(self.METAS, posted, self.CFG, self.at(13, 17))[0])
+        self.assertEqual(builds.due(self.METAS, posted, self.CFG, self.at(21, 7))[0]['slug'], 'b')
+        self.assertEqual(builds.due(self.METAS, posted, self.CFG, self.at(24, 17))[0]['slug'], 'b')
+        posted['B'] = '2026-12-16T21:10:00Z'
+        self.assertIsNone(builds.due(self.METAS, posted, self.CFG, self.at(12, 17, day=17))[0])
+
+    def test_scheduled_posting_reads_the_makokogw_windows(self):
+        now = self.at(12, 17)
+        with patch.object(builds, 'channel_client', return_value=(MagicMock(), 'UC')), \
+             patch.object(builds, 'uploads', return_value={}), \
+             patch.object(builds, 'queued', return_value=self.METAS), \
+             patch.object(builds, 'due', return_value=(None, 'closed')) as due:
+            self.assertEqual(builds.post_next(True, now), 'skipped')
+        self.assertEqual(due.call_args.args[2], json.loads((builds.ROOT / 'config.json').read_text()))
+
+    def test_queue_holds_only_approved_hash_bound_builds(self):
+        metas = builds.queued()
+        self.assertEqual([m['slug'] for m in metas], json.loads(builds.QUEUE.read_text()))
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'queue.json').write_text('["draft"]')
+            (root / 'draft').mkdir()
+            (root / 'draft' / 'build.json').write_text(json.dumps({'slug': 'draft', 'approved': False}))
+            with self.assertRaises(builds.BuildError):
+                builds.queued(root)
+
+    def test_schedule_matches_makokogw_and_never_posts_to_facebook(self):
+        import re
+        flows = builds.ROOT / '.github' / 'workflows'
+        text = (flows / 'pipnpop-builds.yml').read_text()
+        crons = lambda t: re.findall(r'cron: "([^"]+)"', t)
+        self.assertEqual(crons(text), crons((flows / 'shorts.yml').read_text()))
+        self.assertIn("if: github.event_name == 'workflow_dispatch' && inputs.facebook", text)
+
 
 if __name__ == '__main__':
     unittest.main()

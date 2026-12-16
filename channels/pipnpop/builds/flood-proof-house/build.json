@@ -1,0 +1,28 @@
+{
+  "slug": "flood-proof-house",
+  "approved": true,
+  "approval": "Owner saw the drafts in project chat ('this is noice') and on 2026-12-16 said: 'u can start posting this 3d generated videos we just made.. at the makokogw posting times'.",
+  "sha256": "871cf56293b32ee5db07262fd9d22d9078fbb85a16517ed8e3839e08ff853a47",
+  "made_for_kids": false,
+  "title": "This House Floats When the Flood Comes 🌊 #Shorts",
+  "description": "What if your house could float when the flood comes? A step-by-step 3D build of an amphibious home: a concrete dock, four steel guide posts, a foam-filled hull, coiled service lines, and a house that rises with the water and settles back down dry.\n\nAmphibious homes like this already stand in Maasbommel in the Netherlands.\n\nOriginal 3D animation with an AI voice. A stylised concept, not an engineering design.\n\n#FloodProof #Architecture #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "flood proof house",
+    "floating house",
+    "amphibious house",
+    "house that floats in a flood",
+    "how to build a flood proof home",
+    "flood safety",
+    "3d animation",
+    "3d build",
+    "architecture",
+    "satisfying build",
+    "survival home",
+    "off grid home",
+    "engineering explained",
+    "shorts"
+  ],
+  "facebook_title": "This house floats when the flood comes",
+  "facebook_description": "A house that rises with the flood and settles back down dry, built step by step in 3D.\n\nOriginal 3D animation with an AI voice. A stylised concept, not an engineering design.\n\n#floodproof #architecture #3d",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/flood_house.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and build sounds are synthesized in code."
+}

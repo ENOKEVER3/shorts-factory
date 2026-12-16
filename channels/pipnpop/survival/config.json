@@ -7,12 +7,12 @@
   "slots_utc": [
     {
       "name": "midday",
-      "start_hour": 17,
+      "start_hour": 16,
       "end_hour": 21
     },
     {
       "name": "night",
-      "start_hour": 24,
+      "start_hour": 21,
       "end_hour": 28
     }
   ],

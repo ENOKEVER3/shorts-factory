@@ -8,7 +8,7 @@ Owner decision, 2026-12-16: the everyday survival stories post on the **Pip & Po
 
 ## Posting
 
-**Pip & Pop - everyday survival Shorts** (`pipnpop-survival.yml`) posts two a day in bank order, back to back, in two windows aimed at United States viewers: midday 17:00–21:00 UTC (12–4 p.m. Eastern) and night 00:00–04:00 UTC (7–11 p.m. Eastern). These follow general US viewing habits, not measured peaks for this channel; move them once YouTube Studio shows when its own viewers are online. It signs in with the Channel 3 secrets only and refuses to upload unless Google confirms the Pip & Pop channel. A manual run defaults to render-only.
+**Pip & Pop - everyday survival Shorts** (`pipnpop-survival.yml`) posts two a day in bank order, back to back, at exactly the same times as MAKOKOGW (owner decision, 2026-12-16): the windows in the root `config.json` and the start times in `shorts.yml`. These are MAKOKOGW's times, borrowed until YouTube Studio shows when this channel's own viewers are online; change both files together until then. It signs in with the Channel 3 secrets only and refuses to upload unless Google confirms the Pip & Pop channel. A manual run defaults to render-only.
 
 Uploads are public and marked **not made for kids**: the stories describe crashes, fire and drowning for adults. A channel-wide "made for kids" setting in YouTube Studio would override that per-video choice, so the channel must stay on "review each video". The Pip & Pop cartoons, their made-for-kids rule, hash-bound approvals, journals and schedule are untouched; this line cannot post a cartoon and the cartoon publisher cannot post a survival story.
 

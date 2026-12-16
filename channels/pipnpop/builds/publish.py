@@ -1,11 +1,13 @@
 """Channel 3 only: post one owner-approved Reelaimovies 3D build reel.
 
-Manual and hash-bound. Never renders, never approves footage, never touches the
-Pip & Pop cartoon releases, their journal, or MAKOKOGW/Uriel.
+Hash-bound. Never renders, never approves footage, never touches the Pip & Pop
+cartoon releases, their journal, or MAKOKOGW/Uriel. `--next` posts the next
+owner-approved build from queue.json, one per MAKOKOGW posting window.
 """
 from __future__ import annotations
 
 import argparse
+from datetime import datetime, timedelta, timezone
 import hashlib
 import json
 import os
@@ -18,6 +20,7 @@ from src.util import ROOT, load_json
 BASE = ROOT / 'channels' / 'pipnpop'
 BUILDS = BASE / 'builds'
 PAGE_ID = '192021378300953'  # Reelaimovies; the only Facebook destination
+QUEUE = BUILDS / 'queue.json'  # owner-approved posting order
 SLUG = re.compile(r'^[a-z0-9][a-z0-9-]{0,60}$')
 
 
@@ -100,22 +103,75 @@ def channel_client():
     return yt, expected
 
 
-def existing_titles(yt, limit: int = 200) -> set[str]:
+def uploads(yt, limit: int = 200) -> dict[str, str]:
+    """Title -> upload time of the channel's recent videos."""
     rows = yt.channels().list(part='contentDetails', mine=True).execute().get('items', [])
     playlist = rows[0]['contentDetails']['relatedPlaylists']['uploads'] if rows else ''
-    titles, token = set(), None
-    while playlist and len(titles) < limit:
+    found, token = {}, None
+    while playlist and len(found) < limit:
         try:
             page = yt.playlistItems().list(part='snippet', playlistId=playlist, maxResults=50, pageToken=token).execute()
         except Exception as exc:  # noqa: BLE001
             if getattr(getattr(exc, 'resp', None), 'status', None) == 404:
                 break  # a channel with no uploads has no playlist yet
             raise
-        titles.update(item['snippet']['title'] for item in page.get('items', []))
+        for item in page.get('items', []):
+            found.setdefault(item['snippet']['title'], item['snippet'].get('publishedAt', ''))
         token = page.get('nextPageToken')
         if not token:
             break
-    return titles
+    return found
+
+
+def existing_titles(yt, limit: int = 200) -> set[str]:
+    return set(uploads(yt, limit))
+
+
+def window(cfg: dict, when: datetime) -> tuple[str, str | None]:
+    """(posting day, window name or None) using the MAKOKOGW windows in the root config."""
+    rollover = int(cfg.get('day_rollover_hour_utc', 0))
+    shifted = when.astimezone(timezone.utc) - timedelta(hours=rollover)
+    hour = shifted.hour + shifted.minute / 60 + rollover
+    name = next((s['name'] for s in cfg['slots_utc'] if s['start_hour'] <= hour < s['end_hour']), None)
+    return shifted.date().isoformat(), name
+
+
+def queued(root: Path | None = None) -> list[dict]:
+    """Approved builds in the owner's posting order; an unapproved or broken entry stops the queue."""
+    base = root or BUILDS
+    return [load_build(slug, base)[1] for slug in load_json(base / 'queue.json', [])]
+
+
+def due(metas: list[dict], posted: dict[str, str], cfg: dict, now: datetime) -> tuple[dict | None, str]:
+    """Next queued build for this run, or (None, why not). One build reel per posting window."""
+    waiting = [m for m in metas if m['title'] not in posted]
+    if not waiting:
+        return None, 'Every queued build reel is already on the channel.'
+    here = window(cfg, now)
+    if here[1] is None:
+        return None, f'{now:%H:%M} UTC is outside the MAKOKOGW posting windows.'
+    for meta in metas:
+        try:
+            then = datetime.fromisoformat(posted.get(meta['title'], '').replace('Z', '+00:00'))
+        except ValueError:
+            continue
+        if window(cfg, then) == here:
+            return None, "This window's build reel is already live."
+    return waiting[0], f"Posting '{waiting[0]['slug']}' in the {here[1]} window."
+
+
+def post_next(enable: bool, now: datetime | None = None) -> str:
+    yt, expected = channel_client()
+    meta, why = due(queued(), uploads(yt), load_json(ROOT / 'config.json'), now or datetime.now(timezone.utc))
+    print(why)
+    if meta is None:
+        return 'skipped'
+    video = assemble(BUILDS / meta['slug'], meta, ROOT / 'out' / 'builds' / meta['slug'])
+    check_vertical(probe(video))
+    if not enable:
+        print('Check only: no upload.')
+        return 'checked'
+    return _upload(yt, expected, meta, video)
 
 
 def post_youtube(meta: dict, video: Path, enable: bool) -> str:
@@ -126,6 +182,10 @@ def post_youtube(meta: dict, video: Path, enable: bool) -> str:
     if not enable:
         print('YouTube check OK: Channel 3 verified, reel intact, not yet posted. No upload.')
         return 'checked'
+    return _upload(yt, expected, meta, video)
+
+
+def _upload(yt, expected: str, meta: dict, video: Path) -> str:
     from src.youtube import upload
     cfg = {'expected_channel_id': expected, 'category_id': '1', 'language': 'en', 'privacy_status': 'public'}
     video_id = upload(yt, video, meta['title'], meta['description'], meta['tags'], cfg)
@@ -172,10 +232,16 @@ def post_facebook(meta: dict, video: Path, enable: bool, work: Path) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--build', required=True)
+    parser.add_argument('--build', default='')
+    parser.add_argument('--next', action='store_true', help='post the next queued build if a window is open')
     parser.add_argument('--platform', choices=['youtube', 'facebook'], required=True)
     parser.add_argument('--enable-upload', action='store_true')
     args = parser.parse_args()
+    if args.next:
+        if args.platform != 'youtube':
+            raise BuildError('The queue posts to YouTube only; Facebook stays a manual run.')
+        post_next(args.enable_upload)
+        return
     folder, meta = load_build(args.build)
     work = ROOT / 'out' / 'builds' / args.build
     video = assemble(folder, meta, work)

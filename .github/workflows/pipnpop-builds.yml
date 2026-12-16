@@ -1,6 +1,25 @@
 name: Channel 3 - Reelaimovies 3D build reels
 
 on:
+  schedule:
+    # Same start times as MAKOKOGW (shorts.yml), owner decision 2026-12-16; keep both in step.
+    # A scheduled run posts the next build in channels/pipnpop/builds/queue.json to YouTube only,
+    # one per MAKOKOGW window, and does nothing once the queue is used up.
+    - cron: "37 14 * * *"
+    - cron: "37 15 * * *"
+    - cron: "17 16 * * *"
+    - cron: "7 17 * * *"
+    - cron: "52 17 * * *"
+    - cron: "37 18 * * *"
+    - cron: "37 19 * * *"
+    - cron: "7 20 * * *"
+    - cron: "7 21 * * *"
+    - cron: "52 21 * * *"
+    - cron: "37 22 * * *"
+    - cron: "22 23 * * *"
+    - cron: "17 0 * * *"
+    - cron: "17 1 * * *"
+    - cron: "17 2 * * *"
   workflow_dispatch:
     inputs:
       build:
@@ -27,7 +46,7 @@ permissions:
 
 jobs:
   youtube:
-    if: inputs.youtube
+    if: github.event_name == 'schedule' || inputs.youtube
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     concurrency:
@@ -52,14 +71,18 @@ jobs:
         run: |
           pip install google-auth google-auth-oauthlib google-api-python-client
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Post the next queued reel if a MAKOKOGW window is open
+        if: github.event_name == 'schedule'
+        run: python -m channels.pipnpop.builds.publish --next --platform youtube --enable-upload
       - name: Check approved reel and Channel 3 sign-in
+        if: github.event_name != 'schedule'
         run: python -m channels.pipnpop.builds.publish --build "$BUILD" --platform youtube
       - name: Upload approved reel to YouTube
-        if: inputs.enable_upload
+        if: github.event_name != 'schedule' && inputs.enable_upload
         run: python -m channels.pipnpop.builds.publish --build "$BUILD" --platform youtube --enable-upload
 
   facebook:
-    if: inputs.facebook && vars.PIPPOP_FB_ENABLED == 'true'
+    if: github.event_name == 'workflow_dispatch' && inputs.facebook && vars.PIPPOP_FB_ENABLED == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     concurrency:

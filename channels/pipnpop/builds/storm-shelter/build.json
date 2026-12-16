@@ -1,0 +1,28 @@
+{
+  "slug": "storm-shelter",
+  "approved": true,
+  "approval": "Owner saw the drafts in project chat ('this is noice') and on 2026-12-16 said: 'u can start posting this 3d generated videos we just made.. at the makokogw posting times'.",
+  "sha256": "99deff55ffd00081ec6fc1aa5f0934c228177ce8b3aeba492dba5e0f3d79fadc",
+  "made_for_kids": false,
+  "title": "Building an Underground Tornado Shelter, Step by Step 🌪️ #Shorts",
+  "description": "A tornado can tear a house apart in seconds, so where do you hide? A step-by-step 3D cutaway of an underground storm shelter: the pit, a reinforced concrete floor, a welded steel room, an inward-opening hatch, air pipes and the supplies inside.\n\nOriginal 3D animation with an AI voice. A stylised concept, not an engineering design; real shelters follow local building codes and FEMA P-361 or ICC 500.\n\n#TornadoShelter #StormShelter #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "tornado shelter",
+    "storm shelter",
+    "underground bunker",
+    "how to build a storm shelter",
+    "tornado safety",
+    "underground shelter",
+    "safe room",
+    "survival bunker",
+    "3d animation",
+    "3d build",
+    "satisfying build",
+    "engineering explained",
+    "survival tips",
+    "shorts"
+  ],
+  "facebook_title": "Building an underground tornado shelter, step by step",
+  "facebook_description": "An underground storm shelter built step by step in a 3D cutaway.\n\nOriginal 3D animation with an AI voice. A stylised concept, not an engineering design.\n\n#stormshelter #tornado #3d",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/storm_shelter.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and build sounds are synthesized in code."
+}
