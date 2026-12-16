@@ -7,6 +7,8 @@ import json
 import os
 from pathlib import Path
 import subprocess
+import tempfile
+import shutil
 
 from src.util import ROOT, load_json
 
@@ -126,7 +128,11 @@ def restore(platform: str) -> None:
                 break
             page += 1
     if artifact:
-        subprocess.run(['gh', 'run', 'download', str(saved_run), '-n', name, '-D', str(directory)], check=True)
+        # gh run download has no overwrite flag and refuses existing files,
+        # so fetch into an empty folder and replace the old history from there.
+        with tempfile.TemporaryDirectory() as fresh:
+            subprocess.run(['gh', 'run', 'download', str(saved_run), '-n', name, '-D', fresh], check=True)
+            shutil.copytree(fresh, directory, dirs_exist_ok=True)
     elif artifacts:
         raise ValueError('Private publication history expired; restore it before publishing.')
 

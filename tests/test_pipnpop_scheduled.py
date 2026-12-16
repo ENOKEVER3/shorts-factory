@@ -130,6 +130,24 @@ class ScheduledChannelThreeTests(unittest.TestCase):
         with patch.dict('os.environ', {'GITHUB_REPOSITORY': 'owner/repo'}), patch.object(scheduler, 'BASE', self.base), patch.object(scheduler, 'gh_json', side_effect=replies):
             scheduler.restore('youtube')
 
+    def test_restore_replaces_existing_history_file(self):
+        # gh refuses to overwrite; a stale ledger must not crash the restore.
+        state = self.base / 'state'
+        state.mkdir(parents=True, exist_ok=True)
+        (state / 'cartoon-publications.json').write_text('{"old": true}')
+        replies = [{'artifacts': [{'name': 'channel3-youtube-ledger', 'expired': False, 'workflow_run': {'id': 500}}]},
+                   {'workflow_runs': []}, {'workflow_runs': []}]
+
+        def download(cmd, check):
+            target = Path(cmd[cmd.index('-D') + 1])
+            self.assertEqual(list(target.iterdir()), [])
+            (target / 'cartoon-publications.json').write_text('{"new": true}')
+
+        with patch.dict('os.environ', {'GITHUB_REPOSITORY': 'owner/repo'}), patch.object(scheduler, 'BASE', self.base), \
+             patch.object(scheduler, 'gh_json', side_effect=replies), patch.object(scheduler.subprocess, 'run', side_effect=download):
+            scheduler.restore('youtube')
+        self.assertEqual((state / 'cartoon-publications.json').read_text(), '{"new": true}')
+
     def test_started_upload_step_still_blocks(self):
         replies = [{'artifacts': []}, {'workflow_runs': []},
                    {'workflow_runs': [{'id': 9, 'conclusion': 'cancelled'}]},
