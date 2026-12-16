@@ -1,0 +1,36 @@
+{
+  "slug": "storm-shelter",
+  "scene": "storm_shelter.mjs",
+  "made_for_kids": false,
+  "title": "Building an Underground Tornado Shelter, Step by Step 🌪️ #Shorts",
+  "description": "A tornado can tear a house apart in seconds, so where do you hide? A step-by-step 3D cutaway of an underground storm shelter: the pit, a reinforced concrete floor, a welded steel room, an inward-opening hatch, air pipes and the supplies inside.\n\nOriginal 3D animation with an AI voice. A stylised concept, not an engineering design; real shelters follow local building codes and FEMA P-361 or ICC 500.\n\n#TornadoShelter #StormShelter #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "tornado shelter",
+    "storm shelter",
+    "underground bunker",
+    "how to build a storm shelter",
+    "tornado safety",
+    "underground shelter",
+    "safe room",
+    "survival bunker",
+    "3d animation",
+    "3d build",
+    "satisfying build",
+    "engineering explained",
+    "survival tips",
+    "shorts"
+  ],
+  "facebook_title": "Building an underground tornado shelter, step by step",
+  "facebook_description": "An underground storm shelter built step by step in a 3D cutaway.\n\nOriginal 3D animation with an AI voice. A stylised concept, not an engineering design.\n\n#stormshelter #tornado #3d",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/storm_shelter.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and build sounds are synthesized in code.",
+  "lines": [
+    "A tornado can tear a house apart in seconds. So where do you hide?",
+    "Underground. Start by digging a pit in the yard, deeper than a tall adult.",
+    "Lay steel bars across the bottom, then pour a thick concrete floor.",
+    "Lower in a welded steel room. Flying debris passes over the top instead of through the walls.",
+    "Add the roof, a ladder, and a hatch that opens inward, so wreckage on top can never trap you inside.",
+    "Two air pipes rise above the grass, so you can breathe with the hatch shut.",
+    "Inside goes a bench, drinking water, a radio, a first aid kit and a light.",
+    "Cover it with earth and grass, and it almost disappears. Until the sky turns dark. The house may not make it. The people underneath have a far better chance."
+  ]
+}

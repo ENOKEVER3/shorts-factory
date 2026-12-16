@@ -1,0 +1,36 @@
+{
+  "slug": "flood-proof-house",
+  "scene": "flood_house.mjs",
+  "made_for_kids": false,
+  "title": "This House Floats When the Flood Comes 🌊 #Shorts",
+  "description": "What if your house could float when the flood comes? A step-by-step 3D build of an amphibious home: a concrete dock, four steel guide posts, a foam-filled hull, coiled service lines, and a house that rises with the water and settles back down dry.\n\nAmphibious homes like this already stand in Maasbommel in the Netherlands.\n\nOriginal 3D animation with an AI voice. A stylised concept, not an engineering design.\n\n#FloodProof #Architecture #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "flood proof house",
+    "floating house",
+    "amphibious house",
+    "house that floats in a flood",
+    "how to build a flood proof home",
+    "flood safety",
+    "3d animation",
+    "3d build",
+    "architecture",
+    "satisfying build",
+    "survival home",
+    "off grid home",
+    "engineering explained",
+    "shorts"
+  ],
+  "facebook_title": "This house floats when the flood comes",
+  "facebook_description": "A house that rises with the flood and settles back down dry, built step by step in 3D.\n\nOriginal 3D animation with an AI voice. A stylised concept, not an engineering design.\n\n#floodproof #architecture #3d",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/flood_house.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and build sounds are synthesized in code.",
+  "lines": [
+    "What if your house could float when the flood comes?",
+    "It starts with a concrete dock, set into the ground beside the river.",
+    "Four steel posts go deep into the earth. They are the only thing holding the house in place.",
+    "Now the secret. A hull packed with foam and sealed in concrete, like the bottom of a boat.",
+    "The floor bolts onto the hull, then the walls and glass go up like any normal home.",
+    "A light roof and solar panels keep the weight down.",
+    "Water and power lines are coiled, so they stretch instead of snapping.",
+    "When the river rises, the water lifts the whole house up the posts. When it drains, the house settles back down, dry inside. Homes like this already stand in the Netherlands."
+  ]
+}

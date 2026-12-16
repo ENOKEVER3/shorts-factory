@@ -22,5 +22,26 @@ Nothing here is scheduled, renders video or approves footage. Pip & Pop cartoon
 releases, their journal and their made-for-kids rule are untouched. A channel-level
 "made for kids" setting in YouTube Studio overrides the per-video choice.
 
-To add another build: render it, have the owner approve the exact file, add a new
-folder with its `build.json` and parts, then run the workflow with that name.
+## Making a new narrated build reel
+
+`make.py` turns a script into a finished vertical reel in the treehouse style:
+
+1. Add `builds/<name>/script.json`: title (70 characters or fewer), description,
+   search tags, the 3D scene file in `procedural/`, and one narration line per build
+   stage.
+2. `python -m channels.pipnpop.builds.make --build <name>` records the narration
+   with the free voice, measures it, and passes each line's start time to the scene,
+   so every part appears while the narrator describes it. It then adds captions,
+   the quiet music bed and soft build sounds. Needs Playwright Chromium, FFmpeg and
+   `bun install` in `procedural/`. Output: `out/builds/<name>/reel.mp4` plus
+   `draft.json` (unapproved, with the file's SHA-256).
+3. The owner watches that exact file. Then
+   `python -m channels.pipnpop.builds.make --build <name> --approve --sha256 <hash> --note "<where and when approved>"`
+   writes `build.json` and the `reel.mp4.partNN` files. A file that changed after
+   viewing is refused.
+4. Commit the folder and run the posting workflow with that name.
+
+Scenes are built with `procedural/kit.mjs` (shared sky, lights, materials, textures
+drawn in code, staged parts, dusk, rain). Current scripted builds: `flood-proof-house`
+(`flood_house.mjs`) and `storm-shelter` (`storm_shelter.mjs`). They are stylised
+concepts, not engineering designs. A narration over 58 seconds is refused, not trimmed.

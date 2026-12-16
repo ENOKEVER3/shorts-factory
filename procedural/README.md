@@ -47,3 +47,11 @@ grass, leaf-card and solar-cell textures, organic trunk/root/limb geometry, inst
 foliage, black-steel/bronze/glass PBR materials, fog and warm interior lights at dusk.
 Render with `python render.py --scene treehouse_real.mjs --width 720 --height 1280 --seconds 24 --out ...`.
 Still stylised real-time 3D, not photoreal or an engineering design; output is unapproved.
+
+## Narrated build reels (`kit.mjs`)
+
+`kit.mjs` is the shared kit for Channel 3 build reels: scenes place parts on numbered
+stages and `render.py` passes each stage's start time (`cues`), measured from the
+narration by `channels/pipnpop/builds/make.py`. `flood_house.mjs` and
+`storm_shelter.mjs` use it. Reels may run up to 58 seconds. Output is still an
+unapproved draft until the owner approves the exact file.

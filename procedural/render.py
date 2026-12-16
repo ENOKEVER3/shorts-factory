@@ -16,12 +16,12 @@ ROOT = Path(__file__).resolve().parent
 
 
 def settings(width=540, height=960, fps=24, seconds=15):
-    """15 s greenhouse; other scenes may run 10-30 s."""
+    """15 s greenhouse; other scenes may run 10-30 s; narrated build reels up to 58 s."""
     if width < 1 or height < 1 or width % 2 or height % 2 or width * 16 != height * 9:
         raise ValueError('Use positive even 9:16 dimensions.')
-    if not 24 <= fps <= 60 or not 10 <= seconds <= 30:
-        raise ValueError('Build samples run 10–30 seconds at 24–60 fps.')
-    return {'width': width, 'height': height, 'fps': fps, 'seconds': seconds, 'frames': fps*seconds}
+    if not 24 <= fps <= 60 or not 10 <= seconds <= 58:
+        raise ValueError('Build samples run 10–58 seconds at 24–60 fps.')
+    return {'width': width, 'height': height, 'fps': fps, 'seconds': seconds, 'frames': round(fps*seconds)}
 
 
 class QuietHandler(SimpleHTTPRequestHandler):
@@ -29,7 +29,9 @@ class QuietHandler(SimpleHTTPRequestHandler):
         pass
 
 
-async def render(output: Path, cfg: dict, preview_dir: Path | None = None, scene: str = 'scene.mjs'):
+async def render(output: Path, cfg: dict, preview_dir: Path | None = None, scene: str = 'scene.mjs',
+                 cues: list[float] | None = None):
+    """`cues` are stage start times in seconds, taken from measured narration by the reel maker."""
     from playwright.async_api import async_playwright
     if not (ROOT / 'node_modules/three/build/three.module.js').exists():
         raise RuntimeError('Install this isolated folder’s pinned dependency first (bun install or npm install).')
@@ -48,11 +50,12 @@ async def render(output: Path, cfg: dict, preview_dir: Path | None = None, scene
                 page=await browser.new_page(viewport={'width':cfg['width'],'height':cfg['height']})
                 page.on('pageerror', lambda e: errors.append(str(e)))
                 await page.goto(f'http://127.0.0.1:{server.server_port}/')
-                await page.set_content('<html><body><script type="module" src="/'+scene+'"></script></body></html>')
+                await page.set_content('<html><body><script>window.CUES='+json.dumps(cues or [])+'</script>'
+                    '<script type="module" src="/'+scene+'"></script></body></html>')
                 await page.wait_for_function('window.sceneReady === true')
                 canvas=page.locator('canvas')
                 # Verify actual assembly motion with a fixed camera, independently of the orbit.
-                for t in (2,cfg['seconds']/2,cfg['seconds']-1):
+                for t in (2,cfg['seconds']/2,cfg['seconds']-1) if preview_dir is not None else ():
                     await page.evaluate('(t)=>window.renderFrame(t,true)',t)
                     await canvas.screenshot(path=str(previews / f'{output.stem}-frame-{int(t)}.png'))
                 for frame in range(cfg['frames']):
@@ -83,7 +86,7 @@ if __name__ == '__main__':
     parser.add_argument('--height',type=int,default=960)
     parser.add_argument('--fps',type=int,default=24)
     parser.add_argument('--preview-dir',type=Path)
-    parser.add_argument('--seconds',type=int,default=15)
+    parser.add_argument('--seconds',type=float,default=15)
     parser.add_argument('--scene',default='scene.mjs')
     args=parser.parse_args()
     asyncio.run(render(args.out,settings(args.width,args.height,args.fps,args.seconds),args.preview_dir,args.scene))
