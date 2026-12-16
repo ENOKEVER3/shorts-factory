@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:54:18.402895+00:00",
+  "generated_at": "2026-12-16T00:27:16.258389+00:00",
   "start_date": "2026-12-15",
   "end_date": "2027-01-13",
   "items": [
@@ -12,7 +12,7 @@
       "theme": "biology",
       "ending": "Your skeleton is not stone; it is a living tissue that rebuilds itself after damage.",
       "ending_type": "payoff",
-      "status": "ready"
+      "status": "published"
     },
     {
       "date": "2026-12-15",
@@ -23,10 +23,230 @@
       "theme": "space",
       "ending": "Somewhere out there, a frozen world has never seen a sunrise.",
       "ending_type": "payoff",
+      "status": "published"
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "afternoon",
+      "hour_utc": 16,
+      "script_id": "sv-001-sinking-car-door",
+      "title": "Why you cannot open the door of a sinking car",
+      "theme": "curiosity",
+      "ending": "In a sinking car the door is a trap, and the window is the way out.",
+      "ending_type": "payoff",
       "status": "ready"
     },
     {
       "date": "2026-12-16",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "sv-002-brakes-fail-downhill",
+      "title": "What to do if your brakes fail going downhill",
+      "theme": "curiosity",
+      "ending": "When the brakes fail, the car can still be slowed, but only by a driver who stays calm.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "afternoon",
+      "hour_utc": 16,
+      "script_id": "sv-003-hydroplaning",
+      "title": "Why braking makes hydroplaning worse",
+      "theme": "curiosity",
+      "ending": "In heavy rain, slow down and switch off cruise control: the cure is patience, not brakes.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "sv-004-stalled-on-train-tracks",
+      "title": "Why you should run toward the train if your car stalls on the tracks",
+      "theme": "curiosity",
+      "ending": "A car can be replaced, and the debris always travels with the train.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "afternoon",
+      "hour_utc": 16,
+      "script_id": "sv-005-flooded-road",
+      "title": "Why one foot of water can float your car",
+      "theme": "curiosity",
+      "ending": "A detour costs minutes, and floodwater does not care how heavy your car is.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "sv-006-elevator-cable-snaps",
+      "title": "What really happens if an elevator cable snaps",
+      "theme": "curiosity",
+      "ending": "The cable is the part people fear, but the brakes are the part that matters.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "afternoon",
+      "hour_utc": 16,
+      "script_id": "sv-007-stuck-elevator",
+      "title": "Why you should never climb out of a stuck elevator",
+      "theme": "curiosity",
+      "ending": "A stuck elevator is uncomfortable, but the only dangerous part is the exit you make yourself.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "sv-008-sleeping-in-running-car",
+      "title": "Why sleeping in a running car can kill you",
+      "theme": "curiosity",
+      "ending": "Never run an engine inside a garage, even with the door open.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "afternoon",
+      "hour_utc": 16,
+      "script_id": "sv-009-tire-blowout",
+      "title": "Why you should not brake during a tire blowout",
+      "theme": "curiosity",
+      "ending": "Most blowouts begin with low pressure, so a monthly tire check prevents the bang in the first place.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "sv-010-hood-flies-open",
+      "title": "What to do if your hood flies open while driving",
+      "theme": "curiosity",
+      "ending": "After any work under the hood, press it shut and tug it upward, because a half-closed latch is how this starts.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "afternoon",
+      "hour_utc": 16,
+      "script_id": "sv-011-truck-blind-spots",
+      "title": "Why you should never linger beside a big truck",
+      "theme": "curiosity",
+      "ending": "Around a truck, the safest place is wherever the driver can actually see you.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "sv-012-escalator-trap",
+      "title": "How an escalator can trap a shoe",
+      "theme": "curiosity",
+      "ending": "If something does get caught, press the red emergency stop button at the top or bottom of the escalator.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "afternoon",
+      "hour_utc": 16,
+      "script_id": "sv-013-subway-tracks",
+      "title": "What to do if you fall onto subway tracks",
+      "theme": "curiosity",
+      "ending": "And if you only dropped something, leave it and tell staff, because nothing is worth the third rail.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "sv-014-road-rage-follower",
+      "title": "What to do if an angry driver follows you",
+      "theme": "curiosity",
+      "ending": "You cannot win a fight with an angry stranger, but you can refuse to give them one.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "afternoon",
+      "hour_utc": 16,
+      "script_id": "sv-015-stranded-snow-car",
+      "title": "How to survive being stranded in your car in a snowstorm",
+      "theme": "curiosity",
+      "ending": "In a blizzard the car is your shelter, as long as its exhaust has somewhere to go.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "sv-016-pedestrian-at-night",
+      "title": "Why drivers cannot see you at night",
+      "theme": "curiosity",
+      "ending": "Until a driver actually slows for you, assume you are invisible.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "afternoon",
+      "hour_utc": 16,
+      "script_id": "sv-017-electric-car-battery-fire",
+      "title": "Why electric car battery fires are so hard to put out",
+      "theme": "curiosity",
+      "ending": "If you notice them, pull over, get everyone out, move at least a hundred feet away and call the fire service.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "sv-018-burning-car-hood",
+      "title": "Why you should never open the hood of a burning car",
+      "theme": "curiosity",
+      "ending": "A car can be replaced, so leave the hood shut and let the firefighters open it.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "afternoon",
+      "hour_utc": 16,
+      "script_id": "sv-019-dutch-reach",
+      "title": "Why you should open your car door with the wrong hand",
+      "theme": "curiosity",
+      "ending": "It costs nothing, takes a second, and makes looking back automatic.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "sv-020-wrong-way-driver",
+      "title": "What to do if a wrong-way driver is coming at you",
+      "theme": "curiosity",
+      "ending": "Against a wrong-way driver, the right side of the road is your best chance.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-26",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "e-004-trauma-no-pain",
@@ -37,7 +257,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-26",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "e-007-falling-into-jupiter",
@@ -48,7 +268,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-27",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "e-005-liver-regrows",
@@ -59,7 +279,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-27",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "e-008-inner-core-slowing",
@@ -70,7 +290,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-28",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "e-013-neutron-star-spoon",
@@ -81,7 +301,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-28",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "e-009-boiling-river",
@@ -92,7 +312,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-29",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "e-014-solar-storm",
@@ -103,7 +323,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-29",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "e-010-deepest-hole",
@@ -114,7 +334,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-20",
+      "date": "2026-12-30",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "e-016-moon-leaving",
@@ -125,7 +345,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-20",
+      "date": "2026-12-30",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "e-011-lake-natron",
@@ -136,7 +356,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-31",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "e-018-hiccups",
@@ -147,7 +367,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-31",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "e-012-mariana-pressure",
@@ -158,7 +378,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-22",
+      "date": "2027-01-01",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "e-019-yawning-contagious",
@@ -169,7 +389,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-22",
+      "date": "2027-01-01",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "e-015-earth-stopped-spinning",
@@ -180,7 +400,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-23",
+      "date": "2027-01-02",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "e-022-lightning",
@@ -191,7 +411,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-23",
+      "date": "2027-01-02",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "e-017-ozone-hole",
@@ -202,7 +422,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-24",
+      "date": "2027-01-03",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "e-023-sun-light-age",
@@ -213,7 +433,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-24",
+      "date": "2027-01-03",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "e-020-earth-oxygen",
@@ -224,7 +444,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-25",
+      "date": "2027-01-04",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "e-024-mars-sunset-blue",
@@ -235,7 +455,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-25",
+      "date": "2027-01-04",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "e-021-sky-blue",
@@ -246,7 +466,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-26",
+      "date": "2027-01-05",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "e-025-black-hole-fall",
@@ -257,7 +477,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-26",
+      "date": "2027-01-05",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "e-026-earth-water-older",
@@ -268,7 +488,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-27",
+      "date": "2027-01-06",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "e-029-icy-water",
@@ -279,7 +499,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-27",
+      "date": "2027-01-06",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "e-027-tree-network",
@@ -290,7 +510,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-28",
+      "date": "2027-01-07",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "e-030-venus-day",
@@ -301,7 +521,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-28",
+      "date": "2027-01-07",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "e-028-sahara-green",
@@ -312,7 +532,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-29",
+      "date": "2027-01-08",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "e-031-saturn-float",
@@ -323,7 +543,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-29",
+      "date": "2027-01-08",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "e-032-everest-growing",
@@ -334,7 +554,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-30",
+      "date": "2027-01-09",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "e-034-skin-replaced",
@@ -345,7 +565,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-30",
+      "date": "2027-01-09",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "e-033-dead-sea-float",
@@ -356,7 +576,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-10",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "e-035-stomach-acid",
@@ -367,7 +587,7 @@
       "status": "planned"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-10",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "e-037-dust-sahara-amazon",
@@ -378,7 +598,7 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-01",
+      "date": "2027-01-11",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "e-036-tardigrades",
@@ -389,7 +609,7 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-01",
+      "date": "2027-01-11",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "e-038-light-years-past",
@@ -400,7 +620,7 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-02",
+      "date": "2027-01-12",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "e-039-earth-tilt-seasons",
@@ -411,7 +631,7 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-02",
+      "date": "2027-01-12",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "e-040-dreams-forget",
@@ -422,7 +642,7 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-03",
+      "date": "2027-01-13",
       "slot": "afternoon",
       "hour_utc": 16,
       "script_id": "e-041-moon-dust-smell",
@@ -433,233 +653,13 @@
       "status": "planned"
     },
     {
-      "date": "2027-01-03",
+      "date": "2027-01-13",
       "slot": "evening",
       "hour_utc": 21,
       "script_id": "e-042-earth-magnetic-flip",
       "title": "Why Earth's magnetic poles sometimes flip",
       "theme": "planet",
       "ending": "Earth's invisible shield wanders, and it is wandering right now.",
-      "ending_type": "payoff",
-      "status": "planned"
-    },
-    {
-      "date": "2027-01-04",
-      "slot": "afternoon",
-      "hour_utc": 16,
-      "script_id": "e-043-goosebumps-music",
-      "title": "Why music can give you chills",
-      "theme": "biology",
-      "ending": "Your body reacts to sound as if something important is happening.",
-      "ending_type": "payoff",
-      "status": "planned"
-    },
-    {
-      "date": "2027-01-04",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "e-044-volcano-cools-earth",
-      "title": "Why a giant volcano can cool the whole planet",
-      "theme": "planet",
-      "ending": "One mountain can change weather for the entire world.",
-      "ending_type": "payoff",
-      "status": "planned"
-    },
-    {
-      "date": "2027-01-05",
-      "slot": "afternoon",
-      "hour_utc": 16,
-      "script_id": "e-045-sneeze-speed",
-      "title": "Why your eyes usually close when you sneeze",
-      "theme": "biology",
-      "ending": "A sneeze is your body briefly taking control of your face.",
-      "ending_type": "payoff",
-      "status": "planned"
-    },
-    {
-      "date": "2027-01-05",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "e-046-oceans-unexplored",
-      "title": "Why we know more about Mars than our own ocean floor",
-      "theme": "planet",
-      "ending": "Much of our own planet is still waiting to be seen.",
-      "ending_type": "payoff",
-      "status": "planned"
-    },
-    {
-      "date": "2027-01-06",
-      "slot": "afternoon",
-      "hour_utc": 16,
-      "script_id": "e-047-milky-way-andromeda",
-      "title": "What could happen if the Milky Way meets Andromeda",
-      "theme": "space",
-      "ending": "Direct collisions between stars would be rare, but gravity could dramatically rearrange their orbits.",
-      "ending_type": "payoff",
-      "status": "planned"
-    },
-    {
-      "date": "2027-01-06",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "e-049-antarctica-meteorites",
-      "title": "Why Antarctica is the best place on Earth to find meteorites",
-      "theme": "planet",
-      "ending": "The coldest continent is a frozen archive of the solar system.",
-      "ending_type": "payoff",
-      "status": "planned"
-    },
-    {
-      "date": "2027-01-07",
-      "slot": "afternoon",
-      "hour_utc": 16,
-      "script_id": "e-048-body-atoms-stars",
-      "title": "Why the atoms in your body were made in stars",
-      "theme": "space",
-      "ending": "You are not just in the universe; you are made of it.",
-      "ending_type": "payoff",
-      "status": "planned"
-    },
-    {
-      "date": "2027-01-07",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "e-050-heart-beats-lifetime",
-      "title": "How many times your heart beats in a lifetime",
-      "theme": "biology",
-      "ending": "It never takes a day off, and you rarely even notice it working.",
-      "ending_type": "payoff",
-      "status": "planned"
-    },
-    {
-      "date": "2027-01-08",
-      "slot": "afternoon",
-      "hour_utc": 16,
-      "script_id": "c-010-fast-charging-80",
-      "title": "Why fast charging slows down after 80 percent",
-      "theme": "curiosity",
-      "ending": "Many phones now offer settings that stop around 80 percent to extend battery life.",
-      "ending_type": "payoff",
-      "status": "ready"
-    },
-    {
-      "date": "2027-01-08",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "s-010-jupiter-great-red-spot",
-      "title": "Jupiter's giant storm is shrinking",
-      "theme": "space",
-      "ending": "Nobody knows for sure whether it will vanish or keep fighting for centuries.",
-      "ending_type": "payoff",
-      "status": "planned"
-    },
-    {
-      "date": "2027-01-09",
-      "slot": "afternoon",
-      "hour_utc": 16,
-      "script_id": "v3-045-why-solar-storms-affect-technology-on-earth",
-      "title": "Why solar storms affect technology on Earth",
-      "theme": "planet",
-      "ending": "A bright aurora can be beautiful while also being part of a much larger physical disturbance.",
-      "ending_type": "payoff",
-      "status": "planned"
-    },
-    {
-      "date": "2027-01-09",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "c-011-lake-vostok",
-      "title": "The lake hidden under 4 kilometres of Antarctic ice",
-      "theme": "curiosity",
-      "ending": "Places like this help scientists imagine life under the ice of Jupiter's moon Europa.",
-      "ending_type": "payoff",
-      "status": "planned"
-    },
-    {
-      "date": "2027-01-10",
-      "slot": "afternoon",
-      "hour_utc": 16,
-      "script_id": "s-011-james-webb-first-light",
-      "title": "What the James Webb telescope is really seeing",
-      "theme": "space",
-      "ending": "Some of these galaxies may already be gone.",
-      "ending_type": "payoff",
-      "status": "planned"
-    },
-    {
-      "date": "2027-01-10",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "c-012-never-touch",
-      "title": "Why you never actually touch anything",
-      "theme": "curiosity",
-      "ending": "Touch is still real: the microscopic explanation describes how contact works, not a magical gap that makes chairs unreal.",
-      "ending_type": "payoff",
-      "status": "planned"
-    },
-    {
-      "date": "2027-01-11",
-      "slot": "afternoon",
-      "hour_utc": 16,
-      "script_id": "s-012-apollo-13",
-      "title": "How Apollo 13 almost didn't come home",
-      "theme": "space",
-      "ending": "After four tense days, the capsule splashed down safely in the Pacific.",
-      "ending_type": "payoff",
-      "status": "planned"
-    },
-    {
-      "date": "2027-01-11",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "v3-057-why-carbon-capture-is-not-a-climate-undo-button",
-      "title": "Why carbon capture is not a climate undo button",
-      "theme": "planet",
-      "ending": "Carbon management is not a reason to pretend that cutting avoidable emissions no longer matters.",
-      "ending_type": "payoff",
-      "status": "planned"
-    },
-    {
-      "date": "2027-01-12",
-      "slot": "afternoon",
-      "hour_utc": 16,
-      "script_id": "c-013-airplane-boneyard",
-      "title": "Where old airplanes go when they retire",
-      "theme": "curiosity",
-      "ending": "Next to Tucson, the US military's boneyard holds thousands of aircraft.",
-      "ending_type": "payoff",
-      "status": "planned"
-    },
-    {
-      "date": "2027-01-12",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "s-013-earth-magnetic-flip",
-      "title": "Earth's magnetic poles have flipped before",
-      "theme": "space",
-      "ending": "But today, it could disrupt satellites, navigation and power systems.",
-      "ending_type": "payoff",
-      "status": "planned"
-    },
-    {
-      "date": "2027-01-13",
-      "slot": "afternoon",
-      "hour_utc": 16,
-      "script_id": "bio-elephant-cancer",
-      "title": "Why don't elephants get cancer like humans do?",
-      "theme": "biology",
-      "ending": "So if self-destructing cells protect elephants, what would that same switch cost a human body?",
-      "ending_type": "question",
-      "status": "planned"
-    },
-    {
-      "date": "2027-01-13",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "p-012-lava-step",
-      "title": "What happens if you step on flowing lava",
-      "theme": "planet",
-      "ending": "Lava does not swallow you; it burns you while you stand on top of it.",
       "ending_type": "payoff",
       "status": "planned"
     }
