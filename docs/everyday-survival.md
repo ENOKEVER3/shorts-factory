@@ -1,14 +1,20 @@
-# MAKOKOGW: everyday survival stories
+# Pip & Pop: everyday survival stories
 
-`content/scripts_survival.json` holds the owner-requested everyday survival batch. The first 20 stories cover roads, vehicles, lifts and escalators (`sv-001`…`sv-020`), each with a hook, the instinctive mistake, the mechanism and the step that helps.
+Owner decision, 2026-12-16: the everyday survival stories post on the **Pip & Pop YouTube channel** (@pipnpopkids), not on MAKOKOGW.
 
-## Order
+## Where they live
 
-`config.json` lists the 20 IDs at the front of `priority_script_ids`, so they post back to back, starting with **Why you cannot open the door of a sinking car**, before the Earth and space batch resumes. Priority applies only to MAKOKOGW. Older prepared videos are deferred, not deleted; posted IDs never repeat; the two-post daily cap, posting windows and every other channel are unchanged.
+`channels/pipnpop/survival/` is its own posting line (profile `pipnpop/survival`): `scripts.json` holds the stories, `config.json` the settings and `state/posted.json` the posting log. The first 20 stories cover roads, vehicles, lifts and escalators (`sv-001`…`sv-020`), each with a hook, the instinctive mistake, the mechanism and the step that helps. MAKOKOGW's bank and priority list no longer contain them, so MAKOKOGW continues with its Earth and space order; Uriel never sees them.
+
+## Posting
+
+**Pip & Pop - everyday survival Shorts** (`pipnpop-survival.yml`) posts two a day in bank order, back to back, in two provisional windows (12:00–18:00 and 18:00–04:00 UTC, i.e. from 13:00 and 19:00 Lagos). These are test windows, not measured viewer peaks. It signs in with the Channel 3 secrets only and refuses to upload unless Google confirms the Pip & Pop channel. A manual run defaults to render-only.
+
+Uploads are public and marked **not made for kids**: the stories describe crashes, fire and drowning for adults. A channel-wide "made for kids" setting in YouTube Studio would override that per-video choice, so the channel must stay on "review each video". The Pip & Pop cartoons, their made-for-kids rule, hash-bound approvals, journals and schedule are untouched; this line cannot post a cartoon and the cartoon publisher cannot post a survival story.
 
 ## Timing, sound and pictures
 
-Scripts have 140–160 words in eight or nine lines for a 50–55 second editorial target; the first render (138 words) measured 47.6 seconds, so the batch was lengthened and the bank's word cap raised from 150 to 160. Runtime is measured from the synthesized narration, not guaranteed by word count; because the last line carries the safety step, a narration beyond the 58-second cap fails the render instead of being trimmed. The existing quiet cinematic bed (`music_volume` 0.16) and caption/quality gates apply unchanged. Each sentence has its own real-photo search; pictures are illustrative context, not a record of a specific incident, and nobody has reviewed the retrieved images in advance.
+Scripts have 140–160 words in eight or nine lines for a 50–55 second editorial target; the first render (138 words) measured 47.6 seconds, so the batch was lengthened. Runtime is measured from the synthesized narration, not guaranteed by word count; because the last line carries the safety step, a narration beyond the 58-second cap fails the render instead of being trimmed. The line asks for the same real-photo look, quiet cinematic bed (`music_volume` 0.16), captions and quality gates as the Earth stories through `documentary_style` in its config. Each sentence has its own real-photo search; pictures are illustrative context, not a record of a specific incident, and nobody has reviewed the retrieved images in advance.
 
 ## Safety review
 
@@ -16,4 +22,4 @@ Steps follow established road-safety and emergency guidance (NWS flood and winte
 
 ## Still to write
 
-Water, nature and outdoor hazards, and sudden medical emergencies (the owner's topics 61–100). Topics already banked in `scripts_peril.json` should be reused, not duplicated. Home and kitchen topics were dropped by the owner.
+Water, nature and outdoor hazards, and sudden medical emergencies (the owner's topics 61–100). Similar topics already banked for MAKOKOGW in `content/scripts_peril.json` must not be posted on both channels. Home and kitchen topics were dropped by the owner.

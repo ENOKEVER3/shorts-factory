@@ -7,8 +7,13 @@ from pathlib import Path
 CHANNELS = {'MAKOKOGW', 'Uriel.'}
 
 
+def channel(cfg: dict) -> bool:
+    """Named real-photo channels, or a profile that asks for the same look in its own config."""
+    return cfg.get('channel_name') in CHANNELS or cfg.get('documentary_style') is True
+
+
 def enabled(cfg: dict) -> bool:
-    return cfg.get('channel_name') in CHANNELS and cfg.get('real_images_only') is True
+    return channel(cfg) and cfg.get('real_images_only') is True
 
 
 def prepare_photo(source: Path, destination: Path, size=(1620, 2880), framing='preserve') -> Path:

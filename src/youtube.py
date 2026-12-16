@@ -26,22 +26,31 @@ def client():
     if missing:
         fail(f"Missing GitHub secrets: {', '.join(missing)}. See README step 4.")
 
-    creds = Credentials(
-        token=None,
-        refresh_token=os.environ["YT_REFRESH_TOKEN"],
-        token_uri="https://oauth2.googleapis.com/token",
-        client_id=os.environ["YT_CLIENT_ID"],
-        client_secret=os.environ["YT_CLIENT_SECRET"],
-        scopes=SCOPES,
-    )
-    try:
-        creds.refresh(Request())
-    except RefreshError as exc:
-        fail(
-            "Google rejected the refresh token (invalid_grant). Most common cause: the OAuth consent screen is "
-            "still in 'Testing' mode, which expires tokens after 7 days. Publish the app to 'In production', "
-            f"re-run scripts/get_refresh_token.py and update YT_REFRESH_TOKEN. Detail: {exc}"
+    # A workflow may offer a second key pair for the same channel (YT_ALT_*); others never set it.
+    pairs = [(os.environ["YT_CLIENT_ID"], os.environ["YT_CLIENT_SECRET"])]
+    if os.environ.get("YT_ALT_CLIENT_ID") and os.environ.get("YT_ALT_CLIENT_SECRET"):
+        pairs.append((os.environ["YT_ALT_CLIENT_ID"], os.environ["YT_ALT_CLIENT_SECRET"]))
+    for attempt, (client_id, client_secret) in enumerate(pairs):
+        creds = Credentials(
+            token=None,
+            refresh_token=os.environ["YT_REFRESH_TOKEN"],
+            token_uri="https://oauth2.googleapis.com/token",
+            client_id=client_id,
+            client_secret=client_secret,
+            scopes=SCOPES,
         )
+        try:
+            creds.refresh(Request())
+            break
+        except RefreshError as exc:
+            if attempt < len(pairs) - 1:
+                log("First key pair was refused; trying the alternate pair for the same channel.")
+                continue
+            fail(
+                "Google rejected the refresh token (invalid_grant). Most common cause: the OAuth consent screen is "
+                "still in 'Testing' mode, which expires tokens after 7 days. Publish the app to 'In production', "
+                f"re-run scripts/get_refresh_token.py and update YT_REFRESH_TOKEN. Detail: {exc}"
+            )
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
 

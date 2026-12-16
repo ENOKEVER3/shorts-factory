@@ -68,12 +68,13 @@ def _wrap(text: str, width: int = 22) -> str:
 
 def build_ass(
     timeline: list[tuple[float, float, str]], total: float, kicker: str, out: Path, w: int, h: int, title: str = "",
-    words: list[list[tuple[float, float, str]]] | None = None,
+    words: list[list[tuple[float, float, str]]] | None = None, documentary_style: bool | None = None,
 ) -> Path:
     """`words` (optional, from Whisper) gives each script word its spoken time, so every caption
     chunk appears exactly when it is said. Without it, chunk timing is proportional per sentence."""
     z = safe_zone(w, h)
-    documentary_style = kicker in ('MAKOKOGW', 'Uriel.')
+    if documentary_style is None:
+        documentary_style = kicker in ('MAKOKOGW', 'Uriel.')
     cap_size = 86 if documentary_style else CAP_SIZE
     outline, shadow, spacing = (5, 1, 0) if documentary_style else (8, 4, 1)
     cx, box = (z["left"] + z["right"]) // 2, z["right"] - z["left"]

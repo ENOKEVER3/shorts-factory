@@ -1,27 +1,33 @@
-"""Everyday survival stories: owner-ordered ahead of the Earth batch, complete, and MAKOKOGW-only."""
+"""Everyday survival stories: a separate posting line on the Pip & Pop channel, never MAKOKOGW or Uriel."""
 import json
+import os
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from src import content, main, metadata, plan
+from src import captions, content, documentary, main, metadata, sfx
 from tests.test_profiles import probe
 
 ROOT = Path(__file__).resolve().parents[1]
-CFG = json.loads((ROOT / 'config.json').read_text())
-ROWS = json.loads((ROOT / 'content' / 'scripts_survival.json').read_text())
+PROFILE = 'pipnpop/survival'
+HOME = ROOT / 'channels' / 'pipnpop' / 'survival'
+CFG = json.loads((HOME / 'config.json').read_text())
+MAIN = json.loads((ROOT / 'config.json').read_text())
+CARTOON = json.loads((ROOT / 'channels' / 'pipnpop' / 'config.json').read_text())
+ROWS = json.loads((HOME / 'scripts.json').read_text())
 IDS = [s['id'] for s in ROWS]
+WORKFLOW = (ROOT / '.github' / 'workflows' / 'pipnpop-survival.yml').read_text()
 
 
 class SurvivalBatchTest(unittest.TestCase):
     def test_twenty_road_stories_are_complete_and_in_the_target_length(self):
         self.assertEqual(len(ROWS), 20)
         self.assertEqual(len(set(IDS)), 20)
+        self.assertEqual(len({s['title'].lower() for s in ROWS}), 20)
         for s in ROWS:
             with self.subTest(s['id']):
                 self.assertTrue(content._valid(s))
-                self.assertTrue(content.curiosity_locked(CFG, s))
                 self.assertEqual(s['theme'], 'curiosity')
                 self.assertEqual(s['editorial_batch'], 'everyday-survival')
                 self.assertEqual(s['duration_target_range_seconds'], [50, 55])
@@ -33,28 +39,50 @@ class SurvivalBatchTest(unittest.TestCase):
                 self.assertEqual([i for b in s['story_beats'] for i in b['sentence_indices']], list(range(len(s['sentences']))))
                 self.assertTrue(s['fact_sources'][0]['url'].startswith('https://'))
 
-    def test_road_stories_post_back_to_back_before_the_earth_batch(self):
-        self.assertEqual(CFG['priority_script_ids'][:20], IDS)
-        self.assertEqual(IDS[0], 'sv-001-sinking-car-door')
-        used = set()
-        for expected in IDS:
-            self.assertEqual(content.next_script(used, CFG, 'curiosity')['id'], expected)
-            used.add(expected)
-        self.assertTrue(content.next_script(used, CFG)['id'].startswith('e-'))
-
-    def test_old_plan_cannot_precede_the_first_survival_story(self):
-        self.assertEqual(plan.next_script({'items': [{'script_id': 'e-004-trauma-no-pain'}]}, CFG, set())['id'], IDS[0])
-
-    def test_posted_survival_stories_are_never_repeated(self):
-        self.assertFalse(set(content.priority_ids(CFG, set(IDS))) & set(IDS))
-
-    def test_titles_do_not_repeat_existing_stories(self):
-        titles = [s['title'].lower() for s in content.all_scripts()]
-        self.assertEqual(len(titles), len(set(titles)))
-
-    def test_survival_stories_never_reach_uriel(self):
-        self.assertEqual(set(probe('')['ids']) & set(IDS), set(IDS))
+    def test_survival_stories_post_on_pip_and_pop_only(self):
+        line = probe(PROFILE)
+        self.assertEqual(line['ch'], CARTOON['expected_channel_id'])
+        self.assertTrue(line['state'].endswith('channels/pipnpop/survival/state'))
+        self.assertEqual(line['ids'], IDS)  # back to back, in the owner's order
+        self.assertEqual(set(probe('')['ids']) & set(IDS), set())
         self.assertEqual(set(probe('uriel')['ids']) & set(IDS), set())
+        self.assertFalse(any(i.startswith('sv-') for i in MAIN['priority_script_ids']))
+        self.assertFalse((ROOT / 'content' / 'scripts_survival.json').exists())
+
+    def test_makokogw_resumes_its_earth_and_space_order(self):
+        self.assertTrue(content.next_script(set(), MAIN)['id'].startswith('e-'))
+
+    def test_line_uses_channel_three_sign_in_and_never_the_other_channels(self):
+        self.assertIn('SF_PROFILE: pipnpop/survival', WORKFLOW)
+        self.assertIn('YT_REFRESH_TOKEN: ${{ secrets.PIPPOP_YT_REFRESH_TOKEN }}', WORKFLOW)
+        self.assertNotIn('secrets.YT_REFRESH_TOKEN', WORKFLOW)
+        self.assertNotIn('secrets.YT_CLIENT_ID', WORKFLOW)
+        self.assertNotIn('URIEL_YT', WORKFLOW)
+        self.assertIn('git add channels/pipnpop/survival/state', WORKFLOW)
+
+    def test_cartoon_gates_are_untouched(self):
+        self.assertIs(CARTOON['publishing_enabled'], False)
+        self.assertIs(CARTOON['made_for_kids'], True)
+        self.assertEqual(CFG['video']['width'] * 16, CFG['video']['height'] * 9)  # vertical only
+        self.assertEqual(CFG['max_posts_per_day'], 2)
+        self.assertEqual(CFG['providers']['monthly_limit_usd'], 0)
+
+    def test_uploads_are_never_marked_made_for_kids(self):
+        source = (ROOT / 'src' / 'youtube.py').read_text()
+        self.assertIn('"selfDeclaredMadeForKids": False', source)
+
+    def test_same_real_photo_look_and_quiet_music_as_the_earth_stories(self):
+        self.assertTrue(documentary.enabled(CFG))
+        self.assertTrue(sfx.enabled(CFG) and sfx.hook_enabled(CFG))
+        self.assertEqual(CFG['music_volume'], MAIN['music_volume'])
+        self.assertEqual(CFG['voice'], MAIN['voice'])
+        self.assertFalse(documentary.enabled(CARTOON) or sfx.enabled(CARTOON))
+        with tempfile.TemporaryDirectory() as d:
+            timeline = [(0.0, 2.0, 'Stay calm and unbuckle')]
+            styled = captions.build_ass(timeline, 3, CFG['channel_name'], Path(d) / 'a.ass', 1080, 1920, 'Title',
+                                        documentary_style=documentary.channel(CFG)).read_text()
+            reference = captions.build_ass(timeline, 3, 'MAKOKOGW', Path(d) / 'b.ass', 1080, 1920, 'Title').read_text()
+        self.assertEqual(styled.replace('PIP & POP', 'MAKOKOGW'), reference)
 
     def test_safety_ending_is_never_cut_off(self):
         s = {'id': IDS[0], 'title': 'A survival story', 'sentences': ['Complete ending'], 'editorial_batch': 'everyday-survival'}
@@ -65,12 +93,24 @@ class SurvivalBatchTest(unittest.TestCase):
                 main.produce(s, 0, {**CFG, 'illustrations': False, 'real_images_only': False})
             renderer.assert_not_called()
 
-    def test_hashtags_are_survival_tags_not_crime_or_tech(self):
-        for s in ROWS:
-            with self.subTest(s['id']), patch.object(metadata.trends, 'matches', return_value=[]):
-                self.assertEqual(metadata.hashtags(s), ['#SurvivalTips', '#SafetyTips', '#ScienceFacts', '#Shorts', '#MAKOKOGW'])
+    def test_hashtags_and_sources_fit_the_new_channel(self):
+        with patch.dict(os.environ, {'SF_PROFILE': PROFILE}), patch.object(metadata.trends, 'matches', return_value=[]):
+            for s in ROWS:
+                with self.subTest(s['id']):
+                    self.assertEqual(metadata.hashtags(s), ['#SurvivalTips', '#SafetyTips', '#ScienceFacts', '#Shorts', '#PipAndPop'])
+            text = metadata.description(ROWS[0], CFG)
+            self.assertIn('what to do if', metadata.tags(ROWS[0]))
+        self.assertIn('\n\nSources:\n- https://', text)
+        self.assertNotIn('MAKOKOGW', text)
 
-    def test_studio_mirror_carries_the_new_rows(self):
+    def test_other_channels_keep_their_own_brand(self):
+        with patch.object(metadata.trends, 'matches', return_value=[]):
+            with patch.dict(os.environ, {'SF_PROFILE': ''}):
+                self.assertEqual(metadata.hashtags(ROWS[0])[-1], '#MAKOKOGW')
+            with patch.dict(os.environ, {'SF_PROFILE': 'uriel'}):
+                self.assertEqual(metadata.hashtags(ROWS[0])[-1], '#Uriel')
+
+    def test_studio_mirror_carries_the_rows(self):
         p = ROOT.parent / 'src/content/shorts-scripts.json'
         if not p.exists():
             self.skipTest('Studio mirror only exists in web checkout')

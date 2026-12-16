@@ -1,0 +1,73 @@
+{
+  "channel_name": "Pip & Pop",
+  "expected_channel_id": "UCWh0qTM8cB4rHugjUts37kA",
+  "campaign_days": 10000,
+  "max_posts_per_day": 2,
+  "day_rollover_hour_utc": 4,
+  "slots_utc": [
+    {
+      "name": "midday",
+      "start_hour": 12,
+      "end_hour": 18
+    },
+    {
+      "name": "evening",
+      "start_hour": 18,
+      "end_hour": 28
+    }
+  ],
+  "min_gap_minutes": 45,
+  "privacy_status": "public",
+  "category_id": "27",
+  "language": "en",
+  "voice": {
+    "edge_voice": "en-US-ChristopherNeural",
+    "edge_rate": "+6%",
+    "piper_voice": "en_US-ryan-high",
+    "piper_speed": 1.0,
+    "kokoro": true,
+    "kokoro_voice": "am_michael",
+    "kokoro_speed": 1.05
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "max_seconds": 58,
+    "preset": "veryfast",
+    "crf": 17
+  },
+  "music": true,
+  "music_volume": 0.16,
+  "illustrations": true,
+  "documentary_style": true,
+  "hook_sound": true,
+  "gemini_model": "gemini-3.5-flash",
+  "gemini_images": false,
+  "generate_scripts": false,
+  "default_tags": [
+    "survival tips",
+    "safety tips",
+    "what to do if",
+    "road safety",
+    "shorts"
+  ],
+  "description_footer": "Everyday survival stories: what really happens in a sudden emergency and the step that helps. Narration uses an AI voice. Pictures are credited real photos used as illustration, not records of a specific incident. General information for adults, not professional training; in an emergency call your local emergency number.",
+  "themes": [
+    "curiosity"
+  ],
+  "providers": {
+    "enabled_paid": [],
+    "daily_limit_usd": 0,
+    "monthly_limit_usd": 0,
+    "max_paid_calls_per_video": 0
+  },
+  "whisper_captions": true,
+  "whisper_model": "base.en",
+  "queue": {
+    "target_ready": 0,
+    "max_age_days": 10
+  },
+  "picture_budget_seconds": 20,
+  "real_images_only": true
+}

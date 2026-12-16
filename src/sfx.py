@@ -26,11 +26,14 @@ NEGATIONS = {'not', 'never', 'cannot', "can't", "don't", "doesn't", 'without', '
 
 
 def enabled(cfg: dict) -> bool:
-    return cfg.get('channel_name') in CHANNELS and cfg.get('sound_effects', True) is not False
+    named = cfg.get('channel_name') in CHANNELS or cfg.get('documentary_style') is True
+    return named and cfg.get('sound_effects', True) is not False
 
 
 def hook_enabled(cfg: dict) -> bool:
-    return cfg.get('channel_name') == 'MAKOKOGW' and cfg.get('hook_sound', True) is not False
+    if cfg.get('channel_name') == 'MAKOKOGW':
+        return cfg.get('hook_sound', True) is not False
+    return cfg.get('hook_sound') is True and cfg.get('documentary_style') is True
 
 
 def events(timeline, words, total: float, hook: bool = False) -> list[dict]:

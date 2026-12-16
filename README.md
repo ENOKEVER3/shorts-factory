@@ -1,6 +1,6 @@
 # Shorts Factory: automatic Shorts on AI, the planet, biology and future tech
 
-**MAKOKOGW everyday survival batch:** 20 road and vehicle survival stories live in `content/scripts_survival.json` and sit first in the `config.json` priority order, so they post back to back starting with **Why you cannot open the door of a sinking car**, ahead of the Earth batch. Same 50–55 second editorial target, measured narration, quiet music bed and quality checks. See [the survival batch notes](docs/everyday-survival.md).
+**Pip & Pop everyday survival stories:** 20 road and vehicle survival stories live in `channels/pipnpop/survival/scripts.json` and post two a day, back to back, on the Pip & Pop YouTube channel through **Pip & Pop - everyday survival Shorts** (`pipnpop-survival.yml`), starting with **Why you cannot open the door of a sinking car**. They are not on MAKOKOGW or Uriel, are marked not made for kids, and leave the cartoon releases and their approvals untouched. Same 50–55 second editorial target, measured narration, quiet music bed and quality checks as the Earth stories. See [the survival notes](docs/everyday-survival.md).
 
 Makes and publishes **2 original YouTube Shorts a day with no scheduled end date** using free-first tools.
 After setup it runs on GitHub's servers. Your computer can stay off.

@@ -1,2 +1,3 @@
 - Channel 3 Facebook uses only the existing hash-reviewed companion release through facebook_reels.py; retain the current quality, rights and release-time checks because Page publication must not become an approval bypass.
 - Pip & Pop sheet-puppet Shorts live in `shorts-factory/channels/pipnpop/sheet_puppet/`: poses are cut at render time from the original character sheets so designs never drift, and output stays an unpublished draft.
+- Everyday survival Shorts are a narrated real-photo line in `survival/` (profile `pipnpop/survival`, own bank, posting log and `pipnpop-survival.yml`), uploaded with Channel 3 sign-in as not made for kids; keep them out of MAKOKOGW's bank and out of cartoon releases, journals and approvals so neither line can post through the other.

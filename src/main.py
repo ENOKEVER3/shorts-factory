@@ -13,7 +13,7 @@ import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from . import align, providers, queue, captions, content, metadata, quality, render, trajectories, tts, visuals, youtube, plan, photo_plan, sfx, explainer_3d
+from . import align, providers, queue, captions, content, metadata, quality, render, trajectories, tts, visuals, youtube, plan, photo_plan, sfx, explainer_3d, documentary
 from .util import STATE_DIR, CONFIG, ROOT, fail, load_json, log, save_json
 
 STATE = STATE_DIR / "posted.json"
@@ -131,7 +131,8 @@ def produce(s: dict, index: int, cfg: dict) -> Path:
         if cfg.get("whisper_captions", True) else None
     s["_captions"] = "whisper word timing" if words else "sentence timing"
     ass = captions.build_ass(
-        timeline, total, cfg["channel_name"], work / "captions.ass", v["width"], v["height"], s["title"], words
+        timeline, total, cfg["channel_name"], work / "captions.ass", v["width"], v["height"], s["title"], words,
+        documentary_style=documentary.channel(cfg)
     )
     segs = []
     if cfg.get("illustrations", True):

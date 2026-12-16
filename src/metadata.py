@@ -42,7 +42,9 @@ TOPICS = (
 CHANNEL_KEYWORDS = {
     "": ["what would happen if", "space facts", "science explained"],
     "uriel": ["true crime", "famous escapes", "true story"],
+    "pipnpop/survival": ["survival tips", "what to do if", "safety tips"],
 }
+BRANDS = {"uriel": "#Uriel", "pipnpop/survival": "#PipAndPop"}
 THEMES = {"ai": "#ArtificialIntelligence", "planet": "#EarthScience",
           "biology": "#Biology", "future-tech": "#FutureTechnology", "curiosity": "#ScienceFacts", "space": "#Space", "founders": "#TechHistory",
           "escape": "#PrisonEscape", "heist": "#Heist", "con-artist": "#ConArtist", "case-mystery": "#TrueCrime"}
@@ -51,7 +53,7 @@ CRIME_THEMES = {"escape", "heist", "con-artist", "case-mystery", "crime"}
 
 def _brand() -> str:
     import os
-    return "#Uriel" if os.environ.get("SF_PROFILE", "").strip() == "uriel" else "#MAKOKOGW"
+    return BRANDS.get(os.environ.get("SF_PROFILE", "").strip(), "#MAKOKOGW")
 
 
 def hashtags(script: dict) -> list[str]:
@@ -140,11 +142,11 @@ def description(script: dict, cfg: dict) -> str:
     credits = script.get("_credits") or []
     credit_block = ("\n\nPhoto credits:\n" + "\n".join(f"- {c}" for c in credits)) if credits else ""
     sources = script.get("fact_sources") or []
-    heading = "Sources" if cfg.get('channel_name') == 'Uriel.' else "Scientific sources"
+    heading = "Scientific sources" if cfg.get('channel_name') == 'MAKOKOGW' else "Sources"
     source_block = (f"\n\n{heading}:\n" + "\n".join(
         f"- {source['url']}" for source in sources
         if isinstance(source, dict) and str(source.get('url', '')).startswith('https://')
-    )) if sources and cfg.get('channel_name') in ('MAKOKOGW', 'Uriel.') else ""
+    )) if sources and (cfg.get('channel_name') in ('MAKOKOGW', 'Uriel.') or cfg.get('documentary_style') is True) else ""
     lead = _clean(title(script))
     if not lead.endswith(("?", ".", "!")):
         question = re.match(r"(why|what)\b", lead, re.IGNORECASE) or re.match(r"how (do|does|did|can|is|are|much|many|long|far)\b", lead, re.IGNORECASE)
