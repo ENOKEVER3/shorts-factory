@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-16T06:39:28.835507+00:00",
+  "generated_at": "2026-12-16T17:14:51.294132+00:00",
   "start_date": "2026-12-16",
   "end_date": "2027-01-14",
   "items": [
     {
       "date": "2026-12-16",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-004-trauma-no-pain",
       "title": "Why some people feel no pain right after a serious injury",
       "theme": "biology",
       "ending": "Little or no pain does not rule out serious injury; seek urgent assessment after a serious accident.",
       "ending_type": "payoff",
-      "status": "ready"
+      "status": "published"
     },
     {
       "date": "2026-12-16",
@@ -28,13 +28,13 @@
     {
       "date": "2026-12-17",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-005-liver-regrows",
       "title": "Why your liver can regrow but your heart cannot",
       "theme": "biology",
       "ending": "The liver can restore substantial tissue; the heart usually repairs major damage with scar.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-17",
@@ -50,7 +50,7 @@
     {
       "date": "2026-12-18",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-013-neutron-star-spoon",
       "title": "What happens if you bring a spoon of a neutron star to Earth",
       "theme": "space",
@@ -72,7 +72,7 @@
     {
       "date": "2026-12-19",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-014-solar-storm",
       "title": "What happens to Earth when a giant solar storm hits",
       "theme": "space",
@@ -94,7 +94,7 @@
     {
       "date": "2026-12-20",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-016-moon-leaving",
       "title": "Why the Moon is slowly drifting away from Earth",
       "theme": "space",
@@ -116,7 +116,7 @@
     {
       "date": "2026-12-21",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-018-hiccups",
       "title": "Why you get hiccups and why they suddenly stop",
       "theme": "biology",
@@ -138,7 +138,7 @@
     {
       "date": "2026-12-22",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-019-yawning-contagious",
       "title": "Why a stranger's yawn can make you yawn",
       "theme": "biology",
@@ -160,7 +160,7 @@
     {
       "date": "2026-12-23",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-022-lightning",
       "title": "What happens to your body when lightning strikes",
       "theme": "biology",
@@ -182,7 +182,7 @@
     {
       "date": "2026-12-24",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-023-sun-light-age",
       "title": "Why sunlight you see today is thousands of years old",
       "theme": "space",
@@ -204,7 +204,7 @@
     {
       "date": "2026-12-25",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-024-mars-sunset-blue",
       "title": "Why sunsets on Mars are blue",
       "theme": "space",
@@ -226,7 +226,7 @@
     {
       "date": "2026-12-26",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-025-black-hole-fall",
       "title": "What happens if you fall into a black hole",
       "theme": "space",
@@ -248,7 +248,7 @@
     {
       "date": "2026-12-27",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-029-icy-water",
       "title": "What happens to your body when you fall into icy water",
       "theme": "biology",
@@ -270,7 +270,7 @@
     {
       "date": "2026-12-28",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-030-venus-day",
       "title": "Why a day on Venus is longer than its year",
       "theme": "space",
@@ -292,7 +292,7 @@
     {
       "date": "2026-12-29",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-031-saturn-float",
       "title": "Why Saturn could float in a giant bathtub",
       "theme": "space",
@@ -314,7 +314,7 @@
     {
       "date": "2026-12-30",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-034-skin-replaced",
       "title": "How your skin's surface continually renews itself",
       "theme": "biology",
@@ -336,7 +336,7 @@
     {
       "date": "2026-12-31",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-035-stomach-acid",
       "title": "Why your stomach acid does not digest your stomach",
       "theme": "biology",
@@ -358,7 +358,7 @@
     {
       "date": "2027-01-01",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-036-tardigrades",
       "title": "Why tardigrades can survive in space",
       "theme": "biology",
@@ -380,7 +380,7 @@
     {
       "date": "2027-01-02",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-039-earth-tilt-seasons",
       "title": "Why we have seasons, and it is not distance from the Sun",
       "theme": "planet",
@@ -402,7 +402,7 @@
     {
       "date": "2027-01-03",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-041-moon-dust-smell",
       "title": "What the Moon actually smells like",
       "theme": "space",
@@ -424,7 +424,7 @@
     {
       "date": "2027-01-04",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-043-goosebumps-music",
       "title": "Why music can give you chills",
       "theme": "biology",
@@ -446,7 +446,7 @@
     {
       "date": "2027-01-05",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-045-sneeze-speed",
       "title": "Why your eyes usually close when you sneeze",
       "theme": "biology",
@@ -468,7 +468,7 @@
     {
       "date": "2027-01-06",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-047-milky-way-andromeda",
       "title": "What could happen if the Milky Way meets Andromeda",
       "theme": "space",
@@ -490,7 +490,7 @@
     {
       "date": "2027-01-07",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "e-048-body-atoms-stars",
       "title": "Why the atoms in your body were made in stars",
       "theme": "space",
@@ -512,7 +512,7 @@
     {
       "date": "2027-01-08",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "c-010-fast-charging-80",
       "title": "Why fast charging slows down after 80 percent",
       "theme": "curiosity",
@@ -534,7 +534,7 @@
     {
       "date": "2027-01-09",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "p-001-everest-in-boxers",
       "title": "What happens if you climb Everest in just your underwear",
       "theme": "curiosity",
@@ -556,7 +556,7 @@
     {
       "date": "2027-01-10",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "bio-elephant-cancer",
       "title": "Why don't elephants get cancer like humans do?",
       "theme": "biology",
@@ -578,7 +578,7 @@
     {
       "date": "2027-01-11",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "p-019-hypothermia",
       "title": "What happens to your body when you freeze to death",
       "theme": "biology",
@@ -600,7 +600,7 @@
     {
       "date": "2027-01-12",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "s-012-apollo-13",
       "title": "How Apollo 13 almost didn't come home",
       "theme": "space",
@@ -622,7 +622,7 @@
     {
       "date": "2027-01-13",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "c-021-photos-upload",
       "title": "Where your photos really go when you upload them",
       "theme": "curiosity",
@@ -644,7 +644,7 @@
     {
       "date": "2027-01-14",
       "slot": "afternoon",
-      "hour_utc": 16,
+      "hour_utc": 12,
       "script_id": "c-019-iss-speed",
       "title": "Why astronauts see 16 sunrises every day",
       "theme": "curiosity",
