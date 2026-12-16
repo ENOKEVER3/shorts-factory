@@ -28,6 +28,15 @@ the root `config.json`), and does nothing once every queued title is on the chan
 The queue refuses any entry without a recorded approval and matching file hash.
 Scheduled runs never post to Facebook; that stays a manual run.
 
+The owner does not need to be online or confirm each scheduled upload: GitHub
+Actions publishes the already approved queue unattended. The workflow is active
+on the live repository. The current queue contains the flood-proof house and
+storm shelter reels; once these have posted, it waits for more prepared,
+hash-approved reels. It does not generate an endless supply of new videos, and
+newly generated files still require review before entering the queue. GitHub
+scheduled runs may be delayed; matching cron times is not a guarantee of
+simultaneous uploads across channels.
+
 Nothing here renders video or approves footage. Pip & Pop cartoon
 releases, their journal and their made-for-kids rule are untouched. A channel-level
 "made for kids" setting in YouTube Studio overrides the per-video choice.

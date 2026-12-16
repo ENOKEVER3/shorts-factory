@@ -152,6 +152,21 @@ class BuildQueueTests(unittest.TestCase):
             self.assertEqual(builds.post_next(True, now), 'skipped')
         self.assertEqual(due.call_args.args[2], json.loads((builds.ROOT / 'config.json').read_text()))
 
+    def test_approved_queued_reel_uploads_without_interactive_confirmation(self):
+        meta = {'slug': 'flood-proof-house', 'title': 'This House Floats When the Flood Comes'}
+        video = Path('approved-reel.mp4')
+        yt = MagicMock()
+        with patch.object(builds, 'channel_client', return_value=(yt, 'UC')), \
+             patch.object(builds, 'uploads', return_value={}), \
+             patch.object(builds, 'queued', return_value=[meta]), \
+             patch.object(builds, 'due', return_value=(meta, 'window open')), \
+             patch.object(builds, 'assemble', return_value=video), \
+             patch.object(builds, 'probe', return_value=info()), \
+             patch.object(builds, '_upload', return_value='published-video') as upload, \
+             patch('builtins.input', side_effect=AssertionError('Scheduled uploads must not prompt')):
+            self.assertEqual(builds.post_next(True, self.at(16, 17)), 'published-video')
+        upload.assert_called_once_with(yt, 'UC', meta, video)
+
     def test_queue_holds_only_approved_hash_bound_builds(self):
         metas = builds.queued()
         self.assertEqual([m['slug'] for m in metas], json.loads(builds.QUEUE.read_text()))
