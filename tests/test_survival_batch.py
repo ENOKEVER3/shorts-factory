@@ -97,11 +97,44 @@ class SurvivalBatchTest(unittest.TestCase):
         with patch.dict(os.environ, {'SF_PROFILE': PROFILE}), patch.object(metadata.trends, 'matches', return_value=[]):
             for s in ROWS:
                 with self.subTest(s['id']):
-                    self.assertEqual(metadata.hashtags(s), ['#SurvivalTips', '#SafetyTips', '#ScienceFacts', '#Shorts', '#PipAndPop'])
+                    self.assertEqual(metadata.hashtags(s), [s['hashtag'], '#SurvivalTips', '#SafetyTips', '#Shorts', '#PipAndPop'])
             text = metadata.description(ROWS[0], CFG)
             self.assertIn('what to do if', metadata.tags(ROWS[0]))
         self.assertIn('\n\nSources:\n- https://', text)
         self.assertNotIn('MAKOKOGW', text)
+
+    def test_every_upload_carries_a_full_search_ready_listing(self):
+        with patch.dict(os.environ, {'SF_PROFILE': PROFILE}), patch.object(metadata.trends, 'matches', return_value=[]):
+            for s in ROWS:
+                with self.subTest(s['id']):
+                    title, tags, text = metadata.title(s), metadata.tags(s), metadata.description(s, CFG)
+                    self.assertLessEqual(len(title), 70)  # shown whole on a phone
+                    self.assertRegex(s['hashtag'], r'^#[A-Za-z]+$')
+                    self.assertGreaterEqual(len(s['tags']), 10)
+                    self.assertEqual(len({x.lower() for x in s['tags']}), len(s['tags']))
+                    self.assertGreaterEqual(len(tags), 15)
+                    self.assertLessEqual(sum(len(x) + 3 for x in tags), 500)  # YouTube's tag limit
+                    self.assertEqual(tags[0], title.lower())
+                    self.assertTrue(text.startswith(title))
+                    self.assertIn(' '.join(s['sentences']), text)
+                    self.assertIn('Subscribe to Pip & Pop', text)
+                    self.assertIn('AI voice', text)
+                    self.assertTrue(text.endswith(' '.join(metadata.hashtags(s))))
+                    self.assertLessEqual(text.count('#'), 15)  # more than 15 hashtags and YouTube ignores them all
+
+    def test_posts_at_united_states_midday_and_night(self):
+        from datetime import datetime, timezone
+        slots = {s['name']: (s['start_hour'], s['end_hour']) for s in CFG['slots_utc']}
+        self.assertEqual(slots, {'midday': (17, 21), 'night': (24, 28)})  # 12-4 p.m. and 7-11 p.m. US Eastern
+        at = lambda h, m=0: datetime(2026, 12, 16 + (h >= 24), h % 24, m, tzinfo=timezone.utc)
+        self.assertEqual(main.plan_post(CFG, [], at(17, 23))[0], 'midday')
+        self.assertIsNone(main.plan_post(CFG, [], at(12, 23))[0])
+        self.assertIsNone(main.plan_post(CFG, [], at(22))[0])
+        first = [{'date': '2026-12-16', 'slot': 'midday', 'uploaded_at': at(17, 30).isoformat()}]
+        self.assertEqual(main.plan_post(CFG, first, at(24, 13))[0], 'night')
+        import re
+        hours = sorted({int(h) for h in re.findall(r'cron: "\d+ (\d+) \* \* \*"', WORKFLOW)})
+        self.assertEqual(hours, [0, 1, 2, 3, 17, 18, 19, 20])
 
     def test_other_channels_keep_their_own_brand(self):
         with patch.object(metadata.trends, 'matches', return_value=[]):

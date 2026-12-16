@@ -2,18 +2,18 @@ name: Pip & Pop - everyday survival Shorts
 
 on:
   schedule:
-    # Slots in UTC (see channels/pipnpop/survival/config.json): provisional 13:00 and 19:00 Lagos windows,
-    # not measured audience peaks. GitHub often delays or drops scheduled runs, so each window has catch-ups.
-    - cron: "23 12 * * *"
-    - cron: "23 13 * * *"
-    - cron: "23 14 * * *"
-    - cron: "23 16 * * *"
-    - cron: "43 18 * * *"
-    - cron: "43 19 * * *"
-    - cron: "43 20 * * *"
-    - cron: "43 22 * * *"
-    - cron: "23 0 * * *"
-    - cron: "53 2 * * *"
+    # Slots in UTC (see channels/pipnpop/survival/config.json), aimed at United States viewers:
+    # midday 17:00-21:00 UTC (12-4 p.m. Eastern, 9 a.m.-1 p.m. Pacific) and night 00:00-04:00 UTC
+    # (7-11 p.m. Eastern, 4-8 p.m. Pacific). Standard time; one hour later on US clocks in summer.
+    # Not measured channel peaks yet. GitHub often delays or drops scheduled runs, so each window has catch-ups.
+    - cron: "23 17 * * *"
+    - cron: "23 18 * * *"
+    - cron: "23 19 * * *"
+    - cron: "23 20 * * *"
+    - cron: "13 0 * * *"
+    - cron: "13 1 * * *"
+    - cron: "13 2 * * *"
+    - cron: "13 3 * * *"
   workflow_dispatch:
     inputs:
       dry_run:

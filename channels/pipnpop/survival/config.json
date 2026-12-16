@@ -7,12 +7,12 @@
   "slots_utc": [
     {
       "name": "midday",
-      "start_hour": 12,
-      "end_hour": 18
+      "start_hour": 17,
+      "end_hour": 21
     },
     {
-      "name": "evening",
-      "start_hour": 18,
+      "name": "night",
+      "start_hour": 24,
       "end_hour": 28
     }
   ],
@@ -50,9 +50,11 @@
     "safety tips",
     "what to do if",
     "road safety",
+    "emergency preparedness",
+    "life saving tips",
     "shorts"
   ],
-  "description_footer": "Everyday survival stories: what really happens in a sudden emergency and the step that helps. Narration uses an AI voice. Pictures are credited real photos used as illustration, not records of a specific incident. General information for adults, not professional training; in an emergency call your local emergency number.",
+  "description_footer": "Subscribe to Pip & Pop for a new everyday survival story twice a day.\n\nEveryday survival stories: what really happens in a sudden emergency and the step that helps. Narration uses an AI voice. Pictures are credited real photos used as illustration, not records of a specific incident. General information for adults, not professional training; in an emergency call your local emergency number.",
   "themes": [
     "curiosity"
   ],

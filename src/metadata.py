@@ -66,7 +66,12 @@ def hashtags(script: dict) -> list[str]:
     crime = script.get("theme") in CRIME_THEMES
     if script.get("kind") == "survival":
         # Everyday survival stories: topic words like "escape" or "cable" must not pull crime or tech tags.
-        selected = ["#SurvivalTips", "#SafetyTips"]
+        # The story's own subject tag leads; the general science theme tag is left off.
+        own = str(script.get("hashtag") or "").strip()
+        own = [own] if re.fullmatch(r"#[A-Za-z0-9]+", own) else []
+        matching = [t['hashtag'] for t in trends.matches(script)]
+        selected = list(dict.fromkeys([*matching, *own, "#SurvivalTips", "#SafetyTips"]))
+        return [*selected[:3], "#Shorts", _brand()]
     theme = THEMES.get(script.get("theme"), "#TrueCrime" if crime else "#Science")
     if crime:
         selected = [t for t in selected if "Science" not in t]

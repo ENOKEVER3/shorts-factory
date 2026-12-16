@@ -8,7 +8,7 @@ Owner decision, 2026-12-16: the everyday survival stories post on the **Pip & Po
 
 ## Posting
 
-**Pip & Pop - everyday survival Shorts** (`pipnpop-survival.yml`) posts two a day in bank order, back to back, in two provisional windows (12:00–18:00 and 18:00–04:00 UTC, i.e. from 13:00 and 19:00 Lagos). These are test windows, not measured viewer peaks. It signs in with the Channel 3 secrets only and refuses to upload unless Google confirms the Pip & Pop channel. A manual run defaults to render-only.
+**Pip & Pop - everyday survival Shorts** (`pipnpop-survival.yml`) posts two a day in bank order, back to back, in two windows aimed at United States viewers: midday 17:00–21:00 UTC (12–4 p.m. Eastern) and night 00:00–04:00 UTC (7–11 p.m. Eastern). These follow general US viewing habits, not measured peaks for this channel; move them once YouTube Studio shows when its own viewers are online. It signs in with the Channel 3 secrets only and refuses to upload unless Google confirms the Pip & Pop channel. A manual run defaults to render-only.
 
 Uploads are public and marked **not made for kids**: the stories describe crashes, fire and drowning for adults. A channel-wide "made for kids" setting in YouTube Studio would override that per-video choice, so the channel must stay on "review each video". The Pip & Pop cartoons, their made-for-kids rule, hash-bound approvals, journals and schedule are untouched; this line cannot post a cartoon and the cartoon publisher cannot post a survival story.
 
@@ -23,3 +23,7 @@ Steps follow established road-safety and emergency guidance (NWS flood and winte
 ## Still to write
 
 Water, nature and outdoor hazards, and sudden medical emergencies (the owner's topics 61–100). Similar topics already banked for MAKOKOGW in `content/scripts_peril.json` must not be posted on both channels. Home and kitchen topics were dropped by the owner.
+
+## Titles, descriptions, tags and hashtags
+
+Each story carries its own search-phrased title (70 characters or fewer, so phones show it whole), ten or more search phrases in `tags`, and one subject `hashtag`. Uploads use that subject hashtag, `#SurvivalTips` and `#SafetyTips` (the three YouTube shows above the title), then `#Shorts #PipAndPop`. The description opens with the title question, then the full narration, a subscribe line, the disclosure, sources and photo credits. Descriptions never carry keyword lists: YouTube treats those as spam.
