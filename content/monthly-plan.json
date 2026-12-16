@@ -1,30 +1,8 @@
 {
-  "generated_at": "2026-12-16T02:19:50.317461+00:00",
-  "start_date": "2026-12-15",
-  "end_date": "2027-01-13",
+  "generated_at": "2026-12-16T04:48:38.908147+00:00",
+  "start_date": "2026-12-16",
+  "end_date": "2027-01-14",
   "items": [
-    {
-      "date": "2026-12-15",
-      "slot": "afternoon",
-      "hour_utc": 16,
-      "script_id": "e-003-broken-bone-heals",
-      "title": "What actually happens inside you when a bone breaks",
-      "theme": "biology",
-      "ending": "Your skeleton is not stone; it is a living tissue that rebuilds itself after damage.",
-      "ending_type": "payoff",
-      "status": "published"
-    },
-    {
-      "date": "2026-12-15",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "e-006-rogue-planets",
-      "title": "Why billions of planets drift through space without a sun",
-      "theme": "space",
-      "ending": "Somewhere out there, a frozen world has never seen a sunrise.",
-      "ending_type": "payoff",
-      "status": "published"
-    },
     {
       "date": "2026-12-16",
       "slot": "afternoon",
@@ -45,7 +23,7 @@
       "theme": "space",
       "ending": "You do not land on Jupiter; Jupiter slowly absorbs you.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-17",
@@ -660,6 +638,28 @@
       "title": "What happens to your body during a rocket launch",
       "theme": "space",
       "ending": "The ride to orbit is short, violent and finished in minutes.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-14",
+      "slot": "afternoon",
+      "hour_utc": 16,
+      "script_id": "c-019-iss-speed",
+      "title": "Why astronauts see 16 sunrises every day",
+      "theme": "curiosity",
+      "ending": "From down here, you can spot the station with your own eyes as a fast bright star.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-14",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "p-055-sun-disappears",
+      "title": "What would happen if the Sun disappeared",
+      "theme": "space",
+      "ending": "The Sun does not just light our day; it holds our whole world in place.",
       "ending_type": "payoff",
       "status": "planned"
     }
