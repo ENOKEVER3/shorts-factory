@@ -107,3 +107,10 @@ access is intentional; YouTube credentials, schedules and channel banks stay sep
 
 References checked 2026-12-06: Meta [Page Video Reels v27.0 reference](https://developers.facebook.com/docs/graph-api/reference/page/video_reels/)
 and [Reels Publishing guide](https://developers.facebook.com/docs/video-api/guides/reels-publishing/).
+
+## 3D build reels
+
+Owner-approved Reelaimovies 3D build reels post through the separate manual
+`pipnpop-builds.yml`; see [channels/pipnpop/builds/README.md](channels/pipnpop/builds/README.md).
+It shares this Page's private history and lock; its schedule posts to YouTube only, never to the Page.
+

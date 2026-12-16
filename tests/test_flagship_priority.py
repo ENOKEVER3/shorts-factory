@@ -69,7 +69,7 @@ class FlagshipPriorityTest(unittest.TestCase):
         monthly=plan.build(CFG,[],[{'script_id':'c-026-recorded-voice'}],datetime(2026,12,12,12,tzinfo=timezone.utc),{'items':[{'script_id':'c-027-scar-skin'}]})
         self.assertEqual(monthly['items'][0]['script_id'],FIRST)
         self.assertEqual(monthly['items'][0]['slot'],'afternoon')
-        self.assertEqual(monthly['items'][0]['hour_utc'],16)
+        self.assertEqual(monthly['items'][0]['hour_utc'],12)
         self.assertEqual(len([r for r in monthly['items'] if r['date']=='2026-12-12']),2)
 
     def test_manual_override_cannot_republish(self):

@@ -21,16 +21,18 @@ WORKFLOW = (ROOT / '.github' / 'workflows' / 'pipnpop-survival.yml').read_text()
 
 
 class SurvivalBatchTest(unittest.TestCase):
-    def test_twenty_road_stories_are_complete_and_in_the_target_length(self):
-        self.assertEqual(len(ROWS), 20)
-        self.assertEqual(len(set(IDS)), 20)
-        self.assertEqual(len({s['title'].lower() for s in ROWS}), 20)
+    def test_sixty_stories_are_complete_and_in_the_target_length(self):
+        self.assertEqual(len(ROWS), 60)  # 20 road, 20 water and outdoors, 20 sudden medical
+        self.assertEqual(len(set(IDS)), 60)
+        self.assertEqual(len({s['title'].lower() for s in ROWS}), 60)
+        self.assertEqual([int(i[3:6]) for i in IDS], list(range(1, 61)))  # the owner's order, back to back
         for s in ROWS:
             with self.subTest(s['id']):
                 self.assertTrue(content._valid(s))
                 self.assertEqual(s['theme'], 'curiosity')
                 self.assertEqual(s['editorial_batch'], 'everyday-survival')
                 self.assertEqual(s['duration_target_range_seconds'], [50, 55])
+                self.assertIn(len(s['sentences']), (8, 9))
                 self.assertTrue(140 <= len(' '.join(s['sentences']).split()) <= 160)  # first render: 138 words measured 47.6s
                 self.assertLessEqual(len(s['sentences'][0].split()), 20)
                 self.assertEqual(len(s['photos']), len(s['sentences']))

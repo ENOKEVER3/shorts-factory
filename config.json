@@ -7,8 +7,8 @@
   "slots_utc": [
     {
       "name": "afternoon",
-      "start_hour": 16,
-      "end_hour": 21
+      "start_hour": 12,
+      "end_hour": 18
     },
     {
       "name": "evening",

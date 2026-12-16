@@ -1,6 +1,10 @@
-# Shorts Factory: automatic Shorts on AI, the planet, biology and future tech
+# Shorts Factory: original Earth, space and natural-mystery Shorts
 
-**Pip & Pop everyday survival stories:** 20 road and vehicle survival stories live in `channels/pipnpop/survival/scripts.json` and post two a day, back to back, on the Pip & Pop YouTube channel through **Pip & Pop - everyday survival Shorts** (`pipnpop-survival.yml`), starting with **Why you cannot open the door of a sinking car**. They are not on MAKOKOGW or Uriel, are marked not made for kids, and leave the cartoon releases and their approvals untouched. Same 50–55 second editorial target, measured narration, quiet music bed and quality checks as the Earth stories. See [the survival notes](docs/everyday-survival.md).
+**Pip & Pop everyday survival stories:** 60 survival stories (20 road and vehicle, 20 water and outdoor, 20 sudden medical) live in `channels/pipnpop/survival/scripts.json` and post two a day, back to back, on the Pip & Pop YouTube channel through **Pip & Pop - everyday survival Shorts** (`pipnpop-survival.yml`), starting with **Why you cannot open the door of a sinking car**. They are not on MAKOKOGW or Uriel, are marked not made for kids, and leave the cartoon releases and their approvals untouched. Same 50–55 second editorial target, measured narration, quiet music bed and quality checks as the Earth stories. See [the survival notes](docs/everyday-survival.md).
+
+**MAKOKOGW natural-storytelling batch:** 50 original stories live in `content/scripts_flagship.json`, with an explicit priority order in `config.json`. The next eligible normal posting slot selects **What happens to Earth when we reach 10 billion people** before older plans or prepared files. Older eligible prepared videos remain deferred, not deleted; posted history, daily caps, posting windows and all other channel settings remain unchanged. New stories target 50–55 seconds editorially; complete narration must be measured and cannot be silently cut off. Real/NASA subject plans and the existing caption/quality checks remain mandatory; a quieter original cinematic pad ducks beneath speech. See [the batch and review limits](docs/earth-mysteries.md).
+
+**Occasional longer body mysteries:** five MAKOKOGW stories target about 58 seconds in the normal rotation, without changing other channels or schedules. Actual narration determines runtime; word count does not guarantee 58 seconds or higher retention. See [timing and evaluation](docs/longer-body-mysteries.md).
 
 Makes and publishes **2 original YouTube Shorts a day with no scheduled end date** using free-first tools.
 After setup it runs on GitHub's servers. Your computer can stay off.
@@ -147,7 +151,7 @@ That's it. The schedule (UTC) is in `.github/workflows/shorts.yml`:
 
 | Window | UTC | Lagos (WAT) | Runs (UTC) |
 |---|---|---|---|
-| Afternoon Short (peak) | 16:00-21:00 | 17:00-22:00 | 14:37, 15:37 (early, in case GitHub is late), 16:17, 17:07, 17:52, 18:37, 19:37 |
+| Afternoon Short (peak) | 12:00-18:00 | 13:00-19:00 | 12:17, 12:47, 13:17, 13:47, 14:17, 15:17, 16:17, 17:17 |
 | Evening Short (peak) | 21:00-04:00 next day | 22:00-05:00 | 20:07 (early), 21:07, 21:52, 22:37, 23:22, 00:17, 01:17, 02:17 |
 
 GitHub often starts scheduled runs 1-3 hours late or skips them at busy times, so each window has many runs.

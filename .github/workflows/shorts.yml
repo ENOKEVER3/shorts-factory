@@ -8,15 +8,15 @@ on:
     # in ~30 s; a later run catches up on a Short that an earlier dropped run missed.
     # The evening window runs until 04:00 UTC (config "day_rollover_hour_utc"), so late
     # evening runs after midnight still count for the same posting day.
-    # Peak hours for an English AI/tech audience (mostly US + Europe):
-    # ~1 p.m. and ~6 p.m. New York = 6 p.m. and 11 p.m. Lagos.
-    - cron: "37 14 * * *"  # afternoon (early, in case GitHub is late)
-    - cron: "37 15 * * *"  # afternoon (early, in case GitHub is late)
-    - cron: "17 16 * * *"  # afternoon peak slot
-    - cron: "7 17 * * *"   # afternoon retry
-    - cron: "52 17 * * *"  # afternoon retry
-    - cron: "37 18 * * *"  # afternoon retry
-    - cron: "37 19 * * *"  # afternoon retry
+    # Peak hours measured in MAKOKOGW Studio (mostly US viewers): 12:00-15:00 and 21:00-22:00 UTC.
+    - cron: "17 12 * * *"  # afternoon peak slot
+    - cron: "47 12 * * *"  # afternoon retry
+    - cron: "17 13 * * *"  # afternoon retry
+    - cron: "47 13 * * *"  # afternoon retry
+    - cron: "17 14 * * *"  # afternoon retry
+    - cron: "17 15 * * *"  # afternoon catch-up
+    - cron: "17 16 * * *"  # afternoon catch-up
+    - cron: "17 17 * * *"  # last afternoon catch-up
     - cron: "7 20 * * *"   # evening (early, in case GitHub is late)
     - cron: "7 21 * * *"   # evening peak slot
     - cron: "52 21 * * *"  # evening retry / catch-up

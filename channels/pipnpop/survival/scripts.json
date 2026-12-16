@@ -2412,5 +2412,5078 @@
   "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
   "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
   "hashtag": "#DrivingTips"
+ },
+ {
+  "id": "sv-021-rip-current",
+  "kind": "survival",
+  "title": "Why you should never swim straight back in a rip current",
+  "theme": "curiosity",
+  "sentences": [
+   "The water looks calm, yet you are swimming hard toward the beach and the beach keeps getting smaller.",
+   "That is a rip current, a narrow river of water rushing back out to sea through a gap in the sandbar.",
+   "It can move faster than an Olympic swimmer, so fighting it head-on only burns the strength you need to stay afloat.",
+   "A rip does not pull you under; it carries you out, and most are less than a hundred feet wide.",
+   "So stop swimming at the shore, and swim sideways, along the beach, until the pull lets go.",
+   "If you cannot break free, float, wave one arm, and shout.",
+   "The current fades just beyond the breaking waves, and from there you can angle back in with the surf.",
+   "Before you swim, look for a strip of darker, flatter water between the breakers: that calm gap is often the rip.",
+   "In a rip current, the way home is sideways first."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "swimmer ocean waves"
+   },
+   {
+    "source": "stock",
+    "query": "rip current beach aerial"
+   },
+   {
+    "source": "stock",
+    "query": "swimmer struggling sea"
+   },
+   {
+    "source": "stock",
+    "query": "ocean current aerial"
+   },
+   {
+    "source": "stock",
+    "query": "swimming along shoreline"
+   },
+   {
+    "source": "stock",
+    "query": "person floating on back sea"
+   },
+   {
+    "source": "stock",
+    "query": "breaking waves beach"
+   },
+   {
+    "source": "stock",
+    "query": "lifeguard tower beach"
+   },
+   {
+    "source": "stock",
+    "query": "beach warning flag"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: swimmer ocean waves. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: rip current beach aerial. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: swimmer struggling sea. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: ocean current aerial. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: swimming along shoreline. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person floating on back sea. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: breaking waves beach. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: lifeguard tower beach. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: beach warning flag. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why you should never swim straight back in a rip current",
+   "how to escape a rip current",
+   "rip current survival",
+   "what is a rip current",
+   "how to spot a rip current",
+   "beach safety tips",
+   "swim parallel to shore",
+   "ocean safety",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.weather.gov/safety/ripcurrent",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#BeachSafety"
+ },
+ {
+  "id": "sv-022-cold-water-shock",
+  "kind": "survival",
+  "title": "Why cold water makes you gasp before you can swim",
+  "theme": "curiosity",
+  "sentences": [
+   "You fall off a dock into cold water, and before you can think, your body takes one huge breath.",
+   "That is cold water shock, and it can happen in water of sixty degrees Fahrenheit or below.",
+   "The gasp is a reflex, so if your face is under the surface, you breathe in water instead of air.",
+   "Then comes a minute or more of fast breathing you cannot control, while your heart rate and blood pressure jump.",
+   "Trying to swim hard during that minute is how strong swimmers drown just a few yards from safety.",
+   "So do not swim yet. Float first: lean back, spread your arms and legs, and keep your mouth clear of the water.",
+   "The panic breathing settles in about a minute, and then you can call out, grab something that floats, or swim for the edge.",
+   "Near cold water, a life jacket does that floating for you.",
+   "In cold water, float first, and swim second."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "wooden dock lake"
+   },
+   {
+    "source": "stock",
+    "query": "cold lake water"
+   },
+   {
+    "source": "stock",
+    "query": "person underwater bubbles"
+   },
+   {
+    "source": "stock",
+    "query": "cold water swimmer"
+   },
+   {
+    "source": "stock",
+    "query": "swimmer lake shore"
+   },
+   {
+    "source": "stock",
+    "query": "person floating on back lake"
+   },
+   {
+    "source": "stock",
+    "query": "life ring water"
+   },
+   {
+    "source": "stock",
+    "query": "life jacket"
+   },
+   {
+    "source": "stock",
+    "query": "calm cold lake"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: wooden dock lake. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: cold lake water. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person underwater bubbles. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: cold water swimmer. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: swimmer lake shore. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person floating on back lake. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: life ring water. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: life jacket. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: calm cold lake. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why cold water makes you gasp before you can swim",
+   "cold water shock",
+   "what to do if you fall in cold water",
+   "float to live",
+   "cold water survival",
+   "cold water gasp reflex",
+   "drowning prevention",
+   "life jacket safety",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.weather.gov/safety/coldwater",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#WaterSafety"
+ },
+ {
+  "id": "sv-023-delayed-drowning-signs",
+  "kind": "survival",
+  "title": "Why a child can struggle to breathe hours after a pool scare",
+  "theme": "curiosity",
+  "sentences": [
+   "A child goes under at the pool, coughs up water, seems fine, and hours later is struggling to breathe.",
+   "People call this dry drowning or secondary drowning, although doctors simply call it drowning with delayed symptoms.",
+   "It is rare, and it does not strike out of nowhere after an ordinary swim with no trouble in the water.",
+   "It follows a real scare: going under, choking on water, or needing to be pulled out.",
+   "Water that reaches the lungs can irritate them, so fluid builds up and breathing gets harder over the following hours.",
+   "The warning signs are a cough that will not stop, fast or hard breathing, chest pain, vomiting, or unusual sleepiness.",
+   "Those signs usually appear within a few hours, and they get worse instead of better.",
+   "If you see them after a water scare, do not wait until morning: get medical help right away.",
+   "After a near-drowning, watch the breathing, not the clock."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "child swimming pool"
+   },
+   {
+    "source": "stock",
+    "query": "doctor stethoscope child"
+   },
+   {
+    "source": "stock",
+    "query": "children playing pool"
+   },
+   {
+    "source": "stock",
+    "query": "lifeguard pool rescue"
+   },
+   {
+    "source": "stock",
+    "query": "lungs x-ray"
+   },
+   {
+    "source": "stock",
+    "query": "child coughing"
+   },
+   {
+    "source": "stock",
+    "query": "parent comforting child"
+   },
+   {
+    "source": "stock",
+    "query": "hospital emergency entrance"
+   },
+   {
+    "source": "stock",
+    "query": "swimming pool evening"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: child swimming pool. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: doctor stethoscope child. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: children playing pool. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: lifeguard pool rescue. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: lungs x-ray. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: child coughing. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: parent comforting child. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hospital emergency entrance. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: swimming pool evening. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why a child can struggle to breathe hours after a pool scare",
+   "dry drowning symptoms",
+   "secondary drowning signs",
+   "delayed drowning symptoms",
+   "child coughing after swimming",
+   "pool safety for kids",
+   "drowning warning signs",
+   "water safety for parents",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety.html",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#PoolSafety"
+ },
+ {
+  "id": "sv-024-quicksand",
+  "kind": "survival",
+  "title": "Why pulling harder traps you deeper in quicksand",
+  "theme": "curiosity",
+  "sentences": [
+   "One step onto a wet riverbank, and your leg sinks to the knee and will not come back out.",
+   "Quicksand is sand so full of water that the grains float apart, until your weight squeezes them tight around you.",
+   "You will not be swallowed whole, because a body is less dense than quicksand and floats at about waist depth.",
+   "The real danger is being held in place while the tide comes in or the cold sets in.",
+   "Pulling straight up fails: researchers found that freeing a foot quickly can take about the force needed to lift a car.",
+   "So drop anything heavy, lean back to spread your weight, and wiggle one leg in small, slow circles.",
+   "That lets water seep back in and loosens the sand, so you can ease the leg up.",
+   "Free the other leg, then crawl to firm ground.",
+   "In quicksand, slow movement frees you, and force holds you fast."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "muddy riverbank"
+   },
+   {
+    "source": "stock",
+    "query": "wet sand closeup"
+   },
+   {
+    "source": "stock",
+    "query": "mudflat"
+   },
+   {
+    "source": "stock",
+    "query": "incoming tide mudflat"
+   },
+   {
+    "source": "stock",
+    "query": "boot stuck in mud"
+   },
+   {
+    "source": "stock",
+    "query": "person stuck in mud"
+   },
+   {
+    "source": "stock",
+    "query": "wet sand water"
+   },
+   {
+    "source": "stock",
+    "query": "sandy shore"
+   },
+   {
+    "source": "stock",
+    "query": "tidal flat sunset"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: muddy riverbank. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: wet sand closeup. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: mudflat. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: incoming tide mudflat. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: boot stuck in mud. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person stuck in mud. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: wet sand water. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: sandy shore. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: tidal flat sunset. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why pulling harder traps you deeper in quicksand",
+   "how to escape quicksand",
+   "quicksand survival",
+   "is quicksand real",
+   "stuck in mud what to do",
+   "how quicksand works",
+   "mudflat safety",
+   "outdoor survival tips",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Quicksand",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#OutdoorSafety"
+ },
+ {
+  "id": "sv-025-lightning-open-field",
+  "kind": "survival",
+  "title": "What it means when your hair stands up in a storm",
+  "theme": "curiosity",
+  "sentences": [
+   "In an open field your hair lifts on end, your skin tingles, and you hear a faint buzzing.",
+   "That means electric charge is building around you, and lightning may be about to strike very close.",
+   "Many people run for the nearest tree, one of the worst places, because current jumps from the trunk and spreads through the ground.",
+   "In fact most lightning injuries come from ground current and side flashes, not from direct hits.",
+   "Nowhere outdoors is safe, so the real rule is to get inside a building or a hard-topped car as soon as you hear thunder.",
+   "If you are caught with nowhere to go, move away from tall objects, water and metal fences, and spread your group out.",
+   "As a last resort, crouch low on the balls of your feet with feet together and head down, and never lie flat.",
+   "Then wait thirty minutes after the last thunder before going back out.",
+   "When thunder roars, go indoors."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "storm clouds field"
+   },
+   {
+    "source": "stock",
+    "query": "lightning strike"
+   },
+   {
+    "source": "stock",
+    "query": "lone tree storm"
+   },
+   {
+    "source": "stock",
+    "query": "lightning ground"
+   },
+   {
+    "source": "stock",
+    "query": "car in thunderstorm"
+   },
+   {
+    "source": "stock",
+    "query": "hikers storm"
+   },
+   {
+    "source": "stock",
+    "query": "dark storm sky"
+   },
+   {
+    "source": "stock",
+    "query": "storm clearing sky"
+   },
+   {
+    "source": "stock",
+    "query": "lightning over field"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: storm clouds field. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: lightning strike. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: lone tree storm. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: lightning ground. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car in thunderstorm. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hikers storm. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: dark storm sky. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: storm clearing sky. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: lightning over field. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "what it means when your hair stands up in a storm",
+   "lightning safety tips",
+   "hair standing up lightning",
+   "what to do in a thunderstorm outside",
+   "lightning crouch",
+   "lightning strike survival",
+   "thunderstorm safety",
+   "when thunder roars go indoors",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.weather.gov/safety/lightning-outdoors",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#LightningSafety"
+ },
+ {
+  "id": "sv-026-wasp-swarm",
+  "kind": "survival",
+  "title": "Why jumping into water will not save you from wasps",
+  "theme": "curiosity",
+  "sentences": [
+   "You bump a hidden nest, and within seconds dozens of wasps are stinging your arms and neck.",
+   "Swatting makes it worse, because an alarmed or crushed wasp releases a scent that calls the others to attack.",
+   "Jumping into a pond feels clever, but stinging insects can wait above the surface and sting your face when you come up for air.",
+   "And unlike a honeybee, a wasp or hornet can sting again and again.",
+   "So run, in a straight line, and keep going, because most only defend the area around the nest.",
+   "Pull your shirt over your nose and mouth as you go, and head for a car or a building and shut the door.",
+   "Running through bushes or tall brush can help break up the swarm behind you.",
+   "Afterward, wash the stings, and call emergency services for trouble breathing, a swelling face or throat, or dozens of stings.",
+   "With a swarm, distance is the only defense."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "wasp nest"
+   },
+   {
+    "source": "stock",
+    "query": "wasp closeup"
+   },
+   {
+    "source": "stock",
+    "query": "pond water surface"
+   },
+   {
+    "source": "stock",
+    "query": "hornet"
+   },
+   {
+    "source": "stock",
+    "query": "person running field"
+   },
+   {
+    "source": "stock",
+    "query": "car door closing"
+   },
+   {
+    "source": "stock",
+    "query": "tall grass bushes"
+   },
+   {
+    "source": "stock",
+    "query": "ambulance"
+   },
+   {
+    "source": "stock",
+    "query": "wasps flying"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: wasp nest. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: wasp closeup. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: pond water surface. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hornet. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person running field. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: car door closing. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: tall grass bushes. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: ambulance. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: wasps flying. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why jumping into water will not save you from wasps",
+   "what to do if wasps attack",
+   "wasp swarm survival",
+   "how to escape wasps",
+   "hornet nest attack",
+   "wasp sting first aid",
+   "should you jump in water from bees",
+   "stinging insect safety",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.cdc.gov/niosh/outdoor-workers/about/stinging-insects.html",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#OutdoorSafety"
+ },
+ {
+  "id": "sv-027-dog-attack",
+  "kind": "survival",
+  "title": "Why you should never run from an aggressive dog",
+  "theme": "curiosity",
+  "sentences": [
+   "A loose dog is charging straight at you, and every instinct says run.",
+   "Running is the worst choice, because fast movement triggers the chase instinct, and almost nobody outruns a dog.",
+   "Screaming and waving your arms can excite it even more.",
+   "So stop, stand still and side-on, keep your arms in, and avoid staring into its eyes, which a dog can read as a challenge.",
+   "Speak in a firm, low voice, and back away slowly once it loses interest.",
+   "If it attacks, put something between you and its teeth: a bag, a jacket, an umbrella, or a bicycle.",
+   "If you are knocked down, curl into a ball, tuck your chin, and cover your ears and neck with your fists and arms.",
+   "Afterward, wash any bite with soap and running water for several minutes and see a doctor the same day, because bites infect easily and rabies must be ruled out.",
+   "Facing an angry dog, stillness protects you better than speed."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "dog running"
+   },
+   {
+    "source": "stock",
+    "query": "dog chasing"
+   },
+   {
+    "source": "stock",
+    "query": "barking dog"
+   },
+   {
+    "source": "stock",
+    "query": "person standing street"
+   },
+   {
+    "source": "stock",
+    "query": "dog on street"
+   },
+   {
+    "source": "stock",
+    "query": "backpack"
+   },
+   {
+    "source": "stock",
+    "query": "dog teeth"
+   },
+   {
+    "source": "stock",
+    "query": "washing hands soap"
+   },
+   {
+    "source": "stock",
+    "query": "dog leash walk"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: dog running. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: dog chasing. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: barking dog. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person standing street. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: dog on street. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: backpack. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: dog teeth. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: washing hands soap. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: dog leash walk. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why you should never run from an aggressive dog",
+   "what to do if a dog attacks you",
+   "dog attack survival",
+   "how to stop a dog attack",
+   "aggressive dog what to do",
+   "dog bite first aid",
+   "dog bite prevention",
+   "stray dog safety",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.avma.org/resources-tools/pet-owners/dog-bite-prevention",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#DogSafety"
+ },
+ {
+  "id": "sv-028-hypothermia-rain",
+  "kind": "survival",
+  "title": "Why you can get hypothermia on a cool rainy day",
+  "theme": "curiosity",
+  "sentences": [
+   "It is fifty degrees and raining, far above freezing, and a hiker is shivering too hard to zip a jacket.",
+   "Hypothermia does not need snow, and many cases happen in cool, wet, windy weather.",
+   "Water carries heat away from skin about twenty-five times faster than air, so soaked clothes work like a cold bath you keep wearing.",
+   "Wind strips away the rest, and the body's core temperature starts to fall.",
+   "The first signs are hard shivering, clumsy hands, slurred words and odd decisions: stumbles, mumbles, fumbles and grumbles.",
+   "When the shivering stops, that is not recovery. It is the body running out of fuel.",
+   "So get out of the wind and rain, swap wet layers for dry ones, cover the head, and give warm sweet drinks if the person is fully awake.",
+   "Warm the chest and neck first, handle them gently, and call for help if they are confused or drowsy.",
+   "Staying dry is what keeps you warm."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "hiker in rain"
+   },
+   {
+    "source": "stock",
+    "query": "rainy trail"
+   },
+   {
+    "source": "stock",
+    "query": "wet jacket rain"
+   },
+   {
+    "source": "stock",
+    "query": "windy mountain"
+   },
+   {
+    "source": "stock",
+    "query": "cold hands"
+   },
+   {
+    "source": "stock",
+    "query": "hiker resting cold"
+   },
+   {
+    "source": "stock",
+    "query": "emergency blanket"
+   },
+   {
+    "source": "stock",
+    "query": "mountain rescue"
+   },
+   {
+    "source": "stock",
+    "query": "rain jacket hiker"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: hiker in rain. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: rainy trail. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: wet jacket rain. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: windy mountain. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: cold hands. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hiker resting cold. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: emergency blanket. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: mountain rescue. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: rain jacket hiker. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why you can get hypothermia on a cool rainy day",
+   "hypothermia in rain",
+   "signs of hypothermia",
+   "hypothermia above freezing",
+   "how to treat hypothermia",
+   "hiking in rain safety",
+   "cold weather survival",
+   "wet clothes hypothermia",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.cdc.gov/winter-weather/prevention/index.html",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#HikingSafety"
+ },
+ {
+  "id": "sv-029-tick-removal",
+  "kind": "survival",
+  "title": "Why you should never burn a tick off your skin",
+  "theme": "curiosity",
+  "sentences": [
+   "You find a tick buried in your skin after a walk, and someone tells you to burn it off.",
+   "Do not. Heat, petroleum jelly and nail polish can make the tick release more fluid into the bite.",
+   "The bacteria behind Lyme disease live in the tick's gut, and usually need more than a day of feeding to reach you.",
+   "So speed matters more than any trick.",
+   "Use fine-tipped tweezers, grip the tick as close to your skin as you can, and pull straight up with steady pressure.",
+   "Do not twist or squeeze its body, then clean the bite with soap or rubbing alcohol.",
+   "Over the next month, watch for a spreading red rash, sometimes shaped like a bullseye, along with fever, aches or tiredness.",
+   "See a doctor if any appear, because early antibiotics usually cure it, while untreated infection can reach joints, heart and nerves.",
+   "With a tick, take it out early, and take it out whole."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "tick on skin"
+   },
+   {
+    "source": "stock",
+    "query": "tick closeup"
+   },
+   {
+    "source": "stock",
+    "query": "deer tick"
+   },
+   {
+    "source": "stock",
+    "query": "tall grass trail"
+   },
+   {
+    "source": "stock",
+    "query": "tweezers"
+   },
+   {
+    "source": "stock",
+    "query": "washing hands soap"
+   },
+   {
+    "source": "stock",
+    "query": "skin rash"
+   },
+   {
+    "source": "stock",
+    "query": "doctor examining patient"
+   },
+   {
+    "source": "stock",
+    "query": "hiking boots grass"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: tick on skin. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: tick closeup. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: deer tick. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: tall grass trail. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: tweezers. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: washing hands soap. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: skin rash. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: doctor examining patient. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hiking boots grass. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why you should never burn a tick off your skin",
+   "how to remove a tick",
+   "tick bite what to do",
+   "lyme disease rash",
+   "bullseye rash",
+   "tick removal tweezers",
+   "lyme disease symptoms",
+   "tick safety tips",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.cdc.gov/ticks/after-a-tick-bite/index.html",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#TickSafety"
+ },
+ {
+  "id": "sv-030-snake-on-trail",
+  "kind": "survival",
+  "title": "What to do if you meet a snake on a trail",
+  "theme": "curiosity",
+  "sentences": [
+   "You hear a dry rattle beside the trail, and a snake is coiled one step from your boot.",
+   "Jumping, stamping, or trying to kill it is how many people get bitten.",
+   "Snakes bite people in defense, not for food, and they react to sudden movement.",
+   "Most can strike only about a third to half of their body length.",
+   "So freeze first, find where it is, then back away slowly and give it plenty of room.",
+   "If someone is bitten, keep them calm and still, take off rings and watches before swelling starts, and call emergency services.",
+   "Let the bitten limb rest in a comfortable position, and note the time of the bite.",
+   "Do not cut the wound, suck out venom, apply ice, or tie a tourniquet, because those old tricks add damage and waste time.",
+   "The treatment that works is antivenom in a hospital. With a snake, distance prevents the bite, and speed treats it."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "rattlesnake coiled"
+   },
+   {
+    "source": "stock",
+    "query": "snake on path"
+   },
+   {
+    "source": "stock",
+    "query": "snake closeup"
+   },
+   {
+    "source": "stock",
+    "query": "snake in grass"
+   },
+   {
+    "source": "stock",
+    "query": "hiker trail"
+   },
+   {
+    "source": "stock",
+    "query": "hiker phone call"
+   },
+   {
+    "source": "stock",
+    "query": "first aid kit"
+   },
+   {
+    "source": "stock",
+    "query": "bandage arm"
+   },
+   {
+    "source": "stock",
+    "query": "hospital emergency entrance"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: rattlesnake coiled. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: snake on path. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: snake closeup. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: snake in grass. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hiker trail. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hiker phone call. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: first aid kit. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: bandage arm. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hospital emergency entrance. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "what to do if you meet a snake on a trail",
+   "what to do if you see a snake",
+   "snake bite first aid",
+   "rattlesnake on trail",
+   "how to avoid snake bites",
+   "snake bite what not to do",
+   "hiking snake safety",
+   "venomous snake safety",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#HikingSafety"
+ },
+ {
+  "id": "sv-031-thin-ice",
+  "kind": "survival",
+  "title": "How to climb out after falling through thin ice",
+  "theme": "curiosity",
+  "sentences": [
+   "The ice cracks, and suddenly you are in freezing water up to your chest.",
+   "The first danger is the gasp and panic breathing of cold shock, so hold the edge and spend a minute getting your breath under control.",
+   "You have more time than you think: about ten minutes of useful muscle strength before your arms grow too weak.",
+   "Do not try to climb straight up, because the edge keeps breaking and your legs hang down under the ice.",
+   "Turn back toward the way you came, since that ice held you a moment ago.",
+   "Lay your forearms flat on the ice, kick hard to bring your body level like a swimmer, and slide your chest forward like a seal.",
+   "Once you are out, do not stand. Roll away from the hole to spread your weight, then crawl.",
+   "If you cannot get out, rest your arms on the ice and call for help.",
+   "On thin ice: kick, pull, and roll."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "frozen lake cracked ice"
+   },
+   {
+    "source": "stock",
+    "query": "hole in ice lake"
+   },
+   {
+    "source": "stock",
+    "query": "frozen lake"
+   },
+   {
+    "source": "stock",
+    "query": "broken ice water"
+   },
+   {
+    "source": "stock",
+    "query": "footprints on frozen lake"
+   },
+   {
+    "source": "stock",
+    "query": "ice rescue training"
+   },
+   {
+    "source": "stock",
+    "query": "person lying on ice"
+   },
+   {
+    "source": "stock",
+    "query": "ice rescue team"
+   },
+   {
+    "source": "stock",
+    "query": "winter lake sunset"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: frozen lake cracked ice. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hole in ice lake. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: frozen lake. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: broken ice water. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: footprints on frozen lake. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: ice rescue training. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person lying on ice. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: ice rescue team. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: winter lake sunset. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "how to climb out after falling through thin ice",
+   "how to survive falling through ice",
+   "fell through ice what to do",
+   "thin ice safety",
+   "ice self rescue",
+   "frozen lake safety",
+   "ice fishing safety",
+   "cold water survival",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.dnr.state.mn.us/safety/ice/index.html",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#IceSafety"
+ },
+ {
+  "id": "sv-032-low-head-dam",
+  "kind": "survival",
+  "title": "Why a small river dam is called the drowning machine",
+  "theme": "curiosity",
+  "sentences": [
+   "It looks like a gentle step in the river, a smooth line of water only a few feet high.",
+   "Engineers call it a low-head dam, and rescuers call it the drowning machine.",
+   "Water pouring over the edge dives to the bottom, then curls back upstream at the surface, forming a rolling loop.",
+   "Anything caught there is pushed down, carried forward, lifted, and dragged back to the dam, again and again.",
+   "The churning water is full of air, so even life jackets float poorly, and strong swimmers tire fast.",
+   "From upstream the drop is almost invisible, which is why paddlers go over without ever seeing it.",
+   "So learn where the dams are before you launch, and carry your boat around on land.",
+   "Never go in after someone trapped: throw a rope from the bank and call for help, because many victims are would-be rescuers.",
+   "A low dam is small, quiet, and deadlier than it looks."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "low head dam river"
+   },
+   {
+    "source": "stock",
+    "query": "river weir"
+   },
+   {
+    "source": "stock",
+    "query": "water flowing over weir"
+   },
+   {
+    "source": "stock",
+    "query": "churning white water"
+   },
+   {
+    "source": "stock",
+    "query": "river foam turbulence"
+   },
+   {
+    "source": "stock",
+    "query": "kayak river"
+   },
+   {
+    "source": "stock",
+    "query": "carrying canoe portage"
+   },
+   {
+    "source": "stock",
+    "query": "throw rope rescue river"
+   },
+   {
+    "source": "stock",
+    "query": "river dam sign"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: low head dam river. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: river weir. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: water flowing over weir. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: churning white water. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: river foam turbulence. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: kayak river. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: carrying canoe portage. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: throw rope rescue river. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: river dam sign. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why a small river dam is called the drowning machine",
+   "low head dam danger",
+   "drowning machine dam",
+   "why low head dams are dangerous",
+   "river weir danger",
+   "kayak safety tips",
+   "river safety tips",
+   "paddling safety",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.weather.gov/safety/flood-low-head-dam",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#RiverSafety"
+ },
+ {
+  "id": "sv-033-sinkhole-warning-signs",
+  "kind": "survival",
+  "title": "The warning signs before a sinkhole opens",
+  "theme": "curiosity",
+  "sentences": [
+   "A round patch of your lawn starts to sag, and a fresh crack runs across the driveway.",
+   "Those can be early signs of a sinkhole forming under your feet.",
+   "Sinkholes happen where water slowly dissolves rock such as limestone, leaving hidden hollows beneath the soil.",
+   "The ground above can hold for years, then give way after heavy rain, a drought, or a leaking pipe.",
+   "Watch for new cracks in walls or pavement, doors and windows that suddenly stick, leaning fence posts or trees, and round dips where rainwater pools.",
+   "If a hole opens, stay well back, because the edges are undercut and can collapse far wider than the opening looks.",
+   "Keep children and pets away, mark the area, and leave the building if the hole is near the house.",
+   "Then call your local emergency number or city office, and your insurer, before anyone tries to fill it in.",
+   "With a sinkhole, the solid-looking rim is the dangerous part."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "cracked driveway"
+   },
+   {
+    "source": "stock",
+    "query": "sinkhole road"
+   },
+   {
+    "source": "stock",
+    "query": "limestone cave"
+   },
+   {
+    "source": "stock",
+    "query": "heavy rain street"
+   },
+   {
+    "source": "stock",
+    "query": "cracked wall house"
+   },
+   {
+    "source": "stock",
+    "query": "sinkhole ground"
+   },
+   {
+    "source": "stock",
+    "query": "caution tape"
+   },
+   {
+    "source": "stock",
+    "query": "phone call outside house"
+   },
+   {
+    "source": "stock",
+    "query": "sinkhole aerial"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: cracked driveway. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: sinkhole road. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: limestone cave. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: heavy rain street. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: cracked wall house. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: sinkhole ground. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: caution tape. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: phone call outside house. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: sinkhole aerial. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "the warning signs before a sinkhole opens",
+   "sinkhole warning signs",
+   "how sinkholes form",
+   "sinkhole in yard what to do",
+   "signs of a sinkhole",
+   "what causes sinkholes",
+   "ground collapse",
+   "home safety tips",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.usgs.gov/special-topics/water-science-school/science/sinkholes",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#HomeSafety"
+ },
+ {
+  "id": "sv-034-canyon-flash-flood",
+  "kind": "survival",
+  "title": "How a canyon can flood under a clear blue sky",
+  "theme": "curiosity",
+  "sentences": [
+   "The sky above the canyon is blue, and a wall of brown water is already on its way.",
+   "Flash floods in narrow canyons often come from storms many miles upstream that hikers never see or hear.",
+   "Bare rock and hard desert soil shed rain like pavement, funnelling it all into one channel.",
+   "In a slot canyon there may be nowhere to climb, and the water arrives carrying logs, boulders and mud.",
+   "The warning signs are a sudden roar like a train, water turning muddy, floating twigs, or a stream that starts to rise.",
+   "Do not try to outrun it down the canyon. Climb to higher ground at once, even a few yards up.",
+   "Never camp in a dry wash, and never try to cross moving water.",
+   "Before any canyon hike, check the forecast for the whole area upstream, and stay out if storms are possible.",
+   "In canyon country, the flood can arrive without the rain."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "slot canyon"
+   },
+   {
+    "source": "stock",
+    "query": "distant storm desert"
+   },
+   {
+    "source": "stock",
+    "query": "desert rock canyon"
+   },
+   {
+    "source": "stock",
+    "query": "flash flood muddy water"
+   },
+   {
+    "source": "stock",
+    "query": "muddy river flood"
+   },
+   {
+    "source": "stock",
+    "query": "hiker climbing rocks"
+   },
+   {
+    "source": "stock",
+    "query": "dry riverbed desert"
+   },
+   {
+    "source": "stock",
+    "query": "weather forecast phone"
+   },
+   {
+    "source": "stock",
+    "query": "canyon river"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: slot canyon. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: distant storm desert. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: desert rock canyon. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: flash flood muddy water. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: muddy river flood. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hiker climbing rocks. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: dry riverbed desert. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: weather forecast phone. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: canyon river. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "how a canyon can flood under a clear blue sky",
+   "canyon flash flood",
+   "slot canyon flash flood",
+   "flash flood warning signs",
+   "how to survive a flash flood",
+   "hiking flash flood safety",
+   "desert flash flood",
+   "canyon hiking safety",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.weather.gov/safety/flood",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#FloodSafety"
+ },
+ {
+  "id": "sv-035-jellyfish-sting",
+  "kind": "survival",
+  "title": "Why fresh water makes a jellyfish sting worse",
+  "theme": "curiosity",
+  "sentences": [
+   "A jellyfish brushes your leg, and someone on the beach offers the famous cure: urine.",
+   "Do not. Urine and fresh water can both make the sting worse.",
+   "Tentacles leave thousands of tiny stinging capsules on the skin, and many of them have not fired yet.",
+   "Fresh water changes the salt balance around them and can set them off, and rubbing with a towel or sand does the same.",
+   "So rinse with seawater, and lift off any tentacles with tweezers or a gloved hand.",
+   "For many species vinegar stops the unfired capsules, although advice varies by region, so follow the local lifeguards.",
+   "Then soak the area in hot water, as hot as you can comfortably stand, for twenty to forty minutes to ease the pain.",
+   "Call emergency services for trouble breathing, chest pain, a sting over a large area, or any sting from a box jellyfish.",
+   "With a jellyfish, salt water and heat help, while fresh water and rubbing do not."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "jellyfish"
+   },
+   {
+    "source": "stock",
+    "query": "beach shower"
+   },
+   {
+    "source": "stock",
+    "query": "jellyfish tentacles"
+   },
+   {
+    "source": "stock",
+    "query": "beach towel sand"
+   },
+   {
+    "source": "stock",
+    "query": "sea water wave"
+   },
+   {
+    "source": "stock",
+    "query": "lifeguard beach"
+   },
+   {
+    "source": "stock",
+    "query": "hot water tap"
+   },
+   {
+    "source": "stock",
+    "query": "ambulance beach"
+   },
+   {
+    "source": "stock",
+    "query": "jellyfish on beach"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: jellyfish. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: beach shower. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: jellyfish tentacles. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: beach towel sand. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: sea water wave. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: lifeguard beach. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hot water tap. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: ambulance beach. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: jellyfish on beach. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why fresh water makes a jellyfish sting worse",
+   "jellyfish sting treatment",
+   "what to do for a jellyfish sting",
+   "does urine help jellyfish sting",
+   "jellyfish sting first aid",
+   "vinegar jellyfish sting",
+   "beach safety tips",
+   "ocean first aid",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/jellyfish-stings/diagnosis-treatment/drc-20353290",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#BeachSafety"
+ },
+ {
+  "id": "sv-036-heat-exhaustion-vs-heat-stroke",
+  "kind": "survival",
+  "title": "How to tell heat exhaustion from heat stroke",
+  "theme": "curiosity",
+  "sentences": [
+   "On a hot day, one person is drenched in sweat and dizzy, and another is confused and burning hot.",
+   "The first has heat exhaustion, and the second may have heat stroke, which is a medical emergency.",
+   "In heat exhaustion the body is still coping: heavy sweating, cool clammy skin, headache, nausea, cramps and weakness.",
+   "Move them into shade, loosen clothing, cool the skin with water, and give sips of water. They should improve within an hour.",
+   "Heat stroke is when cooling fails and body temperature climbs above about one hundred and four degrees.",
+   "The key sign is the brain: confusion, slurred speech, fainting or seizures, with skin that is hot and dry or still sweaty.",
+   "Call emergency services at once and cool them fast, with cold water or with ice packs at the neck, armpits and groin.",
+   "Do not give drinks to anyone who is confused or unconscious.",
+   "In the heat, a muddled mind means call now."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "hot sun summer"
+   },
+   {
+    "source": "stock",
+    "query": "person exhausted heat"
+   },
+   {
+    "source": "stock",
+    "query": "sweating face"
+   },
+   {
+    "source": "stock",
+    "query": "shade tree water bottle"
+   },
+   {
+    "source": "stock",
+    "query": "thermometer heat"
+   },
+   {
+    "source": "stock",
+    "query": "heat wave city"
+   },
+   {
+    "source": "stock",
+    "query": "ice pack"
+   },
+   {
+    "source": "stock",
+    "query": "paramedics"
+   },
+   {
+    "source": "stock",
+    "query": "sun sky heat"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: hot sun summer. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person exhausted heat. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: sweating face. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: shade tree water bottle. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: thermometer heat. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: heat wave city. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: ice pack. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: paramedics. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: sun sky heat. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "how to tell heat exhaustion from heat stroke",
+   "heat exhaustion vs heat stroke",
+   "heat stroke symptoms",
+   "heat exhaustion symptoms",
+   "heat stroke first aid",
+   "how to cool someone down",
+   "heat wave safety",
+   "summer safety tips",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.cdc.gov/extreme-heat/signs-symptoms/index.html",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#HeatSafety"
+ },
+ {
+  "id": "sv-037-spider-in-gloves",
+  "kind": "survival",
+  "title": "Why you should shake out gloves left in the shed",
+  "theme": "curiosity",
+  "sentences": [
+   "You push your hand into a garden glove left in the shed all winter, and feel a sharp pinch.",
+   "Many spider bites happen exactly this way, when a hiding spider is pressed against skin.",
+   "Spiders such as the brown recluse and the black widow like dark, dry, undisturbed places: gloves, boots, woodpiles, boxes and folded clothes.",
+   "They do not hunt people. They bite when they are trapped.",
+   "So shake out gloves, shoes and clothing left in garages or sheds, and store them in sealed bags or bins.",
+   "Wear gloves when you move firewood or boxes, and look before you reach.",
+   "If you are bitten, wash the area with soap and water, apply a cool cloth, and raise the limb.",
+   "Get medical care for severe pain, muscle cramps, a growing sore or blister, fever, or any bite on a child, and take a photo of the spider if you safely can.",
+   "Most spiders want a hiding place, not a fight."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "garden gloves"
+   },
+   {
+    "source": "stock",
+    "query": "spider closeup"
+   },
+   {
+    "source": "stock",
+    "query": "black widow spider"
+   },
+   {
+    "source": "stock",
+    "query": "spider web corner"
+   },
+   {
+    "source": "stock",
+    "query": "garden shed"
+   },
+   {
+    "source": "stock",
+    "query": "firewood pile"
+   },
+   {
+    "source": "stock",
+    "query": "washing hands soap"
+   },
+   {
+    "source": "stock",
+    "query": "doctor examining arm"
+   },
+   {
+    "source": "stock",
+    "query": "old boots"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: garden gloves. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: spider closeup. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: black widow spider. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: spider web corner. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: garden shed. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: firewood pile. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: washing hands soap. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: doctor examining arm. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: old boots. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why you should shake out gloves left in the shed",
+   "spider bite what to do",
+   "brown recluse bite",
+   "black widow bite",
+   "spider in glove",
+   "how to avoid spider bites",
+   "spider bite first aid",
+   "garage safety tips",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-spiders.html",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#HomeSafety"
+ },
+ {
+  "id": "sv-038-coyote-encounter",
+  "kind": "survival",
+  "title": "What to do if a coyote will not back away",
+  "theme": "curiosity",
+  "sentences": [
+   "A coyote is standing on the sidewalk ahead of you at dusk, and it is not backing away.",
+   "Turning and running can trigger a chase, and crouching down makes you look smaller and weaker.",
+   "Coyotes are naturally wary of people, but ones that find food near homes can lose that fear.",
+   "Wildlife agencies teach hazing: make yourself big and loud, so the animal learns that people mean trouble.",
+   "Stand tall, wave your arms, shout in a deep voice, clap, or shake a can of coins.",
+   "Keep facing it and step toward it if you need to, but always leave it a clear path to escape, because a cornered animal fights.",
+   "Pick up small children and small pets, keep dogs on a short leash, and back away slowly if it holds its ground.",
+   "Never feed coyotes, and report one that is aggressive or seems sick.",
+   "With a coyote, be big, be loud, and never be a food source."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "coyote"
+   },
+   {
+    "source": "stock",
+    "query": "coyote suburban street"
+   },
+   {
+    "source": "stock",
+    "query": "coyote in neighborhood"
+   },
+   {
+    "source": "stock",
+    "query": "person waving arms"
+   },
+   {
+    "source": "stock",
+    "query": "person shouting outdoors"
+   },
+   {
+    "source": "stock",
+    "query": "coyote walking away"
+   },
+   {
+    "source": "stock",
+    "query": "small dog on leash"
+   },
+   {
+    "source": "stock",
+    "query": "trash cans street"
+   },
+   {
+    "source": "stock",
+    "query": "coyote at dusk"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: coyote. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: coyote suburban street. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: coyote in neighborhood. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person waving arms. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person shouting outdoors. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: coyote walking away. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: small dog on leash. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: trash cans street. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: coyote at dusk. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "what to do if a coyote will not back away",
+   "what to do if you see a coyote",
+   "coyote encounter",
+   "coyote hazing",
+   "how to scare a coyote",
+   "coyote attack dog",
+   "wildlife safety tips",
+   "urban coyote",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.humanesociety.org/resources/coyote-hazing",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#WildlifeSafety"
+ },
+ {
+  "id": "sv-039-lost-in-the-woods",
+  "kind": "survival",
+  "title": "Why you should stop walking when you are lost",
+  "theme": "curiosity",
+  "sentences": [
+   "The trail has vanished, the light is fading, and every tree looks the same.",
+   "The urge is to walk faster, and that is how lost people end up miles from where searchers look.",
+   "Rescue teams teach one word, stop: sit down, think, observe, and plan.",
+   "Survival follows the rule of threes: about three minutes without air, three hours without shelter in harsh weather, three days without water, and three weeks without food.",
+   "So food is the least of your problems, and cold and wet come first.",
+   "If you are unsure of the way, stay put, especially near dark. Put on every layer, get out of the wind, and sit on branches or your pack, not bare ground.",
+   "Make yourself easy to find: bright clothing in the open, three blasts on a whistle, a light at night.",
+   "Before every hike, tell someone your route and return time.",
+   "When you are lost, staying still is how you get found."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "forest dusk"
+   },
+   {
+    "source": "stock",
+    "query": "hiker lost forest"
+   },
+   {
+    "source": "stock",
+    "query": "hiker sitting forest"
+   },
+   {
+    "source": "stock",
+    "query": "forest shelter"
+   },
+   {
+    "source": "stock",
+    "query": "campfire forest"
+   },
+   {
+    "source": "stock",
+    "query": "hiker backpack forest"
+   },
+   {
+    "source": "stock",
+    "query": "whistle"
+   },
+   {
+    "source": "stock",
+    "query": "trail map"
+   },
+   {
+    "source": "stock",
+    "query": "search and rescue forest"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: forest dusk. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hiker lost forest. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hiker sitting forest. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: forest shelter. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: campfire forest. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hiker backpack forest. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: whistle. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: trail map. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: search and rescue forest. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why you should stop walking when you are lost",
+   "what to do if you get lost in the woods",
+   "lost while hiking",
+   "rule of threes survival",
+   "stop method hiking",
+   "wilderness survival tips",
+   "hiking safety tips",
+   "how to get found",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#HikingSafety"
+ },
+ {
+  "id": "sv-040-poison-ivy-smoke",
+  "kind": "survival",
+  "title": "Why you should never burn poison ivy",
+  "theme": "curiosity",
+  "sentences": [
+   "A pile of yard brush is burning, and within hours a neighbor downwind is struggling to breathe.",
+   "Hidden in that pile were poison ivy vines.",
+   "Poison ivy, oak and sumac carry an oily resin called urushiol, which causes an itchy, blistering rash in most people.",
+   "Burning does not destroy it. The oil rides on particles of smoke and soot.",
+   "Breathed in, it can inflame the nose, throat and lungs, and it can land on skin and eyes far from the fire.",
+   "The oil also stays active on dead vines, tools, gloves and pet fur for months, sometimes years.",
+   "So never burn these plants. Pull them wearing long sleeves and gloves, bag them for the trash, and wash tools and clothes afterward.",
+   "If you touch it, wash with soap and cool water quickly.",
+   "After breathing that smoke, get medical help at once for any trouble breathing or a swelling face. Leaves of three: never burn them."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "burning brush pile"
+   },
+   {
+    "source": "stock",
+    "query": "poison ivy leaves"
+   },
+   {
+    "source": "stock",
+    "query": "poison ivy plant"
+   },
+   {
+    "source": "stock",
+    "query": "smoke yard fire"
+   },
+   {
+    "source": "stock",
+    "query": "thick smoke"
+   },
+   {
+    "source": "stock",
+    "query": "garden tools"
+   },
+   {
+    "source": "stock",
+    "query": "garden gloves pulling weeds"
+   },
+   {
+    "source": "stock",
+    "query": "washing hands soap"
+   },
+   {
+    "source": "stock",
+    "query": "three leaf vine"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: burning brush pile. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: poison ivy leaves. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: poison ivy plant. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: smoke yard fire. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: thick smoke. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: garden tools. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: garden gloves pulling weeds. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: washing hands soap. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: three leaf vine. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why you should never burn poison ivy",
+   "burning poison ivy",
+   "poison ivy smoke",
+   "poison ivy rash",
+   "how to remove poison ivy",
+   "urushiol oil",
+   "yard work safety",
+   "poison oak",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.cdc.gov/niosh/outdoor-workers/about/poisonous-plants.html",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#YardSafety"
+ },
+ {
+  "id": "sv-041-severe-bleeding",
+  "kind": "survival",
+  "title": "How to stop severe bleeding before help arrives",
+  "theme": "curiosity",
+  "sentences": [
+   "A deep cut is pumping bright red blood, and a person can bleed to death in under five minutes.",
+   "The common mistake is lifting the cloth every few seconds to look, which tears away the clot that is forming.",
+   "Call emergency services, and find where the blood is coming from.",
+   "Press hard, directly on the wound, with a clean cloth or your bare hands, and lean in with your body weight.",
+   "If the wound is deep, pack cloth or gauze into it, then keep pressing without letting up.",
+   "If blood soaks through, add more cloth on top instead of removing the first layer.",
+   "For a life-threatening bleed on an arm or leg, a tourniquet goes two to three inches above the wound, never on a joint, tightened until the bleeding stops.",
+   "Note the time, and do not loosen it.",
+   "Hold that pressure until help takes over. With severe bleeding, pressure that never lets go is what saves a life."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "first aid kit"
+   },
+   {
+    "source": "stock",
+    "query": "bandage hand"
+   },
+   {
+    "source": "stock",
+    "query": "calling emergency phone"
+   },
+   {
+    "source": "stock",
+    "query": "first aid training pressure"
+   },
+   {
+    "source": "stock",
+    "query": "gauze roll"
+   },
+   {
+    "source": "stock",
+    "query": "gauze bandage"
+   },
+   {
+    "source": "stock",
+    "query": "tourniquet"
+   },
+   {
+    "source": "stock",
+    "query": "wrist watch"
+   },
+   {
+    "source": "stock",
+    "query": "paramedics"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: first aid kit. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: bandage hand. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: calling emergency phone. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: first aid training pressure. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: gauze roll. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: gauze bandage. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: tourniquet. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: wrist watch. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: paramedics. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "how to stop severe bleeding before help arrives",
+   "how to stop severe bleeding",
+   "stop the bleed",
+   "how to use a tourniquet",
+   "bleeding first aid",
+   "deep cut what to do",
+   "wound packing",
+   "first aid tips",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.stopthebleed.org/",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#FirstAid"
+ },
+ {
+  "id": "sv-042-stroke-fast-check",
+  "kind": "survival",
+  "title": "The one-minute check that spots a stroke",
+  "theme": "curiosity",
+  "sentences": [
+   "A man's smile suddenly droops on one side, and his words come out jumbled.",
+   "The common mistake is to let him lie down and wait to see if it passes.",
+   "In most strokes a clot blocks an artery in the brain, and roughly two million brain cells die every minute it stays blocked.",
+   "The quick check is the word fast.",
+   "F is for face: ask for a smile, and look for one side drooping.",
+   "A is for arms: ask them to raise both, and see if one drifts down. S is for speech: ask them to repeat a simple sentence, and listen for slurring.",
+   "T is for time: if you see even one of these, call emergency services right away, even if the signs fade.",
+   "Note when the symptoms began, because clot treatment works only in the first few hours, and do not give food, drink or aspirin.",
+   "With a stroke, time lost is brain lost."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "elderly man face"
+   },
+   {
+    "source": "stock",
+    "query": "man resting sofa"
+   },
+   {
+    "source": "stock",
+    "query": "brain scan"
+   },
+   {
+    "source": "stock",
+    "query": "doctor patient"
+   },
+   {
+    "source": "stock",
+    "query": "elderly woman smiling"
+   },
+   {
+    "source": "stock",
+    "query": "raising arms"
+   },
+   {
+    "source": "stock",
+    "query": "calling emergency phone"
+   },
+   {
+    "source": "stock",
+    "query": "wall clock"
+   },
+   {
+    "source": "stock",
+    "query": "ambulance"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: elderly man face. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: man resting sofa. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: brain scan. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: doctor patient. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: elderly woman smiling. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: raising arms. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: calling emergency phone. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: wall clock. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: ambulance. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "the one-minute check that spots a stroke",
+   "stroke warning signs",
+   "fast stroke test",
+   "how to recognize a stroke",
+   "signs of a stroke",
+   "stroke symptoms",
+   "what to do if someone has a stroke",
+   "first aid tips",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#StrokeAwareness"
+ },
+ {
+  "id": "sv-043-low-blood-sugar",
+  "kind": "survival",
+  "title": "What to do if a person with diabetes collapses",
+  "theme": "curiosity",
+  "sentences": [
+   "A person with diabetes turns pale, sweaty and shaky, and starts making no sense.",
+   "That is often low blood sugar, and the brain is running out of fuel.",
+   "If they are awake and able to swallow, give fast sugar: about fifteen grams, such as half a cup of fruit juice or regular soda, or a tablespoon of sugar or honey.",
+   "Wait fifteen minutes, repeat if they are not better, then follow with a snack.",
+   "Diet drinks do nothing, and chocolate works too slowly.",
+   "The dangerous mistake comes when they are drowsy or unconscious: pouring juice into the mouth can send it into the lungs.",
+   "Instead, lay them on their side, call emergency services, and use their glucagon kit if they carry one and you know how.",
+   "Never inject insulin into someone who has collapsed, because if their sugar is low it can kill.",
+   "Low blood sugar: sugar for the awake, an ambulance for the unconscious."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "blood glucose meter"
+   },
+   {
+    "source": "stock",
+    "query": "tired person sweating"
+   },
+   {
+    "source": "stock",
+    "query": "orange juice glass"
+   },
+   {
+    "source": "stock",
+    "query": "glucose tablets"
+   },
+   {
+    "source": "stock",
+    "query": "soda cans"
+   },
+   {
+    "source": "stock",
+    "query": "unconscious person first aid"
+   },
+   {
+    "source": "stock",
+    "query": "recovery position"
+   },
+   {
+    "source": "stock",
+    "query": "insulin pen"
+   },
+   {
+    "source": "stock",
+    "query": "ambulance"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: blood glucose meter. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: tired person sweating. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: orange juice glass. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: glucose tablets. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: soda cans. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: unconscious person first aid. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: recovery position. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: insulin pen. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: ambulance. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "what to do if a person with diabetes collapses",
+   "low blood sugar what to do",
+   "hypoglycemia first aid",
+   "diabetic emergency",
+   "diabetic collapse",
+   "15 15 rule diabetes",
+   "low blood sugar symptoms",
+   "first aid tips",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.cdc.gov/diabetes/about/low-blood-sugar-hypoglycemia.html",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#Diabetes"
+ },
+ {
+  "id": "sv-044-anaphylaxis",
+  "kind": "survival",
+  "title": "How to use an epinephrine pen in an allergy emergency",
+  "theme": "curiosity",
+  "sentences": [
+   "Minutes after a bite of food, a person's lips swell, hives spread, and their breathing turns to a wheeze.",
+   "That is anaphylaxis, a whole-body allergic reaction that can close the airway and crash the blood pressure.",
+   "The common mistake is to wait, or to give an antihistamine tablet and hope, and tablets are far too slow.",
+   "Epinephrine is the treatment, and it works best when given early.",
+   "With an auto-injector, pull off the safety cap, press the tip firmly into the middle of the outer thigh, through clothing if needed, and hold for about three seconds.",
+   "Call emergency services even if they improve, because the symptoms can return hours later.",
+   "Have them lie down with legs raised, or sit up if breathing is hard, and do not let them stand or walk.",
+   "A second dose can be given after five minutes if they are no better.",
+   "In anaphylaxis, it is epinephrine first, and an ambulance always."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "peanuts"
+   },
+   {
+    "source": "stock",
+    "query": "hives skin"
+   },
+   {
+    "source": "stock",
+    "query": "pills tablets"
+   },
+   {
+    "source": "stock",
+    "query": "epinephrine auto injector"
+   },
+   {
+    "source": "stock",
+    "query": "auto injector thigh"
+   },
+   {
+    "source": "stock",
+    "query": "calling emergency phone"
+   },
+   {
+    "source": "stock",
+    "query": "person lying legs raised"
+   },
+   {
+    "source": "stock",
+    "query": "paramedics"
+   },
+   {
+    "source": "stock",
+    "query": "ambulance"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: peanuts. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hives skin. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: pills tablets. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: epinephrine auto injector. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: auto injector thigh. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: calling emergency phone. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person lying legs raised. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: paramedics. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: ambulance. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "how to use an epinephrine pen in an allergy emergency",
+   "how to use an epipen",
+   "anaphylaxis first aid",
+   "severe allergic reaction what to do",
+   "anaphylaxis symptoms",
+   "food allergy emergency",
+   "epinephrine auto injector",
+   "first aid tips",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.foodallergy.org/resources/recognizing-and-treating-reaction-symptoms",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#AllergyAwareness"
+ },
+ {
+  "id": "sv-045-nosebleed",
+  "kind": "survival",
+  "title": "Why tilting your head back is wrong for a nosebleed",
+  "theme": "curiosity",
+  "sentences": [
+   "Blood starts running from your nose, and someone tells you to tip your head back.",
+   "That old advice sends the blood down your throat, where it can make you gag, cough or vomit.",
+   "Most nosebleeds come from tiny vessels just inside the front of the nose, on the wall between the nostrils.",
+   "So sit upright, lean slightly forward, and breathe through your mouth.",
+   "Pinch the soft part of your nose, just below the bony bridge, firmly between thumb and finger.",
+   "Hold it for a full ten to fifteen minutes by the clock, without letting go to check. Pinching the hard bridge does nothing.",
+   "Spit out any blood in your mouth, and afterward avoid blowing or picking your nose for a day.",
+   "Get medical help if it is still bleeding after thirty minutes of pressure, if it follows a blow to the head, or if you take blood thinners.",
+   "For a nosebleed: lean forward, pinch low, and wait."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "tissue nose"
+   },
+   {
+    "source": "stock",
+    "query": "person head tilted back"
+   },
+   {
+    "source": "stock",
+    "query": "nose closeup"
+   },
+   {
+    "source": "stock",
+    "query": "person sitting leaning forward"
+   },
+   {
+    "source": "stock",
+    "query": "pinching nose"
+   },
+   {
+    "source": "stock",
+    "query": "wall clock"
+   },
+   {
+    "source": "stock",
+    "query": "tissues box"
+   },
+   {
+    "source": "stock",
+    "query": "doctor examining patient"
+   },
+   {
+    "source": "stock",
+    "query": "first aid kit"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: tissue nose. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person head tilted back. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: nose closeup. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person sitting leaning forward. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: pinching nose. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: wall clock. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: tissues box. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: doctor examining patient. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: first aid kit. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why tilting your head back is wrong for a nosebleed",
+   "how to stop a nosebleed",
+   "nosebleed first aid",
+   "nosebleed head back or forward",
+   "why do noses bleed",
+   "nosebleed that won't stop",
+   "first aid myths",
+   "first aid tips",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.mayoclinic.org/first-aid/first-aid-nosebleeds/basics/art-20056683",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#FirstAid"
+ },
+ {
+  "id": "sv-046-grit-in-the-eye",
+  "kind": "survival",
+  "title": "Why you should never rub grit out of your eye",
+  "theme": "curiosity",
+  "sentences": [
+   "A speck of grit flies into your eye, and your hand goes straight up to rub it.",
+   "Rubbing drags the particle across the cornea, the clear front window of the eye, and can scratch it.",
+   "The cornea is packed with nerve endings, which is why even a tiny scratch hurts so much.",
+   "So do not rub. Blink several times and let your tears do the work.",
+   "If it stays, wash your hands, then rinse the eye with clean water or saline, letting it run from the inner corner outward.",
+   "Do not use tweezers or cotton swabs on the eyeball.",
+   "If a chemical splashes in, flush with running water for at least fifteen minutes, starting immediately, and then get medical help.",
+   "If something is stuck in the eye, or metal or glass hit it at speed, do not press or pull. Cover it loosely with a paper cup and go to emergency care.",
+   "With an eye, rinse, and never rub."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "rubbing eye"
+   },
+   {
+    "source": "stock",
+    "query": "eye closeup"
+   },
+   {
+    "source": "stock",
+    "query": "human eye macro"
+   },
+   {
+    "source": "stock",
+    "query": "eye tears"
+   },
+   {
+    "source": "stock",
+    "query": "eye wash"
+   },
+   {
+    "source": "stock",
+    "query": "cotton swabs"
+   },
+   {
+    "source": "stock",
+    "query": "eyewash station"
+   },
+   {
+    "source": "stock",
+    "query": "safety glasses workshop"
+   },
+   {
+    "source": "stock",
+    "query": "eye doctor exam"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: rubbing eye. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: eye closeup. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: human eye macro. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: eye tears. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: eye wash. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: cotton swabs. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: eyewash station. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: safety glasses workshop. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: eye doctor exam. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why you should never rub grit out of your eye",
+   "something in my eye what to do",
+   "how to get something out of your eye",
+   "scratched cornea",
+   "eye first aid",
+   "chemical in eye what to do",
+   "eye injury first aid",
+   "first aid tips",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.mayoclinic.org/first-aid/first-aid-eye-emergency/basics/art-20056647",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#EyeSafety"
+ },
+ {
+  "id": "sv-047-scald-burn",
+  "kind": "survival",
+  "title": "Why butter and ice make a burn worse",
+  "theme": "curiosity",
+  "sentences": [
+   "Boiling water splashes across your hand, and someone reaches for butter or ice.",
+   "Both are mistakes: butter traps heat in the skin, and ice can damage tissue that is already injured.",
+   "A burn keeps cooking after the heat is gone, because the deeper layers of skin stay hot.",
+   "So the first move is cool running water, for a full twenty minutes.",
+   "It works best straight away, but it still helps up to three hours after the burn.",
+   "Take off rings, watches and loose clothing near the burn before it swells, but leave anything that is stuck to the skin.",
+   "Then cover it loosely with cling film or a clean, non-fluffy cloth, and do not pop blisters.",
+   "Get medical care for a burn bigger than the person's palm, any burn on the face, hands, feet or joints, skin that looks white or charred, and every chemical or electrical burn.",
+   "For a burn: cool water, twenty minutes, and nothing from the kitchen."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "boiling water pot"
+   },
+   {
+    "source": "stock",
+    "query": "butter"
+   },
+   {
+    "source": "stock",
+    "query": "steam kettle"
+   },
+   {
+    "source": "stock",
+    "query": "hand under running tap"
+   },
+   {
+    "source": "stock",
+    "query": "kitchen sink tap"
+   },
+   {
+    "source": "stock",
+    "query": "removing ring finger"
+   },
+   {
+    "source": "stock",
+    "query": "bandaged hand"
+   },
+   {
+    "source": "stock",
+    "query": "doctor bandaging hand"
+   },
+   {
+    "source": "stock",
+    "query": "first aid kit"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: boiling water pot. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: butter. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: steam kettle. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hand under running tap. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: kitchen sink tap. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: removing ring finger. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: bandaged hand. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: doctor bandaging hand. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: first aid kit. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why butter and ice make a burn worse",
+   "how to treat a burn",
+   "burn first aid",
+   "should you put butter on a burn",
+   "ice on a burn",
+   "scald treatment",
+   "boiling water burn",
+   "first aid myths",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.nhs.uk/conditions/burns-and-scalds/treatment/",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#BurnSafety"
+ },
+ {
+  "id": "sv-048-puncture-wound-tetanus",
+  "kind": "survival",
+  "title": "Why a small puncture wound can be more dangerous than a cut",
+  "theme": "curiosity",
+  "sentences": [
+   "You step on an old nail, the wound barely bleeds, and you forget about it.",
+   "That small, closed hole is exactly what tetanus bacteria need.",
+   "Their spores live in soil, dust and manure all over the world, and rust has nothing to do with it. A rusty nail is simply a dirty nail that has been outdoors.",
+   "Deep in a puncture there is very little oxygen, so the spores wake up and release a toxin that attacks the nerves.",
+   "Days or weeks later come a stiff jaw, painful muscle spasms, and trouble swallowing.",
+   "So let a puncture bleed briefly, wash it under running water with soap for several minutes, and cover it.",
+   "Leave anything large that is stuck in, and get medical care.",
+   "Then check your vaccine record: adults need a booster every ten years, and after a dirty wound, one if it has been more than five.",
+   "With a puncture, the booster matters more than the bandage."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "rusty nail"
+   },
+   {
+    "source": "stock",
+    "query": "foot bandage"
+   },
+   {
+    "source": "stock",
+    "query": "soil closeup"
+   },
+   {
+    "source": "stock",
+    "query": "bacteria microscope"
+   },
+   {
+    "source": "stock",
+    "query": "man holding jaw"
+   },
+   {
+    "source": "stock",
+    "query": "washing wound tap"
+   },
+   {
+    "source": "stock",
+    "query": "nurse treating wound"
+   },
+   {
+    "source": "stock",
+    "query": "vaccine injection arm"
+   },
+   {
+    "source": "stock",
+    "query": "vaccination record card"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: rusty nail. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: foot bandage. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: soil closeup. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: bacteria microscope. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: man holding jaw. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: washing wound tap. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: nurse treating wound. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: vaccine injection arm. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: vaccination record card. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why a small puncture wound can be more dangerous than a cut",
+   "stepped on a nail what to do",
+   "puncture wound first aid",
+   "tetanus shot",
+   "does rust cause tetanus",
+   "tetanus symptoms",
+   "when to get a tetanus booster",
+   "first aid tips",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.cdc.gov/tetanus/about/index.html",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#FirstAid"
+ },
+ {
+  "id": "sv-049-hyperventilation",
+  "kind": "survival",
+  "title": "Why a panic attack feels like you cannot breathe",
+  "theme": "curiosity",
+  "sentences": [
+   "Your chest is tight, your fingers tingle, and you feel as if you cannot get enough air.",
+   "In a panic attack the truth is the opposite: you are breathing too much.",
+   "Fast, deep breaths blow off carbon dioxide, and when its level drops, the blood vessels feeding the brain narrow.",
+   "That brings dizziness, tingling hands and lips, and cramping fingers, which feel terrifying and make you breathe faster still.",
+   "The paper bag trick is no longer advised, because if the real cause is the heart or lungs, it can be dangerous.",
+   "Instead, slow the breath: in gently through the nose for about four seconds, and out through pursed lips for about six.",
+   "Keep going for a few minutes, and the tingling fades as carbon dioxide returns to normal.",
+   "Call emergency services for chest pain, fainting, blue lips, or an attack that does not settle.",
+   "In a panic attack, breathing less is how you get enough air."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "anxious person chest"
+   },
+   {
+    "source": "stock",
+    "query": "person breathing fast"
+   },
+   {
+    "source": "stock",
+    "query": "lungs illustration"
+   },
+   {
+    "source": "stock",
+    "query": "hands tingling"
+   },
+   {
+    "source": "stock",
+    "query": "paper bag"
+   },
+   {
+    "source": "stock",
+    "query": "calm breathing exercise"
+   },
+   {
+    "source": "stock",
+    "query": "hand on belly breathing"
+   },
+   {
+    "source": "stock",
+    "query": "calling emergency phone"
+   },
+   {
+    "source": "stock",
+    "query": "person relaxing outdoors"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: anxious person chest. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person breathing fast. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: lungs illustration. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hands tingling. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: paper bag. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: calm breathing exercise. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hand on belly breathing. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: calling emergency phone. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person relaxing outdoors. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why a panic attack feels like you cannot breathe",
+   "how to stop a panic attack",
+   "hyperventilation what to do",
+   "panic attack breathing",
+   "why do my hands tingle when anxious",
+   "paper bag breathing myth",
+   "breathing exercise for anxiety",
+   "panic attack symptoms",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.nhs.uk/mental-health/conditions/panic-disorder/",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#PanicAttack"
+ },
+ {
+  "id": "sv-050-dehydration-headache",
+  "kind": "survival",
+  "title": "How to tell a dehydration headache from a migraine",
+  "theme": "curiosity",
+  "sentences": [
+   "By mid-afternoon on a hot day your head is pounding, and you reach for a painkiller.",
+   "The cause may simply be that you are short of water.",
+   "When you lose more fluid than you take in, blood volume drops, and one leading idea is that the brain shrinks slightly and tugs on its pain-sensitive lining.",
+   "The clues are thirst, a dry mouth, dark yellow urine, tiredness, and pain that gets worse when you stand up or move your head.",
+   "Drink water steadily instead of gulping, rest somewhere cool, and add something salty if you have been sweating heavily.",
+   "It usually eases within a few hours.",
+   "A migraine is different: often one-sided and throbbing, with nausea and sensitivity to light and sound.",
+   "Treat a headache as an emergency if it is sudden and severe, or comes with confusion, fainting, a stiff neck, fever, or weakness.",
+   "Before the pill, try the glass of water."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "headache person"
+   },
+   {
+    "source": "stock",
+    "query": "empty water bottle"
+   },
+   {
+    "source": "stock",
+    "query": "brain model"
+   },
+   {
+    "source": "stock",
+    "query": "hot sun worker"
+   },
+   {
+    "source": "stock",
+    "query": "glass of water"
+   },
+   {
+    "source": "stock",
+    "query": "person resting shade"
+   },
+   {
+    "source": "stock",
+    "query": "migraine dark room"
+   },
+   {
+    "source": "stock",
+    "query": "hospital emergency entrance"
+   },
+   {
+    "source": "stock",
+    "query": "pouring water glass"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: headache person. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: empty water bottle. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: brain model. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hot sun worker. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: glass of water. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person resting shade. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: migraine dark room. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hospital emergency entrance. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: pouring water glass. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "how to tell a dehydration headache from a migraine",
+   "dehydration headache",
+   "dehydration symptoms",
+   "headache from not drinking water",
+   "migraine vs headache",
+   "how much water should you drink",
+   "heat headache",
+   "when is a headache an emergency",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://my.clevelandclinic.org/health/diseases/21517-dehydration-headache",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#Hydration"
+ },
+ {
+  "id": "sv-051-head-injury-warning-signs",
+  "kind": "survival",
+  "title": "The warning signs hours after a bump on the head",
+  "theme": "curiosity",
+  "sentences": [
+   "You slip, hit your head, feel fine, and carry on with your day.",
+   "Some head injuries only show their danger hours later.",
+   "A concussion is the brain being shaken inside the skull, and most people recover with rest.",
+   "Occasionally, though, a torn blood vessel bleeds slowly between the brain and the skull, and pressure builds.",
+   "So someone should check on the person regularly for the first twenty-four hours.",
+   "Call emergency services for a headache that keeps getting worse, repeated vomiting, growing confusion or drowsiness, slurred speech, weakness, a seizure, or one pupil larger than the other.",
+   "Sleep is fine if they are acting normally, as long as someone can wake them.",
+   "Be extra careful with older adults, people on blood thinners, and anyone who has been drinking.",
+   "And no sport until a doctor agrees. After a knock to the head, watch the next day, not just the next minute."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "wet floor slip"
+   },
+   {
+    "source": "stock",
+    "query": "person holding head"
+   },
+   {
+    "source": "stock",
+    "query": "brain scan"
+   },
+   {
+    "source": "stock",
+    "query": "ct scan head"
+   },
+   {
+    "source": "stock",
+    "query": "caring for person sofa"
+   },
+   {
+    "source": "stock",
+    "query": "doctor checking pupil light"
+   },
+   {
+    "source": "stock",
+    "query": "person sleeping bed"
+   },
+   {
+    "source": "stock",
+    "query": "elderly person walking"
+   },
+   {
+    "source": "stock",
+    "query": "ice pack head"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: wet floor slip. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person holding head. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: brain scan. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: ct scan head. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: caring for person sofa. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: doctor checking pupil light. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person sleeping bed. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: elderly person walking. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: ice pack head. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "the warning signs hours after a bump on the head",
+   "concussion warning signs",
+   "hit my head what to watch for",
+   "head injury symptoms",
+   "delayed concussion symptoms",
+   "when to go to hospital after hitting head",
+   "can you sleep with a concussion",
+   "head injury first aid",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.cdc.gov/heads-up/signs-symptoms/index.html",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#Concussion"
+ },
+ {
+  "id": "sv-052-knocked-out-tooth",
+  "kind": "survival",
+  "title": "How to save a knocked-out tooth",
+  "theme": "curiosity",
+  "sentences": [
+   "A fall knocks out an adult tooth, and it is lying on the ground, whole.",
+   "That tooth can often be saved if you act within the hour, ideally within minutes.",
+   "The cells on its root are what reattach it, and they die quickly when they dry out or are scrubbed.",
+   "So pick it up by the crown, the white chewing part, and never touch the root.",
+   "If it is dirty, rinse it briefly in milk or saline. Do not scrub it or wrap it in tissue.",
+   "Best of all, push it gently back into its socket, the right way round, and bite on a clean cloth to hold it.",
+   "If you cannot, keep it in a cup of milk, because plain water damages the root cells.",
+   "Then get to a dentist immediately.",
+   "Never replant a baby tooth, since that can harm the adult tooth underneath. For a knocked-out tooth: hold the crown, keep it wet, and hurry."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "tooth"
+   },
+   {
+    "source": "stock",
+    "query": "wall clock"
+   },
+   {
+    "source": "stock",
+    "query": "tooth model root"
+   },
+   {
+    "source": "stock",
+    "query": "dentist holding tooth"
+   },
+   {
+    "source": "stock",
+    "query": "glass of milk"
+   },
+   {
+    "source": "stock",
+    "query": "dental exam mouth"
+   },
+   {
+    "source": "stock",
+    "query": "milk cup"
+   },
+   {
+    "source": "stock",
+    "query": "dentist office"
+   },
+   {
+    "source": "stock",
+    "query": "child smile missing tooth"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: tooth. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: wall clock. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: tooth model root. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: dentist holding tooth. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: glass of milk. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: dental exam mouth. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: milk cup. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: dentist office. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: child smile missing tooth. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "how to save a knocked-out tooth",
+   "knocked out tooth what to do",
+   "how to save a knocked out tooth",
+   "tooth in milk",
+   "dental emergency",
+   "tooth fell out adult",
+   "avulsed tooth",
+   "first aid tips",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.aae.org/patients/dental-symptoms/knocked-out-teeth/",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#DentalEmergency"
+ },
+ {
+  "id": "sv-053-electric-shock-rescue",
+  "kind": "survival",
+  "title": "Why you should never grab someone being shocked",
+  "theme": "curiosity",
+  "sentences": [
+   "Someone is gripping a faulty appliance, shaking, and cannot let go.",
+   "Grabbing them is the instinct, and it can make you the second casualty, because current passes through their body into yours.",
+   "Electricity makes muscles clamp tight, which is why the person cannot release their grip.",
+   "So cut the power first: pull the plug, or switch it off at the breaker.",
+   "If you cannot, stand on something dry and push them clear with a wooden broom handle or a plastic chair.",
+   "With a fallen power line, stay at least thirty-five feet away and call emergency services, because nothing in your hands is safe.",
+   "Once they are free, call for help, check their breathing, and start CPR if they are not breathing normally.",
+   "Everyone who has had a shock should see a doctor, even if they feel fine, because current can disturb the heart rhythm and burn tissue inside.",
+   "With electricity, break the circuit before you touch the person."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "electrical outlet sparks"
+   },
+   {
+    "source": "stock",
+    "query": "electric spark"
+   },
+   {
+    "source": "stock",
+    "query": "hand holding power tool"
+   },
+   {
+    "source": "stock",
+    "query": "circuit breaker panel"
+   },
+   {
+    "source": "stock",
+    "query": "wooden broom"
+   },
+   {
+    "source": "stock",
+    "query": "downed power line"
+   },
+   {
+    "source": "stock",
+    "query": "cpr training"
+   },
+   {
+    "source": "stock",
+    "query": "heart monitor"
+   },
+   {
+    "source": "stock",
+    "query": "unplugging power cord"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: electrical outlet sparks. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: electric spark. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hand holding power tool. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: circuit breaker panel. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: wooden broom. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: downed power line. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: cpr training. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: heart monitor. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: unplugging power cord. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why you should never grab someone being shocked",
+   "electric shock first aid",
+   "what to do if someone is electrocuted",
+   "electric shock what to do",
+   "why you cannot let go electric shock",
+   "downed power line safety",
+   "electrical safety tips",
+   "first aid tips",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.mayoclinic.org/first-aid/first-aid-electrical-shock/basics/art-20056695",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#ElectricalSafety"
+ },
+ {
+  "id": "sv-054-night-leg-cramp",
+  "kind": "survival",
+  "title": "How to stop a leg cramp in seconds",
+  "theme": "curiosity",
+  "sentences": [
+   "At three in the morning, your calf locks into a hard, burning knot.",
+   "Most people point their toes or curl up, which shortens the muscle and tightens the cramp.",
+   "A cramp is a muscle contracting by itself and refusing to relax, because the nerves driving it are firing too fast.",
+   "Stretching sends a signal back through the tendon that tells the muscle to let go.",
+   "So straighten the leg and pull your toes up toward your shin, by hand or with a towel looped around the foot.",
+   "Or stand up, put weight on that leg, and press the heel into the floor.",
+   "Hold for twenty to thirty seconds, then massage the muscle. Warmth helps afterward.",
+   "Stretching your calves before bed may make night cramps less frequent.",
+   "See a doctor if cramps are frequent, or if the leg is swollen, red or warm, which can mean a blood clot. For a cramp: toes up, not down."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "leg cramp bed"
+   },
+   {
+    "source": "stock",
+    "query": "holding calf pain"
+   },
+   {
+    "source": "stock",
+    "query": "calf muscle"
+   },
+   {
+    "source": "stock",
+    "query": "calf stretch"
+   },
+   {
+    "source": "stock",
+    "query": "towel foot stretch"
+   },
+   {
+    "source": "stock",
+    "query": "bare feet floor"
+   },
+   {
+    "source": "stock",
+    "query": "leg massage"
+   },
+   {
+    "source": "stock",
+    "query": "stretching before bed"
+   },
+   {
+    "source": "stock",
+    "query": "doctor examining leg"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: leg cramp bed. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: holding calf pain. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: calf muscle. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: calf stretch. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: towel foot stretch. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: bare feet floor. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: leg massage. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: stretching before bed. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: doctor examining leg. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "how to stop a leg cramp in seconds",
+   "how to stop a leg cramp",
+   "charley horse relief",
+   "leg cramps at night",
+   "calf cramp stretch",
+   "what causes leg cramps",
+   "night leg cramps",
+   "muscle cramp relief",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.mayoclinic.org/diseases-conditions/night-leg-cramps/symptoms-causes/syc-20351441",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#LegCramps"
+ },
+ {
+  "id": "sv-055-poison-control",
+  "kind": "survival",
+  "title": "Why you should never make someone vomit after poisoning",
+  "theme": "curiosity",
+  "sentences": [
+   "A toddler is sitting beside an open bottle of cleaner, with some of it on their lips.",
+   "The old advice was to make them vomit, and that can do more harm than the poison.",
+   "Corrosive products burn on the way down and burn again on the way back up, and oily ones such as lamp oil can slip into the lungs.",
+   "So do not cause vomiting, and do not give salt water or syrup of ipecac.",
+   "Take the product away, wipe out the mouth, and keep the container.",
+   "In the United States, call Poison Control on one eight hundred, two two two, one two two two. Elsewhere, call your local poison line.",
+   "Hold the container so you can read out the ingredients, the amount, and the time.",
+   "Call emergency services instead if the person collapses, has a seizure, or struggles to breathe.",
+   "With poison, call first, and never force it back up."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "cleaning products bottles"
+   },
+   {
+    "source": "stock",
+    "query": "toddler kitchen floor"
+   },
+   {
+    "source": "stock",
+    "query": "bleach bottle"
+   },
+   {
+    "source": "stock",
+    "query": "medicine cabinet"
+   },
+   {
+    "source": "stock",
+    "query": "household chemicals cupboard"
+   },
+   {
+    "source": "stock",
+    "query": "phone call parent"
+   },
+   {
+    "source": "stock",
+    "query": "reading product label"
+   },
+   {
+    "source": "stock",
+    "query": "ambulance"
+   },
+   {
+    "source": "stock",
+    "query": "running tap water"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: cleaning products bottles. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: toddler kitchen floor. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: bleach bottle. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: medicine cabinet. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: household chemicals cupboard. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: phone call parent. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: reading product label. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: ambulance. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: running tap water. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why you should never make someone vomit after poisoning",
+   "poison control what to do",
+   "child swallowed cleaner",
+   "should you induce vomiting",
+   "accidental poisoning first aid",
+   "poison control number",
+   "household poison safety",
+   "child safety tips",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.poison.org/",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#PoisonSafety"
+ },
+ {
+  "id": "sv-056-frostbite",
+  "kind": "survival",
+  "title": "Why you should never rub frostbitten fingers",
+  "theme": "curiosity",
+  "sentences": [
+   "Your fingertips have gone white, hard and numb in the cold, and you start rubbing them.",
+   "Rubbing is the mistake, and rubbing with snow is worse.",
+   "In frostbite, ice crystals form in the skin and the tissue beneath, and friction grinds those crystals through fragile cells.",
+   "Numb skin also cannot warn you about heat, so a fire, stove or heating pad can burn it.",
+   "Get out of the cold, and take off wet gloves and rings.",
+   "Rewarm the area in warm water, not hot, about the temperature of a comfortable bath, for twenty to thirty minutes. It will hurt as feeling returns.",
+   "Do not rewarm if it might freeze again before you reach shelter, because thawing and refreezing does the most damage.",
+   "Do not walk on frostbitten feet unless you must, and do not pop blisters.",
+   "Get medical care for skin that stays numb, white, grey or blistered. With frostbite, use warm water, not rubbing."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "cold hands winter"
+   },
+   {
+    "source": "stock",
+    "query": "hands in snow"
+   },
+   {
+    "source": "stock",
+    "query": "ice crystals"
+   },
+   {
+    "source": "stock",
+    "query": "hands near fire"
+   },
+   {
+    "source": "stock",
+    "query": "winter gloves"
+   },
+   {
+    "source": "stock",
+    "query": "hands in warm water bowl"
+   },
+   {
+    "source": "stock",
+    "query": "snowstorm cabin"
+   },
+   {
+    "source": "stock",
+    "query": "winter boots snow"
+   },
+   {
+    "source": "stock",
+    "query": "doctor examining hand"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: cold hands winter. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hands in snow. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: ice crystals. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hands near fire. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: winter gloves. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hands in warm water bowl. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: snowstorm cabin. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: winter boots snow. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: doctor examining hand. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why you should never rub frostbitten fingers",
+   "frostbite first aid",
+   "how to treat frostbite",
+   "frostbite symptoms",
+   "should you rub frostbite",
+   "frostnip vs frostbite",
+   "cold weather safety",
+   "winter safety tips",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.cdc.gov/winter-weather/prevention/index.html",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#WinterSafety"
+ },
+ {
+  "id": "sv-057-asthma-no-inhaler",
+  "kind": "survival",
+  "title": "What to do in an asthma attack with no inhaler",
+  "theme": "curiosity",
+  "sentences": [
+   "Someone is wheezing and fighting for each breath, and their inhaler is nowhere to be found.",
+   "Lying them down is the natural move, and it makes breathing harder.",
+   "In an asthma attack the muscles around the airways tighten and the lining swells, so air gets trapped in the lungs.",
+   "Sit them upright, leaning slightly forward with hands on knees, and loosen any tight clothing.",
+   "Move them away from the trigger, whether that is smoke, dust, cold air or a pet.",
+   "Coach slow breaths, in through the nose and out through pursed lips, and stay calm, because panic tightens the chest further.",
+   "Steam and paper bags are not treatments, and they waste precious minutes.",
+   "Call emergency services straight away, because without a reliever inhaler there is no safe way to wait it out.",
+   "The danger signs are being unable to finish a sentence, blue lips, or exhaustion. So keep them upright, keep them calm, and call early."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "person struggling to breathe"
+   },
+   {
+    "source": "stock",
+    "query": "person lying sofa"
+   },
+   {
+    "source": "stock",
+    "query": "lungs airways illustration"
+   },
+   {
+    "source": "stock",
+    "query": "person sitting leaning forward"
+   },
+   {
+    "source": "stock",
+    "query": "open window fresh air"
+   },
+   {
+    "source": "stock",
+    "query": "calm breathing exercise"
+   },
+   {
+    "source": "stock",
+    "query": "steam kettle"
+   },
+   {
+    "source": "stock",
+    "query": "calling emergency phone"
+   },
+   {
+    "source": "stock",
+    "query": "asthma inhaler"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: person struggling to breathe. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person lying sofa. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: lungs airways illustration. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person sitting leaning forward. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: open window fresh air. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: calm breathing exercise. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: steam kettle. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: calling emergency phone. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: asthma inhaler. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "what to do in an asthma attack with no inhaler",
+   "asthma attack no inhaler",
+   "asthma attack what to do",
+   "asthma first aid",
+   "asthma attack symptoms",
+   "how to help someone with asthma",
+   "breathing emergency",
+   "first aid tips",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.nhs.uk/conditions/asthma/asthma-attack/",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#Asthma"
+ },
+ {
+  "id": "sv-058-fish-bone-in-throat",
+  "kind": "survival",
+  "title": "Why swallowing bread is wrong for a stuck fish bone",
+  "theme": "curiosity",
+  "sentences": [
+   "A fish bone catches in your throat at dinner, and someone hands you a lump of bread to swallow.",
+   "Doctors advise against it, because forcing food down can push a sharp bone deeper or scrape the throat.",
+   "Most small bones lodge near the tonsils or the back of the tongue, and many work loose without any help.",
+   "Often the scratch they leave keeps feeling like a bone for a day or two after it has gone.",
+   "So try a few firm coughs and some sips of water, and stop there.",
+   "Do not reach in with fingers or tweezers, because you can push it further.",
+   "See a doctor if the feeling lasts more than a day.",
+   "Go to emergency care at once for trouble breathing or swallowing, drooling, chest or stomach pain, blood, or fever, and for any swallowed toothpick, since sharp wood can pierce the gut.",
+   "For a stuck bone: cough, sip, and get it checked."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "grilled fish plate"
+   },
+   {
+    "source": "stock",
+    "query": "bread slice"
+   },
+   {
+    "source": "stock",
+    "query": "fish bones"
+   },
+   {
+    "source": "stock",
+    "query": "person holding throat"
+   },
+   {
+    "source": "stock",
+    "query": "glass of water"
+   },
+   {
+    "source": "stock",
+    "query": "tweezers"
+   },
+   {
+    "source": "stock",
+    "query": "doctor examining throat"
+   },
+   {
+    "source": "stock",
+    "query": "toothpicks"
+   },
+   {
+    "source": "stock",
+    "query": "hospital emergency entrance"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: grilled fish plate. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: bread slice. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: fish bones. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person holding throat. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: glass of water. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: tweezers. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: doctor examining throat. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: toothpicks. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: hospital emergency entrance. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why swallowing bread is wrong for a stuck fish bone",
+   "fish bone stuck in throat",
+   "how to remove a fish bone from throat",
+   "swallowed a fish bone",
+   "swallowed a toothpick",
+   "something stuck in throat",
+   "bread for fish bone myth",
+   "first aid myths",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.healthline.com/health/fish-bone-stuck-in-throat",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#FirstAid"
+ },
+ {
+  "id": "sv-059-fainting",
+  "kind": "survival",
+  "title": "Why you should lie down the moment you feel faint",
+  "theme": "curiosity",
+  "sentences": [
+   "The room goes grey, sounds fade, and you break into a cold sweat while standing in a line.",
+   "You are about to faint, and trying to stay on your feet is how people get hurt.",
+   "In the common faint, a trigger such as heat, pain, the sight of blood or long standing makes the heart slow and the blood vessels widen.",
+   "Blood pressure drops, and for a few seconds the brain gets too little blood.",
+   "Lying flat fixes the problem by bringing the head level with the heart, and the injuries come from the fall.",
+   "So at the first warning, lie down and raise your legs, or sit and put your head between your knees.",
+   "If someone else faints, lay them flat and lift their legs, and they should wake within a minute.",
+   "Call emergency services if they do not, or if it came with chest pain or during exercise. Feeling faint, get low before you fall."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "people standing in line"
+   },
+   {
+    "source": "stock",
+    "query": "dizzy person"
+   },
+   {
+    "source": "stock",
+    "query": "blood test needle"
+   },
+   {
+    "source": "stock",
+    "query": "blood pressure monitor"
+   },
+   {
+    "source": "stock",
+    "query": "person lying on floor"
+   },
+   {
+    "source": "stock",
+    "query": "person lying legs raised"
+   },
+   {
+    "source": "stock",
+    "query": "first aid helping person"
+   },
+   {
+    "source": "stock",
+    "query": "ambulance"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: people standing in line. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: dizzy person. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: blood test needle. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: blood pressure monitor. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person lying on floor. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: person lying legs raised. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: first aid helping person. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: ambulance. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why you should lie down the moment you feel faint",
+   "what to do when you feel faint",
+   "fainting first aid",
+   "why do people faint",
+   "vasovagal syncope",
+   "how to stop fainting",
+   "fainting at the sight of blood",
+   "first aid tips",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.mayoclinic.org/first-aid/first-aid-fainting/basics/art-20056606",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     7
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#FirstAid"
+ },
+ {
+  "id": "sv-060-heart-attack-signs-in-women",
+  "kind": "survival",
+  "title": "Why heart attacks in women are often missed",
+  "theme": "curiosity",
+  "sentences": [
+   "A woman feels unusually tired and slightly sick, with an ache in her jaw and upper back.",
+   "She blames stress or indigestion, and she may be having a heart attack.",
+   "Chest pain or pressure is still the most common sign, in women as well as men.",
+   "But women are more likely to have the quieter signs as well: shortness of breath, nausea, a cold sweat, light-headedness, unusual fatigue, and pain in the jaw, neck, arm or back.",
+   "Because that looks nothing like the movie scene, many wait for hours before calling, and heart muscle dies while they wait.",
+   "So if these signs appear and do not ease within a few minutes, call emergency services, and do not drive yourself.",
+   "Sit down, rest, and unlock the front door.",
+   "If the dispatcher advises it and you are not allergic, chew one regular aspirin while you wait.",
+   "A heart attack does not have to hurt like one to be one."
+  ],
+  "photos": [
+   {
+    "source": "stock",
+    "query": "tired woman sitting"
+   },
+   {
+    "source": "stock",
+    "query": "woman holding stomach"
+   },
+   {
+    "source": "stock",
+    "query": "woman hand on chest"
+   },
+   {
+    "source": "stock",
+    "query": "woman neck pain"
+   },
+   {
+    "source": "stock",
+    "query": "wall clock"
+   },
+   {
+    "source": "stock",
+    "query": "calling emergency phone"
+   },
+   {
+    "source": "stock",
+    "query": "front door"
+   },
+   {
+    "source": "stock",
+    "query": "aspirin tablets"
+   },
+   {
+    "source": "stock",
+    "query": "heart monitor"
+   }
+  ],
+  "visuals": [
+   "Licensed documentary photograph or footage: tired woman sitting. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: woman holding stomach. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: woman hand on chest. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: woman neck pain. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: wall clock. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: calling emergency phone. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: front door. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: aspirin tablets. Match the narrated subject; illustrative context, not a record of a specific incident.",
+   "Licensed documentary photograph or footage: heart monitor. Match the narrated subject; illustrative context, not a record of a specific incident."
+  ],
+  "tags": [
+   "why heart attacks in women are often missed",
+   "heart attack symptoms in women",
+   "signs of a heart attack",
+   "silent heart attack",
+   "jaw pain heart attack",
+   "heart attack warning signs",
+   "what to do during a heart attack",
+   "women's heart health",
+   "survival tips",
+   "safety tips",
+   "emergency tips"
+  ],
+  "fact_sources": [
+   {
+    "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack/heart-attack-symptoms-in-women",
+    "supports": "Topic background for the hazard and the recommended response."
+   }
+  ],
+  "fact_check_notes": "Safety steps and figures reviewed against established first-aid, outdoor-safety and emergency guidance; figures are approximate and vary by person, place and conditions. Links are background, not certification of every sentence. General information only, never a substitute for local emergency services, training or professional advice.",
+  "narrative_style": "cause_effect_4beat",
+  "story_beats": [
+   {
+    "beat": "hook",
+    "sentence_indices": [
+     0
+    ]
+   },
+   {
+    "beat": "problem",
+    "sentence_indices": [
+     1
+    ]
+   },
+   {
+    "beat": "mechanism",
+    "sentence_indices": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "beat": "payoff",
+    "sentence_indices": [
+     8
+    ]
+   }
+  ],
+  "editorial_batch": "everyday-survival",
+  "duration_target_seconds": 52.5,
+  "duration_target_range_seconds": [
+   50,
+   55
+  ],
+  "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+  "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+  "hashtag": "#HeartHealth"
  }
 ]

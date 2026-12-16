@@ -5,13 +5,14 @@ on:
     # Same windows and start times as MAKOKOGW (root config.json and shorts.yml). Owner decision,
     # 2026-12-16: borrow MAKOKOGW's times until this channel's own viewer peaks are measured.
     # Change this file, shorts.yml and both configs together.
-    - cron: "37 14 * * *"
-    - cron: "37 15 * * *"
+    - cron: "17 12 * * *"
+    - cron: "47 12 * * *"
+    - cron: "17 13 * * *"
+    - cron: "47 13 * * *"
+    - cron: "17 14 * * *"
+    - cron: "17 15 * * *"
     - cron: "17 16 * * *"
-    - cron: "7 17 * * *"
-    - cron: "52 17 * * *"
-    - cron: "37 18 * * *"
-    - cron: "37 19 * * *"
+    - cron: "17 17 * * *"
     - cron: "7 20 * * *"
     - cron: "7 21 * * *"
     - cron: "52 21 * * *"

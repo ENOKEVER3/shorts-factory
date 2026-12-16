@@ -5,13 +5,14 @@ on:
     # Same start times as MAKOKOGW (shorts.yml), owner decision 2026-12-16; keep both in step.
     # A scheduled run posts the next build in channels/pipnpop/builds/queue.json to YouTube only,
     # one per MAKOKOGW window, and does nothing once the queue is used up.
-    - cron: "37 14 * * *"
-    - cron: "37 15 * * *"
+    - cron: "17 12 * * *"
+    - cron: "47 12 * * *"
+    - cron: "17 13 * * *"
+    - cron: "47 13 * * *"
+    - cron: "17 14 * * *"
+    - cron: "17 15 * * *"
     - cron: "17 16 * * *"
-    - cron: "7 17 * * *"
-    - cron: "52 17 * * *"
-    - cron: "37 18 * * *"
-    - cron: "37 19 * * *"
+    - cron: "17 17 * * *"
     - cron: "7 20 * * *"
     - cron: "7 21 * * *"
     - cron: "52 21 * * *"

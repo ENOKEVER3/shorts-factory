@@ -19,11 +19,12 @@ def post(slot: str, when: datetime) -> dict:
 
 class ScheduleTests(unittest.TestCase):
     def test_two_peak_windows(self):
-        self.assertEqual(main.current_slot(CFG, at(17))["name"], "afternoon")
-        self.assertEqual(main.current_slot(CFG, at(19, 44))["name"], "afternoon")  # late GitHub run
+        self.assertEqual(main.current_slot(CFG, at(12, 17))["name"], "afternoon")
+        self.assertEqual(main.current_slot(CFG, at(17, 44))["name"], "afternoon")  # late GitHub run
         self.assertEqual(main.current_slot(CFG, at(22))["name"], "evening")
         self.assertEqual(main.current_slot(CFG, at(23, 37))["name"], "evening")
-        self.assertIsNone(main.current_slot(CFG, at(13)))
+        self.assertIsNone(main.current_slot(CFG, at(11)))
+        self.assertIsNone(main.current_slot(CFG, at(19)))
 
     def test_two_per_day_for_30_days(self):
         self.assertEqual(CFG["max_posts_per_day"], 2)
@@ -70,7 +71,7 @@ class ScheduleTests(unittest.TestCase):
 
     def test_window_closes_at_rollover(self):
         self.assertIsNone(main.current_slot(CFG, datetime(2026, 1, 2, 4, 30, tzinfo=timezone.utc)))
-        self.assertIsNone(main.current_slot(CFG, at(15, 37)))  # early check-in, before the window
+        self.assertIsNone(main.current_slot(CFG, at(11, 37)))  # early check-in, before the window
 
     def test_never_same_script_twice(self):
         used = {s["id"] for s in content.allowed_scripts(CFG)[:5]}

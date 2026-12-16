@@ -5,7 +5,7 @@ on:
     # Render the next Shorts hours before the posting windows so a posting slot only uploads.
     - cron: "17 6 * * *"
     - cron: "17 10 * * *"
-    - cron: "17 13 * * *"
+    - cron: "17 18 * * *"  # before the evening window
   workflow_dispatch:
 permissions:
   contents: write
