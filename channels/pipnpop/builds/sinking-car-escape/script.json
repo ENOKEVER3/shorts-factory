@@ -1,0 +1,38 @@
+{
+  "slug": "sinking-car-escape",
+  "scene": "sinking_car.mjs",
+  "story": "sv-001-sinking-car-door",
+  "made_for_kids": false,
+  "title": "Why You Can’t Open the Door of a Sinking Car 🚗🌊 #Shorts",
+  "description": "Why can't you open the door of a sinking car? Water outside presses on it with hundreds of pounds of force. This 3D cutaway shows the short time a car floats, why the side window is the real way out, and the order to get everyone out: seat belt off, window open or broken, children first.\n\nBackground: US National Weather Service, Turn Around Don't Drown (weather.gov/safety/flood-turn-around-dont-drown).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#CarSafety #SurvivalTips #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "why you cannot open the door of a sinking car",
+    "how to escape a sinking car",
+    "sinking car escape",
+    "car in water what to do",
+    "car underwater survival",
+    "how to break a car window",
+    "escape a submerged car",
+    "car safety tips",
+    "driving emergency",
+    "what to do if your car goes in water",
+    "survival tips",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "Why the door of a sinking car will not open",
+  "facebook_description": "A sinking car's door is held shut by water pressure. The window is the way out, shown in a 3D cutaway.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/sinking_car.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code.",
+  "lines": [
+    "If your car plunges into water, the door you reach for first is the one thing that will not open.",
+    "Water outside presses on that door with hundreds of pounds of force, far more than a person can push against.",
+    "Many people wait for the cabin to fill so the pressure evens out, but by then they are holding their last breath.",
+    "A car usually floats for somewhere between thirty seconds and two minutes, and that short window is your real escape.",
+    "So forget the door and forget the phone: unbuckle your seat belt, then open or break a side window straight away.",
+    "Side windows are usually tempered glass that a small rescue tool can shatter, while the windshield is laminated and far harder to break.",
+    "Help children out first, oldest before youngest, then climb out through the window yourself.",
+    "In a sinking car the door is a trap, and the window is the way out."
+  ]
+}

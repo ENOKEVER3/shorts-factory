@@ -178,6 +178,28 @@ class BuildQueueTests(unittest.TestCase):
             with self.assertRaises(builds.BuildError):
                 builds.queued(root)
 
+    def test_three_survival_reels_follow_the_two_existing_builds(self):
+        metas = builds.queued()
+        self.assertEqual([meta['slug'] for meta in metas], [
+            'flood-proof-house', 'storm-shelter', 'sinking-car-escape',
+            'elevator-cable-snaps', 'flooded-road',
+        ])
+        posted = {meta['title']: '2026-12-16T12:20:00Z' for meta in metas[:2]}
+        for meta in metas[2:]:
+            next_meta, _ = builds.due(metas, posted, self.CFG, self.at(12, 17, day=17))
+            self.assertIsNotNone(next_meta)
+            self.assertEqual(next_meta['slug'], meta['slug'])
+            self.assertIs(meta['made_for_kids'], False)
+            posted[meta['title']] = '2026-12-16T21:10:00Z'
+
+    def test_committed_survival_parts_match_the_approved_video_hashes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for slug in ['sinking-car-escape', 'elevator-cable-snaps', 'flooded-road']:
+                folder, meta = builds.load_build(slug)
+                video = builds.assemble(folder, meta, Path(tmp) / slug)
+                self.assertEqual(hashlib.sha256(video.read_bytes()).hexdigest(), meta['sha256'])
+                builds.check_vertical(builds.probe(video))
+
     def test_schedule_matches_makokogw_and_never_posts_to_facebook(self):
         import re
         flows = builds.ROOT / '.github' / 'workflows'

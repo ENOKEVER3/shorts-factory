@@ -31,7 +31,8 @@ Scheduled runs never post to Facebook; that stays a manual run.
 The owner does not need to be online or confirm each scheduled upload: GitHub
 Actions publishes the already approved queue unattended. The workflow is active
 on the live repository. The current queue contains the flood-proof house and
-storm shelter reels; once these have posted, it waits for more prepared,
+storm shelter reels, followed by sinking car, elevator cable and flooded road
+(owner authorized automatic YouTube posting on 2026-12-17); once these have posted, it waits for more prepared,
 hash-approved reels. It does not generate an endless supply of new videos, and
 newly generated files still require review before entering the queue. GitHub
 scheduled runs may be delayed; matching cron times is not a guarantee of
@@ -64,3 +65,19 @@ Scenes are built with `procedural/kit.mjs` (shared sky, lights, materials, textu
 drawn in code, staged parts, dusk, rain). Current scripted builds: `flood-proof-house`
 (`flood_house.mjs`) and `storm-shelter` (`storm_shelter.mjs`). They are stylised
 concepts, not engineering designs. A narration over 58 seconds is refused, not trimmed.
+
+## Survival stories as 3D scenes (owner rule, 2026-12-16)
+
+Channel 3 is 3D-only: every scene, survival stories included, is built in 3D. The
+real-photo survival workflow stays switched off. A survival story becomes a reel by
+giving it a build folder whose `script.json` names the banked story (`story`), uses
+its sentences as the narration lines, and points at its own scene in `procedural/`.
+`procedural/props.mjs` holds the shared car, figure, arrows, text boards and camera
+track. First three: `sinking-car-escape` (`sinking_car.mjs`), `elevator-cable-snaps`
+(`elevator_shaft.mjs`) and `flooded-road` (`flooded_road.mjs`). The other banked
+stories have no scene yet; each needs one written before it can be made. These are
+simplified explanations for general information, not simulations.
+
+Facebook and TikTok remain paused. The three prepared 3D survival reels use the
+existing YouTube-only schedule, with exact-file approvals and no new confirmation
+at each scheduled upload. The photo survival workflow stays disabled.

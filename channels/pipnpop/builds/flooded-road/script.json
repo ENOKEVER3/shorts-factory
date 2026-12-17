@@ -1,0 +1,38 @@
+{
+  "slug": "flooded-road",
+  "scene": "flooded_road.mjs",
+  "story": "sv-005-flooded-road",
+  "made_for_kids": false,
+  "title": "Why One Foot of Water Can Float Your Car 🌊 #Shorts",
+  "description": "Why can one foot of water float your car? Each foot of rising water pushes up on a car with roughly 1,500 pounds of force, and once the tires lose grip, the current steers. This 3D cutaway of a flooded road shows what the muddy water hides and why the safe move is to stop and turn around.\n\nBackground: US National Weather Service, Turn Around Don't Drown (weather.gov/safety/flood-turn-around-dont-drown).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#FloodSafety #SurvivalTips #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "why one foot of water can float your car",
+    "driving through flood water",
+    "how much water floats a car",
+    "flooded road what to do",
+    "turn around dont drown",
+    "flash flood driving",
+    "flood safety tips",
+    "car in flood water",
+    "driving emergency",
+    "car safety tips",
+    "survival tips",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "Why one foot of water can float your car",
+  "facebook_description": "One foot of moving water can carry a small car away. A 3D cutaway of a flooded road shows why you turn around.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/flooded_road.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code.",
+  "lines": [
+    "It takes only one foot of moving water to carry a small car off the road.",
+    "Drivers trust the weight of the vehicle, but water does not have to lift a car far to take control of it.",
+    "Every foot the water rises pushes up on the car with roughly fifteen hundred pounds of buoyant force.",
+    "Once the tires lose their grip on the road, the current steers, and two feet of rushing water can sweep away most SUVs and pickups.",
+    "You also cannot see what is under the surface, and the road itself may already be washed out.",
+    "In the United States, more than half of flood drownings happen in vehicles.",
+    "If water covers the road, stop, turn around and find another route, even if the car ahead made it through.",
+    "A detour costs minutes, and floodwater does not care how heavy your car is."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "flooded-road",
+  "approved": true,
+  "approval": "Owner authorization in Lovable chat, 2026-12-17 06:10 UTC: Post automatically; these three 3D survival reels join after flood-proof house and storm shelter on Pip & Pop YouTube at the usual times.",
+  "sha256": "eee59f84f1c3bb37fb50e734f7d6ffedc525b90e48baee4550393afa30871322",
+  "made_for_kids": false,
+  "title": "Why One Foot of Water Can Float Your Car 🌊 #Shorts",
+  "description": "Why can one foot of water float your car? Each foot of rising water pushes up on a car with roughly 1,500 pounds of force, and once the tires lose grip, the current steers. This 3D cutaway of a flooded road shows what the muddy water hides and why the safe move is to stop and turn around.\n\nBackground: US National Weather Service, Turn Around Don't Drown (weather.gov/safety/flood-turn-around-dont-drown).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#FloodSafety #SurvivalTips #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "why one foot of water can float your car",
+    "driving through flood water",
+    "how much water floats a car",
+    "flooded road what to do",
+    "turn around dont drown",
+    "flash flood driving",
+    "flood safety tips",
+    "car in flood water",
+    "driving emergency",
+    "car safety tips",
+    "survival tips",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "Why one foot of water can float your car",
+  "facebook_description": "One foot of moving water can carry a small car away. A 3D cutaway of a flooded road shows why you turn around.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/flooded_road.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code."
+}

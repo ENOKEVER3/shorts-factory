@@ -1,0 +1,38 @@
+{
+  "slug": "elevator-cable-snaps",
+  "scene": "elevator_shaft.mjs",
+  "story": "sv-006-elevator-cable-snaps",
+  "made_for_kids": false,
+  "title": "What Really Happens If an Elevator Cable Snaps 🛗 #Shorts",
+  "description": "What really happens if an elevator cable snaps? Not the movie version. This 3D cutaway of an elevator shaft shows the several steel ropes that each hold the car, the speed governor, and the safety brakes that clamp onto the guide rails, and why jumping at the last second would not help.\n\nBackground: Elevator, safety gear and overspeed governor (en.wikipedia.org/wiki/Elevator).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#ElevatorSafety #HowItWorks #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "what really happens if an elevator cable snaps",
+    "what happens if an elevator cable snaps",
+    "can an elevator fall",
+    "falling elevator",
+    "elevator safety brakes",
+    "how elevators work",
+    "elevator free fall myth",
+    "elevator safety",
+    "elevator facts",
+    "what to do in a falling elevator",
+    "survival tips",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "What really happens if an elevator cable snaps",
+  "facebook_description": "Several ropes, a speed governor and rail brakes: a 3D cutaway of why elevators do not plunge like in the movies.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/elevator_shaft.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code.",
+  "lines": [
+    "In the movies, one snapped cable sends the elevator plunging to the basement.",
+    "In real life that almost never happens, and jumping at the last second would not save you anyway.",
+    "A passenger elevator hangs from several steel ropes, and each one alone is strong enough to hold the full car.",
+    "If the car ever moves too fast, a speed governor trips safety brakes that clamp onto the guide rails, an idea Elisha Otis demonstrated in the eighteen fifties.",
+    "As for the jump, you would be falling as fast as the car, and your legs could only cancel a tiny fraction of that speed.",
+    "Most serious elevator injuries involve doors, gaps and people climbing out, not falling cars.",
+    "If a car ever jolts or drops, stay low, hold the handrail and let the brakes do their work.",
+    "The cable is the part people fear, but the brakes are the part that matters."
+  ]
+}
