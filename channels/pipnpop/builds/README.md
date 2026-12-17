@@ -43,7 +43,9 @@ These are owner-selected targets, not measured viewer-online peaks. Each slot
 gets four check-ins in its target hour (minutes 2, 17, 32, 47, away from GitHub's
 busy :00/:30 marks) and two in each of the next two hours, because GitHub dropped
 both checks for the first slot on 2026-12-17. A slot stays open for three hours
-(`slot_window_minutes`), still posts only once, and after that is not backfilled. GitHub can delay or omit scheduled runs, so these
+(`slot_window_minutes`), still posts only once, and after that is not backfilled.
+An optional `hold_until_utc` in `schedule.json` is the owner's one-off "not before"
+time (2026-12-17: tonight's reel at 00:00 WAT instead of 23:00); it expires by itself. GitHub can delay or omit scheduled runs, so these
 are target start times, not exact public-release guarantees.
 
 MAKOKOGW remains unchanged: afternoon 12:00–18:00 UTC and evening 21:00–04:00 UTC

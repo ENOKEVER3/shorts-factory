@@ -8,7 +8,8 @@ from src.util import load_json
 
 
 class Channel3TemplateTests(unittest.TestCase):
-    CFG = load_json(builds.SCHEDULE)
+    RAW = load_json(builds.SCHEDULE)
+    CFG = {k: v for k, v in RAW.items() if k != 'hold_until_utc'}  # the one-off hold has its own test
     # Monday 2026-12-14 onward; exact UTC equivalents of the uploaded WAT table.
     EXPECTED = [(17, 23), (17, 22), (17, 23), (17, 22), (18, 24), (16, 22), (15, 21)]
     MONDAY = datetime(2026, 12, 14, tzinfo=timezone.utc)
@@ -84,6 +85,17 @@ class Channel3TemplateTests(unittest.TestCase):
         late = datetime(2026, 12, 17, 19, 12, tzinfo=timezone.utc)  # 2h12 after Thursday 18:00 WAT
         self.assertEqual(builds.due(metas, {}, self.CFG, late)[0], metas[0])
         self.assertIsNone(builds.due(metas, {'A': '2026-12-17T18:01:00Z'}, self.CFG, late)[0])
+
+    def test_owner_hold_delays_tonights_reel_until_midnight_wat_then_expires(self):
+        metas = [{'slug': 'c', 'title': 'C'}]
+        posted = {'B': '2026-12-17T18:00:30Z'}
+        at = lambda h, m, d=17: datetime(2026, 12, d, h, m, tzinfo=timezone.utc)
+        self.assertEqual(self.RAW.get('hold_until_utc', '2026-12-17T23:00:00Z'), '2026-12-17T23:00:00Z')
+        cfg = {**self.CFG, 'hold_until_utc': '2026-12-17T23:00:00Z'}
+        for minute in (2, 17, 32, 47):
+            self.assertIsNone(builds.due(metas, posted, cfg, at(22, minute))[0])
+        self.assertEqual(builds.due(metas, posted, cfg, at(23, 12))[0], metas[0])
+        self.assertEqual(builds.due(metas, {}, cfg, at(18, 2, 18))[0], metas[0])  # Friday as normal
 
     def test_workflow_crons_stay_inside_slots_and_retry_each_one(self):
         text = (builds.ROOT / '.github/workflows/pipnpop-builds.yml').read_text()

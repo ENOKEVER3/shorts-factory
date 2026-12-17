@@ -124,7 +124,7 @@ class BuildReelTests(unittest.TestCase):
 
 class BuildQueueTests(unittest.TestCase):
     """Owner, 2026-12-17: two daily slots from the uploaded Nigeria-time template."""
-    CFG = json.loads(builds.SCHEDULE.read_text())
+    CFG = {k: v for k, v in json.loads(builds.SCHEDULE.read_text()).items() if k != 'hold_until_utc'}
     METAS = [{'slug': 'a', 'title': 'A'}, {'slug': 'b', 'title': 'B'}]
 
     def at(self, hour, minute=0, day=16):
@@ -150,7 +150,7 @@ class BuildQueueTests(unittest.TestCase):
              patch.object(builds, 'queued', return_value=self.METAS), \
              patch.object(builds, 'due', return_value=(None, 'closed')) as due:
             self.assertEqual(builds.post_next(True, now), 'skipped')
-        self.assertEqual(due.call_args.args[2], self.CFG)
+        self.assertEqual(due.call_args.args[2], json.loads(builds.SCHEDULE.read_text()))
         self.assertNotEqual(due.call_args.args[2], json.loads((builds.ROOT / 'config.json').read_text()))
 
     def test_approved_queued_reel_uploads_without_interactive_confirmation(self):

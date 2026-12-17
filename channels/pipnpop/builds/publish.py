@@ -155,6 +155,9 @@ def due(metas: list[dict], posted: dict[str, str], cfg: dict, now: datetime) -> 
     here = window(cfg, now)
     if here[1] is None:
         return None, f'{now:%H:%M} UTC is outside the Channel 3 template slots.'
+    hold = cfg.get('hold_until_utc')  # owner's one-off "not before" time; expires by itself
+    if hold and now < datetime.fromisoformat(hold.replace('Z', '+00:00')):
+        return None, f'Owner asked to hold the next reel until {hold}.'
     day_count = 0
     occupied = False
     for stamp in posted.values():
