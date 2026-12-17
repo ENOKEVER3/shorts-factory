@@ -76,8 +76,15 @@ def camera_move(n: int, frames: int) -> str:
     return f"z='1.12':x='{cx}':y='(ih-ih/zoom)*(1-{ease})'"
 
 
+def _stock_clip(path, style) -> bool:
+    """True: every clip is stock footage (Uriel). 'cached': only downloaded footage, so the
+    profile's own globe and cutaway clips keep their framing."""
+    return Path(path).suffix.lower() == '.mp4' and (
+        style is True or (style == 'cached' and 'stock-video' in Path(path).parts))
+
+
 def illustration_chain(segs, pal: tuple[str, ...], fps: int, first_input: int = 1, real_only: bool = False,
-                       documentary_style: bool = False, stock_video_style: bool = False) -> tuple[str, str]:
+                       documentary_style: bool = False, stock_video_style: bool | str = False) -> tuple[str, str]:
     """Filters that slide each illustration in with a slow zoom. Returns (filters, last label)."""
     parts, last = [], "bg"
     for n, (p, start, end) in enumerate(segs):
@@ -87,7 +94,7 @@ def illustration_chain(segs, pal: tuple[str, ...], fps: int, first_input: int = 
         fades = "" if real_only else (f"fade=t=in:st=0:d={fade:.2f}:alpha=1,"
                                       f"fade=t=out:st={dur - fade:.2f}:d={fade:.2f}:alpha=1,")
         if str(p).endswith(".mp4"):  # pre-animated orbital scene: no Ken Burns, just fade in/out
-            if stock_video_style:
+            if _stock_clip(p, stock_video_style):
                 video_scale = (f"scale={FULL_W}:{FULL_H}:force_original_aspect_ratio=increase:flags=lanczos,"
                                f"crop={FULL_W}:{FULL_H},setsar=1")
             elif documentary_style:
@@ -123,7 +130,8 @@ def render(narration: Path, ass: Path, out: Path, index: int, cfg: dict, total: 
     pal = PALETTES[index % len(PALETTES)]
     work = ass.parent
     documentary_style = documentary.enabled(cfg)
-    stock_video_style = cfg.get('channel_name') == 'Uriel.' and bool(cfg.get('stock_video', {}).get('enabled'))
+    stock_video_style = bool((cfg.get('stock_video') or {}).get('enabled')) and (
+        True if cfg.get('channel_name') == 'Uriel.' else 'cached')
     if documentary_style:
         prepared, cache = [], {}
         for source, start, end in segs:
@@ -181,7 +189,7 @@ def render(narration: Path, ass: Path, out: Path, index: int, cfg: dict, total: 
         [
             "ffmpeg", "-y", "-v", "error", "-filter_complex_threads", "2", "-i", str(narration.resolve()),
             *[a for p, _s, _e in segs for a in
-              ((*(['-stream_loop', '-1'] if stock_video_style and Path(p).suffix.lower() == '.mp4' else []),
+              ((*(['-stream_loop', '-1'] if _stock_clip(p, stock_video_style) else []),
                 '-i', str(Path(p).resolve())))],
             *audio_inputs,
             "-filter_complex", f"{vf};{pad}",

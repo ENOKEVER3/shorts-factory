@@ -416,14 +416,21 @@ def _real_photos(script: dict, plan: list, work: Path, cfg: dict) -> list[Path |
     requests = [dict(p) if strict and p and p.get('query') else matching_photo(s, v, p, script["title"])
                 for s, (v, p) in zip(script["sentences"], plan)]
 
-    # Uriel only: moving footage first, inside its own budget, so a slow clip never starves the photo fallback.
+    # Profiles that enable `stock_video` in their own config: moving footage first, inside its own
+    # budget, so a slow clip never starves the photo fallback. Long videos keep their photo plan.
     clips: dict[int, tuple] = {}
-    stock = cfg.get('stock_video', {}) if strict else {}
+    stock = {} if script.get('chapters') else cfg.get('stock_video') or {}
     if stock.get('enabled'):
-        from channels.uriel.stock_video import auto_clip, reviewed_clip
+        from channels.uriel import stock_video as footage
+        auto_clip = footage.auto_clip
+        sharp = stock.get('quality') == 'high'
+        options = {} if strict else {
+            'min_size': footage.SHARP if sharp else footage.STANDARD,
+            'min_seconds': float(stock.get('min_seconds', 0)), 'note': 'illustrative'}
+        label = "illustrative stock video (not case evidence)" if strict else "illustrative stock video"
         wanted, repeats = [], {}
         for i, photo in enumerate(requests):
-            clip = reviewed_clip(script, i)
+            clip = footage.reviewed_clip(script, i) if strict else None
             if clip:
                 clips[i] = (clip[0], "reviewed illustrative stock video (not case evidence)", clip[1])
             elif stock.get('auto') and photo and photo.get('query') and photo.get('source', 'stock') in ('stock', 'pexels', 'pixabay'):
@@ -433,10 +440,14 @@ def _real_photos(script: dict, plan: list, work: Path, cfg: dict) -> list[Path |
         if wanted:
             clip_deadline = time.monotonic() + min(float(stock.get('budget_seconds', 90)), 180)
             with ThreadPoolExecutor(max_workers=4) as pool:
-                found = list(pool.map(lambda w: auto_clip(w[1], w[2], clip_deadline), wanted))
+                found = list(pool.map(lambda w: auto_clip(w[1], w[2], clip_deadline, **options), wanted))
+            shown = set()
             for (i, _q, _n), clip in zip(wanted, found):
+                if clip and not strict and clip[0] in shown:
+                    continue  # never replay the same footage for a second sentence
                 if clip:
-                    clips[i] = (clip[0], "illustrative stock video (not case evidence)", clip[1])
+                    shown.add(clip[0])
+                    clips[i] = (clip[0], label, clip[1])
             log(f"Moving footage matched for {len(clips)} of {len(requests)} scenes; the rest use matched photos")
         deadline = time.monotonic() + min(float(cfg.get("picture_budget_seconds", 20)), 20)
 

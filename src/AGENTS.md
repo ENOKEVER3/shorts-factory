@@ -1,2 +1,3 @@
 - Facebook publishing is an optional standalone CLI, never imported by YouTube production; Page identity checks and a private hash-bound intent ledger prevent cross-channel writes and automatic replay of uncertain uploads.
 - A profile gets the real-photo documentary look, Foley and source list through `documentary_style` in its own config, not by adding its display name to the shared name lists; this keeps new posting lines from changing MAKOKOGW or Uriel behaviour.
+- Moving stock footage is switched on per profile by `stock_video` in its own config (quality bar and minimum length included); shared code must not key it to a display name, so one channel's footage settings never change another's.

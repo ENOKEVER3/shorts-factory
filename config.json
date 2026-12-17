@@ -49,7 +49,7 @@
     "human body",
     "shorts"
   ],
-  "description_footer": "Original stories about Earth, space, natural phenomena and the human body. Narration uses an AI voice; NASA imagery may include labeled artist concepts. Real-photo credits and scientific sources appear below. Educational information, not medical advice. Subscribe and ask your next why or what-happens-if question.",
+  "description_footer": "Original stories about Earth, space, natural phenomena and the human body. Narration uses an AI voice; NASA imagery may include labeled artist concepts. Real-photo and stock-footage credits and scientific sources appear below. Educational information, not medical advice. Subscribe and ask your next why or what-happens-if question.",
   "gemini_image_model": "gemini-3.1-flash-image",
   "gemini_images": true,
   "themes": [
@@ -81,6 +81,13 @@
     "budget_seconds": 15
   },
   "picture_budget_seconds": 20,
+  "stock_video": {
+    "enabled": true,
+    "auto": true,
+    "quality": "high",
+    "min_seconds": 6,
+    "budget_seconds": 120
+  },
   "real_images_only": true,
   "priority_script_ids": [
     "e-001-ten-billion-people",

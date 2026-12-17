@@ -36,9 +36,9 @@ class StockVideoTests(unittest.TestCase):
                   'source_page': f'https://pixabay.com/videos/{n}/', 'license_url': stock_video.LICENSES['pixabay']}
                  for n in range(2)]
         with tempfile.TemporaryDirectory() as tmp, patch.dict('os.environ', {'PIXABAY_API_KEY': 'x'}, clear=True), \
-                patch.object(stock_video, 'search', side_effect=lambda p, q, c, limit=2: found if p == 'pixabay' else []), \
+                patch.object(stock_video, 'search', side_effect=lambda p, q, c, limit=2, **kw: found if p == 'pixabay' else []), \
                 patch.object(stock_video, 'valid_clip', return_value=True), \
-                patch.object(stock_video, 'download', side_effect=lambda c, dst, d=None: dst.write_bytes(b'x')) as dl:
+                patch.object(stock_video, 'download', side_effect=lambda c, dst, d=None, *a: dst.write_bytes(b'x')) as dl:
             far = stock_video.time.monotonic() + 60
             first = stock_video.auto_clip(['police'], 0, far, Path(tmp))
             second = stock_video.auto_clip(['police'], 1, far, Path(tmp))
@@ -50,12 +50,12 @@ class StockVideoTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp, patch.object(stock_video, 'search', side_effect=OSError('quota')):
             self.assertIsNone(stock_video.auto_clip(['police'], 0, stock_video.time.monotonic() + 60, Path(tmp)))
 
-    def test_automatic_footage_is_uriel_only_and_misses_keep_matched_photos(self):
+    def test_automatic_footage_needs_the_profile_setting_and_misses_keep_matched_photos(self):
         script = {'id': 'u-test', 'title': 'T', 'sentences': ['A camera.', 'A police car.', 'A camera again.'],
                   'photos': [{'query': 'camera', 'source': 'stock'}, {'query': 'police', 'source': 'stock'},
                              {'query': 'camera', 'source': 'stock'}]}
         calls = []
-        def fake(queries, ordinal, deadline, cache=None):
+        def fake(queries, ordinal, deadline, cache=None, **kw):
             calls.append((queries[0], ordinal))
             return (Path(tmp) / f'{queries[0]}{ordinal}.mp4', f'{queries[0]} credit') if queries[0] == 'camera' else None
         with tempfile.TemporaryDirectory() as tmp, patch.object(stock_video, 'reviewed_clip', return_value=None), \
@@ -70,8 +70,9 @@ class StockVideoTests(unittest.TestCase):
             self.assertEqual(sorted(calls), [('camera', 0), ('camera', 1), ('police', 0)])
             self.assertEqual(script['_credits'], ['camera credit', 'photo credit'])
             calls.clear()
-            visuals.illustrate(script, Path(tmp), 0, {**cfg, 'channel_name': 'MAKOKOGW'})
+            visuals.illustrate(script, Path(tmp), 0, {'channel_name': 'MAKOKOGW', 'real_images_only': True})
             visuals.illustrate(script, Path(tmp), 0, {**cfg, 'stock_video': {'enabled': True}})
+            visuals.illustrate({**script, 'chapters': [1]}, Path(tmp), 0, cfg)  # long videos keep photos
             self.assertEqual(calls, [])
 
     def test_cached_search_does_not_call_provider_within_24_hours(self):

@@ -23,6 +23,8 @@ LICENSES = {
     'pixabay': 'https://pixabay.com/service/license-summary/',
 }
 MAX_BYTES = 40_000_000
+STANDARD = (540, 720)   # (portrait width, landscape height) that survive a 9:16 centre crop
+SHARP = (1080, 1440)     # profiles that ask for `"quality": "high"`: no visible upscaling on a phone
 
 
 def _public_url(url: str, domains: tuple[str, ...]) -> bool:
@@ -39,12 +41,13 @@ def _matches(query: str, text: str) -> bool:
     return bool(wanted) and wanted.issubset(terms(text))
 
 
-def _usable(width: int, height: int) -> bool:
-    """Portrait needs 540 px of width; landscape needs 720 px of height to survive a 9:16 centre crop."""
-    return (height > width >= 540 or width >= height >= 720) and max(width, height) <= 2560
+def _usable(width: int, height: int, min_size: tuple[int, int] = STANDARD) -> bool:
+    """Portrait needs enough width; landscape needs enough height to survive a 9:16 centre crop."""
+    return (height > width >= min_size[0] or width >= height >= min_size[1]) and max(width, height) <= 2560
 
 
-def candidates(provider: str, query: str, data: dict, limit: int = 2) -> list[dict]:
+def candidates(provider: str, query: str, data: dict, limit: int = 2,
+               min_size: tuple[int, int] = STANDARD, min_seconds: float = 0) -> list[dict]:
     """Accept tagged live-action files (portrait first); never trust search rank alone."""
     out = []
     for item in data.get('videos' if provider == 'pexels' else 'hits', []):
@@ -54,8 +57,10 @@ def candidates(provider: str, query: str, data: dict, limit: int = 2) -> list[di
             urllib.parse.unquote(urllib.parse.urlsplit(page).path).replace('-', ' ')])
         if not _matches(query, text) or (provider == 'pixabay' and item.get('type') != 'film'):
             continue
+        if min_seconds and float(item.get('duration') or 0) < min_seconds:
+            continue  # a clip shorter than its sentence would visibly loop
         files = item.get('video_files', []) if provider == 'pexels' else list(item.get('videos', {}).values())
-        files = [f for f in files if _usable(f.get('width', 0), f.get('height', 0))
+        files = [f for f in files if _usable(f.get('width', 0), f.get('height', 0), min_size)
                  and f.get('size', 0) <= MAX_BYTES
                  and _public_url(f.get('link', f.get('url', '')), ('pexels.com', 'pixabay.com'))
                  and (provider != 'pexels' or f.get('file_type') == 'video/mp4')]
@@ -72,14 +77,14 @@ def candidates(provider: str, query: str, data: dict, limit: int = 2) -> list[di
     return out[:limit]
 
 
-def search(provider: str, query: str, cache: Path, limit: int = 2) -> list[dict]:
+def search(provider: str, query: str, cache: Path, limit: int = 2, **quality) -> list[dict]:
     key = os.environ.get('PEXELS_API_KEY' if provider == 'pexels' else 'PIXABAY_API_KEY')
     if not key:
         return []
     cache.mkdir(parents=True, exist_ok=True)
     dst = cache / (hashlib.sha256((provider + ':' + query).encode()).hexdigest() + '.json')
     if dst.exists() and time.time() - dst.stat().st_mtime < 86400:
-        return candidates(provider, query, json.loads(dst.read_text()), limit)
+        return candidates(provider, query, json.loads(dst.read_text()), limit, **quality)
     headers = {'User-Agent': 'shorts-factory/1.0'}
     if provider == 'pexels':
         url = 'https://api.pexels.com/v1/videos/search?' + urllib.parse.urlencode(
@@ -92,10 +97,11 @@ def search(provider: str, query: str, cache: Path, limit: int = 2) -> list[dict]
     with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=10) as response:
         data = json.loads(response.read(2_000_000))
     dst.write_text(json.dumps(data))
-    return candidates(provider, query, data, limit)
+    return candidates(provider, query, data, limit, **quality)
 
 
-def download(candidate: dict, dst: Path, deadline: float | None = None) -> str:
+def download(candidate: dict, dst: Path, deadline: float | None = None,
+             min_size: tuple[int, int] = STANDARD) -> str:
     url = candidate['download_url']
     if not _public_url(url, ('pexels.com', 'pixabay.com')):
         raise ValueError('Unsupported stock media host')
@@ -112,7 +118,7 @@ def download(candidate: dict, dst: Path, deadline: float | None = None) -> str:
                 if deadline is not None and time.monotonic() > deadline:
                     raise TimeoutError('Stock clip download exceeded the footage budget')
         dst.write_bytes(data)
-        if not valid_clip(dst):
+        if not valid_clip(dst, min_size):
             raise ValueError('Invalid or undersized video')
         return hashlib.sha256(data).hexdigest()
     except Exception:
@@ -120,20 +126,22 @@ def download(candidate: dict, dst: Path, deadline: float | None = None) -> str:
         raise
 
 
-def valid_clip(path: Path) -> bool:
+def valid_clip(path: Path, min_size: tuple[int, int] = STANDARD) -> bool:
     try:
         result = subprocess.run(['ffprobe', '-v', 'error', '-show_streams', '-show_format',
                                  '-of', 'json', str(path)], capture_output=True, text=True, timeout=10, check=True)
         data = json.loads(result.stdout)
         stream = next(s for s in data['streams'] if s.get('codec_type') == 'video')
-        return (_usable(int(stream['width']), int(stream['height']))
+        return (_usable(int(stream['width']), int(stream['height']), min_size)
                 and 0.5 <= float(data['format']['duration']) <= 180
                 and path.stat().st_size <= MAX_BYTES)
     except (OSError, ValueError, KeyError, StopIteration, subprocess.SubprocessError):
         return False
 
 
-def auto_clip(queries: list[str], ordinal: int, deadline: float, cache: Path | None = None) -> tuple[Path, str] | None:
+def auto_clip(queries: list[str], ordinal: int, deadline: float, cache: Path | None = None, *,
+              min_size: tuple[int, int] = STANDARD, min_seconds: float = 0,
+              note: str = 'not case evidence') -> tuple[Path, str] | None:
     """Subject-matched clip for one sentence, or None so the caller keeps its matched photo.
 
     `ordinal` rotates through candidates so repeated subjects show different footage.
@@ -145,7 +153,9 @@ def auto_clip(queries: list[str], ordinal: int, deadline: float, cache: Path | N
             if time.monotonic() >= deadline:
                 return None
             try:
-                found = search(provider, query, cache, limit=8)
+                found = search(provider, query, cache, limit=8,
+                               **({} if (min_size, min_seconds) == (STANDARD, 0)
+                                  else {'min_size': min_size, 'min_seconds': min_seconds}))
             except Exception:
                 continue
             for candidate in found[ordinal % len(found):] + found[:ordinal % len(found)] if found else []:
@@ -155,15 +165,15 @@ def auto_clip(queries: list[str], ordinal: int, deadline: float, cache: Path | N
                 clips.mkdir(parents=True, exist_ok=True)
                 dst = clips / (hashlib.sha256(candidate['download_url'].encode()).hexdigest() + '.mp4')
                 try:
-                    if not (dst.exists() and valid_clip(dst)):
+                    if not (dst.exists() and valid_clip(dst, min_size)):
                         tmp = dst.with_name(f'{dst.stem}.{os.getpid()}.{ordinal}.part.mp4')
-                        download(candidate, tmp, deadline)
+                        download(candidate, tmp, deadline, *(() if min_size == STANDARD else (min_size,)))
                         tmp.replace(dst)
                 except Exception:
                     continue
                 return dst, (f"Illustrative stock footage by {candidate['creator'] or 'a contributor'} on "
                              f"{provider.title()}: {candidate['source_page']} | {candidate['license_url']} "
-                             f"(not case evidence)")
+                             f"({note})")
     return None
 
 
