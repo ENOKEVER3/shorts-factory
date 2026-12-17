@@ -1,30 +1,8 @@
 {
-  "generated_at": "2026-12-17T00:04:12.482698+00:00",
-  "start_date": "2026-12-16",
-  "end_date": "2027-01-14",
+  "generated_at": "2026-12-17T13:01:22.736771+00:00",
+  "start_date": "2026-12-17",
+  "end_date": "2027-01-15",
   "items": [
-    {
-      "date": "2026-12-16",
-      "slot": "afternoon",
-      "hour_utc": 12,
-      "script_id": "e-004-trauma-no-pain",
-      "title": "Why some people feel no pain right after a serious injury",
-      "theme": "biology",
-      "ending": "Little or no pain does not rule out serious injury; seek urgent assessment after a serious accident.",
-      "ending_type": "payoff",
-      "status": "published"
-    },
-    {
-      "date": "2026-12-16",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "e-007-falling-into-jupiter",
-      "title": "What happens if you fall into Jupiter",
-      "theme": "space",
-      "ending": "You do not land on Jupiter; Jupiter slowly absorbs you.",
-      "ending_type": "payoff",
-      "status": "published"
-    },
     {
       "date": "2026-12-17",
       "slot": "afternoon",
@@ -660,6 +638,28 @@
       "title": "What would happen if the Sun disappeared",
       "theme": "space",
       "ending": "The Sun does not just light our day; it holds our whole world in place.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-15",
+      "slot": "afternoon",
+      "hour_utc": 12,
+      "script_id": "v3-045-why-solar-storms-affect-technology-on-earth",
+      "title": "Why solar storms affect technology on Earth",
+      "theme": "planet",
+      "ending": "A bright aurora can be beautiful while also being part of a much larger physical disturbance.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-15",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "n-008-storms-that-ground-planes",
+      "title": "Why a solar storm can ground planes flying over the pole",
+      "theme": "space",
+      "ending": "Satellites feel it too, and a bad enough storm can blind navigation across a whole region.",
       "ending_type": "payoff",
       "status": "planned"
     }
