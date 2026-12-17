@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:41:49.561926+00:00",
+  "generated_at": "2026-12-17T22:04:58.620926+00:00",
   "start_date": "2026-12-17",
   "end_date": "2027-01-15",
   "items": [
@@ -12,7 +12,7 @@
       "theme": "biology",
       "ending": "The liver can restore substantial tissue; the heart usually repairs major damage with scar.",
       "ending_type": "payoff",
-      "status": "ready"
+      "status": "published"
     },
     {
       "date": "2026-12-17",
@@ -23,7 +23,7 @@
       "theme": "planet",
       "ending": "Earth's deep interior moves in ways we can only infer from signals at the surface.",
       "ending_type": "payoff",
-      "status": "ready"
+      "status": "published"
     },
     {
       "date": "2026-12-18",
@@ -34,7 +34,7 @@
       "theme": "space",
       "ending": "The densest matter we know exists only because gravity refuses to let go.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-18",

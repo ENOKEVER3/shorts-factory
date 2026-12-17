@@ -154,6 +154,201 @@
         ],
         "_production_seconds": 38.63
       }
+    },
+    {
+      "script_id": "e-013-neutron-star-spoon",
+      "run_id": "50168327992",
+      "created_at": "2026-12-17T22:04:58+00:00",
+      "script": {
+        "id": "e-013-neutron-star-spoon",
+        "kind": "explainer",
+        "title": "What happens if you bring a spoon of a neutron star to Earth",
+        "theme": "space",
+        "sentences": [
+          "A teaspoon-sized volume at neutron-star density would have a mass of roughly a billion tonnes, a comparison rather than a collectible sample.",
+          "Neutron stars form when a giant star collapses after a supernova explosion.",
+          "They pack more mass than our Sun into a ball about the size of a city.",
+          "Gravity crushes atoms so tightly that electrons and protons merge into neutrons.",
+          "But that spoonful could never stay that dense on Earth.",
+          "Without a neutron star's enormous gravity, material could not remain in that extraordinary compressed state.",
+          "Some neutron stars spin hundreds of times a second, sweeping beams across space like lighthouses.",
+          "The teaspoon comparison describes density; it is not a suggestion that anyone could scoop a sample from a star.",
+          "The densest matter we know exists only because gravity refuses to let go."
+        ],
+        "photos": [
+          {
+            "source": "nasa",
+            "query": "neutron star"
+          },
+          {
+            "source": "nasa",
+            "query": "supernova remnant crab nebula"
+          },
+          {
+            "source": "nasa",
+            "query": "neutron star illustration"
+          },
+          {
+            "source": "nasa",
+            "query": "pulsar"
+          },
+          {
+            "source": "stock",
+            "query": "spoon closeup"
+          },
+          {
+            "source": "nasa",
+            "query": "gamma ray burst"
+          },
+          {
+            "source": "nasa",
+            "query": "pulsar beams"
+          },
+          {
+            "source": "nasa",
+            "query": "pulsar beams"
+          },
+          {
+            "source": "nasa",
+            "query": "crab nebula"
+          }
+        ],
+        "visuals": [
+          "Official NASA imagery: neutron star. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: supernova remnant crab nebula. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: neutron star illustration. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: pulsar. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: spoon closeup. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: gamma ray burst. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: pulsar beams. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: pulsar beams. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: crab nebula. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+        ],
+        "tags": [
+          "what happens if you bring a spoon of a neutron star to earth",
+          "neutron star",
+          "densest object",
+          "star",
+          "neutron star explained"
+        ],
+        "fact_sources": [
+          {
+            "url": "https://science.nasa.gov/universe/stories/quick-reads/neutron-stars-are-weird/",
+            "supports": "Topic background; narration distinguishes estimates, hypotheses and measured facts."
+          }
+        ],
+        "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
+        "narrative_style": "cause_effect_4beat",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "problem",
+            "sentence_indices": [
+              1
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "beat": "payoff",
+            "sentence_indices": [
+              8
+            ]
+          }
+        ],
+        "editorial_batch": "earth-mysteries-50",
+        "duration_target_seconds": 52.5,
+        "duration_target_range_seconds": [
+          50,
+          55
+        ],
+        "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+        "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+        "_sources": [
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "nearest real picture held",
+          "nearest real picture held",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "nearest real picture held",
+          "nearest real picture held",
+          "nearest real picture held"
+        ],
+        "_credits": [
+          "\"Neutron star Interior Composition Explorer (NICER)\" - NASA (public domain)",
+          "\"Crab Nebula\" - NASA (public domain)",
+          "Photo by Mohamed Marey on Unsplash",
+          "\"Space Shuttle Projects\" - NASA (public domain)"
+        ],
+        "_photo_queries": [
+          {
+            "source": "nasa",
+            "query": "neutron star"
+          },
+          {
+            "source": "nasa",
+            "query": "supernova remnant crab nebula"
+          },
+          {
+            "source": "nasa",
+            "query": "neutron star illustration"
+          },
+          {
+            "source": "nasa",
+            "query": "pulsar"
+          },
+          {
+            "source": "stock",
+            "query": "spoon closeup"
+          },
+          {
+            "source": "nasa",
+            "query": "gamma ray burst"
+          },
+          {
+            "source": "nasa",
+            "query": "pulsar beams"
+          },
+          {
+            "source": "nasa",
+            "query": "pulsar beams"
+          },
+          {
+            "source": "nasa",
+            "query": "crab nebula"
+          }
+        ],
+        "_photo_seconds": 2.62,
+        "_voice": "kokoro",
+        "_narration_seconds": 54.28272108843538,
+        "_duration": 55.08272108843538,
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 62.24
+      }
     }
   ]
 }
