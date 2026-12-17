@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:58:32.291101+00:00",
+  "generated_at": "2026-12-17T00:04:12.482698+00:00",
   "start_date": "2026-12-16",
   "end_date": "2027-01-14",
   "items": [
@@ -23,7 +23,7 @@
       "theme": "space",
       "ending": "You do not land on Jupiter; Jupiter slowly absorbs you.",
       "ending_type": "payoff",
-      "status": "ready"
+      "status": "published"
     },
     {
       "date": "2026-12-17",
@@ -45,7 +45,7 @@
       "theme": "planet",
       "ending": "Earth's deep interior moves in ways we can only infer from signals at the surface.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-18",
