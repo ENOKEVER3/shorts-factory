@@ -40,8 +40,10 @@ Other recent uploads also count toward the two-video limit.
 The Nigeria times stay fixed year-round. The image's US Eastern labels match
 winter EST (UTC−5); during EDT, US clocks show one hour later for these same slots.
 These are owner-selected targets, not measured viewer-online peaks. Each slot
-has one retry at minute 30 and closes after 60 minutes; a missed slot is not
-backfilled with an extra post. GitHub can delay or omit scheduled runs, so these
+gets four check-ins in its target hour (minutes 2, 17, 32, 47, away from GitHub's
+busy :00/:30 marks) and two in each of the next two hours, because GitHub dropped
+both checks for the first slot on 2026-12-17. A slot stays open for three hours
+(`slot_window_minutes`), still posts only once, and after that is not backfilled. GitHub can delay or omit scheduled runs, so these
 are target start times, not exact public-release guarantees.
 
 MAKOKOGW remains unchanged: afternoon 12:00–18:00 UTC and evening 21:00–04:00 UTC

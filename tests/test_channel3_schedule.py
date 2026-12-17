@@ -21,7 +21,10 @@ class Channel3TemplateTests(unittest.TestCase):
             self.assertEqual(builds.window(self.CFG, start + timedelta(minutes=30)),
                              (base.date().isoformat(), name))
             self.assertIsNone(builds.window(self.CFG, start - timedelta(seconds=1))[1])
-            self.assertIsNone(builds.window(self.CFG, start + timedelta(hours=1))[1])
+            # Late GitHub runs may still catch the slot for three hours, never longer.
+            self.assertEqual(builds.window(self.CFG, start + timedelta(hours=2, minutes=59)),
+                             (base.date().isoformat(), name))
+            self.assertIsNone(builds.window(self.CFG, start + timedelta(hours=3))[1])
 
     def test_monday_1800_and_next_day_0000_wat(self):
         self.assert_day(0)
@@ -76,9 +79,15 @@ class Channel3TemplateTests(unittest.TestCase):
         summer_monday = datetime(2026, 7, 6, 17, tzinfo=timezone.utc)
         self.assertEqual(builds.window(self.CFG, summer_monday), ('2026-07-06', 'midday'))
 
-    def test_workflow_crons_cover_only_the_fourteen_targets_and_their_retries(self):
+    def test_late_run_still_posts_the_missed_slot_once(self):
+        metas = [{'slug': 'a', 'title': 'A'}, {'slug': 'b', 'title': 'B'}]
+        late = datetime(2026, 12, 17, 19, 12, tzinfo=timezone.utc)  # 2h12 after Thursday 18:00 WAT
+        self.assertEqual(builds.due(metas, {}, self.CFG, late)[0], metas[0])
+        self.assertIsNone(builds.due(metas, {'A': '2026-12-17T18:01:00Z'}, self.CFG, late)[0])
+
+    def test_workflow_crons_stay_inside_slots_and_retry_each_one(self):
         text = (builds.ROOT / '.github/workflows/pipnpop-builds.yml').read_text()
-        crons = re.findall(r'cron: "([^"]+)"', text)
+        crons = [c.split() for c in re.findall(r'cron: "([^"]+)"', text)]
 
         def matches(field, value):
             if field == '*':
@@ -92,19 +101,24 @@ class Channel3TemplateTests(unittest.TestCase):
                     return True
             return False
 
-        actual = set()
-        for day in range(8):  # includes the following Monday to expose rollover leaks
-            for hour in range(24):
-                for minute in (0, 30):
-                    when = self.MONDAY + timedelta(days=day, hours=hour, minutes=minute)
-                    if any(matches(c.split()[0], minute) and matches(c.split()[1], hour)
-                           and matches(c.split()[4], (when.weekday() + 1) % 7) for c in crons):
-                        actual.add(when)
-        expected = {self.MONDAY + timedelta(days=day, hours=hour, minutes=minute)
-                    for day in range(7) for hour in self.EXPECTED[day] for minute in (0, 30)}
-        expected |= {self.MONDAY + timedelta(days=7, hours=hour, minutes=minute)
-                     for hour in self.EXPECTED[0] for minute in (0, 30)}
-        self.assertEqual(actual, expected)
+        fires = {}
+        for minute in range(7 * 24 * 60):
+            when = self.MONDAY + timedelta(minutes=minute)
+            if any(matches(c[0], when.minute) and matches(c[1], when.hour)
+                   and matches(c[4], (when.weekday() + 1) % 7) for c in crons):
+                slot = builds.window(self.CFG, when)
+                self.assertIsNotNone(slot[1], f'{when} fires outside every slot')
+                fires.setdefault(slot, []).append(when)
+                self.assertNotIn(when.minute, (0, 30), 'busy GitHub minutes get dropped')
+        self.assertEqual(len(fires), 14)
+        for day in range(7):
+            base = self.MONDAY + timedelta(days=day)
+            for name, hour in zip(('midday', 'evening'), self.EXPECTED[day]):
+                runs = fires[(base.date().isoformat(), name)]
+                start = base + timedelta(hours=hour)
+                self.assertGreaterEqual(sum(r < start + timedelta(hours=1) for r in runs), 4)
+                self.assertGreaterEqual(sum(r >= start + timedelta(hours=1) for r in runs), 4)
+                self.assertLess(min(runs) - start, timedelta(minutes=5))
 
 
 if __name__ == '__main__':

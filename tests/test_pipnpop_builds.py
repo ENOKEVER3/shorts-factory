@@ -133,7 +133,8 @@ class BuildQueueTests(unittest.TestCase):
 
     def test_one_reel_per_posting_window_in_queue_order(self):
         self.assertIsNone(builds.due(self.METAS, {}, self.CFG, self.at(11))[0])
-        self.assertIsNone(builds.due(self.METAS, {}, self.CFG, self.at(19))[0])
+        self.assertEqual(builds.due(self.METAS, {}, self.CFG, self.at(19, 59))[0]['slug'], 'a')  # late catch-up
+        self.assertIsNone(builds.due(self.METAS, {}, self.CFG, self.at(20))[0])
         self.assertEqual(builds.due(self.METAS, {}, self.CFG, self.at(17))[0]['slug'], 'a')
         posted = {'A': '2026-12-16T17:20:00Z'}
         self.assertIsNone(builds.due(self.METAS, posted, self.CFG, self.at(17, 30))[0])
