@@ -1,0 +1,1 @@
+- Keep queued 3D reel timing in schedule.json independent of the root profile; its workflow cron and midnight posting-day attribution must agree so changes never move MAKOKOGW or Uriel.

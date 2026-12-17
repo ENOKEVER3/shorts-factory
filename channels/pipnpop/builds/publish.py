@@ -2,7 +2,7 @@
 
 Hash-bound. Never renders, never approves footage, never touches the Pip & Pop
 cartoon releases, their journal, or MAKOKOGW/Uriel. `--next` posts the next
-owner-approved build from queue.json, one per MAKOKOGW posting window.
+owner-approved build from queue.json, one per Channel 3 template slot.
 """
 from __future__ import annotations
 
@@ -21,6 +21,7 @@ BASE = ROOT / 'channels' / 'pipnpop'
 BUILDS = BASE / 'builds'
 PAGE_ID = '192021378300953'  # Reelaimovies; the only Facebook destination
 QUEUE = BUILDS / 'queue.json'  # owner-approved posting order
+SCHEDULE = BUILDS / 'schedule.json'  # independent weekly Nigeria-time template
 SLUG = re.compile(r'^[a-z0-9][a-z0-9-]{0,60}$')
 
 
@@ -128,11 +129,15 @@ def existing_titles(yt, limit: int = 200) -> set[str]:
 
 
 def window(cfg: dict, when: datetime) -> tuple[str, str | None]:
-    """(posting day, window name or None) using the MAKOKOGW windows in the root config."""
-    rollover = int(cfg.get('day_rollover_hour_utc', 0))
-    shifted = when.astimezone(timezone.utc) - timedelta(hours=rollover)
-    hour = shifted.hour + shifted.minute / 60 + rollover
-    name = next((s['name'] for s in cfg['slots_utc'] if s['start_hour'] <= hour < s['end_hour']), None)
+    """Template day and slot; midnight second posts belong to the preceding day."""
+    local = when.astimezone(timezone(timedelta(hours=1)))  # WAT has no DST
+    rollover = int(cfg['day_rollover_hour_wat'])
+    shifted = local - timedelta(hours=rollover)
+    hour = shifted.hour + shifted.minute / 60 + shifted.second / 3600 + rollover
+    length = cfg['slot_window_minutes'] / 60
+    slots = cfg['weekly_hours_wat'][shifted.weekday()]
+    name = next((name for name, start in zip(('midday', 'evening'), slots)
+                 if start <= hour < start + length), None)
     return shifted.date().isoformat(), name
 
 
@@ -143,26 +148,35 @@ def queued(root: Path | None = None) -> list[dict]:
 
 
 def due(metas: list[dict], posted: dict[str, str], cfg: dict, now: datetime) -> tuple[dict | None, str]:
-    """Next queued build for this run, or (None, why not). One build reel per posting window."""
+    """Next queued reel, at most one per slot and two per template day."""
     waiting = [m for m in metas if m['title'] not in posted]
     if not waiting:
         return None, 'Every queued build reel is already on the channel.'
     here = window(cfg, now)
     if here[1] is None:
-        return None, f'{now:%H:%M} UTC is outside the MAKOKOGW posting windows.'
-    for meta in metas:
+        return None, f'{now:%H:%M} UTC is outside the Channel 3 template slots.'
+    day_count = 0
+    occupied = False
+    for stamp in posted.values():
         try:
-            then = datetime.fromisoformat(posted.get(meta['title'], '').replace('Z', '+00:00'))
+            then = datetime.fromisoformat(stamp.replace('Z', '+00:00'))
         except ValueError:
             continue
-        if window(cfg, then) == here:
-            return None, "This window's build reel is already live."
+        if then.tzinfo is None:
+            continue  # unknown timestamps cannot be assigned a posting day safely
+        previous = window(cfg, then)
+        day_count += previous[0] == here[0]
+        occupied |= previous == here
+    if day_count >= 2:
+        return None, 'Two videos are already on the channel for this template day.'
+    if occupied:
+        return None, "This slot's video is already live."
     return waiting[0], f"Posting '{waiting[0]['slug']}' in the {here[1]} window."
 
 
 def post_next(enable: bool, now: datetime | None = None) -> str:
     yt, expected = channel_client()
-    meta, why = due(queued(), uploads(yt), load_json(ROOT / 'config.json'), now or datetime.now(timezone.utc))
+    meta, why = due(queued(), uploads(yt), load_json(SCHEDULE), now or datetime.now(timezone.utc))
     print(why)
     if meta is None:
         return 'skipped'

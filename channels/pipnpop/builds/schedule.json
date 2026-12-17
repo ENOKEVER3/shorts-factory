@@ -1,0 +1,14 @@
+{
+  "timezone": "Africa/Lagos",
+  "day_rollover_hour_wat": 6,
+  "slot_window_minutes": 60,
+  "weekly_hours_wat": [
+    [18, 24],
+    [18, 23],
+    [18, 24],
+    [18, 23],
+    [19, 25],
+    [17, 23],
+    [16, 22]
+  ]
+}

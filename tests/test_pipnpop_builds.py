@@ -123,9 +123,8 @@ class BuildReelTests(unittest.TestCase):
         send.assert_not_called()
 
 class BuildQueueTests(unittest.TestCase):
-    """Owner, 2026-12-16: the approved 3D reels post at the MAKOKOGW posting times."""
-    CFG = {'day_rollover_hour_utc': 4, 'slots_utc': [{'name': 'afternoon', 'start_hour': 12, 'end_hour': 18},
-                                                     {'name': 'evening', 'start_hour': 21, 'end_hour': 28}]}
+    """Owner, 2026-12-17: two daily slots from the uploaded Nigeria-time template."""
+    CFG = json.loads(builds.SCHEDULE.read_text())
     METAS = [{'slug': 'a', 'title': 'A'}, {'slug': 'b', 'title': 'B'}]
 
     def at(self, hour, minute=0, day=16):
@@ -135,22 +134,23 @@ class BuildQueueTests(unittest.TestCase):
     def test_one_reel_per_posting_window_in_queue_order(self):
         self.assertIsNone(builds.due(self.METAS, {}, self.CFG, self.at(11))[0])
         self.assertIsNone(builds.due(self.METAS, {}, self.CFG, self.at(19))[0])
-        self.assertEqual(builds.due(self.METAS, {}, self.CFG, self.at(12, 17))[0]['slug'], 'a')
-        posted = {'A': '2026-12-16T12:20:00Z'}
-        self.assertIsNone(builds.due(self.METAS, posted, self.CFG, self.at(13, 17))[0])
-        self.assertEqual(builds.due(self.METAS, posted, self.CFG, self.at(21, 7))[0]['slug'], 'b')
-        self.assertEqual(builds.due(self.METAS, posted, self.CFG, self.at(24, 17))[0]['slug'], 'b')
-        posted['B'] = '2026-12-16T21:10:00Z'
-        self.assertIsNone(builds.due(self.METAS, posted, self.CFG, self.at(12, 17, day=17))[0])
+        self.assertEqual(builds.due(self.METAS, {}, self.CFG, self.at(17))[0]['slug'], 'a')
+        posted = {'A': '2026-12-16T17:20:00Z'}
+        self.assertIsNone(builds.due(self.METAS, posted, self.CFG, self.at(17, 30))[0])
+        self.assertEqual(builds.due(self.METAS, posted, self.CFG, self.at(23))[0]['slug'], 'b')
+        self.assertEqual(builds.due(self.METAS, posted, self.CFG, self.at(23, 30))[0]['slug'], 'b')
+        posted['B'] = '2026-12-16T23:10:00Z'
+        self.assertIsNone(builds.due(self.METAS, posted, self.CFG, self.at(17, day=17))[0])
 
-    def test_scheduled_posting_reads_the_makokogw_windows(self):
-        now = self.at(12, 17)
+    def test_scheduled_posting_reads_its_own_template_not_makokogw(self):
+        now = self.at(17)
         with patch.object(builds, 'channel_client', return_value=(MagicMock(), 'UC')), \
              patch.object(builds, 'uploads', return_value={}), \
              patch.object(builds, 'queued', return_value=self.METAS), \
              patch.object(builds, 'due', return_value=(None, 'closed')) as due:
             self.assertEqual(builds.post_next(True, now), 'skipped')
-        self.assertEqual(due.call_args.args[2], json.loads((builds.ROOT / 'config.json').read_text()))
+        self.assertEqual(due.call_args.args[2], self.CFG)
+        self.assertNotEqual(due.call_args.args[2], json.loads((builds.ROOT / 'config.json').read_text()))
 
     def test_approved_queued_reel_uploads_without_interactive_confirmation(self):
         meta = {'slug': 'flood-proof-house', 'title': 'This House Floats When the Flood Comes'}
@@ -186,7 +186,7 @@ class BuildQueueTests(unittest.TestCase):
         ])
         posted = {meta['title']: '2026-12-16T12:20:00Z' for meta in metas[:2]}
         for meta in metas[2:]:
-            next_meta, _ = builds.due(metas, posted, self.CFG, self.at(12, 17, day=17))
+            next_meta, _ = builds.due(metas, posted, self.CFG, self.at(17, day=17))
             self.assertIsNotNone(next_meta)
             self.assertEqual(next_meta['slug'], meta['slug'])
             self.assertIs(meta['made_for_kids'], False)
@@ -200,13 +200,13 @@ class BuildQueueTests(unittest.TestCase):
                 self.assertEqual(hashlib.sha256(video.read_bytes()).hexdigest(), meta['sha256'])
                 builds.check_vertical(builds.probe(video))
 
-    def test_schedule_matches_makokogw_and_never_posts_to_facebook(self):
+    def test_scheduled_queue_never_posts_to_facebook(self):
         import re
         flows = builds.ROOT / '.github' / 'workflows'
         text = (flows / 'pipnpop-builds.yml').read_text()
         crons = lambda t: re.findall(r'cron: "([^"]+)"', t)
-        self.assertEqual(crons(text), crons((flows / 'shorts.yml').read_text()))
-        self.assertIn("if: github.event_name == 'workflow_dispatch' && inputs.facebook", text)
+        self.assertNotEqual(crons(text), crons((flows / 'shorts.yml').read_text()))
+        self.assertIn("if: github.event_name == 'workflow_dispatch' && inputs.facebook && vars.PIPPOP_FB_ENABLED == 'true'", text)
 
 
 if __name__ == '__main__':

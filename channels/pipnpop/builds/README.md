@@ -18,13 +18,35 @@ only checks the file and the sign-in. With it on:
 - Facebook: Reelaimovies Page only, through the shared private Page history, so
   an uncertain upload is never repeated.
 
-## Posting at the MAKOKOGW times
+## Twice-daily Channel 3 template
 
-Owner decision, 2026-12-16: approved build reels post on Pip & Pop YouTube at exactly
-the MAKOKOGW posting times until this channel's own viewer peaks are known. The
-workflow carries the same start times as `shorts.yml`; a scheduled run posts the next
-build listed in `queue.json`, at most one per MAKOKOGW window (windows are read from
-the root `config.json`), and does nothing once every queued title is on the channel.
+Owner decision, 2026-12-17: the uploaded weekly template replaces the previous
+MAKOKOGW timing match. `schedule.json` is independent of the root configuration.
+A scheduled run posts the next build listed in `queue.json`, at most one per slot
+and two videos per template day, and does nothing once every queued title is on
+the channel. The second post after midnight belongs to the preceding template day.
+Other recent uploads also count toward the two-video limit.
+
+| Template day | Post 1 (Nigeria/WAT) | Post 2 (Nigeria/WAT) | UTC targets |
+| --- | --- | --- | --- |
+| Monday | 18:00 | 00:00 Tuesday | 17:00, 23:00 Monday |
+| Tuesday | 18:00 | 23:00 | 17:00, 22:00 Tuesday |
+| Wednesday | 18:00 | 00:00 Thursday | 17:00, 23:00 Wednesday |
+| Thursday | 18:00 | 23:00 | 17:00, 22:00 Thursday |
+| Friday | 19:00 | 01:00 Saturday | 18:00 Friday, 00:00 Saturday |
+| Saturday | 17:00 | 23:00 | 16:00, 22:00 Saturday |
+| Sunday | 16:00 | 22:00 | 15:00, 21:00 Sunday |
+
+The Nigeria times stay fixed year-round. The image's US Eastern labels match
+winter EST (UTC−5); during EDT, US clocks show one hour later for these same slots.
+These are owner-selected targets, not measured viewer-online peaks. Each slot
+has one retry at minute 30 and closes after 60 minutes; a missed slot is not
+backfilled with an extra post. GitHub can delay or omit scheduled runs, so these
+are target start times, not exact public-release guarantees.
+
+MAKOKOGW remains unchanged: afternoon 12:00–18:00 UTC and evening 21:00–04:00 UTC
+(13:00–19:00 and 22:00–05:00 WAT), with one Short per window. Channel 3 now uses
+specific day-dependent targets rather than copying those broad windows.
 The queue refuses any entry without a recorded approval and matching file hash.
 Scheduled runs never post to Facebook; that stays a manual run.
 
@@ -35,8 +57,8 @@ storm shelter reels, followed by sinking car, elevator cable and flooded road
 (owner authorized automatic YouTube posting on 2026-12-17); once these have posted, it waits for more prepared,
 hash-approved reels. It does not generate an endless supply of new videos, and
 newly generated files still require review before entering the queue. GitHub
-scheduled runs may be delayed; matching cron times is not a guarantee of
-simultaneous uploads across channels.
+scheduled runs may be delayed; the two daily targets depend on prepared reels,
+successful runs and YouTube availability.
 
 Nothing here renders video or approves footage. Pip & Pop cartoon
 releases, their journal and their made-for-kids rule are untouched. A channel-level
@@ -81,3 +103,7 @@ simplified explanations for general information, not simulations.
 Facebook and TikTok remain paused. The three prepared 3D survival reels use the
 existing YouTube-only schedule, with exact-file approvals and no new confirmation
 at each scheduled upload. The photo survival workflow stays disabled.
+
+The guide's source ZIP contains code and manifests, not the large rendered video
+parts. Approved video parts are committed in the production GitHub repository;
+scheduled jobs check out that repository and verify the assembled file hashes.
