@@ -154,6 +154,213 @@
         ],
         "_production_seconds": 38.63
       }
+    },
+    {
+      "script_id": "e-014-solar-storm",
+      "run_id": "50396756515",
+      "created_at": "2026-12-18T21:59:20+00:00",
+      "script": {
+        "id": "e-014-solar-storm",
+        "kind": "explainer",
+        "title": "What happens to Earth when a giant solar storm hits",
+        "theme": "space",
+        "sentences": [
+          "In 1859, a solar storm made auroras glow so brightly that some people woke thinking it was morning.",
+          "It was later named the Carrington Event, after an astronomer who saw the flare.",
+          "The Sun had launched a giant cloud of charged particles called a coronal mass ejection.",
+          "When it slammed into Earth's magnetic field, telegraph lines sparked and some operators reported shocks.",
+          "Today, a storm that strong could overload power grids and disrupt satellites and navigation.",
+          "That is why NOAA and NASA watch the Sun constantly and send space-weather warnings.",
+          "Operators can then protect transformers and adjust satellites before the cloud arrives.",
+          "The damage depends on the storm and local equipment, so a dramatic flare does not automatically mean a worldwide blackout.",
+          "The Sun is calm most days, but now we watch for its bad ones."
+        ],
+        "photos": [
+          {
+            "source": "nasa",
+            "query": "aurora from space"
+          },
+          {
+            "source": "nasa",
+            "query": "solar flare"
+          },
+          {
+            "source": "nasa",
+            "query": "coronal mass ejection"
+          },
+          {
+            "source": "stock",
+            "query": "telegraph antique"
+          },
+          {
+            "source": "nasa",
+            "query": "satellite orbit earth"
+          },
+          {
+            "source": "nasa",
+            "query": "sun solar dynamics observatory"
+          },
+          {
+            "source": "stock",
+            "query": "power grid substation"
+          },
+          {
+            "source": "stock",
+            "query": "power grid substation"
+          },
+          {
+            "source": "nasa",
+            "query": "sun surface"
+          }
+        ],
+        "visuals": [
+          "Official NASA imagery: aurora from space. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: solar flare. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: coronal mass ejection. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: telegraph antique. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: satellite orbit earth. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: sun solar dynamics observatory. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: power grid substation. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: power grid substation. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: sun surface. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+        ],
+        "tags": [
+          "what happens to earth when a giant solar storm hits",
+          "solar storm",
+          "carrington event",
+          "solar flare",
+          "solar storm explained"
+        ],
+        "fact_sources": [
+          {
+            "url": "https://www.swpc.noaa.gov/phenomena/coronal-mass-ejections",
+            "supports": "Topic background; narration distinguishes estimates, hypotheses and measured facts."
+          }
+        ],
+        "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
+        "narrative_style": "cause_effect_4beat",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "problem",
+            "sentence_indices": [
+              1
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "beat": "payoff",
+            "sentence_indices": [
+              8
+            ]
+          }
+        ],
+        "editorial_batch": "earth-mysteries-50",
+        "duration_target_seconds": 52.5,
+        "duration_target_range_seconds": [
+          50,
+          55
+        ],
+        "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+        "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+        "_sources": [
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "NASA 3D Earth model (orbit, explanatory time-compressed motion)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "matching real picture held",
+          "licensed photo (still, animated)"
+        ],
+        "_credits": [
+          "\"STS-47 view of the Aurora Australis\" - NASA (public domain)",
+          "\"Major Solar Flare\" - NASA (public domain)",
+          "\"Bastille Day Solar Flare and a Coronal Mass Ejection\" - NASA (public domain)",
+          "Photo by Smithsonian on Unsplash",
+          "\"A trio of CubeSats is ejected into Earth orbit from a small satellite orbital de\" - NASA (public domain)",
+          "\" Image of Sun From NASA's Solar Dynamics Observatory\" - NASA (public domain)",
+          "Photo by Andrew Hall on Unsplash",
+          "\"Hotspots in Fountains on the Sun's Surface Help Explain Coronal Heating Mystery\" - NASA (public domain)",
+          "Earth mesh and geographic texture: NASA 3D Resources (public domain)"
+        ],
+        "_photo_queries": [
+          {
+            "source": "nasa",
+            "query": "aurora from space"
+          },
+          {
+            "source": "nasa",
+            "query": "solar flare"
+          },
+          {
+            "source": "nasa",
+            "query": "coronal mass ejection"
+          },
+          {
+            "source": "stock",
+            "query": "telegraph antique"
+          },
+          {
+            "source": "nasa",
+            "query": "satellite orbit earth"
+          },
+          {
+            "source": "nasa",
+            "query": "sun solar dynamics observatory"
+          },
+          {
+            "source": "stock",
+            "query": "power grid substation"
+          },
+          {
+            "source": "stock",
+            "query": "power grid substation"
+          },
+          {
+            "source": "nasa",
+            "query": "sun surface"
+          }
+        ],
+        "_photo_seconds": 2.94,
+        "_voice": "kokoro",
+        "_narration_seconds": 54.709410430839,
+        "_duration": 55.509410430839,
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          },
+          {
+            "effect": "spark",
+            "time": 22.54,
+            "word": "sparked",
+            "sentence_index": 3,
+            "timing": "aligned narration"
+          }
+        ],
+        "_production_seconds": 81.05
+      }
     }
   ]
 }
