@@ -1,30 +1,8 @@
 {
-  "generated_at": "2026-12-17T22:04:58.620926+00:00",
-  "start_date": "2026-12-17",
-  "end_date": "2027-01-15",
+  "generated_at": "2026-12-18T12:43:48.547398+00:00",
+  "start_date": "2026-12-18",
+  "end_date": "2027-01-16",
   "items": [
-    {
-      "date": "2026-12-17",
-      "slot": "afternoon",
-      "hour_utc": 12,
-      "script_id": "e-005-liver-regrows",
-      "title": "Why your liver can regrow but your heart cannot",
-      "theme": "biology",
-      "ending": "The liver can restore substantial tissue; the heart usually repairs major damage with scar.",
-      "ending_type": "payoff",
-      "status": "published"
-    },
-    {
-      "date": "2026-12-17",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "e-008-inner-core-slowing",
-      "title": "Why Earth's inner core seems to be slowing down",
-      "theme": "planet",
-      "ending": "Earth's deep interior moves in ways we can only infer from signals at the surface.",
-      "ending_type": "payoff",
-      "status": "published"
-    },
     {
       "date": "2026-12-18",
       "slot": "afternoon",
@@ -45,7 +23,7 @@
       "theme": "planet",
       "ending": "Sometimes it quietly leaks out through a jungle stream.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-19",
@@ -660,6 +638,28 @@
       "title": "Why a solar storm can ground planes flying over the pole",
       "theme": "space",
       "ending": "Satellites feel it too, and a bad enough storm can blind navigation across a whole region.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-16",
+      "slot": "afternoon",
+      "hour_utc": 12,
+      "script_id": "p-002-fall-without-parachute",
+      "title": "What happens if you fall from a plane without a parachute",
+      "theme": "curiosity",
+      "ending": "Survival is not about falling slower; it is about stopping over more distance.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-16",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "n-001-north-pole-on-the-move",
+      "title": "Why magnetic north keeps moving across the Arctic",
+      "theme": "planet",
+      "ending": "Your compass tracks Earth’s changing magnetic field, not the geographic North Pole.",
       "ending_type": "payoff",
       "status": "planned"
     }
