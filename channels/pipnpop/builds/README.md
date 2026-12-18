@@ -39,14 +39,17 @@ Other recent uploads also count toward the two-video limit.
 
 The Nigeria times stay fixed year-round. The image's US Eastern labels match
 winter EST (UTC−5); during EDT, US clocks show one hour later for these same slots.
-These are owner-selected targets, not measured viewer-online peaks. Each slot
-gets four check-ins in its target hour (minutes 2, 17, 32, 47, away from GitHub's
-busy :00/:30 marks) and two in each of the next two hours, because GitHub dropped
-both checks for the first slot on 2026-12-17. A slot stays open for three hours
-(`slot_window_minutes`), still posts only once, and after that is not backfilled.
-An optional `hold_until_utc` in `schedule.json` is the owner's one-off "not before"
-time (2026-12-17: tonight's reel at 00:00 WAT instead of 23:00); it expires by itself. GitHub can delay or omit scheduled runs, so these
-are target start times, not exact public-release guarantees.
+These are owner-selected targets, not measured viewer-online peaks. GitHub can
+start scheduled runs late or drop them (on 2026-12-17 it skipped every check for two
+hours and the midnight post was lost), so Channel 3 now catches up the way MAKOKOGW
+and Uriel do: a slot stays open until the next one starts (the evening slot until
+06:00 WAT), and a check-in runs twice an hour from 15:00 to 05:00 UTC plus four
+times in each target hour (minutes 2, 17, 32, 47, away from GitHub's busy :00/:30
+marks). A late check posts the missed video; each slot still posts only once and a
+template day never gets more than two. `makeup_titles` in `schedule.json` lists
+owner-requested catch-up posts (2026-12-18: the sinking car video) that do not use
+up a slot. An optional `hold_until_utc` is a one-off "not before" time. These are
+target start times, not exact public-release guarantees.
 
 MAKOKOGW remains unchanged: afternoon 12:00–18:00 UTC and evening 21:00–04:00 UTC
 (13:00–19:00 and 22:00–05:00 WAT), with one Short per window. Channel 3 now uses

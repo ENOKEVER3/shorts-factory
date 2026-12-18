@@ -3,24 +3,20 @@ name: Channel 3 - Reelaimovies 3D build reels
 on:
   schedule:
     # Owner's weekly WAT template (2026-12-17), converted to UTC (see builds/schedule.json).
-    # GitHub often starts scheduled runs late or drops them (both checks on 2026-12-17 never ran),
-    # so each slot gets four check-ins in its target hour, off the busy :00/:30 marks, and two in
-    # each of the next two hours. The publisher allows one post per slot and two per template
-    # day, so extra check-ins never post twice. Midnight WAT belongs to the preceding day.
-    - cron: "12,42 16,22 * * 0"
+    # GitHub often starts scheduled runs late or drops them: on 2026-12-17 it skipped every check
+    # for two hours and the midnight post was lost. So, like MAKOKOGW and Uriel, a slot now stays
+    # open until the next one starts and a check-in runs twice an hour from the earliest target
+    # (15:00 UTC) to the day rollover (05:00 UTC), off the busy :00/:30 marks. A check that
+    # arrives before a target exits in about a minute. Each target hour gets four extra check-ins
+    # so posts land close to time. One post per slot and two per template day, so extra
+    # check-ins never post twice. Midnight WAT belongs to the preceding day.
+    - cron: "12,42 15-23 * * *"
+    - cron: "12,42 0-4 * * *"
     - cron: "2,17,32,47 15,21 * * 0"
-    - cron: "12,42 0 * * 0,2,3,4,5"
-    - cron: "12,42 23 * * 0,2,4,6"
-    - cron: "12,42 17 * * 0,6"
     - cron: "2,17,32,47 17 * * 1,2,3,4"
-    - cron: "12,42 19 * * 1,2,3,4,5"
-    - cron: "12,42 18 * * 1,2,3,4,6"
     - cron: "2,17,32,47 23 * * 1,3"
-    - cron: "12,42 1 * * 2,4,6"
     - cron: "2,17,32,47 22 * * 2,4,6"
-    - cron: "12,42 20 * * 5"
     - cron: "2,17,32,47 18 * * 5"
-    - cron: "12,42 2 * * 6"
     - cron: "2,17,32,47 0,16 * * 6"
   workflow_dispatch:
     inputs:

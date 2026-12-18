@@ -134,10 +134,12 @@ def window(cfg: dict, when: datetime) -> tuple[str, str | None]:
     rollover = int(cfg['day_rollover_hour_wat'])
     shifted = local - timedelta(hours=rollover)
     hour = shifted.hour + shifted.minute / 60 + shifted.second / 3600 + rollover
-    length = cfg['slot_window_minutes'] / 60
     slots = cfg['weekly_hours_wat'][shifted.weekday()]
-    name = next((name for name, start in zip(('midday', 'evening'), slots)
-                 if start <= hour < start + length), None)
+    # A slot stays open until the next one starts (the evening one until the day rolls over), so
+    # the next check-in catches a post that a late or dropped GitHub run missed, as on MAKOKOGW.
+    ends = (slots[1], rollover + 24)
+    name = next((name for name, start, end in zip(('midday', 'evening'), slots, ends)
+                 if start <= hour < end), None)
     return shifted.date().isoformat(), name
 
 
@@ -160,7 +162,10 @@ def due(metas: list[dict], posted: dict[str, str], cfg: dict, now: datetime) -> 
         return None, f'Owner asked to hold the next reel until {hold}.'
     day_count = 0
     occupied = False
-    for stamp in posted.values():
+    makeup = set(cfg.get('makeup_titles', []))  # owner-requested catch-up posts use no slot
+    for title, stamp in posted.items():
+        if title in makeup:
+            continue
         try:
             then = datetime.fromisoformat(stamp.replace('Z', '+00:00'))
         except ValueError:

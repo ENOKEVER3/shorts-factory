@@ -124,7 +124,7 @@ class BuildReelTests(unittest.TestCase):
 
 class BuildQueueTests(unittest.TestCase):
     """Owner, 2026-12-17: two daily slots from the uploaded Nigeria-time template."""
-    CFG = {k: v for k, v in json.loads(builds.SCHEDULE.read_text()).items() if k != 'hold_until_utc'}
+    CFG = {k: v for k, v in json.loads(builds.SCHEDULE.read_text()).items() if k not in ('hold_until_utc', 'makeup_titles')}
     METAS = [{'slug': 'a', 'title': 'A'}, {'slug': 'b', 'title': 'B'}]
 
     def at(self, hour, minute=0, day=16):
@@ -133,8 +133,7 @@ class BuildQueueTests(unittest.TestCase):
 
     def test_one_reel_per_posting_window_in_queue_order(self):
         self.assertIsNone(builds.due(self.METAS, {}, self.CFG, self.at(11))[0])
-        self.assertEqual(builds.due(self.METAS, {}, self.CFG, self.at(19, 59))[0]['slug'], 'a')  # late catch-up
-        self.assertIsNone(builds.due(self.METAS, {}, self.CFG, self.at(20))[0])
+        self.assertEqual(builds.due(self.METAS, {}, self.CFG, self.at(22, 59))[0]['slug'], 'a')  # late catch-up
         self.assertEqual(builds.due(self.METAS, {}, self.CFG, self.at(17))[0]['slug'], 'a')
         posted = {'A': '2026-12-16T17:20:00Z'}
         self.assertIsNone(builds.due(self.METAS, posted, self.CFG, self.at(17, 30))[0])

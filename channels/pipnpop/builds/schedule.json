@@ -1,7 +1,6 @@
 {
   "timezone": "Africa/Lagos",
   "day_rollover_hour_wat": 6,
-  "slot_window_minutes": 180,
   "weekly_hours_wat": [
     [
       18,
@@ -32,5 +31,7 @@
       22
     ]
   ],
-  "hold_until_utc": "2026-12-17T23:00:00Z"
+  "makeup_titles": [
+    "Why You Can’t Open the Door of a Sinking Car 🚗🌊 #Shorts"
+  ]
 }

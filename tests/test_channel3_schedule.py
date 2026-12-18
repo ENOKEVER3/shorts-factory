@@ -9,7 +9,7 @@ from src.util import load_json
 
 class Channel3TemplateTests(unittest.TestCase):
     RAW = load_json(builds.SCHEDULE)
-    CFG = {k: v for k, v in RAW.items() if k != 'hold_until_utc'}  # the one-off hold has its own test
+    CFG = {k: v for k, v in RAW.items() if k != 'makeup_titles'}
     # Monday 2026-12-14 onward; exact UTC equivalents of the uploaded WAT table.
     EXPECTED = [(17, 23), (17, 22), (17, 23), (17, 22), (18, 24), (16, 22), (15, 21)]
     MONDAY = datetime(2026, 12, 14, tzinfo=timezone.utc)
@@ -21,11 +21,14 @@ class Channel3TemplateTests(unittest.TestCase):
             self.assertEqual(builds.window(self.CFG, start), (base.date().isoformat(), name))
             self.assertEqual(builds.window(self.CFG, start + timedelta(minutes=30)),
                              (base.date().isoformat(), name))
-            self.assertIsNone(builds.window(self.CFG, start - timedelta(seconds=1))[1])
-            # Late GitHub runs may still catch the slot for three hours, never longer.
-            self.assertEqual(builds.window(self.CFG, start + timedelta(hours=2, minutes=59)),
-                             (base.date().isoformat(), name))
-            self.assertIsNone(builds.window(self.CFG, start + timedelta(hours=3))[1])
+        first, second = (base + timedelta(hours=h) for h in self.EXPECTED[day])
+        closes = base + timedelta(days=1, hours=5)  # 06:00 WAT rollover
+        self.assertIsNone(builds.window(self.CFG, first - timedelta(seconds=1))[1])
+        # A late GitHub check still finds its slot open until the next one starts.
+        self.assertEqual(builds.window(self.CFG, second - timedelta(seconds=1))[1], 'midday')
+        self.assertEqual(builds.window(self.CFG, closes - timedelta(seconds=1)),
+                         (base.date().isoformat(), 'evening'))
+        self.assertIsNone(builds.window(self.CFG, closes)[1])
 
     def test_monday_1800_and_next_day_0000_wat(self):
         self.assert_day(0)
@@ -86,16 +89,38 @@ class Channel3TemplateTests(unittest.TestCase):
         self.assertEqual(builds.due(metas, {}, self.CFG, late)[0], metas[0])
         self.assertIsNone(builds.due(metas, {'A': '2026-12-17T18:01:00Z'}, self.CFG, late)[0])
 
-    def test_owner_hold_delays_tonights_reel_until_midnight_wat_then_expires(self):
+    def test_dropped_checks_on_2026_12_17_would_now_be_caught(self):
+        # GitHub ran nothing between 22:45 and 01:12 UTC; the 01:12 check must still post.
         metas = [{'slug': 'c', 'title': 'C'}]
         posted = {'B': '2026-12-17T18:00:30Z'}
-        at = lambda h, m, d=17: datetime(2026, 12, d, h, m, tzinfo=timezone.utc)
-        self.assertEqual(self.RAW.get('hold_until_utc', '2026-12-17T23:00:00Z'), '2026-12-17T23:00:00Z')
+        late = datetime(2026, 12, 18, 1, 12, tzinfo=timezone.utc)
+        self.assertEqual(builds.window(self.CFG, late), ('2026-12-17', 'evening'))
+        self.assertEqual(builds.due(metas, posted, self.CFG, late)[0], metas[0])
+        self.assertIsNone(builds.due(metas, {**posted, 'C': '2026-12-18T01:13:00Z'}, self.CFG,
+                                   late + timedelta(hours=1))[0])
+
+    def test_owner_hold_is_optional_and_expires(self):
+        metas = [{'slug': 'c', 'title': 'C'}]
         cfg = {**self.CFG, 'hold_until_utc': '2026-12-17T23:00:00Z'}
-        for minute in (2, 17, 32, 47):
-            self.assertIsNone(builds.due(metas, posted, cfg, at(22, minute))[0])
-        self.assertEqual(builds.due(metas, posted, cfg, at(23, 12))[0], metas[0])
-        self.assertEqual(builds.due(metas, {}, cfg, at(18, 2, 18))[0], metas[0])  # Friday as normal
+        at = lambda h, m: datetime(2026, 12, 17, h, m, tzinfo=timezone.utc)
+        self.assertIsNone(builds.due(metas, {}, cfg, at(22, 47))[0])
+        self.assertEqual(builds.due(metas, {}, cfg, at(23, 12))[0], metas[0])
+        self.assertNotIn('hold_until_utc', self.RAW)
+
+    def test_owner_requested_catch_up_post_does_not_use_up_fridays_two_slots(self):
+        title = 'Why You Can’t Open the Door of a Sinking Car 🚗🌊 #Shorts'
+        self.assertIn(title, self.RAW['makeup_titles'])
+        metas = [{'slug': 'd', 'title': 'D'}, {'slug': 'e', 'title': 'E'}]
+        posted = {title: '2026-12-18T08:05:00Z'}
+        self.assertEqual(builds.due(metas, posted, self.RAW,
+                                    datetime(2026, 12, 18, 18, 2, tzinfo=timezone.utc))[0], metas[0])
+        posted['D'] = '2026-12-18T18:03:00Z'
+        self.assertEqual(builds.due(metas, posted, self.RAW,
+                                    datetime(2026, 12, 19, 0, 2, tzinfo=timezone.utc))[0], metas[1])
+        # Any other third upload that day still blocks.
+        self.assertIsNone(builds.due(metas, {'X': '2026-12-18T08:05:00Z', 'D': '2026-12-18T18:03:00Z',
+                                             'Y': '2026-12-18T20:00:00Z'}, self.RAW,
+                                     datetime(2026, 12, 19, 0, 2, tzinfo=timezone.utc))[0])
 
     def test_workflow_crons_stay_inside_slots_and_retry_each_one(self):
         text = (builds.ROOT / '.github/workflows/pipnpop-builds.yml').read_text()
@@ -113,25 +138,21 @@ class Channel3TemplateTests(unittest.TestCase):
                     return True
             return False
 
-        fires = {}
-        for minute in range(7 * 24 * 60):
-            when = self.MONDAY + timedelta(minutes=minute)
-            if any(matches(c[0], when.minute) and matches(c[1], when.hour)
-                   and matches(c[4], (when.weekday() + 1) % 7) for c in crons):
-                slot = builds.window(self.CFG, when)
-                self.assertIsNotNone(slot[1], f'{when} fires outside every slot')
-                fires.setdefault(slot, []).append(when)
-                self.assertNotIn(when.minute, (0, 30), 'busy GitHub minutes get dropped')
-        self.assertEqual(len(fires), 14)
+        fires = [self.MONDAY + timedelta(minutes=m) for m in range(8 * 24 * 60)]
+        fires = [w for w in fires if any(matches(c[0], w.minute) and matches(c[1], w.hour)
+                                         and matches(c[4], (w.weekday() + 1) % 7) for c in crons)]
+        self.assertFalse([w for w in fires if w.minute in (0, 30)], 'busy GitHub minutes get dropped')
         for day in range(7):
             base = self.MONDAY + timedelta(days=day)
-            for name, hour in zip(('midday', 'evening'), self.EXPECTED[day]):
-                runs = fires[(base.date().isoformat(), name)]
-                start = base + timedelta(hours=hour)
+            first, second = (base + timedelta(hours=h) for h in self.EXPECTED[day])
+            for start, end in ((first, second), (second, base + timedelta(days=1, hours=5))):
+                runs = [w for w in fires if start <= w < end]
                 self.assertGreaterEqual(sum(r < start + timedelta(hours=1) for r in runs), 4)
-                self.assertGreaterEqual(sum(r >= start + timedelta(hours=1) for r in runs), 4)
                 self.assertLess(min(runs) - start, timedelta(minutes=5))
-
+                hour = start
+                while hour < end:  # a catch-up check in every hour the slot is open
+                    self.assertGreaterEqual(sum(hour <= r < hour + timedelta(hours=1) for r in runs), 2, hour)
+                    hour += timedelta(hours=1)
 
 if __name__ == '__main__':
     unittest.main()
