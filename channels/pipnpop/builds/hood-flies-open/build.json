@@ -1,0 +1,29 @@
+{
+  "slug": "hood-flies-open",
+  "approved": true,
+  "approval": "Owner authorization in Lovable chat, 2026-12-18 23:14 UTC: 'Post by themselves' — the 16 new 3D survival videos join the line and post twice a day without the owner watching first.",
+  "sha256": "1574231aef5966fc3720841be8161f1843fead9aa50c16d01e63da978a2678ed",
+  "made_for_kids": false,
+  "title": "What to Do If Your Hood Flies Open While Driving 🚗 #Shorts",
+  "description": "What to do if your hood flies open while driving? You are not completely blind. This 3D highway scene shows why an unlatched hood lifts like a sail, the gap under it you can still see through, and how to slow down and reach the shoulder.\n\nBackground: NHTSA road safety (nhtsa.gov/road-safety).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#DrivingTips #CarSafety #SurvivalTips #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "what to do if your hood flies open while driving",
+    "hood flies open while driving",
+    "car hood flew up",
+    "what to do if hood opens on highway",
+    "hood latch failure",
+    "cant see while driving",
+    "driving emergency",
+    "driving tips",
+    "car safety tips",
+    "highway driving safety",
+    "survival tips",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "What to do if your hood flies open while driving",
+  "facebook_description": "You are not completely blind.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/hood_flies_open.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code."
+}
