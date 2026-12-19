@@ -361,6 +361,204 @@
         ],
         "_production_seconds": 38.63
       }
+    },
+    {
+      "script_id": "e-010-deepest-hole",
+      "run_id": "50484645022",
+      "created_at": "2026-12-19T12:03:17+00:00",
+      "script": {
+        "id": "e-010-deepest-hole",
+        "kind": "explainer",
+        "title": "Why scientists stopped digging the deepest hole on Earth",
+        "theme": "planet",
+        "sentences": [
+          "In Arctic Russia, a deep scientific borehole reaches more than twelve kilometres below the surface, far deeper than most mines.",
+          "The Kola Superdeep Borehole is still the deepest artificial hole ever drilled.",
+          "Scientists hoped to reach a boundary in the crust where rock types were expected to change.",
+          "Researchers found fractured rock and water deep underground, complicating their picture of the crust rather than revealing a hidden ocean.",
+          "At the bottom, temperatures reached about one hundred and eighty degrees Celsius, much hotter than expected.",
+          "The hot rock behaved almost like plastic, flowing into the hole and jamming the drill.",
+          "After about two decades, the project ended in the early nineteen nineties.",
+          "Deep drilling is an engineering challenge as well as a scientific one, because pressure and temperature punish equipment.",
+          "Twelve kilometres was not even half a percent of the way to Earth's centre."
+        ],
+        "photos": [
+          {
+            "source": "stock",
+            "query": "kola superdeep borehole"
+          },
+          {
+            "source": "stock",
+            "query": "drilling rig arctic"
+          },
+          {
+            "source": "stock",
+            "query": "rock layers geology"
+          },
+          {
+            "source": "stock",
+            "query": "granite rock closeup"
+          },
+          {
+            "source": "stock",
+            "query": "lava rock heat"
+          },
+          {
+            "source": "stock",
+            "query": "drill bit"
+          },
+          {
+            "source": "stock",
+            "query": "abandoned industrial site snow"
+          },
+          {
+            "source": "stock",
+            "query": "abandoned industrial site snow"
+          },
+          {
+            "source": "nasa",
+            "query": "earth interior layers"
+          }
+        ],
+        "visuals": [
+          "Licensed documentary photograph: kola superdeep borehole. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: drilling rig arctic. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: rock layers geology. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: granite rock closeup. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: lava rock heat. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: drill bit. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: abandoned industrial site snow. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: abandoned industrial site snow. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: earth interior layers. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+        ],
+        "tags": [
+          "why scientists stopped digging the deepest hole on earth",
+          "kola superdeep borehole",
+          "deepest hole",
+          "earth crust",
+          "kola superdeep borehole explained"
+        ],
+        "fact_sources": [
+          {
+            "url": "https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-whats-deepest-hole-ever-dug-180954349/",
+            "supports": "Topic background; narration distinguishes estimates, hypotheses and measured facts."
+          }
+        ],
+        "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
+        "narrative_style": "cause_effect_4beat",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "problem",
+            "sentence_indices": [
+              1
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "beat": "payoff",
+            "sentence_indices": [
+              8
+            ]
+          }
+        ],
+        "editorial_batch": "earth-mysteries-50",
+        "duration_target_seconds": 52.5,
+        "duration_target_range_seconds": [
+          50,
+          55
+        ],
+        "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+        "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+        "_sources": [
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "illustrative stock video",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "matching real picture held",
+          "nearest real picture held"
+        ],
+        "_credits": [
+          "Image by KavindaF on Pixabay",
+          "Photo by Gunnar Ridderström on Unsplash",
+          "Photo by Dave Hoefler on Unsplash",
+          "Photo by Volodymyr Leush on Unsplash",
+          "Illustrative stock footage by MrWashingt0n on Pixabay: https://pixabay.com/videos/id-387136/ | https://pixabay.com/service/license-summary/ (illustrative)",
+          "Photo by benjamin lehman on Unsplash",
+          "Photo by URBANISTER on Unsplash"
+        ],
+        "_photo_queries": [
+          {
+            "source": "stock",
+            "query": "kola superdeep borehole"
+          },
+          {
+            "source": "stock",
+            "query": "drilling rig arctic"
+          },
+          {
+            "source": "stock",
+            "query": "rock layers geology"
+          },
+          {
+            "source": "stock",
+            "query": "granite rock closeup"
+          },
+          {
+            "source": "stock",
+            "query": "lava rock heat"
+          },
+          {
+            "source": "stock",
+            "query": "drill bit"
+          },
+          {
+            "source": "stock",
+            "query": "abandoned industrial site snow"
+          },
+          {
+            "source": "stock",
+            "query": "abandoned industrial site snow"
+          },
+          {
+            "source": "nasa",
+            "query": "earth interior layers"
+          }
+        ],
+        "_photo_seconds": 4.21,
+        "_voice": "kokoro",
+        "_narration_seconds": 56.86408163265306,
+        "_duration": 57.66408163265306,
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 80.2
+      }
     }
   ]
 }
