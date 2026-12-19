@@ -352,6 +352,204 @@
         ],
         "_production_seconds": 38.63
       }
+    },
+    {
+      "script_id": "e-016-moon-leaving",
+      "run_id": "50540580686",
+      "created_at": "2026-12-19T21:18:19+00:00",
+      "script": {
+        "id": "e-016-moon-leaving",
+        "kind": "explainer",
+        "title": "Why the Moon is slowly drifting away from Earth",
+        "theme": "space",
+        "sentences": [
+          "Every year, the Moon moves about three point eight centimetres farther from Earth.",
+          "Scientists measure it by firing lasers at mirrors left on the lunar surface by Apollo astronauts.",
+          "The cause is the tides the Moon raises in Earth's oceans.",
+          "Earth spins faster than the Moon orbits, so those tidal bulges are dragged slightly ahead of the Moon.",
+          "Their gravity gives the Moon a tiny forward pull, lifting it into a wider orbit.",
+          "At the same time, Earth's spin slows, making days very gradually longer.",
+          "Hundreds of millions of years ago, the Moon was closer and an Earth day was noticeably shorter.",
+          "The mirrors work because they send incoming laser light back toward its source, allowing a round-trip timing measurement.",
+          "The tides you see at the beach are slowly pushing the Moon away."
+        ],
+        "photos": [
+          {
+            "source": "nasa",
+            "query": "moon full"
+          },
+          {
+            "source": "nasa",
+            "query": "apollo laser retroreflector"
+          },
+          {
+            "source": "stock",
+            "query": "ocean tide beach"
+          },
+          {
+            "source": "nasa",
+            "query": "earth blue marble"
+          },
+          {
+            "source": "nasa",
+            "query": "moon orbit earth"
+          },
+          {
+            "source": "nasa",
+            "query": "earth blue marble"
+          },
+          {
+            "source": "nasa",
+            "query": "moon closeup"
+          },
+          {
+            "source": "nasa",
+            "query": "moon closeup"
+          },
+          {
+            "source": "stock",
+            "query": "waves beach"
+          }
+        ],
+        "visuals": [
+          "Official NASA imagery: moon full. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: apollo laser retroreflector. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: ocean tide beach. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: earth moon from space. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: moon orbit earth. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: sunrise horizon. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: moon closeup. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: moon closeup. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: waves beach. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+        ],
+        "tags": [
+          "why the moon is slowly drifting away from earth",
+          "moon moving away",
+          "moon",
+          "tides",
+          "moon moving away explained"
+        ],
+        "fact_sources": [
+          {
+            "url": "https://science.nasa.gov/moon/",
+            "supports": "Topic background; narration distinguishes estimates, hypotheses and measured facts."
+          }
+        ],
+        "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
+        "narrative_style": "cause_effect_4beat",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "problem",
+            "sentence_indices": [
+              1
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "beat": "payoff",
+            "sentence_indices": [
+              8
+            ]
+          }
+        ],
+        "editorial_batch": "earth-mysteries-50",
+        "duration_target_seconds": 52.5,
+        "duration_target_range_seconds": [
+          50,
+          55
+        ],
+        "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+        "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+        "_sources": [
+          "NASA 3D Earth model (orbit, explanatory time-compressed motion)",
+          "licensed photo (still, animated)",
+          "illustrative stock video",
+          "licensed photo (still, animated)",
+          "nearest real picture held",
+          "NASA 3D Earth model (rotation, explanatory time-compressed motion)",
+          "licensed photo (still, animated)",
+          "matching real picture held",
+          "illustrative stock video"
+        ],
+        "_credits": [
+          "\"n/a\" - NASA (public domain)",
+          "Illustrative stock footage by Kanenori on Pixabay: https://pixabay.com/videos/id-217028/ | https://pixabay.com/service/license-summary/ (illustrative)",
+          "\"Most Amazing High Definition Image of Earth - Blue Marble 2012\" - NASA (public domain)",
+          "\"Artemis II Rollout for Launch\" - NASA (public domain)",
+          "Illustrative stock footage by xBriantcx on Pixabay: https://pixabay.com/videos/id-218958/ | https://pixabay.com/service/license-summary/ (illustrative)",
+          "Earth mesh and geographic texture: NASA 3D Resources (public domain)",
+          "Earth mesh and geographic texture: NASA 3D Resources (public domain)"
+        ],
+        "_photo_queries": [
+          {
+            "source": "nasa",
+            "query": "moon full"
+          },
+          {
+            "source": "nasa",
+            "query": "apollo laser retroreflector"
+          },
+          {
+            "source": "stock",
+            "query": "ocean tide beach"
+          },
+          {
+            "source": "nasa",
+            "query": "earth blue marble"
+          },
+          {
+            "source": "nasa",
+            "query": "moon orbit earth"
+          },
+          {
+            "source": "nasa",
+            "query": "earth blue marble"
+          },
+          {
+            "source": "nasa",
+            "query": "moon closeup"
+          },
+          {
+            "source": "nasa",
+            "query": "moon closeup"
+          },
+          {
+            "source": "stock",
+            "query": "waves beach"
+          }
+        ],
+        "_photo_seconds": 1.92,
+        "_voice": "kokoro",
+        "_narration_seconds": 48.928072562358274,
+        "_duration": 49.72807256235827,
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 76.79
+      }
     }
   ]
 }
