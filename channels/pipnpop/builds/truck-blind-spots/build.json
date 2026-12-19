@@ -1,0 +1,30 @@
+{
+  "slug": "truck-blind-spots",
+  "approved": true,
+  "approval": "Owner authorization in Lovable chat, 2026-12-18 23:14 UTC: 'Post by themselves' - the new 3D survival videos join the line and go out twice a day from Saturday without the owner watching them first.",
+  "sha256": "90cc22a49cbbd0e104a9a9bc005ff2890b9c97a7ec3dfa5406d928a71ab73183",
+  "made_for_kids": false,
+  "title": "Why You Should Never Linger Beside a Big Truck 🚛 #Shorts",
+  "description": "Why you should never linger beside a big truck? If you cannot see the driver's face in the mirror, the driver cannot see you. This 3D view from above draws a big truck's four blind spots on the road and shows the safe way to pass.\n\nBackground: US FMCSA, driving safely around large trucks or buses (fmcsa.dot.gov/ourroads).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#DrivingTips #TruckBlindSpots #SurvivalTips #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "why you should never linger beside a big truck",
+    "truck blind spots",
+    "semi truck no zone",
+    "driving next to a semi truck",
+    "how to pass a truck safely",
+    "truck wide turn",
+    "big rig blind spot",
+    "highway driving safety",
+    "driving tips",
+    "car safety tips",
+    "sharing the road with trucks",
+    "survival tips",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "Why you should never linger beside a big truck",
+  "facebook_description": "If you cannot see the driver's face in the mirror, the driver cannot see you.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/truck_blind_spots.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code."
+}

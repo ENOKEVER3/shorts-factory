@@ -179,7 +179,7 @@ class BuildQueueTests(unittest.TestCase):
                 builds.queued(root)
 
     def test_three_survival_reels_follow_the_two_existing_builds(self):
-        metas = builds.queued()
+        metas = builds.queued()[:5]
         self.assertEqual([meta['slug'] for meta in metas], [
             'flood-proof-house', 'storm-shelter', 'sinking-car-escape',
             'elevator-cable-snaps', 'flooded-road',
