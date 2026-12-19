@@ -1,1 +1,23 @@
-["flood-proof-house", "storm-shelter", "sinking-car-escape", "elevator-cable-snaps", "flooded-road"]
+[
+  "flood-proof-house",
+  "storm-shelter",
+  "sinking-car-escape",
+  "elevator-cable-snaps",
+  "flooded-road",
+  "brakes-fail-downhill",
+  "hydroplaning",
+  "stalled-on-train-tracks",
+  "stuck-elevator",
+  "sleeping-in-running-car",
+  "tire-blowout",
+  "hood-flies-open",
+  "truck-blind-spots",
+  "escalator-trap",
+  "subway-tracks",
+  "stranded-snow-car",
+  "pedestrian-at-night",
+  "ev-battery-fire",
+  "burning-car-hood",
+  "dutch-reach",
+  "wrong-way-driver"
+]

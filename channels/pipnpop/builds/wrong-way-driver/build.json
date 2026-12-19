@@ -1,0 +1,29 @@
+{
+  "slug": "wrong-way-driver",
+  "approved": true,
+  "approval": "Owner authorization in Lovable chat, 2026-12-18 23:14 UTC: 'Post by themselves' — the 16 new 3D survival videos join the line and post twice a day without the owner watching first.",
+  "sha256": "0e924146d2ed515dc922b7e12eec515293e2fe86fcbf46fd352caa9aacdac121",
+  "made_for_kids": false,
+  "title": "What to Do If a Wrong-Way Driver Is Coming at You 🚗 #Shorts",
+  "description": "What to do if a wrong-way driver is coming at you? Swerving left toward the median is often exactly where the other car is. This 3D night highway shows which lane a wrong-way driver usually takes and why moving right is your best chance.\n\nBackground: US NTSB special investigation report on wrong-way driving (ntsb.gov).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#DrivingTips #HighwaySafety #SurvivalTips #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "what to do if a wrong-way driver is coming at you",
+    "wrong way driver what to do",
+    "wrong way driver on highway",
+    "how to avoid a head on collision",
+    "wrong way crash",
+    "which lane is safest at night",
+    "highway driving safety",
+    "driving emergency",
+    "driving tips",
+    "car safety tips",
+    "survival tips",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "What to do if a wrong-way driver is coming at you",
+  "facebook_description": "Swerving left toward the median is often exactly where the other car is.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/wrong_way.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code."
+}
