@@ -1,0 +1,29 @@
+{
+  "slug": "ev-battery-fire",
+  "approved": true,
+  "approval": "Owner authorization in Lovable chat, 2026-12-18 23:14 UTC: 'Post by themselves' — the 16 new 3D survival videos join the line and post twice a day without the owner watching first.",
+  "sha256": "f84868130095f2e9ef254e4e331d93f848da1014f92a517f998c6a2a15f666d3",
+  "made_for_kids": false,
+  "title": "Why Electric Car Battery Fires Are So Hard to Put Out 🔋 #Shorts",
+  "description": "Why electric car battery fires are so hard to put out? The fire makes its own heat deep inside a sealed pack. This 3D cutaway lifts an electric car off its battery to show thermal runaway spreading from cell to cell, and what to do if you see the warning signs.\n\nBackground: US NTSB safety report on electric vehicle battery fires (ntsb.gov).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#ElectricCars #BatteryFire #SurvivalTips #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "why electric car battery fires are so hard to put out",
+    "electric car battery fire",
+    "why ev fires are hard to put out",
+    "thermal runaway",
+    "lithium ion battery fire",
+    "ev fire what to do",
+    "electric vehicle fire safety",
+    "ev battery fire explained",
+    "car fire what to do",
+    "car safety tips",
+    "survival tips",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "Why electric car battery fires are so hard to put out",
+  "facebook_description": "The fire makes its own heat deep inside a sealed pack.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/ev_battery.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code."
+}

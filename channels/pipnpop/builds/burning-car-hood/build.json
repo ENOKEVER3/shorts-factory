@@ -1,0 +1,29 @@
+{
+  "slug": "burning-car-hood",
+  "approved": true,
+  "approval": "Owner authorization in Lovable chat, 2026-12-18 23:14 UTC: 'Post by themselves' — the 16 new 3D survival videos join the line and post twice a day without the owner watching first.",
+  "sha256": "38b6281040842635c8fdba8826a3599727269abd411f17b01809023abed17889",
+  "made_for_kids": false,
+  "title": "Why You Should Never Open the Hood of a Burning Car 🔥 #Shorts",
+  "description": "Why you should never open the hood of a burning car? Lifting the hood hands a starved fire a rush of fresh oxygen. This 3D scene shows what happens next, how to tell steam from smoke, and why you get everyone out and leave the hood shut.\n\nBackground: US Fire Administration vehicle fire safety (usfa.fema.gov/prevention/vehicle-fires).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#CarSafety #CarFire #SurvivalTips #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "why you should never open the hood of a burning car",
+    "car fire what to do",
+    "never open hood car fire",
+    "engine fire what to do",
+    "car smoking under hood",
+    "car on fire",
+    "car overheating or fire",
+    "vehicle fire safety",
+    "driving emergency",
+    "car safety tips",
+    "survival tips",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "Why you should never open the hood of a burning car",
+  "facebook_description": "Lifting the hood hands a starved fire a rush of fresh oxygen.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/burning_hood.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code."
+}
