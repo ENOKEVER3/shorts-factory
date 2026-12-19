@@ -1,0 +1,29 @@
+{
+  "slug": "subway-tracks",
+  "approved": true,
+  "approval": "Owner authorization in Lovable chat, 2026-12-18 23:14 UTC: 'Post by themselves' — the 16 new 3D survival videos join the line and post twice a day without the owner watching first.",
+  "sha256": "42fa5a5ed7b41c516cce78064a080878d9d474d9b37afe59ef7e61a77b24064d",
+  "made_for_kids": false,
+  "title": "What to Do If You Fall Onto Subway Tracks 🚇 #Shorts",
+  "description": "What to do if you fall onto subway tracks? The train is not the only danger down there. This 3D cutaway of a platform shows the powered third rail, where to walk if no train is coming, and what to do if one is. Layouts differ between systems.\n\nBackground: Third rail (en.wikipedia.org/wiki/Third_rail).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#SubwaySafety #SurvivalTips #HowItWorks #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "what to do if you fall onto subway tracks",
+    "fall on subway tracks what to do",
+    "subway third rail",
+    "how to survive falling on subway tracks",
+    "subway safety",
+    "train platform safety",
+    "dropped phone on subway tracks",
+    "third rail danger",
+    "survival tips",
+    "safety tips for everyday life",
+    "subway emergency",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "What to do if you fall onto subway tracks",
+  "facebook_description": "The train is not the only danger down there.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/subway_tracks.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code."
+}

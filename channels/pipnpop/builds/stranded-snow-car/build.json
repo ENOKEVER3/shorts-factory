@@ -1,0 +1,29 @@
+{
+  "slug": "stranded-snow-car",
+  "approved": true,
+  "approval": "Owner authorization in Lovable chat, 2026-12-18 23:14 UTC: 'Post by themselves' — the 16 new 3D survival videos join the line and post twice a day without the owner watching first.",
+  "sha256": "c060b57e57b1fee7f88b45d2bc00b563169a9b8fb4dfc5a8416c26f5346de8bb",
+  "made_for_kids": false,
+  "title": "How to Survive Being Stranded in a Snowstorm ❄️🚗 #Shorts",
+  "description": "How to survive being stranded in your car in a snowstorm? Walking for help and running the heater non-stop are the two ideas that go wrong. This 3D blizzard scene shows why the car is your shelter, how snow blocks the exhaust, and the ten-minute rule.\n\nBackground: US National Weather Service winter safety (weather.gov/safety/winter-during).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#WinterSurvival #SnowStorm #SurvivalTips #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "how to survive being stranded in your car in a snowstorm",
+    "stranded in car in snow",
+    "how to survive a blizzard in your car",
+    "stuck in snowstorm car",
+    "winter storm survival",
+    "carbon monoxide snow tailpipe",
+    "winter driving safety",
+    "winter car emergency kit",
+    "survival tips",
+    "car safety tips",
+    "snowstorm survival tips",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "How to survive being stranded in your car in a snowstorm",
+  "facebook_description": "Walking for help and running the heater non-stop are the two ideas that go wrong.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/snow_car.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code."
+}

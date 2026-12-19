@@ -1,0 +1,29 @@
+{
+  "slug": "escalator-trap",
+  "approved": true,
+  "approval": "Owner authorization in Lovable chat, 2026-12-18 23:14 UTC: 'Post by themselves' — the 16 new 3D survival videos join the line and post twice a day without the owner watching first.",
+  "sha256": "0e184187ccc50ac1d4bda64439a65690a32442ab778f6ecbbeaafb2ca4fe8b23",
+  "made_for_kids": false,
+  "title": "How an Escalator Can Trap a Shoe 👟 #Shorts",
+  "description": "How an escalator can trap a shoe? The steps move but the side walls do not. This 3D cutaway of an escalator shows the narrow gap that drags soft shoes in, the comb plate at the top, and where the red emergency stop button is.\n\nBackground: Escalator safety (en.wikipedia.org/wiki/Escalator).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#EscalatorSafety #SurvivalTips #HowItWorks #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "how an escalator can trap a shoe",
+    "escalator safety",
+    "escalator accident",
+    "shoe stuck in escalator",
+    "escalator emergency stop button",
+    "escalator safety for kids",
+    "how escalators trap shoes",
+    "soft shoes escalator",
+    "safety tips for everyday life",
+    "survival tips",
+    "escalator danger",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "How an escalator can trap a shoe",
+  "facebook_description": "The steps move but the side walls do not.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/escalator.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code."
+}
