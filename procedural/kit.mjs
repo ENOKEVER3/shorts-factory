@@ -207,7 +207,7 @@ export function createKit({seed = 7, fov = 38, sky = ['#5b8fc4', '#a9c9de', '#e9
   }
   function start(frame) {
     window.renderFrame = (s, fixedCamera = false) => { place(s); frame(s, fixedCamera); renderer.render(scene, camera); };
-    window.stageCount = C.length; window.renderFrame(0); window.sceneReady = true;
+    window.stageCount = C.length; window.stageCues = C; window.renderFrame(0); window.sceneReady = true;
   }
   return {THREE, scene, camera, renderer, rnd, tex, mats, M, canvasTex, at, add, mesh, box, cyl, lamp, foliage, forest, rocks,
     smooth, back, clamp, cue, span, prog, light, rain, start, sun, end: () => cue(C.length - 1)};

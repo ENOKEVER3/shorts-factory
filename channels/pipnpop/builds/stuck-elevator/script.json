@@ -1,0 +1,38 @@
+{
+  "slug": "stuck-elevator",
+  "scene": "stuck_elevator.mjs",
+  "story": "sv-007-stuck-elevator",
+  "made_for_kids": false,
+  "title": "Why You Should Never Climb Out of a Stuck Elevator 🛗 #Shorts",
+  "description": "Why you should never climb out of a stuck elevator? The dangerous part of a stuck elevator is the exit you make yourself. This 3D cutaway shows the car stopped between floors, the open shaft under the gap, and why waiting inside is the safe choice.\n\nBackground: Elevator (en.wikipedia.org/wiki/Elevator).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#ElevatorSafety #SurvivalTips #HowItWorks #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "why you should never climb out of a stuck elevator",
+    "stuck in an elevator what to do",
+    "trapped in elevator",
+    "elevator stuck between floors",
+    "elevator emergency button",
+    "elevator safety",
+    "how to survive a stuck elevator",
+    "elevator rescue",
+    "survival tips",
+    "safety tips for everyday life",
+    "what not to do in a stuck elevator",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "Why you should never climb out of a stuck elevator",
+  "facebook_description": "The dangerous part of a stuck elevator is the exit you make yourself.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/stuck_elevator.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code.",
+  "lines": [
+    "The elevator stops between floors, the doors open a crack, and the hallway floor is right there at chest height.",
+    "Climbing out feels like the obvious move, and it is how people are killed in stuck elevators.",
+    "The car can start moving again without warning while you are halfway through the gap.",
+    "Below that gap is the open shaft, and a slip sends you under the car instead of onto the landing.",
+    "Staying inside is far safer: elevator cars are not airtight, so you will not run out of air.",
+    "Press the alarm or call button, use the emergency phone or your own, and say which floor you are near.",
+    "Then sit down away from the doors and wait for technicians, who secure the car before they open it.",
+    "A stuck elevator is uncomfortable, but the only dangerous part is the exit you make yourself."
+  ]
+}

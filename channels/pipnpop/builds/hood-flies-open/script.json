@@ -1,0 +1,38 @@
+{
+  "slug": "hood-flies-open",
+  "scene": "hood_flies_open.mjs",
+  "story": "sv-010-hood-flies-open",
+  "made_for_kids": false,
+  "title": "What to Do If Your Hood Flies Open While Driving 🚗 #Shorts",
+  "description": "What to do if your hood flies open while driving? You are not completely blind. This 3D highway scene shows why an unlatched hood lifts like a sail, the gap under it you can still see through, and how to slow down and reach the shoulder.\n\nBackground: NHTSA road safety (nhtsa.gov/road-safety).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#DrivingTips #CarSafety #SurvivalTips #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "what to do if your hood flies open while driving",
+    "hood flies open while driving",
+    "car hood flew up",
+    "what to do if hood opens on highway",
+    "hood latch failure",
+    "cant see while driving",
+    "driving emergency",
+    "driving tips",
+    "car safety tips",
+    "highway driving safety",
+    "survival tips",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "What to do if your hood flies open while driving",
+  "facebook_description": "You are not completely blind.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/hood_flies_open.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code.",
+  "lines": [
+    "At highway speed the hood of your car snaps upward and slams against the windshield, and the road ahead disappears.",
+    "Panic braking is the natural reaction, and it invites the traffic behind to hit you.",
+    "It usually happens because the hood was not fully latched, and rushing air lifts it like a sail.",
+    "You are not completely blind: there is normally a gap between the dashboard and the bottom edge of the raised hood.",
+    "Lean down and look through that gap, or lean toward the side window and use the lane lines to stay straight.",
+    "Switch on your hazard lights, ease off the accelerator, and slow down smoothly instead of suddenly.",
+    "Check your mirrors, move to the shoulder, and stop well away from traffic.",
+    "After any work under the hood, press it shut and tug it upward, because a half-closed latch is how this starts."
+  ]
+}

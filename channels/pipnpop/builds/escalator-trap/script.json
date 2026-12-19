@@ -1,0 +1,38 @@
+{
+  "slug": "escalator-trap",
+  "scene": "escalator.mjs",
+  "story": "sv-012-escalator-trap",
+  "made_for_kids": false,
+  "title": "How an Escalator Can Trap a Shoe 👟 #Shorts",
+  "description": "How an escalator can trap a shoe? The steps move but the side walls do not. This 3D cutaway of an escalator shows the narrow gap that drags soft shoes in, the comb plate at the top, and where the red emergency stop button is.\n\nBackground: Escalator safety (en.wikipedia.org/wiki/Escalator).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#EscalatorSafety #SurvivalTips #HowItWorks #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "how an escalator can trap a shoe",
+    "escalator safety",
+    "escalator accident",
+    "shoe stuck in escalator",
+    "escalator emergency stop button",
+    "escalator safety for kids",
+    "how escalators trap shoes",
+    "soft shoes escalator",
+    "safety tips for everyday life",
+    "survival tips",
+    "escalator danger",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "How an escalator can trap a shoe",
+  "facebook_description": "The steps move but the side walls do not.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/escalator.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code.",
+  "lines": [
+    "An escalator looks harmless, yet thousands of people are hurt on them every year.",
+    "Most riders stand at the edge and let soft shoes, loose laces or long hems brush the side panel.",
+    "The steps are moving but the side walls are not, so anything soft pressed into that narrow gap can be dragged in.",
+    "The same thing can happen at the top and bottom, where the steps slide under a metal comb plate.",
+    "Soft foam shoes on small children are a common culprit, because the material grips and folds into the gap.",
+    "So stand in the middle of the step, face forward, hold the handrail, and step clearly over the comb at the end.",
+    "Tie loose laces, hold children by the hand, and never let them sit on the steps.",
+    "If something does get caught, press the red emergency stop button found at the top and bottom of the escalator."
+  ]
+}

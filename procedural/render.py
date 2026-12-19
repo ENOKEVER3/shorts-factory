@@ -48,6 +48,7 @@ async def render(output: Path, cfg: dict, preview_dir: Path | None = None, scene
             async with async_playwright() as p:
                 browser=await p.chromium.launch(headless=True, args=['--use-angle=swiftshader', '--enable-unsafe-swiftshader'])
                 page=await browser.new_page(viewport={'width':cfg['width'],'height':cfg['height']})
+                page.set_default_timeout(180000)  # software rendering can be slow when several reels render at once
                 page.on('pageerror', lambda e: errors.append(str(e)))
                 await page.goto(f'http://127.0.0.1:{server.server_port}/')
                 await page.set_content('<html><body><script>window.CUES='+json.dumps(cues or [])+'</script>'

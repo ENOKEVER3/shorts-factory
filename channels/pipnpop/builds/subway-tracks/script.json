@@ -1,0 +1,38 @@
+{
+  "slug": "subway-tracks",
+  "scene": "subway_tracks.mjs",
+  "story": "sv-013-subway-tracks",
+  "made_for_kids": false,
+  "title": "What to Do If You Fall Onto Subway Tracks 🚇 #Shorts",
+  "description": "What to do if you fall onto subway tracks? The train is not the only danger down there. This 3D cutaway of a platform shows the powered third rail, where to walk if no train is coming, and what to do if one is. Layouts differ between systems.\n\nBackground: Third rail (en.wikipedia.org/wiki/Third_rail).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#SubwaySafety #SurvivalTips #HowItWorks #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "what to do if you fall onto subway tracks",
+    "fall on subway tracks what to do",
+    "subway third rail",
+    "how to survive falling on subway tracks",
+    "subway safety",
+    "train platform safety",
+    "dropped phone on subway tracks",
+    "third rail danger",
+    "survival tips",
+    "safety tips for everyday life",
+    "subway emergency",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "What to do if you fall onto subway tracks",
+  "facebook_description": "The train is not the only danger down there.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/subway_tracks.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code.",
+  "lines": [
+    "If you ever fall onto subway tracks, the train is not the only thing down there that can kill you.",
+    "People scramble for the platform edge, which can be chest high and hard to climb in a panic.",
+    "Beside the running rails, many systems have a third rail carrying around six hundred volts or more.",
+    "Touching it can be fatal, so the first rule is to stay off anything that looks like an extra rail.",
+    "If no train is coming, walk carefully to the end of the platform, where there are usually steps or a ladder.",
+    "If a train is coming, move away from it along the track and shout, so people on the platform can signal the driver.",
+    "Some stations have a refuge space under the platform edge, but many do not, so never count on it.",
+    "And if you only dropped something, leave it and tell staff."
+  ]
+}

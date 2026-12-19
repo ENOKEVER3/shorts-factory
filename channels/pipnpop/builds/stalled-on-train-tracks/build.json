@@ -1,0 +1,29 @@
+{
+  "slug": "stalled-on-train-tracks",
+  "approved": true,
+  "approval": "Owner authorization in Lovable chat, 2026-12-18 23:14 UTC: 'Post by themselves' - the new 3D survival videos join the line and go out twice a day from Saturday without the owner watching them first.",
+  "sha256": "d7fb55ad00c5d113dbad4b0ecdb94a559d193233cf63d00d58d7943eff6e3e5e",
+  "made_for_kids": false,
+  "title": "Car Stuck on Train Tracks? Run TOWARD the Train 🚂 #Shorts",
+  "description": "Why you should run toward the train if your car stalls on the tracks? It sounds backwards, but the wreckage flies the way the train is going. This 3D level crossing shows where the debris lands, the safe angle to run, and what the blue emergency sign is for.\n\nBackground: Operation Lifesaver rail safety education (oli.org).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#RailroadSafety #TrainSafety #SurvivalTips #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "why you should run toward the train if your car stalls on the tracks",
+    "car stuck on train tracks what to do",
+    "car stalled on railroad tracks",
+    "railroad crossing safety",
+    "train crossing emergency",
+    "blue emergency sign railroad",
+    "train safety",
+    "driving emergency",
+    "car safety tips",
+    "survival tips",
+    "why run toward the train",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "Why you should run toward the train if your car stalls on the tracks",
+  "facebook_description": "It sounds backwards, but the wreckage flies the way the train is going.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/train_crossing.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code."
+}

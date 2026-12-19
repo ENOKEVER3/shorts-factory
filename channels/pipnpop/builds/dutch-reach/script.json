@@ -1,0 +1,40 @@
+{
+  "slug": "dutch-reach",
+  "scene": "dutch_reach.mjs",
+  "story": "sv-019-dutch-reach",
+  "made_for_kids": false,
+  "title": "Why You Should Open Your Car Door With the Wrong Hand 🚲 #Shorts",
+  "description": "Why you should open your car door with the wrong hand? It is called the Dutch Reach. This 3D street scene shows how an opening door catches a passing cyclist, and how reaching with your far hand makes you look back first.\n\nBackground: Dutch Reach Project (dutchreach.org).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#RoadSafety #DutchReach #CyclingSafety #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "why you should open your car door with the wrong hand",
+    "dutch reach",
+    "how to open a car door safely",
+    "dooring cyclist",
+    "car door bike accident",
+    "far hand reach",
+    "cyclist safety",
+    "car door safety",
+    "driving tips",
+    "road safety",
+    "car safety tips",
+    "survival tips",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "Why you should open your car door with the wrong hand",
+  "facebook_description": "It is called the Dutch Reach.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/dutch_reach.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code.",
+  "lines": [
+    "One small habit when you open a car door can save a cyclist's life.",
+    "Most drivers park, glance ahead and push the door open with the hand nearest to it.",
+    "A cyclist passing at fifteen miles an hour then finds a metal door in front of them with no room to stop.",
+    "These crashes are called doorings, and they can throw a rider into the door or out into moving traffic.",
+    "The fix comes from the Netherlands and is known as the Dutch Reach.",
+    "Reach across your body and open the door with your far hand, the right hand if you sit on the left.",
+    "That reach turns your shoulders and head, so you naturally check the mirror and look back before the door moves.",
+    "It also keeps the door from swinging wide all at once.",
+    "It costs nothing, takes a second, and makes looking back automatic."
+  ]
+}

@@ -114,3 +114,18 @@ at each scheduled upload. The photo survival workflow stays disabled.
 The guide's source ZIP contains code and manifests, not the large rendered video
 parts. Approved video parts are committed in the production GitHub repository;
 scheduled jobs check out that repository and verify the assembled file hashes.
+
+## Week of 2026-12-19: sixteen road and transit stories
+
+Owner request, 2026-12-18: have every channel ready for Saturday to next Saturday.
+Channel 3 needed sixteen more reels (two a day for eight days). They are banked
+survival stories `sv-002` to `sv-020` (the ones not already made), each with its own
+scene in `procedural/` built from the shared pieces in `procedural/props.mjs` (road,
+hillside, truck, train, rails, flames, smoke, cyclist, labels). A few narration lines
+were shortened so every reel stays under 58 seconds.
+
+The owner answered "Post by themselves" for this batch, so each reel's `build.json`
+records that approval against the exact rendered file and the reels follow the first
+five in `queue.json`. `python3 procedural/preview.py 0.85 <scene>.mjs` makes a quick
+contact sheet of a scene before a full render. After Saturday 2026-12-26 the queue is
+empty again until more reels are made; 41 banked stories still have no 3D scene.

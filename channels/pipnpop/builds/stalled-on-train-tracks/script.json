@@ -1,0 +1,38 @@
+{
+  "slug": "stalled-on-train-tracks",
+  "scene": "train_crossing.mjs",
+  "story": "sv-004-stalled-on-train-tracks",
+  "made_for_kids": false,
+  "title": "Car Stuck on Train Tracks? Run TOWARD the Train 🚂 #Shorts",
+  "description": "Why you should run toward the train if your car stalls on the tracks? It sounds backwards, but the wreckage flies the way the train is going. This 3D level crossing shows where the debris lands, the safe angle to run, and what the blue emergency sign is for.\n\nBackground: Operation Lifesaver rail safety education (oli.org).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#RailroadSafety #TrainSafety #SurvivalTips #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "why you should run toward the train if your car stalls on the tracks",
+    "car stuck on train tracks what to do",
+    "car stalled on railroad tracks",
+    "railroad crossing safety",
+    "train crossing emergency",
+    "blue emergency sign railroad",
+    "train safety",
+    "driving emergency",
+    "car safety tips",
+    "survival tips",
+    "why run toward the train",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "Why you should run toward the train if your car stalls on the tracks",
+  "facebook_description": "It sounds backwards, but the wreckage flies the way the train is going.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/train_crossing.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code.",
+  "lines": [
+    "If your car stalls on a railway crossing, the safest direction to run is toward the oncoming train.",
+    "It sounds backwards, and most people sprint straight down the track, away from it.",
+    "But a freight train at fifty-five miles an hour can need a mile or more to stop, so it is going to hit the car.",
+    "The impact throws metal and glass forward, in the same direction the train is travelling.",
+    "So get everyone out at once, and move away from the rails at an angle, toward the direction the train is coming from.",
+    "That path takes you clear of the track and behind the point where the wreckage will fly.",
+    "If no train is in sight, find the blue emergency sign at the crossing and call its number.",
+    "A car can be replaced, and the debris always travels with the train."
+  ]
+}

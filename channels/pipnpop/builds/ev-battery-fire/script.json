@@ -1,0 +1,38 @@
+{
+  "slug": "ev-battery-fire",
+  "scene": "ev_battery.mjs",
+  "story": "sv-017-electric-car-battery-fire",
+  "made_for_kids": false,
+  "title": "Why Electric Car Battery Fires Are So Hard to Put Out 🔋 #Shorts",
+  "description": "Why electric car battery fires are so hard to put out? The fire makes its own heat deep inside a sealed pack. This 3D cutaway lifts an electric car off its battery to show thermal runaway spreading from cell to cell, and what to do if you see the warning signs.\n\nBackground: US NTSB safety report on electric vehicle battery fires (ntsb.gov).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#ElectricCars #BatteryFire #SurvivalTips #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "why electric car battery fires are so hard to put out",
+    "electric car battery fire",
+    "why ev fires are hard to put out",
+    "thermal runaway",
+    "lithium ion battery fire",
+    "ev fire what to do",
+    "electric vehicle fire safety",
+    "ev battery fire explained",
+    "car fire what to do",
+    "car safety tips",
+    "survival tips",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "Why electric car battery fires are so hard to put out",
+  "facebook_description": "The fire makes its own heat deep inside a sealed pack.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/ev_battery.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code.",
+  "lines": [
+    "When an electric car battery catches fire, a normal extinguisher barely slows it down.",
+    "People treat it like any car fire and try to fight it or grab their belongings.",
+    "Inside the pack are thousands of cells, and when one is damaged or overheats it can enter thermal runaway.",
+    "The cell heats itself, vents flammable gas and pushes its neighbours over the edge, one after another.",
+    "Because the reaction makes its own heat deep inside a sealed pack, smothering the flames outside does not stop it.",
+    "Fire crews may need thousands of gallons of water to cool it, and a pack can reignite hours or even days later.",
+    "These fires are uncommon, but popping, hissing or smoke from under the car are the warning signs.",
+    "If you notice them, pull over, get everyone out, move at least a hundred feet away and call the fire service."
+  ]
+}

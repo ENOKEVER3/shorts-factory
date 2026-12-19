@@ -1,0 +1,39 @@
+{
+  "slug": "truck-blind-spots",
+  "scene": "truck_blind_spots.mjs",
+  "story": "sv-011-truck-blind-spots",
+  "made_for_kids": false,
+  "title": "Why You Should Never Linger Beside a Big Truck 🚛 #Shorts",
+  "description": "Why you should never linger beside a big truck? If you cannot see the driver's face in the mirror, the driver cannot see you. This 3D view from above draws a big truck's four blind spots on the road and shows the safe way to pass.\n\nBackground: US FMCSA, driving safely around large trucks or buses (fmcsa.dot.gov/ourroads).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#DrivingTips #TruckBlindSpots #SurvivalTips #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "why you should never linger beside a big truck",
+    "truck blind spots",
+    "semi truck no zone",
+    "driving next to a semi truck",
+    "how to pass a truck safely",
+    "truck wide turn",
+    "big rig blind spot",
+    "highway driving safety",
+    "driving tips",
+    "car safety tips",
+    "sharing the road with trucks",
+    "survival tips",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "Why you should never linger beside a big truck",
+  "facebook_description": "If you cannot see the driver's face in the mirror, the driver cannot see you.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/truck_blind_spots.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code.",
+  "lines": [
+    "If you cannot see a truck driver's face in the mirror, that driver cannot see you at all.",
+    "Many people cruise beside a big rig or tuck in close behind it, assuming the high cab sees everything.",
+    "A large truck has blind spots on all four sides, reaching about twenty feet in front and thirty feet behind.",
+    "The left blind spot covers one lane, and the right one stretches across two.",
+    "A loaded truck at highway speed can also need nearly the length of two football fields to stop.",
+    "So pass on the left, pass promptly, and do not pull back in until you can see the whole truck in your rear-view mirror.",
+    "Never squeeze past on the right of a truck that is signalling a turn, because it swings wide first.",
+    "Around a truck, the safest place is wherever the driver can actually see you."
+  ]
+}

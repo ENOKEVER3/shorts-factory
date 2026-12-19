@@ -1,0 +1,39 @@
+{
+  "slug": "tire-blowout",
+  "scene": "tire_blowout.mjs",
+  "story": "sv-009-tire-blowout",
+  "made_for_kids": false,
+  "title": "Why You Should Not Brake During a Tire Blowout 🛞 #Shorts",
+  "description": "Why you should not brake during a tire blowout? Stamping on the brake is the move that causes spins and rollovers. This 3D highway scene shows how a burst tyre drags one corner, why braking makes the pull stronger, and how to bring the car to the shoulder.\n\nBackground: NHTSA tire safety (nhtsa.gov/equipment/tires).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#DrivingTips #TireBlowout #SurvivalTips #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "why you should not brake during a tire blowout",
+    "tire blowout what to do",
+    "how to survive a tire blowout",
+    "tire blowout on highway",
+    "blown tire while driving",
+    "tire pressure check",
+    "highway driving safety",
+    "driving emergency",
+    "driving tips",
+    "car safety tips",
+    "what not to do in a tire blowout",
+    "survival tips",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "Why you should not brake during a tire blowout",
+  "facebook_description": "Stamping on the brake is the move that causes spins and rollovers.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/tire_blowout.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code.",
+  "lines": [
+    "A tire bursts at seventy miles an hour with a bang, and the car lurches hard to one side.",
+    "Every instinct says to stamp on the brake, and that is the move that causes spins and rollovers.",
+    "A blown tire drags like an anchor on one corner, so the car pulls toward it.",
+    "Hard braking throws weight forward and makes that uneven drag far stronger, while a sharp steering correction can tip a tall vehicle.",
+    "Instead, grip the wheel firmly with both hands and keep the car pointing straight down your lane.",
+    "Hold the accelerator steady for a moment, then ease off gradually and let the flat tire slow you down.",
+    "Only at low speed should you brake gently, signal and roll onto the shoulder.",
+    "Most blowouts begin with low pressure, so a monthly tire check prevents the bang in the first place."
+  ]
+}

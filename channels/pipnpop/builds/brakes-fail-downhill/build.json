@@ -1,0 +1,30 @@
+{
+  "slug": "brakes-fail-downhill",
+  "approved": true,
+  "approval": "Owner authorization in Lovable chat, 2026-12-18 23:14 UTC: 'Post by themselves' - the new 3D survival videos join the line and go out twice a day from Saturday without the owner watching them first.",
+  "sha256": "c5ebfe04f8d680d9eda2751b17d19f366c0fcc258ec8a509c5c7627da919cdf3",
+  "made_for_kids": false,
+  "title": "What to Do If Your Brakes Fail Going Downhill 🚗 #Shorts",
+  "description": "What to do if your brakes fail going downhill? Stamping harder or yanking the handbrake can spin the car. This 3D cutaway of a long downhill road shows why brakes fade, the three moves that still slow you down, and what an escape lane is for.\n\nBackground: Brake fade (en.wikipedia.org/wiki/Brake_fade).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#DrivingTips #BrakeFailure #SurvivalTips #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "what to do if your brakes fail going downhill",
+    "brake failure what to do",
+    "what to do if brakes fail",
+    "brakes fail downhill",
+    "how to stop a car with no brakes",
+    "runaway truck ramp",
+    "engine braking",
+    "driving emergency",
+    "driving tips",
+    "car safety tips",
+    "mountain driving safety",
+    "survival tips",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "What to do if your brakes fail going downhill",
+  "facebook_description": "Stamping harder or yanking the handbrake can spin the car.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/brakes_fail.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code."
+}

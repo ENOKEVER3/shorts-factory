@@ -1,0 +1,38 @@
+{
+  "slug": "burning-car-hood",
+  "scene": "burning_hood.mjs",
+  "story": "sv-018-burning-car-hood",
+  "made_for_kids": false,
+  "title": "Why You Should Never Open the Hood of a Burning Car 🔥 #Shorts",
+  "description": "Why you should never open the hood of a burning car? Lifting the hood hands a starved fire a rush of fresh oxygen. This 3D scene shows what happens next, how to tell steam from smoke, and why you get everyone out and leave the hood shut.\n\nBackground: US Fire Administration vehicle fire safety (usfa.fema.gov/prevention/vehicle-fires).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#CarSafety #CarFire #SurvivalTips #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "why you should never open the hood of a burning car",
+    "car fire what to do",
+    "never open hood car fire",
+    "engine fire what to do",
+    "car smoking under hood",
+    "car on fire",
+    "car overheating or fire",
+    "vehicle fire safety",
+    "driving emergency",
+    "car safety tips",
+    "survival tips",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "Why you should never open the hood of a burning car",
+  "facebook_description": "Lifting the hood hands a starved fire a rush of fresh oxygen.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/burning_hood.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code.",
+  "lines": [
+    "Smoke starts pouring from under your hood, and the urge to lift it and look is almost automatic.",
+    "If it is a fire, opening the hood can turn a small flame into a fireball in your face.",
+    "A fire in a closed engine bay is short of air, and lifting the hood hands it a rush of fresh oxygen.",
+    "Steam from an overheated engine is different: it is white and thin, and often carries the sweet smell of coolant.",
+    "Smoke from a fire is darker and smells sharply of burning plastic, rubber or oil.",
+    "Even with steam, never open the radiator cap while it is hot, because pressurised coolant can scald you.",
+    "Either way, pull over, switch off the engine and get everyone out; if you suspect fire, move a hundred feet away and call for help.",
+    "A car can be replaced, so leave the hood shut and let the firefighters open it."
+  ]
+}

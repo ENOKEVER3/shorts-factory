@@ -1,0 +1,38 @@
+{
+  "slug": "pedestrian-at-night",
+  "scene": "night_pedestrian.mjs",
+  "story": "sv-016-pedestrian-at-night",
+  "made_for_kids": false,
+  "title": "Why Drivers Cannot See You at Night 🌙 #Shorts",
+  "description": "Why drivers cannot see you at night? You can see the headlights long before the driver can see you. This 3D night road draws the reach of low beams against the distance a car needs to stop, and shows what white and reflective clothing change.\n\nBackground: NHTSA pedestrian safety (nhtsa.gov/road-safety/pedestrian-safety).\n\nOriginal 3D animation with an AI voice. A simplified explanation for general information, not a simulation and not a substitute for training or your local emergency services.\n\n#PedestrianSafety #RoadSafety #SurvivalTips #3DAnimation #Shorts #PipAndPop",
+  "tags": [
+    "why drivers cannot see you at night",
+    "pedestrian safety at night",
+    "why drivers cant see pedestrians at night",
+    "walking at night safety",
+    "night visibility",
+    "reflective clothing at night",
+    "crossing the street at night",
+    "headlight range",
+    "road safety",
+    "survival tips",
+    "safety tips for everyday life",
+    "safety tips",
+    "3d animation",
+    "how it works",
+    "shorts"
+  ],
+  "facebook_title": "Why drivers cannot see you at night",
+  "facebook_description": "You can see the headlights long before the driver can see you.\n\nOriginal 3D animation with an AI voice. General information only.",
+  "rights": "Original procedural Three.js geometry, textures and animation (Three.js, MIT) from procedural/night_pedestrian.mjs, procedural/props.mjs and procedural/kit.mjs. Narration by the open-source Kokoro voice (Apache 2.0) or a free fallback voice; captions use Anton (SIL OFL). Music bed and sounds are synthesized in code.",
+  "lines": [
+    "At night you can see a car coming from far away, so you assume the driver can see you too.",
+    "That assumption is wrong, and about three out of four pedestrian deaths happen in the dark.",
+    "You are looking at two bright headlights, while the driver is searching for a dim shape at the edge of the beam.",
+    "In low beams, a person in dark clothing may only become visible at about fifty-five feet.",
+    "At forty miles an hour a car needs well over a hundred feet to react and stop, so the driver sees you too late.",
+    "White clothing roughly triples that distance, and reflective material can be seen from hundreds of feet away.",
+    "So wear something reflective, carry a light, and cross where the street is lit.",
+    "Until a driver actually slows for you, assume you are invisible."
+  ]
+}
