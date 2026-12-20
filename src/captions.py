@@ -69,6 +69,7 @@ def _wrap(text: str, width: int = 22) -> str:
 def build_ass(
     timeline: list[tuple[float, float, str]], total: float, kicker: str, out: Path, w: int, h: int, title: str = "",
     words: list[list[tuple[float, float, str]]] | None = None, documentary_style: bool | None = None,
+    opening_text: str = '',
 ) -> Path:
     """`words` (optional, from Whisper) gives each script word its spoken time, so every caption
     chunk appears exactly when it is said. Without it, chunk timing is proportional per sentence."""
@@ -99,7 +100,11 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     lines = [
         f"Dialogue: 1,{_ts(0)},{_ts(min(total, 1.6 if documentary_style else 3.2))},Kicker,,0,0,0,,{{\\pos({cx},{ky})\\fad(200,400)}}{_clean(kicker.upper())}"
     ]
-    if title and not documentary_style:
+    if opening_text:
+        lines.append(
+            f"Dialogue: 1,{_ts(0)},{_ts(min(total, 3.0))},Title,,0,0,0,,{{\\pos({cx},{ky + 100})\\fad(60,150)}}{_wrap(_clean(opening_text.upper()), 18)}"
+        )
+    elif title and not documentary_style:
         lines.append(
             f"Dialogue: 1,{_ts(0)},{_ts(min(total, 3.2))},Title,,0,0,0,,{{\\pos({cx},{ky + 70})\\fad(200,400)}}{_wrap(_clean(title.upper()), 18)}"
         )

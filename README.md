@@ -276,3 +276,20 @@ Page-wide private history; it never changes or blocks the YouTube publishing job
 Reelaimovies token was found expired on December 8; no new post is implied.
 
 Views/likes/comments are lifetime counts; watch time and average duration cover a labeled 28-day window ending two days ago to allow reporting delay. The API does not expose Shorts' **Viewed vs swiped away** rate: see it in YouTube Studio, not an invented estimate here. Thumbnails shown are current YouTube thumbnails; select Shorts thumbnails through YouTube's supported app/Studio controls. The web workspace uses Lovable Cloud sign-in and saved edits, subject to its free allowance; ongoing $0 cost is not guaranteed if that allowance is exceeded. No keyword volume, ranking, reach or revenue is guaranteed.
+
+### MAKOKOGW upcoming-story revision (December 20, 2026)
+
+The next 16 unposted flagship stories in priority order have fact-preserving curiosity
+openings, a mid-story turn, a natural topic-specific final question, and an opening
+text banner lasting at most three seconds. The 50–55s target remains editorial;
+actual narration and finished-file checks decide whether a render can publish.
+No recommendation, retention, like or view threshold is guaranteed.
+
+For these revised stories, a ready copy with outdated narration or visual plans is
+re-prepared rather than uploaded. The old GitHub artifact is not deleted; published
+history, posting windows and the other two channels remain unchanged. Sharp licensed
+stock video is still tried first for stock scenes, with same-subject backup searches.
+Stock-picture fallbacks fill the portrait frame; NASA diagrams and planetary subjects
+keep their original subject-preserving framing. Missing scenes cannot borrow an
+unrelated neighbour. A moving camera on a still is not counted as moving footage;
+100% footage coverage is not promised, especially for invisible mechanisms and space.

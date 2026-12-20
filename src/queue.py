@@ -35,6 +35,20 @@ def artifact_name(script_id: str) -> str:
     return f"queued-{script_id}"
 
 
+def current_revision(item: dict, cfg: dict) -> bool:
+    """A revised root story must be rendered again; never change other profiles' queues."""
+    if content.PROFILE or cfg.get('channel_name') != 'MAKOKOGW':
+        return True
+    latest = next((s for s in content.all_scripts() if s['id'] == item['script_id']), None)
+    if not latest or not str(latest.get('editorial_revision', '')).startswith('mak-motion-hooks-'):
+        return True
+    prepared = item.get('script', {})
+    # Production normalizes photos through photo_plan.ensure; compare the authored inputs.
+    photos = prepared.get('_authored_photos', prepared.get('photos'))
+    return photos == latest.get('photos') and all(prepared.get(k) == latest.get(k) for k in (
+        'editorial_revision', 'sentences', 'opening_text', 'require_matched_scenes'))
+
+
 def prune(q: dict, used: set[str], cfg: dict, now: datetime) -> dict:
     """Drop items already posted or older than artifact retention allows."""
     max_age = timedelta(days=int(cfg.get("queue", {}).get("max_age_days", 10)))
@@ -49,6 +63,9 @@ def prune(q: dict, used: set[str], cfg: dict, now: datetime) -> dict:
             continue
         if eligible is not None and it['script_id'] not in eligible:
             continue
+        if not current_revision(it, cfg):
+            log(f"Revised story {it['script_id']} needs a fresh render; old artifact is retained on GitHub")
+            continue
         keep.append(it)
     q["items"] = keep
     return q
@@ -56,7 +73,8 @@ def prune(q: dict, used: set[str], cfg: dict, now: datetime) -> dict:
 
 def needs_more(q: dict, cfg: dict, used: set[str] | None = None) -> bool:
     priority = content.priority_ids(cfg, used or set())
-    count = sum(it['script_id'] in priority for it in q['items']) if priority else len(q['items'])
+    current = [it for it in q['items'] if current_revision(it, cfg)]
+    count = sum(it['script_id'] in priority for it in current) if priority else len(current)
     target = int(cfg.get('queue', {}).get('target_ready', 2))
     return count < (min(len(priority), target) if priority else target)
 
@@ -64,7 +82,7 @@ def needs_more(q: dict, cfg: dict, used: set[str] | None = None) -> bool:
 def select_ready(q: dict, cfg: dict, used: set[str]) -> dict | None:
     """Defer older ready files while an explicit priority remains, without deleting them."""
     priority = content.priority_ids(cfg, used)
-    candidates = {it['script_id']: it for it in q['items'] if ready_file(it).exists()}
+    candidates = {it['script_id']: it for it in q['items'] if current_revision(it, cfg) and ready_file(it).exists()}
     if priority:
         # Do not let a later prepared priority bypass the first requested story.
         return candidates.get(priority[0])
@@ -79,6 +97,7 @@ def fetch() -> None:
     """Download the oldest queued Short. Items whose artifact is gone are dropped."""
     q = load()
     cfg = load_json(CONFIG, {})
+    q['items'] = [it for it in q['items'] if current_revision(it, cfg)]
     priority = content.priority_ids(cfg, {p['script_id'] for p in load_json(STATE_DIR / 'posted.json', {'posts': []})['posts']})
     if priority:
         rank = {sid: i for i, sid in enumerate(priority)}

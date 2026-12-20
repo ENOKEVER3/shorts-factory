@@ -1276,24 +1276,30 @@
     "title": "What happens to your body at the bottom of the ocean",
     "theme": "planet",
     "sentences": [
-      "The bottom of the Mariana Trench sits nearly eleven kilometres below the waves.",
+      "At the ocean's deepest point, your own air spaces become a problem.",
       "Down there, the pressure is more than a thousand times what you feel at the surface.",
       "Air spaces in your body, like your lungs and sinuses, would be squeezed almost flat.",
-      "Only thick-walled vessels, like the submersible that carried Victor Vescovo in 2019, have reached it safely.",
-      "Life survives even near the trench's bottom, including amphipods; snailfish inhabit shallower parts of ocean trenches.",
-      "Deep-sea animals have adaptations that help their cells function under intense pressure, rather than sharing our dependence on air-filled lungs.",
+      "Only protective submersibles have carried people safely into that crushing pressure.",
+      "But here is the twist: amphipods survive even near the bottom, while snailfish live in shallower parts of ocean trenches.",
+      "Adapted deep-sea animals keep their cells working under pressure, without our dependence on air-filled lungs.",
       "No sunlight reaches the trench, so food drifts down as marine snow from far above.",
       "Temperature near the bottom is only a few degrees above freezing, even where the tropical surface water is warm.",
-      "The deepest place on Earth is crushing for us, and home for them."
+      "For us it takes a protective vessel; for adapted animals it is home. Which amazes you more: the pressure or the life?"
     ],
     "photos": [
       {
-        "source": "nasa",
-        "query": "ocean from space"
+        "source": "stock",
+        "query": "deep sea",
+        "alternates": [
+          "deep ocean"
+        ]
       },
       {
         "source": "stock",
-        "query": "deep sea darkness"
+        "query": "deep sea darkness",
+        "alternates": [
+          "deep sea"
+        ]
       },
       {
         "source": "stock",
@@ -1301,39 +1307,57 @@
       },
       {
         "source": "stock",
-        "query": "submersible deep ocean"
+        "query": "submersible deep ocean",
+        "alternates": [
+          "submersible"
+        ]
       },
       {
         "source": "stock",
-        "query": "deep sea fish"
+        "query": "deep sea fish",
+        "alternates": [
+          "deep sea animals"
+        ]
       },
       {
         "source": "stock",
-        "query": "deep sea creature"
+        "query": "deep sea creature",
+        "alternates": [
+          "deep sea animals"
+        ]
       },
       {
         "source": "stock",
-        "query": "marine snow deep sea"
+        "query": "marine snow deep sea",
+        "alternates": [
+          "marine snow"
+        ]
       },
       {
         "source": "stock",
-        "query": "marine snow deep sea"
+        "query": "marine snow deep sea",
+        "alternates": [
+          "marine snow"
+        ]
       },
       {
         "source": "stock",
-        "query": "deep ocean blue"
+        "query": "submersible",
+        "alternates": [
+          "deep sea submarine"
+        ]
       }
     ],
     "visuals": [
-      "Official NASA imagery: ocean from space. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: At the ocean's deepest point, your own air spaces become a problem. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Licensed documentary photograph: deep sea darkness. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: scuba diver deep. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: submersible deep ocean. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Licensed documentary photograph: deep sea fish. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: But here is the twist: amphipods survive even near the bottom, while snailfish live in shallower parts of ocean trenches. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Licensed documentary photograph: deep sea creature. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: marine snow deep sea. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: marine snow deep sea. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Licensed documentary photograph: deep ocean blue. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+      "Explain this line with accurate subject-matched imagery: For us it takes a protective vessel; for adapted animals it is home. Which amazes you more: the pressure or the life? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
     ],
     "tags": [
       "what happens to your body at the bottom of the ocean",
@@ -1349,7 +1373,7 @@
       }
     ],
     "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
-    "narrative_style": "cause_effect_4beat",
+    "narrative_style": "curiosity_mechanism_turn_question",
     "story_beats": [
       {
         "beat": "hook",
@@ -1358,24 +1382,29 @@
         ]
       },
       {
-        "beat": "problem",
+        "beat": "mechanism",
         "sentence_indices": [
-          1
+          1,
+          2,
+          3
         ]
       },
       {
-        "beat": "mechanism",
+        "beat": "escalation",
         "sentence_indices": [
-          2,
-          3,
-          4,
+          4
+        ]
+      },
+      {
+        "beat": "explanation",
+        "sentence_indices": [
           5,
           6,
           7
         ]
       },
       {
-        "beat": "payoff",
+        "beat": "payoff_question",
         "sentence_indices": [
           8
         ]
@@ -1388,7 +1417,10 @@
       55
     ],
     "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
-    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+    "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+    "opening_text": "CRUSHING PRESSURE, LIVING ANIMALS",
+    "require_matched_scenes": true
   },
   {
     "id": "e-013-neutron-star-spoon",
@@ -1636,14 +1668,14 @@
     "title": "What happens if Earth suddenly stopped spinning",
     "theme": "planet",
     "sentences": [
-      "At the equator, the ground beneath you is moving about one thousand six hundred kilometres an hour.",
+      "If Earth suddenly stopped spinning, you would not stop with it. You would keep moving.",
       "You never feel it, because the air, the oceans and you are all moving at the same speed.",
       "If the solid planet stopped instantly, everything loose would keep going at that speed.",
       "Air would scour the surface with winds faster than any hurricane, and oceans would surge across continents.",
-      "This is a thought experiment, not a forecast: there is no known mechanism that would suddenly stop the entire planet.",
+      "But this is not a disaster forecast: there is no known mechanism that would suddenly stop the entire planet.",
       "Earth's spin is actually slowing very gradually, mostly because of tidal friction from the Moon.",
       "That stretches the day by only a few thousandths of a second each century.",
-      "The dangerous part would be the sudden change in motion, not a quiet loss of rotation."
+      "The real danger in this thought experiment is changing speed suddenly. Which would you have guessed first: the wind or the oceans?"
     ],
     "photos": [
       {
@@ -1656,11 +1688,17 @@
       },
       {
         "source": "stock",
-        "query": "hurricane winds"
+        "query": "hurricane winds",
+        "alternates": [
+          "hurricane"
+        ]
       },
       {
         "source": "stock",
-        "query": "giant ocean wave"
+        "query": "giant ocean wave",
+        "alternates": [
+          "storm waves"
+        ]
       },
       {
         "source": "nasa",
@@ -1672,22 +1710,28 @@
       },
       {
         "source": "stock",
-        "query": "clock time"
+        "query": "clock time",
+        "alternates": [
+          "clock"
+        ]
       },
       {
-        "source": "nasa",
-        "query": "earth from space"
+        "source": "stock",
+        "query": "ocean wave",
+        "alternates": [
+          "storm waves"
+        ]
       }
     ],
     "visuals": [
-      "Official NASA imagery: earth rotation from space. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: If Earth suddenly stopped spinning, you would not stop with it. You would keep moving. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Official NASA imagery: earth atmosphere limb. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: hurricane winds. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: giant ocean wave. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: earth blue marble. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: But this is not a disaster forecast: there is no known mechanism that would suddenly stop the entire planet. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Official NASA imagery: moon earth. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: clock time. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: earth from space. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+      "Explain this line with accurate subject-matched imagery: The real danger in this thought experiment is changing speed suddenly. Which would you have guessed first: the wind or the oceans? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
     ],
     "tags": [
       "what happens if earth suddenly stopped spinning",
@@ -1703,7 +1747,7 @@
       }
     ],
     "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
-    "narrative_style": "cause_effect_4beat",
+    "narrative_style": "curiosity_mechanism_turn_question",
     "story_beats": [
       {
         "beat": "hook",
@@ -1712,23 +1756,28 @@
         ]
       },
       {
-        "beat": "problem",
+        "beat": "mechanism",
         "sentence_indices": [
-          1
+          1,
+          2,
+          3
         ]
       },
       {
-        "beat": "mechanism",
+        "beat": "escalation",
         "sentence_indices": [
-          2,
-          3,
-          4,
+          4
+        ]
+      },
+      {
+        "beat": "explanation",
+        "sentence_indices": [
           5,
           6
         ]
       },
       {
-        "beat": "payoff",
+        "beat": "payoff_question",
         "sentence_indices": [
           7
         ]
@@ -1741,7 +1790,10 @@
       55
     ],
     "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
-    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+    "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+    "opening_text": "EARTH STOPS. YOU DON'T.",
+    "require_matched_scenes": true
   },
   {
     "id": "e-016-moon-leaving",
@@ -1869,15 +1921,15 @@
     "title": "Why the ozone hole is actually healing",
     "theme": "planet",
     "sentences": [
-      "In the 1980s, scientists discovered a huge seasonal hole in the ozone layer over Antarctica.",
+      "We damaged Earth's ultraviolet shield, then changed the chemicals causing it. So why does the hole still open?",
       "That thin layer high in the sky absorbs much of the Sun's harmful ultraviolet light.",
       "Chemicals called CFCs, used in spray cans and refrigerators, were drifting up and destroying it.",
       "In 1987, nations signed the Montreal Protocol and began phasing those chemicals out.",
-      "Because CFCs linger for decades, recovery is slow, and the hole still opens each southern spring.",
+      "Here is the catch: CFCs linger for decades, so recovery is slow even after the chemicals are phased out.",
       "Measurements show long-term recovery, although the hole's size varies greatly from year to year with Antarctic weather.",
       "If current policies remain in place, Antarctic ozone is projected to return to 1980 levels around 2066.",
-      "Recovery varies from year to year because Antarctic weather also changes the size and duration of the seasonal hole.",
-      "One of the biggest environmental threats ever found is being slowly repaired."
+      "Antarctic weather still changes each seasonal hole, so a bigger hole in one year does not erase long-term progress.",
+      "Recovery needs sustained policy. Which surprised you more: how long CFCs last or that the damage can heal?"
     ],
     "photos": [
       {
@@ -1890,7 +1942,10 @@
       },
       {
         "source": "stock",
-        "query": "aerosol spray can"
+        "query": "aerosol spray can",
+        "alternates": [
+          "aerosol spray"
+        ]
       },
       {
         "source": "stock",
@@ -1918,15 +1973,15 @@
       }
     ],
     "visuals": [
-      "Official NASA imagery: ozone hole antarctica. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: We damaged Earth's ultraviolet shield, then changed the chemicals causing it. So why does the hole still open? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Official NASA imagery: earth atmosphere limb. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: aerosol spray can. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: world flags. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: antarctica from space. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: Here is the catch: CFCs linger for decades, so recovery is slow even after the chemicals are phased out. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Official NASA imagery: ozone map. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: earth from space. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: earth from space. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Licensed documentary photograph: blue sky sun. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+      "Explain this line with accurate subject-matched imagery: Recovery needs sustained policy. Which surprised you more: how long CFCs last or that the damage can heal? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
     ],
     "tags": [
       "why the ozone hole is actually healing",
@@ -1942,7 +1997,7 @@
       }
     ],
     "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
-    "narrative_style": "cause_effect_4beat",
+    "narrative_style": "curiosity_mechanism_turn_question",
     "story_beats": [
       {
         "beat": "hook",
@@ -1951,24 +2006,29 @@
         ]
       },
       {
-        "beat": "problem",
+        "beat": "mechanism",
         "sentence_indices": [
-          1
+          1,
+          2,
+          3
         ]
       },
       {
-        "beat": "mechanism",
+        "beat": "escalation",
         "sentence_indices": [
-          2,
-          3,
-          4,
+          4
+        ]
+      },
+      {
+        "beat": "explanation",
+        "sentence_indices": [
           5,
           6,
           7
         ]
       },
       {
-        "beat": "payoff",
+        "beat": "payoff_question",
         "sentence_indices": [
           8
         ]
@@ -1981,7 +2041,10 @@
       55
     ],
     "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
-    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+    "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+    "opening_text": "WHY THE HOLE STILL OPENS",
+    "require_matched_scenes": true
   },
   {
     "id": "e-018-hiccups",
@@ -1989,20 +2052,23 @@
     "title": "Why you get hiccups and why they suddenly stop",
     "theme": "biology",
     "sentences": [
-      "A hiccup starts with a sudden, involuntary twitch of your diaphragm, the muscle under your lungs.",
+      "That annoying hic sound is your breathing muscle firing a reflex you never asked for.",
       "Air rushes in, and a split second later your vocal cords snap shut, making that hic sound.",
       "Common triggers include eating quickly, fizzy drinks, alcohol or sudden excitement.",
       "A reflex loop involving nerves and the brainstem keeps firing the spasm in a rhythm.",
-      "Holding your breath or sipping cold water may interrupt that loop, though evidence is limited.",
+      "Here is the frustrating part: holding your breath or sipping cold water may interrupt the loop, but the evidence is limited.",
       "Most bouts settle on their own within minutes, once the reflex loop quiets down.",
       "Hiccups lasting more than two days can signal another medical problem and deserve a doctor's visit.",
       "People experience different triggers, so a trick that helps one person may do nothing for another person with hiccups.",
-      "Your body has a reflex it has never needed to explain to you."
+      "Most hiccups fade when the reflex quiets down. What usually sets yours off: eating quickly, fizzy drinks, or something else?"
     ],
     "photos": [
       {
         "source": "stock",
-        "query": "person hiccups"
+        "query": "person hiccups",
+        "alternates": [
+          "hiccups"
+        ]
       },
       {
         "source": "stock",
@@ -2010,7 +2076,10 @@
       },
       {
         "source": "stock",
-        "query": "fizzy drink glass"
+        "query": "fizzy drink glass",
+        "alternates": [
+          "carbonated drink"
+        ]
       },
       {
         "source": "stock",
@@ -2018,19 +2087,31 @@
       },
       {
         "source": "stock",
-        "query": "glass of water"
+        "query": "glass of water",
+        "alternates": [
+          "drinking water"
+        ]
       },
       {
         "source": "stock",
-        "query": "person drinking water"
+        "query": "person drinking water",
+        "alternates": [
+          "drinking water"
+        ]
       },
       {
         "source": "stock",
-        "query": "doctor consultation"
+        "query": "doctor consultation",
+        "alternates": [
+          "doctor patient"
+        ]
       },
       {
         "source": "stock",
-        "query": "doctor consultation"
+        "query": "doctor consultation",
+        "alternates": [
+          "doctor patient"
+        ]
       },
       {
         "source": "stock",
@@ -2038,15 +2119,15 @@
       }
     ],
     "visuals": [
-      "Licensed documentary photograph: person hiccups. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: That annoying hic sound is your breathing muscle firing a reflex you never asked for. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Licensed documentary photograph: throat anatomy. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: fizzy drink glass. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: brain nerves. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Licensed documentary photograph: glass of water. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: Here is the frustrating part: holding your breath or sipping cold water may interrupt the loop, but the evidence is limited. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Licensed documentary photograph: person drinking water. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: doctor consultation. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: doctor consultation. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Licensed documentary photograph: person laughing. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+      "Explain this line with accurate subject-matched imagery: Most hiccups fade when the reflex quiets down. What usually sets yours off: eating quickly, fizzy drinks, or something else? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
     ],
     "tags": [
       "why you get hiccups and why they suddenly stop",
@@ -2062,7 +2143,7 @@
       }
     ],
     "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
-    "narrative_style": "cause_effect_4beat",
+    "narrative_style": "curiosity_mechanism_turn_question",
     "story_beats": [
       {
         "beat": "hook",
@@ -2071,24 +2152,29 @@
         ]
       },
       {
-        "beat": "problem",
+        "beat": "mechanism",
         "sentence_indices": [
-          1
+          1,
+          2,
+          3
         ]
       },
       {
-        "beat": "mechanism",
+        "beat": "escalation",
         "sentence_indices": [
-          2,
-          3,
-          4,
+          4
+        ]
+      },
+      {
+        "beat": "explanation",
+        "sentence_indices": [
           5,
           6,
           7
         ]
       },
       {
-        "beat": "payoff",
+        "beat": "payoff_question",
         "sentence_indices": [
           8
         ]
@@ -2101,7 +2187,10 @@
       55
     ],
     "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
-    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+    "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+    "opening_text": "WHY HICCUPS TAKE OVER",
+    "require_matched_scenes": true
   },
   {
     "id": "e-019-yawning-contagious",
@@ -2109,20 +2198,23 @@
     "title": "Why a stranger's yawn can make you yawn",
     "theme": "biology",
     "sentences": [
-      "Just reading about yawning can make you want to yawn.",
+      "Reading this sentence about yawning might make you yawn before the explanation is over.",
       "Scientists still do not fully know why we yawn at all.",
       "One leading idea is that a deep yawn may help cool the brain when it is warm.",
       "Contagious yawning is different, and appears in humans, chimpanzees and even dogs.",
-      "Studies suggest people catch yawns more often from family and friends than from strangers.",
+      "But you may catch a yawn more readily from a friend than a stranger, according to some studies. That changes the question.",
       "That has led some researchers to link it with social bonding, although the evidence is mixed.",
       "Young children rarely catch yawns until they are around four or five years old.",
       "Experiments must separate a real response to another person from ordinary tiredness, which makes this surprisingly difficult to study.",
-      "Even now, you might be fighting one."
+      "Researchers are still untangling tiredness from social responses. Did this explanation make you yawn, or did you resist it?"
     ],
     "photos": [
       {
         "source": "stock",
-        "query": "person yawning"
+        "query": "person yawning",
+        "alternates": [
+          "yawning"
+        ]
       },
       {
         "source": "stock",
@@ -2134,7 +2226,10 @@
       },
       {
         "source": "stock",
-        "query": "dog yawning"
+        "query": "dog yawning",
+        "alternates": [
+          "yawning dog"
+        ]
       },
       {
         "source": "stock",
@@ -2154,19 +2249,22 @@
       },
       {
         "source": "stock",
-        "query": "person yawning closeup"
+        "query": "person yawning closeup",
+        "alternates": [
+          "yawning"
+        ]
       }
     ],
     "visuals": [
-      "Licensed documentary photograph: person yawning. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: Reading this sentence about yawning might make you yawn before the explanation is over. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Licensed documentary photograph: tired person. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: brain scan. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: dog yawning. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Licensed documentary photograph: family together. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: But you may catch a yawn more readily from a friend than a stranger, according to some studies. That changes the question. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Licensed documentary photograph: friends talking. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: child playing. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: child playing. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Licensed documentary photograph: person yawning closeup. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+      "Explain this line with accurate subject-matched imagery: Researchers are still untangling tiredness from social responses. Did this explanation make you yawn, or did you resist it? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
     ],
     "tags": [
       "why a stranger's yawn can make you yawn",
@@ -2182,7 +2280,7 @@
       }
     ],
     "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
-    "narrative_style": "cause_effect_4beat",
+    "narrative_style": "curiosity_mechanism_turn_question",
     "story_beats": [
       {
         "beat": "hook",
@@ -2191,24 +2289,29 @@
         ]
       },
       {
-        "beat": "problem",
+        "beat": "mechanism",
         "sentence_indices": [
-          1
+          1,
+          2,
+          3
         ]
       },
       {
-        "beat": "mechanism",
+        "beat": "escalation",
         "sentence_indices": [
-          2,
-          3,
-          4,
+          4
+        ]
+      },
+      {
+        "beat": "explanation",
+        "sentence_indices": [
           5,
           6,
           7
         ]
       },
       {
-        "beat": "payoff",
+        "beat": "payoff_question",
         "sentence_indices": [
           8
         ]
@@ -2221,7 +2324,10 @@
       55
     ],
     "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
-    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+    "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+    "opening_text": "DID YOU JUST YAWN?",
+    "require_matched_scenes": true
   },
   {
     "id": "e-020-earth-oxygen",
@@ -2229,14 +2335,14 @@
     "title": "Where the oxygen you breathe actually comes from",
     "theme": "planet",
     "sentences": [
-      "Most people picture rainforests, but much of Earth's oxygen comes from the ocean.",
+      "Much of Earth's oxygen production happens in the ocean, but that does not mean every second breath is fresh plankton air.",
       "Roughly half of Earth's current oxygen production comes from ocean photosynthesis, including tiny organisms drifting near the surface.",
       "A tiny organism called Prochlorococcus is so abundant it may produce a large share of that.",
       "Satellites can see phytoplankton blooms swirling across seas as green and blue patterns.",
-      "But marine life and decomposition consume roughly as much oxygen as ocean photosynthesis produces, so production is not the same as surplus.",
+      "Here is the crucial catch: marine life and decomposition use roughly as much oxygen as ocean photosynthesis produces. Production is not surplus.",
       "The oxygen we breathe comes from an atmospheric reservoir accumulated over geological time, rather than only from today's plankton.",
       "Still, warming water and pollution can affect the tiny life making it.",
-      "Tiny ocean organisms are vital to oxygen cycling, not a fresh delivery service for every second breath."
+      "The ocean helps cycle oxygen, while our atmosphere stores it across geological time. Which matters more than you expected: production or the reservoir?"
     ],
     "photos": [
       {
@@ -2245,11 +2351,17 @@
       },
       {
         "source": "stock",
-        "query": "phytoplankton microscope"
+        "query": "phytoplankton microscope",
+        "alternates": [
+          "phytoplankton"
+        ]
       },
       {
         "source": "stock",
-        "query": "plankton under microscope"
+        "query": "plankton under microscope",
+        "alternates": [
+          "phytoplankton"
+        ]
       },
       {
         "source": "nasa",
@@ -2257,7 +2369,10 @@
       },
       {
         "source": "stock",
-        "query": "rainforest aerial"
+        "query": "rainforest aerial",
+        "alternates": [
+          "rainforest canopy"
+        ]
       },
       {
         "source": "nasa",
@@ -2265,22 +2380,28 @@
       },
       {
         "source": "stock",
-        "query": "ocean surface"
+        "query": "ocean surface",
+        "alternates": [
+          "ocean waves"
+        ]
       },
       {
         "source": "stock",
-        "query": "ocean wave"
+        "query": "ocean wave",
+        "alternates": [
+          "ocean waves"
+        ]
       }
     ],
     "visuals": [
-      "Official NASA imagery: ocean from space. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: Much of Earth's oxygen production happens in the ocean, but that does not mean every second breath is fresh plankton air. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Licensed documentary photograph: phytoplankton microscope. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: plankton under microscope. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: phytoplankton bloom satellite. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Licensed documentary photograph: rainforest aerial. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: Here is the crucial catch: marine life and decomposition use roughly as much oxygen as ocean photosynthesis produces. Production is not surplus. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Official NASA imagery: earth atmosphere. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: ocean surface. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Licensed documentary photograph: ocean wave. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+      "Explain this line with accurate subject-matched imagery: The ocean helps cycle oxygen, while our atmosphere stores it across geological time. Which matters more than you expected: production or the reservoir? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
     ],
     "tags": [
       "where the oxygen you breathe actually comes from",
@@ -2296,7 +2417,7 @@
       }
     ],
     "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
-    "narrative_style": "cause_effect_4beat",
+    "narrative_style": "curiosity_mechanism_turn_question",
     "story_beats": [
       {
         "beat": "hook",
@@ -2305,23 +2426,28 @@
         ]
       },
       {
-        "beat": "problem",
+        "beat": "mechanism",
         "sentence_indices": [
-          1
+          1,
+          2,
+          3
         ]
       },
       {
-        "beat": "mechanism",
+        "beat": "escalation",
         "sentence_indices": [
-          2,
-          3,
-          4,
+          4
+        ]
+      },
+      {
+        "beat": "explanation",
+        "sentence_indices": [
           5,
           6
         ]
       },
       {
-        "beat": "payoff",
+        "beat": "payoff_question",
         "sentence_indices": [
           7
         ]
@@ -2334,7 +2460,10 @@
       55
     ],
     "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
-    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+    "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+    "opening_text": "OCEAN OXYGEN HAS A CATCH",
+    "require_matched_scenes": true
   },
   {
     "id": "e-021-sky-blue",
@@ -2342,20 +2471,23 @@
     "title": "Why the sky is blue but sunsets are red",
     "theme": "planet",
     "sentences": [
-      "Sunlight looks white, but it is a mix of every colour of the rainbow.",
+      "The same sunlight makes your sky blue and your sunset red. What changes between noon and evening?",
       "When it enters the atmosphere, it bumps into gas molecules far smaller than its wavelength.",
       "Those molecules scatter shorter blue light much more than longer red light.",
       "So blue light bounces around the whole sky, and that is the colour you see overhead.",
-      "At sunset, sunlight crosses far more air to reach your eyes.",
+      "Here is the switch: at sunset the light travels through much more air before it reaches your eyes.",
       "Much of the blue is scattered away along the path, leaving the oranges and reds.",
       "On Mars, the thin dusty air works differently, and sunsets there can look blue.",
-      "Scattering does not paint the air; it changes which colours arrive from each direction when sunlight reaches your eyes.",
-      "The colour of the sky depends on what the light passes through."
+      "Scattering does not paint the air; it changes which colours reach your eyes.",
+      "Same Sun, different path through the atmosphere. Which makes you stop more often: a blue sky or a red sunset?"
     ],
     "photos": [
       {
         "source": "stock",
-        "query": "sunlight prism rainbow"
+        "query": "sunlight prism rainbow",
+        "alternates": [
+          "prism rainbow"
+        ]
       },
       {
         "source": "nasa",
@@ -2363,19 +2495,31 @@
       },
       {
         "source": "stock",
-        "query": "blue sky clouds"
+        "query": "blue sky clouds",
+        "alternates": [
+          "blue sky"
+        ]
       },
       {
         "source": "stock",
-        "query": "clear blue sky"
+        "query": "clear blue sky",
+        "alternates": [
+          "blue sky"
+        ]
       },
       {
         "source": "stock",
-        "query": "sunset horizon"
+        "query": "sunset horizon",
+        "alternates": [
+          "sunset"
+        ]
       },
       {
         "source": "stock",
-        "query": "red sunset"
+        "query": "red sunset",
+        "alternates": [
+          "sunset sky"
+        ]
       },
       {
         "source": "nasa",
@@ -2387,19 +2531,22 @@
       },
       {
         "source": "stock",
-        "query": "sunset clouds"
+        "query": "sunset clouds",
+        "alternates": [
+          "sunset sky"
+        ]
       }
     ],
     "visuals": [
-      "Licensed documentary photograph: sunlight prism rainbow. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: The same sunlight makes your sky blue and your sunset red. What changes between noon and evening? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Official NASA imagery: earth atmosphere limb. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: blue sky clouds. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: clear blue sky. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Licensed documentary photograph: sunset horizon. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: Here is the switch: at sunset the light travels through much more air before it reaches your eyes. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Licensed documentary photograph: red sunset. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: mars sunset curiosity. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: mars sunset curiosity. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Licensed documentary photograph: sunset clouds. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+      "Explain this line with accurate subject-matched imagery: Same Sun, different path through the atmosphere. Which makes you stop more often: a blue sky or a red sunset? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
     ],
     "tags": [
       "why the sky is blue but sunsets are red",
@@ -2415,7 +2562,7 @@
       }
     ],
     "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
-    "narrative_style": "cause_effect_4beat",
+    "narrative_style": "curiosity_mechanism_turn_question",
     "story_beats": [
       {
         "beat": "hook",
@@ -2424,24 +2571,29 @@
         ]
       },
       {
-        "beat": "problem",
+        "beat": "mechanism",
         "sentence_indices": [
-          1
+          1,
+          2,
+          3
         ]
       },
       {
-        "beat": "mechanism",
+        "beat": "escalation",
         "sentence_indices": [
-          2,
-          3,
-          4,
+          4
+        ]
+      },
+      {
+        "beat": "explanation",
+        "sentence_indices": [
           5,
           6,
           7
         ]
       },
       {
-        "beat": "payoff",
+        "beat": "payoff_question",
         "sentence_indices": [
           8
         ]
@@ -2454,7 +2606,10 @@
       55
     ],
     "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
-    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+    "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+    "opening_text": "SAME SUN. DIFFERENT COLOURS.",
+    "require_matched_scenes": true
   },
   {
     "id": "e-022-lightning",
@@ -2462,32 +2617,44 @@
     "title": "What happens to your body when lightning strikes",
     "theme": "biology",
     "sentences": [
-      "A lightning bolt can be several times hotter than the surface of the Sun.",
+      "A lightning strike can stop your heart, yet most people struck by one survive. How?",
       "Yet around ninety percent of people struck by lightning survive.",
       "Often the current flashes over the skin instead of travelling deep through the body.",
       "The biggest danger is cardiac arrest, when the electrical shock stops the heart's rhythm.",
-      "Survivors can be left with nerve damage, memory problems or chronic pain.",
+      "But surviving the strike is not the same as escaping injury: nerve damage, memory problems and chronic pain can remain.",
       "Some develop fern-like red patterns called Lichtenberg figures, which usually fade within days.",
       "Victims carry no electrical charge: call emergency services, check scene safety, and give CPR and use an AED if indicated.",
       "Even an apparently minor strike needs emergency medical attention, because serious internal injuries may not be visible on the skin.",
-      "Shelter in a substantial building or enclosed vehicle until thirty minutes after the last thunder."
+      "Get inside a substantial building or enclosed vehicle and wait thirty minutes after the last thunder. Which survival fact surprised you most?"
     ],
     "photos": [
       {
         "source": "stock",
-        "query": "lightning bolt"
+        "query": "lightning bolt",
+        "alternates": [
+          "lightning"
+        ]
       },
       {
         "source": "stock",
-        "query": "lightning storm"
+        "query": "lightning storm",
+        "alternates": [
+          "thunderstorm"
+        ]
       },
       {
         "source": "stock",
-        "query": "lightning closeup"
+        "query": "lightning closeup",
+        "alternates": [
+          "lightning"
+        ]
       },
       {
         "source": "stock",
-        "query": "heart monitor"
+        "query": "heart monitor",
+        "alternates": [
+          "electrocardiogram"
+        ]
       },
       {
         "source": "stock",
@@ -2499,27 +2666,36 @@
       },
       {
         "source": "stock",
-        "query": "cpr training"
+        "query": "cpr training",
+        "alternates": [
+          "cardiopulmonary resuscitation"
+        ]
       },
       {
         "source": "stock",
-        "query": "cpr training"
+        "query": "cpr training",
+        "alternates": [
+          "cardiopulmonary resuscitation"
+        ]
       },
       {
         "source": "stock",
-        "query": "storm clouds"
+        "query": "storm clouds",
+        "alternates": [
+          "thunderstorm"
+        ]
       }
     ],
     "visuals": [
-      "Licensed documentary photograph: lightning bolt. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: A lightning strike can stop your heart, yet most people struck by one survive. How? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Licensed documentary photograph: lightning storm. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: lightning closeup. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: heart monitor. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Licensed documentary photograph: doctor patient. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: But surviving the strike is not the same as escaping injury: nerve damage, memory problems and chronic pain can remain. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Licensed documentary photograph: fern pattern. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: cpr training. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: cpr training. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Licensed documentary photograph: storm clouds. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+      "Explain this line with accurate subject-matched imagery: Get inside a substantial building or enclosed vehicle and wait thirty minutes after the last thunder. Which survival fact surprised you most? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
     ],
     "tags": [
       "what happens to your body when lightning strikes",
@@ -2535,7 +2711,7 @@
       }
     ],
     "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
-    "narrative_style": "cause_effect_4beat",
+    "narrative_style": "curiosity_mechanism_turn_question",
     "story_beats": [
       {
         "beat": "hook",
@@ -2544,24 +2720,29 @@
         ]
       },
       {
-        "beat": "problem",
+        "beat": "mechanism",
         "sentence_indices": [
-          1
+          1,
+          2,
+          3
         ]
       },
       {
-        "beat": "mechanism",
+        "beat": "escalation",
         "sentence_indices": [
-          2,
-          3,
-          4,
+          4
+        ]
+      },
+      {
+        "beat": "explanation",
+        "sentence_indices": [
           5,
           6,
           7
         ]
       },
       {
-        "beat": "payoff",
+        "beat": "payoff_question",
         "sentence_indices": [
           8
         ]
@@ -2574,7 +2755,10 @@
       55
     ],
     "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
-    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+    "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+    "opening_text": "LIGHTNING: SURVIVAL ISN'T SAFETY",
+    "require_matched_scenes": true
   },
   {
     "id": "e-023-sun-light-age",
@@ -2582,15 +2766,15 @@
     "title": "Why sunlight you see today is thousands of years old",
     "theme": "space",
     "sentences": [
-      "The sunlight warming your face left the Sun's surface just over eight minutes ago.",
+      "Sunlight reaches you in eight minutes, but its energy may have spent thousands of years trapped inside the Sun.",
       "But the energy inside it began its journey much, much earlier.",
       "Deep in the core, hydrogen nuclei fuse into helium, releasing energy as light.",
       "That light cannot fly straight out; it is absorbed and re-emitted countless times by dense hot gas.",
-      "Estimates suggest the energy takes tens of thousands of years, possibly far longer, to reach the surface.",
+      "Here is the scale of that delay: estimates put the energy's escape at tens of thousands of years, possibly far longer.",
       "Then it crosses about one hundred and fifty million kilometres of space in eight minutes.",
       "So the warmth of a summer afternoon started its trip before written history.",
       "The long delay describes energy being passed through plasma, not one unchanged photon making a straight journey through the Sun.",
-      "Every sunrise is an ancient message arriving right on time."
+      "A sunrise carries ancient energy. Which journey is stranger: escaping the Sun or crossing the space between us?"
     ],
     "photos": [
       {
@@ -2619,27 +2803,36 @@
       },
       {
         "source": "stock",
-        "query": "summer sunlight field"
+        "query": "summer sunlight field",
+        "alternates": [
+          "sunlight field"
+        ]
       },
       {
         "source": "stock",
-        "query": "summer sunlight field"
+        "query": "summer sunlight field",
+        "alternates": [
+          "sunlight field"
+        ]
       },
       {
         "source": "stock",
-        "query": "sunrise horizon"
+        "query": "sunrise horizon",
+        "alternates": [
+          "sunrise"
+        ]
       }
     ],
     "visuals": [
-      "Official NASA imagery: sun solar dynamics observatory. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: Sunlight reaches you in eight minutes, but its energy may have spent thousands of years trapped inside the Sun. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Official NASA imagery: sun surface closeup. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: sun interior. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: sun plasma. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: solar prominence. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: Here is the scale of that delay: estimates put the energy's escape at tens of thousands of years, possibly far longer. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Official NASA imagery: sun earth distance. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: summer sunlight field. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: summer sunlight field. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Licensed documentary photograph: sunrise horizon. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+      "Explain this line with accurate subject-matched imagery: A sunrise carries ancient energy. Which journey is stranger: escaping the Sun or crossing the space between us? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
     ],
     "tags": [
       "why sunlight you see today is thousands of years old",
@@ -2655,7 +2848,7 @@
       }
     ],
     "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
-    "narrative_style": "cause_effect_4beat",
+    "narrative_style": "curiosity_mechanism_turn_question",
     "story_beats": [
       {
         "beat": "hook",
@@ -2664,24 +2857,29 @@
         ]
       },
       {
-        "beat": "problem",
+        "beat": "mechanism",
         "sentence_indices": [
-          1
+          1,
+          2,
+          3
         ]
       },
       {
-        "beat": "mechanism",
+        "beat": "escalation",
         "sentence_indices": [
-          2,
-          3,
-          4,
+          4
+        ]
+      },
+      {
+        "beat": "explanation",
+        "sentence_indices": [
           5,
           6,
           7
         ]
       },
       {
-        "beat": "payoff",
+        "beat": "payoff_question",
         "sentence_indices": [
           8
         ]
@@ -2694,7 +2892,10 @@
       55
     ],
     "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
-    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+    "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+    "opening_text": "EIGHT MINUTES? NOT THE WHOLE TRIP",
+    "require_matched_scenes": true
   },
   {
     "id": "e-024-mars-sunset-blue",
@@ -2702,15 +2903,15 @@
     "title": "Why sunsets on Mars are blue",
     "theme": "space",
     "sentences": [
-      "On Earth, sunsets glow orange and red, but on Mars they can glow blue.",
+      "On Mars, the Sun can set into a blue halo. The red planet gets a sunset Earth rarely shows.",
       "NASA rovers like Curiosity and Spirit have photographed this eerie twilight.",
       "Mars has a thin atmosphere filled with fine reddish dust.",
       "Those dust grains are just the right size to scatter blue light forward, close to the direction of the Sun.",
-      "So near the setting Sun, a cold blue halo appears while the rest of the sky stays butterscotch.",
+      "Here is the reversal: dust sends blue light toward you near the setting Sun, while the wider sky stays butterscotch.",
       "During the day, that same dust gives the Martian sky its pinkish brown tint.",
       "Colours on another world follow the same physics, just with different ingredients.",
       "Rover cameras record the light after it has crossed that dusty atmosphere, giving us a view from the ground itself.",
-      "A future astronaut standing on Mars would watch the day end in blue."
+      "Same physics, different atmosphere, a very different evening. Which sunset would you want to see in person: Earth's red or Mars' blue?"
     ],
     "photos": [
       {
@@ -2747,19 +2948,19 @@
       },
       {
         "source": "nasa",
-        "query": "mars surface panorama"
+        "query": "mars sunset curiosity"
       }
     ],
     "visuals": [
-      "Official NASA imagery: mars sunset curiosity. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: On Mars, the Sun can set into a blue halo. The red planet gets a sunset Earth rarely shows. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Official NASA imagery: curiosity rover. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: mars dust storm. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: mars sky. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: mars sunset gale crater. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: Here is the reversal: dust sends blue light toward you near the setting Sun, while the wider sky stays butterscotch. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Official NASA imagery: mars landscape. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: mars full disk. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: mars full disk. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: mars surface panorama. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+      "Explain this line with accurate subject-matched imagery: Same physics, different atmosphere, a very different evening. Which sunset would you want to see in person: Earth's red or Mars' blue? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
     ],
     "tags": [
       "why sunsets on mars are blue",
@@ -2775,7 +2976,7 @@
       }
     ],
     "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
-    "narrative_style": "cause_effect_4beat",
+    "narrative_style": "curiosity_mechanism_turn_question",
     "story_beats": [
       {
         "beat": "hook",
@@ -2784,24 +2985,29 @@
         ]
       },
       {
-        "beat": "problem",
+        "beat": "mechanism",
         "sentence_indices": [
-          1
+          1,
+          2,
+          3
         ]
       },
       {
-        "beat": "mechanism",
+        "beat": "escalation",
         "sentence_indices": [
-          2,
-          3,
-          4,
+          4
+        ]
+      },
+      {
+        "beat": "explanation",
+        "sentence_indices": [
           5,
           6,
           7
         ]
       },
       {
-        "beat": "payoff",
+        "beat": "payoff_question",
         "sentence_indices": [
           8
         ]
@@ -2814,7 +3020,10 @@
       55
     ],
     "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
-    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+    "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+    "opening_text": "THE RED PLANET SETS BLUE",
+    "require_matched_scenes": true
   },
   {
     "id": "e-025-black-hole-fall",
@@ -2822,15 +3031,15 @@
     "title": "What happens if you fall into a black hole",
     "theme": "space",
     "sentences": [
-      "Near a small black hole, gravity pulls much harder on your feet than your head.",
-      "That difference would stretch you thinner and thinner, a process physicists call spaghettification.",
+      "A bigger black hole could let you cross its boundary before tearing you apart. Why?",
+      "Near a small black hole, gravity pulls harder on your feet than your head, stretching you: spaghettification.",
       "For a giant black hole, the stretching can stay gentle until after you cross the event horizon.",
       "The event horizon is the boundary where escaping would require going faster than light.",
-      "A distant observer would never see you cross; your image would slow, redden and fade.",
+      "But someone watching from far away would see a different story: your image would slow, redden and fade instead of visibly crossing.",
       "What lies at the centre is still unknown, because our current physics breaks down there.",
       "In 2019, the Event Horizon Telescope captured the first image of a black hole's shadow.",
       "These are predictions from relativity, not a journey anyone has survived; black holes are studied using light from surrounding matter.",
-      "We have seen the door, but not the room behind it."
+      "The boundary is predicted; the centre remains unknown. Which is stranger: crossing without an edge or appearing to freeze outside?"
     ],
     "photos": [
       {
@@ -2871,15 +3080,15 @@
       }
     ],
     "visuals": [
-      "Official NASA imagery: black hole. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: black hole accretion disk. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: A bigger black hole could let you cross its boundary before tearing you apart. Why? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
+      "Labeled scientific black-hole tidal-force illustration: show the difference in gravitational pull, not a real person entering a black hole.",
       "Official NASA imagery: sagittarius a star. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: event horizon telescope m87. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: black hole illustration. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: But someone watching from far away would see a different story: your image would slow, redden and fade instead of visibly crossing. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Official NASA imagery: black hole simulation. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: m87 black hole image. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: m87 black hole image. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: black hole dark. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+      "Explain this line with accurate subject-matched imagery: The boundary is predicted; the centre remains unknown. Which is stranger: crossing without an edge or appearing to freeze outside? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
     ],
     "tags": [
       "what happens if you fall into a black hole",
@@ -2895,7 +3104,7 @@
       }
     ],
     "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
-    "narrative_style": "cause_effect_4beat",
+    "narrative_style": "curiosity_mechanism_turn_question",
     "story_beats": [
       {
         "beat": "hook",
@@ -2904,24 +3113,29 @@
         ]
       },
       {
-        "beat": "problem",
+        "beat": "mechanism",
         "sentence_indices": [
-          1
+          1,
+          2,
+          3
         ]
       },
       {
-        "beat": "mechanism",
+        "beat": "escalation",
         "sentence_indices": [
-          2,
-          3,
-          4,
+          4
+        ]
+      },
+      {
+        "beat": "explanation",
+        "sentence_indices": [
           5,
           6,
           7
         ]
       },
       {
-        "beat": "payoff",
+        "beat": "payoff_question",
         "sentence_indices": [
           8
         ]
@@ -2934,7 +3148,10 @@
       55
     ],
     "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
-    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+    "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+    "opening_text": "BIGGER CAN MEAN A GENTLER CROSSING",
+    "require_matched_scenes": true
   },
   {
     "id": "e-026-earth-water-older",
@@ -2942,20 +3159,23 @@
     "title": "Why the water you drink is older than the Sun",
     "theme": "planet",
     "sentences": [
-      "The water in your glass may be older than the Sun itself.",
-      "A 2014 study compared heavy hydrogen in Earth's oceans with what our early solar system could make.",
+      "Some of the water in your glass may trace back to ice that existed before our Sun formed.",
+      "A 2014 study compared heavy hydrogen in our oceans with what the young solar system could produce.",
       "The young Sun's disk could not have made all of that heavy-water signature alone.",
       "So researchers concluded much of it formed as ice in the cold cloud before the Sun ignited.",
-      "That ice survived, was swept into rocks and comets, and eventually became part of Earth.",
+      "Here is the remarkable part: some ancient ice survived the young solar system and became part of the material that built Earth.",
       "Since then, the same water has cycled through clouds, rivers, oceans and living things countless times.",
       "A raindrop today might once have fallen on a dinosaur.",
       "This does not mean every molecule has stayed intact forever; water is repeatedly formed, broken down and recycled by chemistry.",
-      "Every sip is a piece of history that predates our star."
+      "It is recycled chemistry, not an untouched dinosaur drink. Which is stranger: its ancient origin or its journey through life?"
     ],
     "photos": [
       {
         "source": "stock",
-        "query": "glass of water"
+        "query": "glass of water",
+        "alternates": [
+          "drinking water"
+        ]
       },
       {
         "source": "nasa",
@@ -2975,31 +3195,43 @@
       },
       {
         "source": "stock",
-        "query": "rain clouds river"
+        "query": "rain clouds river",
+        "alternates": [
+          "river rain"
+        ]
       },
       {
         "source": "stock",
-        "query": "raindrops"
+        "query": "raindrops",
+        "alternates": [
+          "rain drops"
+        ]
       },
       {
         "source": "stock",
-        "query": "raindrops"
+        "query": "raindrops",
+        "alternates": [
+          "rain drops"
+        ]
       },
       {
         "source": "stock",
-        "query": "drinking water"
+        "query": "drinking water",
+        "alternates": [
+          "glass of water"
+        ]
       }
     ],
     "visuals": [
-      "Licensed documentary photograph: glass of water. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: Some of the water in your glass may trace back to ice that existed before our Sun formed. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Official NASA imagery: earth oceans from space. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: protoplanetary disk. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: molecular cloud nebula. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: comet. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: Here is the remarkable part: some ancient ice survived the young solar system and became part of the material that built Earth. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Licensed documentary photograph: rain clouds river. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: raindrops. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: raindrops. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Licensed documentary photograph: drinking water. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+      "Explain this line with accurate subject-matched imagery: It is recycled chemistry, not an untouched dinosaur drink. Which is stranger: its ancient origin or its journey through life? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
     ],
     "tags": [
       "why the water you drink is older than the sun",
@@ -3015,7 +3247,7 @@
       }
     ],
     "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
-    "narrative_style": "cause_effect_4beat",
+    "narrative_style": "curiosity_mechanism_turn_question",
     "story_beats": [
       {
         "beat": "hook",
@@ -3024,24 +3256,29 @@
         ]
       },
       {
-        "beat": "problem",
+        "beat": "mechanism",
         "sentence_indices": [
-          1
+          1,
+          2,
+          3
         ]
       },
       {
-        "beat": "mechanism",
+        "beat": "escalation",
         "sentence_indices": [
-          2,
-          3,
-          4,
+          4
+        ]
+      },
+      {
+        "beat": "explanation",
+        "sentence_indices": [
           5,
           6,
           7
         ]
       },
       {
-        "beat": "payoff",
+        "beat": "payoff_question",
         "sentence_indices": [
           8
         ]
@@ -3054,7 +3291,10 @@
       55
     ],
     "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
-    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+    "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+    "opening_text": "WATER BEFORE THE SUN",
+    "require_matched_scenes": true
   },
   {
     "id": "e-027-tree-network",
@@ -3062,36 +3302,51 @@
     "title": "Why trees in a forest may be secretly connected",
     "theme": "planet",
     "sentences": [
-      "Beneath a forest floor, fungal threads wrap around tree roots and spread through the soil.",
+      "Under a forest, fungi can connect roots. But does that really mean trees help each other on purpose?",
       "These partnerships are called mycorrhizae, and most plants on Earth rely on them.",
       "The fungi help roots gather water and nutrients, and the trees feed them sugars in return.",
       "Some studies suggest these threads may link trees and move carbon between them.",
-      "The idea became famous as the wood wide web, with mother trees feeding their seedlings.",
+      "Here is where the popular story outruns the evidence: the wood wide web became a tale of mother trees deliberately feeding seedlings.",
       "But a 2023 review argued that many popular claims go beyond the evidence.",
       "What is clear is that fungi and trees depend on each other underground.",
-      "Finding a physical connection alone does not prove that an older tree intentionally sends help to a younger one nearby.",
-      "A forest is not just trees; it is a hidden partnership in the dirt."
+      "A physical link does not prove an older tree intentionally helps a seedling.",
+      "The partnership is real; a purposeful conversation is unproven. What should researchers test next: nutrients or carbon sharing?"
     ],
     "photos": [
       {
         "source": "stock",
-        "query": "forest floor mushrooms"
+        "query": "forest floor mushrooms",
+        "alternates": [
+          "forest mushrooms"
+        ]
       },
       {
         "source": "stock",
-        "query": "fungi roots"
+        "query": "fungi roots",
+        "alternates": [
+          "mycorrhiza"
+        ]
       },
       {
         "source": "stock",
-        "query": "tree roots soil"
+        "query": "tree roots soil",
+        "alternates": [
+          "tree roots"
+        ]
       },
       {
         "source": "stock",
-        "query": "forest aerial"
+        "query": "forest aerial",
+        "alternates": [
+          "forest canopy"
+        ]
       },
       {
         "source": "stock",
-        "query": "old growth forest"
+        "query": "old growth forest",
+        "alternates": [
+          "old forest"
+        ]
       },
       {
         "source": "stock",
@@ -3099,27 +3354,36 @@
       },
       {
         "source": "stock",
-        "query": "mushroom forest"
+        "query": "mushroom forest",
+        "alternates": [
+          "forest mushrooms"
+        ]
       },
       {
         "source": "stock",
-        "query": "mushroom forest"
+        "query": "mushroom forest",
+        "alternates": [
+          "forest mushrooms"
+        ]
       },
       {
         "source": "stock",
-        "query": "forest sunlight"
+        "query": "forest sunlight",
+        "alternates": [
+          "sunlight forest"
+        ]
       }
     ],
     "visuals": [
-      "Licensed documentary photograph: forest floor mushrooms. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: Under a forest, fungi can connect roots. But does that really mean trees help each other on purpose? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Licensed documentary photograph: fungi roots. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: tree roots soil. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: forest aerial. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Licensed documentary photograph: old growth forest. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: Here is where the popular story outruns the evidence: the wood wide web became a tale of mother trees deliberately feeding seedlings. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Licensed documentary photograph: forest scientist research. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: mushroom forest. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: mushroom forest. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Licensed documentary photograph: forest sunlight. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+      "Explain this line with accurate subject-matched imagery: The partnership is real; a purposeful conversation is unproven. What should researchers test next: nutrients or carbon sharing? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
     ],
     "tags": [
       "why trees in a forest may be secretly connected",
@@ -3135,7 +3399,7 @@
       }
     ],
     "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
-    "narrative_style": "cause_effect_4beat",
+    "narrative_style": "curiosity_mechanism_turn_question",
     "story_beats": [
       {
         "beat": "hook",
@@ -3144,24 +3408,29 @@
         ]
       },
       {
-        "beat": "problem",
+        "beat": "mechanism",
         "sentence_indices": [
-          1
+          1,
+          2,
+          3
         ]
       },
       {
-        "beat": "mechanism",
+        "beat": "escalation",
         "sentence_indices": [
-          2,
-          3,
-          4,
+          4
+        ]
+      },
+      {
+        "beat": "explanation",
+        "sentence_indices": [
           5,
           6,
           7
         ]
       },
       {
-        "beat": "payoff",
+        "beat": "payoff_question",
         "sentence_indices": [
           8
         ]
@@ -3174,7 +3443,10 @@
       55
     ],
     "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
-    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+    "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+    "opening_text": "CONNECTED DOESN'T MEAN TALKING",
+    "require_matched_scenes": true
   },
   {
     "id": "e-028-sahara-green",
@@ -3182,15 +3454,15 @@
     "title": "Why the Sahara Desert was once green",
     "theme": "planet",
     "sentences": [
-      "Around ten thousand years ago, the Sahara was covered with grasslands, lakes and rivers.",
+      "The Sahara once had lakes, grasslands and hippos. How did that landscape become a desert?",
       "Hippos, crocodiles and giraffes lived where sand dunes stand today.",
       "The cause was a slow wobble in Earth's orbit and tilt.",
       "It made northern summers sunnier, strengthening African monsoon rains.",
-      "As that orbital pattern shifted, the rains weakened, and the region dried over centuries.",
+      "But the change was gradual: as the orbital pattern shifted, the monsoon weakened and the region dried over centuries.",
       "Ancient rock paintings in the desert still show people swimming and herding cattle.",
       "Satellite radar has even revealed buried river channels beneath the sand.",
-      "Changes in vegetation and dust also influenced the transition, so orbital cycles were part of a larger climate system. The Sahara was not always the same landscape.",
-      "The world's largest hot desert has been green before, and may be again."
+      "Vegetation and dust also shaped the transition, so a changing orbit was only part of the climate story.",
+      "The dunes hide a very different past. Which evidence would you want to see first: ancient paintings or buried rivers?"
     ],
     "photos": [
       {
@@ -3207,15 +3479,24 @@
       },
       {
         "source": "stock",
-        "query": "monsoon rain clouds"
+        "query": "monsoon rain clouds",
+        "alternates": [
+          "monsoon rain"
+        ]
       },
       {
         "source": "stock",
-        "query": "sand dunes"
+        "query": "sand dunes",
+        "alternates": [
+          "desert dunes"
+        ]
       },
       {
         "source": "stock",
-        "query": "ancient rock paintings"
+        "query": "ancient rock paintings",
+        "alternates": [
+          "ancient rock art"
+        ]
       },
       {
         "source": "nasa",
@@ -3231,15 +3512,15 @@
       }
     ],
     "visuals": [
-      "Official NASA imagery: sahara desert satellite. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: The Sahara once had lakes, grasslands and hippos. How did that landscape become a desert? Label illustrative footage/concepts; never imply the ancient landscape was filmed.",
       "Licensed documentary photograph: rock art sahara animals. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: earth orbit. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: monsoon rain clouds. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Licensed documentary photograph: sand dunes. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: But the change was gradual: as the orbital pattern shifted, the monsoon weakened and the region dried over centuries. Label illustrative footage/concepts; never imply the ancient landscape was filmed.",
       "Licensed documentary photograph: ancient rock paintings. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: sahara radar river. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: sahara radar river. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: sahara desert from space. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+      "Explain this line with accurate subject-matched imagery: The dunes hide a very different past. Which evidence would you want to see first: ancient paintings or buried rivers? Label illustrative footage/concepts; never imply the ancient landscape was filmed."
     ],
     "tags": [
       "why the sahara desert was once green",
@@ -3255,7 +3536,7 @@
       }
     ],
     "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
-    "narrative_style": "cause_effect_4beat",
+    "narrative_style": "curiosity_mechanism_turn_question",
     "story_beats": [
       {
         "beat": "hook",
@@ -3264,24 +3545,29 @@
         ]
       },
       {
-        "beat": "problem",
+        "beat": "mechanism",
         "sentence_indices": [
-          1
+          1,
+          2,
+          3
         ]
       },
       {
-        "beat": "mechanism",
+        "beat": "escalation",
         "sentence_indices": [
-          2,
-          3,
-          4,
+          4
+        ]
+      },
+      {
+        "beat": "explanation",
+        "sentence_indices": [
           5,
           6,
           7
         ]
       },
       {
-        "beat": "payoff",
+        "beat": "payoff_question",
         "sentence_indices": [
           8
         ]
@@ -3294,7 +3580,10 @@
       55
     ],
     "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
-    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+    "opening_text": "THE SAHARA ONCE HAD HIPPOS",
+    "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+    "require_matched_scenes": true
   },
   {
     "id": "e-029-icy-water",
@@ -3302,31 +3591,43 @@
     "title": "What happens to your body when you fall into icy water",
     "theme": "biology",
     "sentences": [
-      "Falling into icy water, the first danger is not freezing; it is gasping.",
+      "In icy water, your first emergency may be a gasp, not hypothermia. That difference matters immediately.",
       "A sudden chill triggers the cold shock response, a sharp involuntary breath.",
       "Breathing can race out of control, and inhaling water at that moment can be deadly.",
       "Cold shock can disrupt breathing for several minutes, and useful movement can deteriorate quickly as muscles and nerves cool.",
-      "There is no guaranteed ten-minute window for swimming or gripping, especially if conditions or a person's health make the response worse.",
+      "But there is no guaranteed ten-minute swimming window: conditions, health and the cold-shock response can take useful movement away sooner.",
       "Hypothermia develops at different rates; drowning or heart problems can happen much sooner, even before body temperature falls dangerously.",
       "Try to keep your airway clear, float while controlling your breathing, and call for help rather than immediately struggling to swim.",
-      "Wear a properly fitted life jacket before going onto cold water."
+      "Wear a properly fitted life jacket before entering cold-water situations. Which danger did you expect first: uncontrolled breathing or falling body temperature?"
     ],
     "photos": [
       {
         "source": "stock",
-        "query": "icy lake"
+        "query": "icy lake",
+        "alternates": [
+          "frozen lake"
+        ]
       },
       {
         "source": "stock",
-        "query": "cold water"
+        "query": "cold water",
+        "alternates": [
+          "icy water"
+        ]
       },
       {
         "source": "stock",
-        "query": "frozen lake ice"
+        "query": "frozen lake ice",
+        "alternates": [
+          "frozen lake"
+        ]
       },
       {
         "source": "stock",
-        "query": "ice rescue"
+        "query": "ice rescue",
+        "alternates": [
+          "water rescue ice"
+        ]
       },
       {
         "source": "stock",
@@ -3334,26 +3635,35 @@
       },
       {
         "source": "stock",
-        "query": "hypothermia blanket"
+        "query": "hypothermia blanket",
+        "alternates": [
+          "emergency blanket"
+        ]
       },
       {
         "source": "stock",
-        "query": "person floating water"
+        "query": "person floating water",
+        "alternates": [
+          "person floating"
+        ]
       },
       {
         "source": "stock",
-        "query": "winter lake"
+        "query": "winter lake",
+        "alternates": [
+          "frozen lake"
+        ]
       }
     ],
     "visuals": [
-      "Licensed documentary photograph: icy lake. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: In icy water, your first emergency may be a gasp, not hypothermia. That difference matters immediately. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Licensed documentary photograph: cold water. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: frozen lake ice. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: ice rescue. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Licensed documentary photograph: cold hands. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: But there is no guaranteed ten-minute swimming window: conditions, health and the cold-shock response can take useful movement away sooner. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Licensed documentary photograph: hypothermia blanket. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: person floating water. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Licensed documentary photograph: winter lake. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+      "Explain this line with accurate subject-matched imagery: Wear a properly fitted life jacket before entering cold-water situations. Which danger did you expect first: uncontrolled breathing or falling body temperature? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
     ],
     "tags": [
       "what happens to your body when you fall into icy water",
@@ -3369,7 +3679,7 @@
       }
     ],
     "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
-    "narrative_style": "cause_effect_4beat",
+    "narrative_style": "curiosity_mechanism_turn_question",
     "story_beats": [
       {
         "beat": "hook",
@@ -3378,23 +3688,28 @@
         ]
       },
       {
-        "beat": "problem",
+        "beat": "mechanism",
         "sentence_indices": [
-          1
+          1,
+          2,
+          3
         ]
       },
       {
-        "beat": "mechanism",
+        "beat": "escalation",
         "sentence_indices": [
-          2,
-          3,
-          4,
+          4
+        ]
+      },
+      {
+        "beat": "explanation",
+        "sentence_indices": [
           5,
           6
         ]
       },
       {
-        "beat": "payoff",
+        "beat": "payoff_question",
         "sentence_indices": [
           7
         ]
@@ -3407,7 +3722,10 @@
       55
     ],
     "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
-    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+    "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+    "opening_text": "THE FIRST DANGER IS A GASP",
+    "require_matched_scenes": true
   },
   {
     "id": "e-030-venus-day",
@@ -3415,15 +3733,15 @@
     "title": "Why a day on Venus is longer than its year",
     "theme": "space",
     "sentences": [
-      "Venus takes longer to rotate once relative to the stars than to orbit the Sun, which sounds like time running backwards.",
+      "Venus finishes a year before completing one rotation. But its sunrise-to-sunrise day tells a different story.",
       "The planet takes about two hundred and forty-three Earth days to spin once.",
       "But it orbits the Sun in only about two hundred and twenty-five days.",
       "Stranger still, Venus spins backwards compared with most planets, so the Sun rises in the west.",
-      "Scientists suspect a huge collision or tides in its thick atmosphere slowed and flipped its spin.",
+      "Here is another complication: a huge collision or atmospheric tides may have changed its spin, but scientists are still investigating the cause.",
       "That atmosphere is so dense the surface pressure is about ninety times Earth's.",
       "And it traps heat so well that the ground is hot enough to melt lead.",
       "A rotation and a sunrise-to-sunrise solar day are different measurements, and Venus makes that distinction especially important to remember.",
-      "Its sunrise-to-sunrise day is different again, lasting roughly one hundred and seventeen Earth days."
+      "One rotation takes about 243 Earth days, but sunrise to sunrise takes about 117. Which definition of a day were you picturing?"
     ],
     "photos": [
       {
@@ -3464,15 +3782,15 @@
       }
     ],
     "visuals": [
-      "Official NASA imagery: venus. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: Venus finishes a year before completing one rotation. But its sunrise-to-sunrise day tells a different story. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Official NASA imagery: venus magellan radar. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: venus orbit sun. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: venus surface. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: venus atmosphere. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Explain this line with accurate subject-matched imagery: Here is another complication: a huge collision or atmospheric tides may have changed its spin, but scientists are still investigating the cause. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Official NASA imagery: venus clouds. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: venus venera surface. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: venus venera surface. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: venus full disk. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+      "Explain this line with accurate subject-matched imagery: One rotation takes about 243 Earth days, but sunrise to sunrise takes about 117. Which definition of a day were you picturing? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
     ],
     "tags": [
       "why a day on venus is longer than its year",
@@ -3488,7 +3806,7 @@
       }
     ],
     "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
-    "narrative_style": "cause_effect_4beat",
+    "narrative_style": "curiosity_mechanism_turn_question",
     "story_beats": [
       {
         "beat": "hook",
@@ -3497,24 +3815,29 @@
         ]
       },
       {
-        "beat": "problem",
+        "beat": "mechanism",
         "sentence_indices": [
-          1
+          1,
+          2,
+          3
         ]
       },
       {
-        "beat": "mechanism",
+        "beat": "escalation",
         "sentence_indices": [
-          2,
-          3,
-          4,
+          4
+        ]
+      },
+      {
+        "beat": "explanation",
+        "sentence_indices": [
           5,
           6,
           7
         ]
       },
       {
-        "beat": "payoff",
+        "beat": "payoff_question",
         "sentence_indices": [
           8
         ]
@@ -3527,7 +3850,10 @@
       55
     ],
     "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
-    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes."
+    "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+    "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+    "opening_text": "A DAY LONGER THAN A YEAR?",
+    "require_matched_scenes": true
   },
   {
     "id": "e-031-saturn-float",

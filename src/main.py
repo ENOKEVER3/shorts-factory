@@ -7,6 +7,7 @@ Env flags:
 """
 from __future__ import annotations
 
+import copy
 import os
 import shutil
 import time
@@ -97,6 +98,8 @@ def scene_report_md(s: dict) -> str:
 
 def produce(s: dict, index: int, cfg: dict) -> Path:
     started = time.time()
+    if not content.PROFILE and cfg.get("channel_name") == "MAKOKOGW" and s.get("editorial_revision"):
+        s["_authored_photos"] = copy.deepcopy(s.get("photos", []))
     if cfg.get("real_images_only"):
         photo_plan.ensure(s)
     work = OUT / "work"
@@ -132,7 +135,8 @@ def produce(s: dict, index: int, cfg: dict) -> Path:
     s["_captions"] = "whisper word timing" if words else "sentence timing"
     ass = captions.build_ass(
         timeline, total, cfg["channel_name"], work / "captions.ass", v["width"], v["height"], s["title"], words,
-        documentary_style=documentary.channel(cfg)
+        documentary_style=documentary.channel(cfg),
+        opening_text=s.get('opening_text', '') if not content.PROFILE and cfg.get('channel_name') == 'MAKOKOGW' else ''
     )
     segs = []
     if cfg.get("illustrations", True):
@@ -141,6 +145,10 @@ def produce(s: dict, index: int, cfg: dict) -> Path:
         finally:
             photo_pool.shutdown(wait=True)
         segs = visuals.segments(images, timeline, total)
+        if not content.PROFILE and cfg.get('channel_name') == 'MAKOKOGW' and s.get('editorial_revision'):
+            # Fill the frame with stock pictures; preserve whole NASA diagrams/planet subjects.
+            cfg = {**cfg, '_cover_photos': [str(image) for image, query in zip(images, s.get('_photo_queries', []))
+                                          if image and query and query.get('source') in ('stock', 'pexels', 'pixabay')]}
         segs = trajectories.animate(s, images, segs, work, cfg)
     else:
         photo_pool.shutdown(wait=True)

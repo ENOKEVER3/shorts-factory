@@ -496,10 +496,12 @@ def _real_photos(script: dict, plan: list, work: Path, cfg: dict) -> list[Path |
     real = [k for k, x in enumerate(out) if x is not None]
     if not real:
         raise RuntimeError("No matching real photo for any scene; Short held, never replaced with a drawn card.")
-    if strict and len(real) != len(out):
+    require_match = strict or (cfg.get('channel_name') == 'MAKOKOGW' and script.get('require_matched_scenes') is True)
+    if require_match and len(real) != len(out):
         missing = ', '.join(str(i + 1) for i, path in enumerate(out) if path is None)
         script['_photo_queries'] = requests
-        raise RuntimeError(f"Uriel scenes {missing} have no matching photo; held instead of showing unrelated imagery")
+        name = 'Uriel' if strict else cfg.get('channel_name')
+        raise RuntimeError(f"{name} scenes {missing} have no matching photo; held instead of showing unrelated imagery")
     for k, x in enumerate(out):
         if x is None:
             near = min(real, key=lambda r: (abs(r - k), r > k))
