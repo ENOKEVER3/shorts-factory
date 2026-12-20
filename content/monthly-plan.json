@@ -1,30 +1,8 @@
 {
-  "generated_at": "2026-12-19T21:18:19.800686+00:00",
-  "start_date": "2026-12-19",
-  "end_date": "2027-01-17",
+  "generated_at": "2026-12-20T12:13:57.955770+00:00",
+  "start_date": "2026-12-20",
+  "end_date": "2027-01-18",
   "items": [
-    {
-      "date": "2026-12-19",
-      "slot": "afternoon",
-      "hour_utc": 12,
-      "script_id": "e-014-solar-storm",
-      "title": "What happens to Earth when a giant solar storm hits",
-      "theme": "space",
-      "ending": "The Sun is calm most days, but now we watch for its bad ones.",
-      "ending_type": "payoff",
-      "status": "published"
-    },
-    {
-      "date": "2026-12-19",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "e-010-deepest-hole",
-      "title": "Why scientists stopped digging the deepest hole on Earth",
-      "theme": "planet",
-      "ending": "Twelve kilometres was not even half a percent of the way to Earth's centre.",
-      "ending_type": "payoff",
-      "status": "ready"
-    },
     {
       "date": "2026-12-20",
       "slot": "afternoon",
@@ -45,7 +23,7 @@
       "theme": "planet",
       "ending": "A harsh environment for many animals can be a refuge for species adapted to it.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-21",
@@ -660,6 +638,28 @@
       "title": "Why your phone battery dies faster in the cold",
       "theme": "curiosity",
       "ending": "Charging a very cold lithium battery can damage it, which is why phones may refuse to charge.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-18",
+      "slot": "afternoon",
+      "hour_utc": 12,
+      "script_id": "p-037-pyroclastic-flow",
+      "title": "Why you cannot outrun a pyroclastic flow",
+      "theme": "planet",
+      "ending": "With a pyroclastic flow, the only escape is leaving before it starts.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-18",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "z-012-height",
+      "title": "Why astronauts can get taller in space",
+      "theme": "space",
+      "ending": "The surprising part is that height is not completely fixed: changing the forces on an existing spine can alter its length without ordinary growth.",
       "ending_type": "payoff",
       "status": "planned"
     }
