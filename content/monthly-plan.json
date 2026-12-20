@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:46:00.968342+00:00",
+  "generated_at": "2026-12-20T21:37:44.260952+00:00",
   "start_date": "2026-12-20",
   "end_date": "2027-01-18",
   "items": [
@@ -12,7 +12,7 @@
       "theme": "space",
       "ending": "The tides you see at the beach are slowly pushing the Moon away.",
       "ending_type": "payoff",
-      "status": "ready"
+      "status": "published"
     },
     {
       "date": "2026-12-20",
@@ -34,7 +34,7 @@
       "theme": "biology",
       "ending": "Your body has a reflex it has never needed to explain to you.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-21",
