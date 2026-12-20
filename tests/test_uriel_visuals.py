@@ -30,6 +30,29 @@ class UrielVisuals(unittest.TestCase):
         self.assertEqual(plan[6][1]['query'], 'courthouse')
         self.assertEqual(plan[8][1]['query'], 'cinema')
 
+    def test_every_multiword_query_has_same_subject_alternates(self):
+        from channels.uriel.visual_plan import _with_alternates
+        bank = json.loads((Path(__file__).resolve().parents[1] / 'channels/uriel/scripts.json').read_text())
+        missing = sorted({p['query'] for s in bank for p in s.get('photos') or []
+                          if p and p.get('source') != 'nasa' and ' ' in p.get('query', '')
+                          and not _with_alternates(p).get('alternates')})
+        self.assertEqual(missing, [])
+
+    def test_dna_collection_story_is_not_held_by_legacy_wording(self):
+        bank = json.loads((Path(__file__).resolve().parents[1] / 'channels/uriel/scripts.json').read_text())
+        script = next(s for s in bank if s['id'] == 'u-056')
+        plan = resolve(script, list(zip(script['visuals'], script['photos'])))
+        for index in (1, 3, 6):
+            self.assertTrue(plan[index][1].get('alternates'), plan[index][1])
+        from channels.uriel.visual_plan import _with_alternates
+        self.assertEqual(_with_alternates({'query': 'evidence bags'})['alternates'], ['evidence', 'forensic', 'laboratory'])
+        self.assertEqual(_with_alternates({'query': 'crime scene investigator suit'})['alternates'],
+                         ['crime scene', 'forensic', 'police'])
+        # Alternates never loosen the strict check: an unrelated label is still refused.
+        with patch.object(visuals._PHOTO_STATE, 'strict_subject', True, create=True):
+            self.assertFalse(visuals._candidate_matches('forensic', 'A beach at sunset'))
+            self.assertTrue(visuals._candidate_matches('forensic', 'Forensic scientist at work'))
+
     def test_unrelated_stock_result_rejected_only_for_uriel(self):
         with patch.object(visuals._PHOTO_STATE, 'strict_subject', True, create=True):
             self.assertFalse(visuals._candidate_matches('airport cargo', 'People at a beach'))
