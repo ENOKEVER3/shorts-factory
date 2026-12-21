@@ -73,6 +73,8 @@ class RevisionTests(unittest.TestCase):
                 self.assertEqual(len(s['sentences']), len(s['photos']))
                 self.assertEqual([i for b in s['story_beats'] for i in b['sentence_indices']], list(range(len(s['sentences']))))
                 self.assertTrue(s['fact_sources'])
+                # e-018 at 148 words measured 57.5 s + 0.8 s tail and was refused by the 58 s complete-story gate.
+                self.assertLessEqual(len(' '.join(s['sentences']).split()), 140)
 
 if __name__ == '__main__':
     unittest.main()
