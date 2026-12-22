@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:38:36.531766+00:00",
+  "generated_at": "2026-12-22T23:06:42.410084+00:00",
   "start_date": "2026-12-22",
   "end_date": "2027-01-20",
   "items": [
@@ -12,7 +12,7 @@
       "theme": "biology",
       "ending": "Researchers are still untangling tiredness from social responses. Did this explanation make you yawn, or did you resist it?",
       "ending_type": "question",
-      "status": "ready"
+      "status": "published"
     },
     {
       "date": "2026-12-22",
@@ -34,7 +34,7 @@
       "theme": "biology",
       "ending": "Get inside a substantial building or enclosed vehicle and wait thirty minutes after the last thunder. Which fact surprised you most?",
       "ending_type": "question",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-23",
@@ -375,7 +375,7 @@
       "theme": "curiosity",
       "ending": "Many phones now offer settings that stop around 80 percent to extend battery life.",
       "ending_type": "payoff",
-      "status": "ready"
+      "status": "planned"
     },
     {
       "date": "2027-01-08",
