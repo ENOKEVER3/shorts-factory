@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:18:17.219762+00:00",
+  "generated_at": "2026-12-22T00:35:56.129553+00:00",
   "start_date": "2026-12-21",
   "end_date": "2027-01-19",
   "items": [
@@ -12,7 +12,7 @@
       "theme": "biology",
       "ending": "What usually sets yours off: eating quickly, fizzy drinks, or something else?",
       "ending_type": "question",
-      "status": "ready"
+      "status": "published"
     },
     {
       "date": "2026-12-21",
@@ -23,7 +23,7 @@
       "theme": "planet",
       "ending": "For us it takes a protective vessel; for them it is home. Which amazes you more: the pressure or the life?",
       "ending_type": "question",
-      "status": "planned"
+      "status": "published"
     },
     {
       "date": "2026-12-22",
@@ -34,7 +34,7 @@
       "theme": "biology",
       "ending": "Researchers are still untangling tiredness from social responses. Did this explanation make you yawn, or did you resist it?",
       "ending_type": "question",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-22",
