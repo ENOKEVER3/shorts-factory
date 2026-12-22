@@ -426,6 +426,269 @@
         ],
         "_production_seconds": 38.63
       }
+    },
+    {
+      "script_id": "e-015-earth-stopped-spinning",
+      "run_id": "51075549371",
+      "created_at": "2026-12-22T14:00:58+00:00",
+      "script": {
+        "id": "e-015-earth-stopped-spinning",
+        "kind": "explainer",
+        "title": "What happens if Earth suddenly stopped spinning",
+        "theme": "planet",
+        "sentences": [
+          "If Earth suddenly stopped spinning, you would not stop with it. You would keep moving.",
+          "You never feel it, because the air, the oceans and you are all moving at the same speed.",
+          "If the solid planet stopped instantly, everything loose would keep going at that speed.",
+          "Air would scour the surface with winds faster than any hurricane, and oceans would surge across continents.",
+          "But this is not a disaster forecast: there is no known mechanism that would suddenly stop the entire planet.",
+          "Earth's spin is actually slowing very gradually, mostly because of tidal friction from the Moon.",
+          "That stretches the day by only a few thousandths of a second each century.",
+          "The real danger in this thought experiment is changing speed suddenly. Which would you have guessed first: the wind or the oceans?"
+        ],
+        "photos": [
+          {
+            "source": "nasa",
+            "query": "earth blue marble"
+          },
+          {
+            "source": "nasa",
+            "query": "earth atmosphere limb"
+          },
+          {
+            "source": "stock",
+            "query": "hurricane winds",
+            "alternates": [
+              "hurricane"
+            ]
+          },
+          {
+            "source": "stock",
+            "query": "giant ocean wave",
+            "alternates": [
+              "storm waves"
+            ]
+          },
+          {
+            "source": "nasa",
+            "query": "earth blue marble"
+          },
+          {
+            "source": "nasa",
+            "query": "earth blue marble"
+          },
+          {
+            "source": "stock",
+            "query": "clock time",
+            "alternates": [
+              "clock"
+            ]
+          },
+          {
+            "source": "stock",
+            "query": "ocean wave",
+            "alternates": [
+              "storm waves"
+            ]
+          }
+        ],
+        "visuals": [
+          "Explain this line with accurate subject-matched imagery: If Earth suddenly stopped spinning, you would not stop with it. You would keep moving. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
+          "Official NASA imagery: earth atmosphere limb. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: hurricane winds. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: giant ocean wave. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Explain this line with accurate subject-matched imagery: But this is not a disaster forecast: there is no known mechanism that would suddenly stop the entire planet. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
+          "Official NASA imagery: moon earth. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: clock time. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Explain this line with accurate subject-matched imagery: The real danger in this thought experiment is changing speed suddenly. Which would you have guessed first: the wind or the oceans? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
+        ],
+        "tags": [
+          "what happens if earth suddenly stopped spinning",
+          "earth stopped spinning",
+          "earth rotation",
+          "what if",
+          "earth stopped spinning explained"
+        ],
+        "fact_sources": [
+          {
+            "url": "https://core2.gsfc.nasa.gov/ggfc/tides/intro.html",
+            "supports": "Topic background; narration distinguishes estimates, hypotheses and measured facts."
+          }
+        ],
+        "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
+        "narrative_style": "curiosity_mechanism_turn_question",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "beat": "escalation",
+            "sentence_indices": [
+              4
+            ]
+          },
+          {
+            "beat": "explanation",
+            "sentence_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "beat": "payoff_question",
+            "sentence_indices": [
+              7
+            ]
+          }
+        ],
+        "editorial_batch": "earth-mysteries-50",
+        "duration_target_seconds": 52.5,
+        "duration_target_range_seconds": [
+          50,
+          55
+        ],
+        "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+        "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+        "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+        "opening_text": "EARTH STOPS. YOU DON'T.",
+        "require_matched_scenes": true,
+        "_authored_photos": [
+          {
+            "source": "nasa",
+            "query": "earth rotation from space"
+          },
+          {
+            "source": "nasa",
+            "query": "earth atmosphere limb"
+          },
+          {
+            "source": "stock",
+            "query": "hurricane winds",
+            "alternates": [
+              "hurricane"
+            ]
+          },
+          {
+            "source": "stock",
+            "query": "giant ocean wave",
+            "alternates": [
+              "storm waves"
+            ]
+          },
+          {
+            "source": "nasa",
+            "query": "earth blue marble"
+          },
+          {
+            "source": "nasa",
+            "query": "moon earth"
+          },
+          {
+            "source": "stock",
+            "query": "clock time",
+            "alternates": [
+              "clock"
+            ]
+          },
+          {
+            "source": "stock",
+            "query": "ocean wave",
+            "alternates": [
+              "storm waves"
+            ]
+          }
+        ],
+        "_sources": [
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "illustrative stock video",
+          "illustrative stock video",
+          "matching real picture held",
+          "matching real picture held",
+          "illustrative stock video",
+          "illustrative stock video"
+        ],
+        "_credits": [
+          "\"Most Amazing High Definition Image of Earth - Blue Marble 2012\" - NASA (public domain)",
+          "\"Sunrise, Earth Limb\" - NASA (public domain)",
+          "Illustrative stock footage by Engin_Akyurt on Pixabay: https://pixabay.com/videos/id-67867/ | https://pixabay.com/service/license-summary/ (illustrative)",
+          "Illustrative stock footage by Mario_Krimer on Pixabay: https://pixabay.com/videos/id-348909/ | https://pixabay.com/service/license-summary/ (illustrative)",
+          "Illustrative stock footage by Engin_Akyurt on Pixabay: https://pixabay.com/videos/id-224421/ | https://pixabay.com/service/license-summary/ (illustrative)",
+          "Illustrative stock footage by Natures_Embrace on Pixabay: https://pixabay.com/videos/id-138588/ | https://pixabay.com/service/license-summary/ (illustrative)"
+        ],
+        "_photo_queries": [
+          {
+            "source": "nasa",
+            "query": "earth blue marble"
+          },
+          {
+            "source": "nasa",
+            "query": "earth atmosphere limb"
+          },
+          {
+            "source": "stock",
+            "query": "hurricane winds",
+            "alternates": [
+              "hurricane"
+            ]
+          },
+          {
+            "source": "stock",
+            "query": "giant ocean wave",
+            "alternates": [
+              "storm waves"
+            ]
+          },
+          {
+            "source": "nasa",
+            "query": "earth blue marble"
+          },
+          {
+            "source": "nasa",
+            "query": "earth blue marble"
+          },
+          {
+            "source": "stock",
+            "query": "clock time",
+            "alternates": [
+              "clock"
+            ]
+          },
+          {
+            "source": "stock",
+            "query": "ocean wave",
+            "alternates": [
+              "storm waves"
+            ]
+          }
+        ],
+        "_photo_seconds": 1.81,
+        "_voice": "kokoro",
+        "_narration_seconds": 47.46541950113378,
+        "_duration": 48.26541950113378,
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 57.06
+      }
     }
   ]
 }
