@@ -347,6 +347,13 @@ def _candidate_matches(query: str, description: str) -> bool:
     return bool(wanted) and wanted.issubset(terms(description))
 
 
+def _size_links(url: str) -> list[str]:
+    """NASA publishes no 'medium' size for some pictures; the same picture is then tried larger."""
+    if "images-assets.nasa.gov" not in url or "~medium." not in url:
+        return [url]
+    return [url, url.replace("~medium.", "~large."), url.replace("~medium.", "~orig.")]
+
+
 def find_photo(photo: dict, dst: Path, used: set[str]) -> str | None:
     """Download the best free photo for this sentence. Returns the credit line, or None."""
     sources = [_nasa] if photo.get("source") == "nasa" else []
@@ -368,11 +375,16 @@ def find_photo(photo: dict, dst: Path, used: set[str]) -> str | None:
                 if cached.exists() and _valid_image(cached):
                     shutil.copyfile(cached, dst)
                 else:
-                    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=_photo_timeout()) as r:
-                        dst.write_bytes(r.read(20_000_000))
-                    if _valid_image(dst):
-                        with _CACHE_LOCK:
-                            shutil.copyfile(dst, cached)
+                    for link in _size_links(url):
+                        try:
+                            with urllib.request.urlopen(urllib.request.Request(link, headers=UA), timeout=_photo_timeout()) as r:
+                                dst.write_bytes(r.read(20_000_000))
+                        except urllib.error.HTTPError:
+                            continue  # this size was never published; try the next one
+                        if _valid_image(dst):
+                            with _CACHE_LOCK:
+                                shutil.copyfile(dst, cached)
+                            break
             except Exception:  # noqa: BLE001
                 continue
             if _valid_image(dst):
