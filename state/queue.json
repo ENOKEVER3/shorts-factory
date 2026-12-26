@@ -1,3 +1,277 @@
 {
-  "items": []
+  "items": [
+    {
+      "script_id": "e-023-sun-light-age",
+      "run_id": "52006454496",
+      "created_at": "2026-12-26T20:51:26+00:00",
+      "script": {
+        "id": "e-023-sun-light-age",
+        "kind": "explainer",
+        "title": "Why sunlight you see today is thousands of years old",
+        "theme": "space",
+        "sentences": [
+          "Sunlight reaches you in eight minutes, but its energy may have spent thousands of years trapped inside the Sun.",
+          "But the energy inside it began its journey much earlier.",
+          "Deep in the core, hydrogen nuclei fuse into helium, releasing energy as light.",
+          "That light cannot fly straight out; it is absorbed and re-emitted countless times by dense hot gas.",
+          "Here is the scale of that delay: estimates put the energy's escape at tens of thousands of years or longer.",
+          "Then it crosses about one hundred and fifty million kilometres of space in eight minutes.",
+          "So the warmth of a summer afternoon started its trip before written history.",
+          "That delay describes energy passed through plasma, not one unchanged photon flying straight out.",
+          "Which journey is stranger: escaping the Sun or crossing the space between us?"
+        ],
+        "photos": [
+          {
+            "source": "nasa",
+            "query": "sun solar dynamics observatory"
+          },
+          {
+            "source": "nasa",
+            "query": "sun surface"
+          },
+          {
+            "source": "nasa",
+            "query": "sun solar flare"
+          },
+          {
+            "source": "nasa",
+            "query": "sun plasma"
+          },
+          {
+            "source": "nasa",
+            "query": "solar prominence"
+          },
+          {
+            "source": "nasa",
+            "query": "sun earth space"
+          },
+          {
+            "source": "stock",
+            "query": "summer sunlight field",
+            "alternates": [
+              "sunlight field"
+            ]
+          },
+          {
+            "source": "stock",
+            "query": "summer sunlight field",
+            "alternates": [
+              "sunlight field"
+            ]
+          },
+          {
+            "source": "stock",
+            "query": "sunrise horizon",
+            "alternates": [
+              "sunrise"
+            ]
+          }
+        ],
+        "visuals": [
+          "Explain this line with accurate subject-matched imagery: Sunlight reaches you in eight minutes, but its energy may have spent thousands of years trapped inside the Sun. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
+          "Official NASA imagery: sun surface. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: sun solar flare. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: sun plasma. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Explain this line with accurate subject-matched imagery: Here is the scale of that delay: estimates put the energy's escape at tens of thousands of years or longer. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
+          "Official NASA imagery: sun earth space. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: summer sunlight field. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: summer sunlight field. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Explain this line with accurate subject-matched imagery: Which journey is stranger: escaping the Sun or crossing the space between us? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
+        ],
+        "tags": [
+          "why sunlight you see today is thousands of years old",
+          "sunlight age",
+          "sun core",
+          "photons",
+          "sunlight age explained"
+        ],
+        "fact_sources": [
+          {
+            "url": "https://science.nasa.gov/sun/",
+            "supports": "Topic background; narration distinguishes estimates, hypotheses and measured facts."
+          }
+        ],
+        "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
+        "narrative_style": "curiosity_mechanism_turn_question",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "beat": "escalation",
+            "sentence_indices": [
+              4
+            ]
+          },
+          {
+            "beat": "explanation",
+            "sentence_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "beat": "payoff_question",
+            "sentence_indices": [
+              8
+            ]
+          }
+        ],
+        "editorial_batch": "earth-mysteries-50",
+        "duration_target_seconds": 52.5,
+        "duration_target_range_seconds": [
+          50,
+          55
+        ],
+        "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+        "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+        "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+        "opening_text": "EIGHT MINUTES? NOT THE WHOLE TRIP",
+        "require_matched_scenes": true,
+        "_authored_photos": [
+          {
+            "source": "nasa",
+            "query": "sun solar dynamics observatory"
+          },
+          {
+            "source": "nasa",
+            "query": "sun surface"
+          },
+          {
+            "source": "nasa",
+            "query": "sun solar flare"
+          },
+          {
+            "source": "nasa",
+            "query": "sun plasma"
+          },
+          {
+            "source": "nasa",
+            "query": "solar prominence"
+          },
+          {
+            "source": "nasa",
+            "query": "sun earth space"
+          },
+          {
+            "source": "stock",
+            "query": "summer sunlight field",
+            "alternates": [
+              "sunlight field"
+            ]
+          },
+          {
+            "source": "stock",
+            "query": "summer sunlight field",
+            "alternates": [
+              "sunlight field"
+            ]
+          },
+          {
+            "source": "stock",
+            "query": "sunrise horizon",
+            "alternates": [
+              "sunrise"
+            ]
+          }
+        ],
+        "_sources": [
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "illustrative stock video",
+          "illustrative stock video",
+          "illustrative stock video"
+        ],
+        "_credits": [
+          "\" Image of Sun From NASA's Solar Dynamics Observatory\" - NASA (public domain)",
+          "\"Hotspots in Fountains on the Sun's Surface Help Explain Coronal Heating Mystery\" - NASA (public domain)",
+          "\"Major Solar Flare\" - NASA (public domain)",
+          "\"Coils of Magnetic Field Lines\" - NASA (public domain)",
+          "\"Churning Prominence\" - NASA (public domain)",
+          "\"Magnificent CME Erupts on the Sun with Earth to Scale\" - NASA (public domain)",
+          "Illustrative stock footage by Nirjan on Pixabay: https://pixabay.com/videos/id-199940/ | https://pixabay.com/service/license-summary/ (illustrative)",
+          "Illustrative stock footage by piotrpolkowski111 on Pixabay: https://pixabay.com/videos/id-167196/ | https://pixabay.com/service/license-summary/ (illustrative)",
+          "Illustrative stock footage by PawsAndHopeShelter on Pixabay: https://pixabay.com/videos/id-209004/ | https://pixabay.com/service/license-summary/ (illustrative)"
+        ],
+        "_photo_queries": [
+          {
+            "source": "nasa",
+            "query": "sun solar dynamics observatory"
+          },
+          {
+            "source": "nasa",
+            "query": "sun surface"
+          },
+          {
+            "source": "nasa",
+            "query": "sun solar flare"
+          },
+          {
+            "source": "nasa",
+            "query": "sun plasma"
+          },
+          {
+            "source": "nasa",
+            "query": "solar prominence"
+          },
+          {
+            "source": "nasa",
+            "query": "sun earth space"
+          },
+          {
+            "source": "stock",
+            "query": "summer sunlight field",
+            "alternates": [
+              "sunlight field"
+            ]
+          },
+          {
+            "source": "stock",
+            "query": "summer sunlight field",
+            "alternates": [
+              "sunlight field"
+            ]
+          },
+          {
+            "source": "stock",
+            "query": "sunrise horizon",
+            "alternates": [
+              "sunrise"
+            ]
+          }
+        ],
+        "_photo_seconds": 3.2,
+        "_voice": "kokoro",
+        "_narration_seconds": 50.74140589569161,
+        "_duration": 51.541405895691604,
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 67.61
+      }
+    }
+  ]
 }
