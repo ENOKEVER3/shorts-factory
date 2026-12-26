@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:51:26.860371+00:00",
+  "generated_at": "2026-12-26T21:50:17.663404+00:00",
   "start_date": "2026-12-26",
   "end_date": "2027-01-24",
   "items": [
@@ -23,7 +23,7 @@
       "theme": "space",
       "ending": "Same physics, different atmosphere, a very different evening. Which sunset would you want to see in person: Earth's red or Mars' blue?",
       "ending_type": "question",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-27",

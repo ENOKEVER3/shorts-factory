@@ -272,6 +272,251 @@
         ],
         "_production_seconds": 67.61
       }
+    },
+    {
+      "script_id": "e-024-mars-sunset-blue",
+      "run_id": "52013397231",
+      "created_at": "2026-12-26T21:50:17+00:00",
+      "script": {
+        "id": "e-024-mars-sunset-blue",
+        "kind": "explainer",
+        "title": "Why sunsets on Mars are blue",
+        "theme": "space",
+        "sentences": [
+          "On Mars, the Sun can set into a blue halo. The red planet gets a sunset Earth rarely shows.",
+          "NASA rovers like Curiosity and Spirit have photographed this eerie twilight.",
+          "Mars has a thin atmosphere filled with fine reddish dust.",
+          "Those dust grains are just the right size to scatter blue light forward, close to the direction of the Sun.",
+          "Here is the reversal: dust sends blue light toward you near the setting Sun, while the wider sky stays butterscotch.",
+          "During the day, that same dust gives the Martian sky its pinkish brown tint.",
+          "Colours on another world follow the same physics, just with different ingredients.",
+          "Rover cameras record that light from the ground itself.",
+          "Same physics, different atmosphere, a very different evening. Which sunset would you want to see in person: Earth's red or Mars' blue?"
+        ],
+        "photos": [
+          {
+            "source": "nasa",
+            "query": "mars sunset curiosity"
+          },
+          {
+            "source": "nasa",
+            "query": "curiosity rover"
+          },
+          {
+            "source": "nasa",
+            "query": "mars dust storm"
+          },
+          {
+            "source": "nasa",
+            "query": "mars sky"
+          },
+          {
+            "source": "nasa",
+            "query": "mars sunset gale crater"
+          },
+          {
+            "source": "nasa",
+            "query": "mars landscape"
+          },
+          {
+            "source": "nasa",
+            "query": "mars full disk"
+          },
+          {
+            "source": "nasa",
+            "query": "mars full disk"
+          },
+          {
+            "source": "nasa",
+            "query": "mars sunset curiosity"
+          }
+        ],
+        "visuals": [
+          "Explain this line with accurate subject-matched imagery: On Mars, the Sun can set into a blue halo. The red planet gets a sunset Earth rarely shows. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
+          "Official NASA imagery: curiosity rover. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: mars dust storm. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: mars sky. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Explain this line with accurate subject-matched imagery: Here is the reversal: dust sends blue light toward you near the setting Sun, while the wider sky stays butterscotch. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
+          "Official NASA imagery: mars landscape. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: mars full disk. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: mars full disk. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Explain this line with accurate subject-matched imagery: Same physics, different atmosphere, a very different evening. Which sunset would you want to see in person: Earth's red or Mars' blue? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
+        ],
+        "tags": [
+          "why sunsets on mars are blue",
+          "mars sunset",
+          "mars",
+          "curiosity rover",
+          "mars sunset explained"
+        ],
+        "fact_sources": [
+          {
+            "url": "https://science.nasa.gov/mars/",
+            "supports": "Topic background; narration distinguishes estimates, hypotheses and measured facts."
+          }
+        ],
+        "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
+        "narrative_style": "curiosity_mechanism_turn_question",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "beat": "escalation",
+            "sentence_indices": [
+              4
+            ]
+          },
+          {
+            "beat": "explanation",
+            "sentence_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "beat": "payoff_question",
+            "sentence_indices": [
+              8
+            ]
+          }
+        ],
+        "editorial_batch": "earth-mysteries-50",
+        "duration_target_seconds": 52.5,
+        "duration_target_range_seconds": [
+          50,
+          55
+        ],
+        "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+        "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+        "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+        "opening_text": "THE RED PLANET SETS BLUE",
+        "require_matched_scenes": true,
+        "_authored_photos": [
+          {
+            "source": "nasa",
+            "query": "mars sunset curiosity"
+          },
+          {
+            "source": "nasa",
+            "query": "curiosity rover"
+          },
+          {
+            "source": "nasa",
+            "query": "mars dust storm"
+          },
+          {
+            "source": "nasa",
+            "query": "mars sky"
+          },
+          {
+            "source": "nasa",
+            "query": "mars sunset gale crater"
+          },
+          {
+            "source": "nasa",
+            "query": "mars landscape"
+          },
+          {
+            "source": "nasa",
+            "query": "mars full disk"
+          },
+          {
+            "source": "nasa",
+            "query": "mars full disk"
+          },
+          {
+            "source": "nasa",
+            "query": "mars sunset curiosity"
+          }
+        ],
+        "_sources": [
+          "NASA 3D Earth model (rotation, explanatory time-compressed motion)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "matching real picture held",
+          "matching real picture held"
+        ],
+        "_credits": [
+          "\"Curiosity Spots Clouds Over Mont Mercou\" - NASA (public domain)",
+          "\"Inlet Cover On the Curiosity Rover\" - NASA (public domain)",
+          "\"2018 Giant Dust Storm on Mars\" - NASA (public domain)",
+          "\"The Night Sky on Mars\" - NASA (public domain)",
+          "\"Sunset in Mars Gale Crater\" - NASA (public domain)",
+          "\"Shadows Draw Attention to Features of Mars Landscape Rover Tracks\" - NASA (public domain)",
+          "\"Mastcam-Z Looks at Its Calibration Target\" - NASA (public domain)",
+          "Earth mesh and geographic texture: NASA 3D Resources (public domain)"
+        ],
+        "_photo_queries": [
+          {
+            "source": "nasa",
+            "query": "mars sunset curiosity"
+          },
+          {
+            "source": "nasa",
+            "query": "curiosity rover"
+          },
+          {
+            "source": "nasa",
+            "query": "mars dust storm"
+          },
+          {
+            "source": "nasa",
+            "query": "mars sky"
+          },
+          {
+            "source": "nasa",
+            "query": "mars sunset gale crater"
+          },
+          {
+            "source": "nasa",
+            "query": "mars landscape"
+          },
+          {
+            "source": "nasa",
+            "query": "mars full disk"
+          },
+          {
+            "source": "nasa",
+            "query": "mars full disk"
+          },
+          {
+            "source": "nasa",
+            "query": "mars sunset curiosity"
+          }
+        ],
+        "_photo_seconds": 2.32,
+        "_voice": "kokoro",
+        "_narration_seconds": 50.677414965986394,
+        "_duration": 51.47741496598639,
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 47.21
+      }
     }
   ]
 }
