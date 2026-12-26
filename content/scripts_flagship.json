@@ -2783,11 +2783,11 @@
       },
       {
         "source": "nasa",
-        "query": "sun surface closeup"
+        "query": "sun surface"
       },
       {
         "source": "nasa",
-        "query": "sun interior"
+        "query": "sun solar flare"
       },
       {
         "source": "nasa",
@@ -2799,7 +2799,7 @@
       },
       {
         "source": "nasa",
-        "query": "sun earth distance"
+        "query": "sun earth space"
       },
       {
         "source": "stock",
@@ -2825,11 +2825,11 @@
     ],
     "visuals": [
       "Explain this line with accurate subject-matched imagery: Sunlight reaches you in eight minutes, but its energy may have spent thousands of years trapped inside the Sun. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
-      "Official NASA imagery: sun surface closeup. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: sun interior. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Official NASA imagery: sun surface. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Official NASA imagery: sun solar flare. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: sun plasma. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Explain this line with accurate subject-matched imagery: Here is the scale of that delay: estimates put the energy's escape at tens of thousands of years or longer. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
-      "Official NASA imagery: sun earth distance. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Official NASA imagery: sun earth space. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: summer sunlight field. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Licensed documentary photograph: summer sunlight field. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Explain this line with accurate subject-matched imagery: Which journey is stranger: escaping the Sun or crossing the space between us? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
@@ -3056,7 +3056,7 @@
       },
       {
         "source": "nasa",
-        "query": "event horizon telescope m87"
+        "query": "supermassive black hole"
       },
       {
         "source": "nasa",
@@ -3068,11 +3068,11 @@
       },
       {
         "source": "nasa",
-        "query": "m87 black hole image"
+        "query": "black hole"
       },
       {
         "source": "nasa",
-        "query": "m87 black hole image"
+        "query": "black hole"
       },
       {
         "source": "nasa",
@@ -3083,11 +3083,11 @@
       "Explain this line with accurate subject-matched imagery: A bigger black hole could let you cross its boundary before tearing you apart. Why? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Labeled scientific black-hole tidal-force illustration: show the difference in gravitational pull, not a real person entering a black hole.",
       "Official NASA imagery: sagittarius a star. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: event horizon telescope m87. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Official NASA imagery: supermassive black hole. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Explain this line with accurate subject-matched imagery: But someone watching from far away would see your image slow, redden and fade instead of crossing. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Official NASA imagery: black hole simulation. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: m87 black hole image. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: m87 black hole image. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Official NASA imagery: black hole. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Official NASA imagery: black hole. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Explain this line with accurate subject-matched imagery: The centre remains unknown. Which is stranger: crossing without an edge or appearing to freeze outside? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
     ],
     "tags": [
@@ -3183,7 +3183,7 @@
       },
       {
         "source": "nasa",
-        "query": "protoplanetary disk"
+        "query": "young star disk"
       },
       {
         "source": "nasa",
@@ -3225,7 +3225,7 @@
     "visuals": [
       "Explain this line with accurate subject-matched imagery: Some of the water in your glass may trace back to ice that existed before our Sun formed. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Official NASA imagery: earth oceans from space. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: protoplanetary disk. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Official NASA imagery: young star disk. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: molecular cloud nebula. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Explain this line with accurate subject-matched imagery: Here is the remarkable part: some of that ancient ice survived and became part of the material that built Earth. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Licensed documentary photograph: rain clouds river. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
@@ -3500,11 +3500,11 @@
       },
       {
         "source": "nasa",
-        "query": "sahara radar river"
+        "query": "sahara desert space"
       },
       {
         "source": "nasa",
-        "query": "sahara radar river"
+        "query": "sahara desert space"
       },
       {
         "source": "nasa",
@@ -3518,8 +3518,8 @@
       "Licensed documentary photograph: monsoon rain clouds. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Explain this line with accurate subject-matched imagery: But the change was gradual: as the orbital pattern shifted, the monsoon weakened and the region dried over centuries. Label illustrative footage/concepts; never imply the ancient landscape was filmed.",
       "Licensed documentary photograph: ancient rock paintings. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: sahara radar river. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: sahara radar river. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Official NASA imagery: sahara desert space. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Official NASA imagery: sahara desert space. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Explain this line with accurate subject-matched imagery: The dunes hide a very different past. Which evidence would you want to see first: ancient paintings or buried rivers? Label illustrative footage/concepts; never imply the ancient landscape was filmed."
     ],
     "tags": [
@@ -3754,7 +3754,7 @@
       },
       {
         "source": "nasa",
-        "query": "venus orbit sun"
+        "query": "venus"
       },
       {
         "source": "nasa",
@@ -3778,13 +3778,13 @@
       },
       {
         "source": "nasa",
-        "query": "venus full disk"
+        "query": "venus clouds"
       }
     ],
     "visuals": [
       "Explain this line with accurate subject-matched imagery: Venus finishes a year before completing one rotation. But its sunrise-to-sunrise day tells a different story. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Official NASA imagery: venus magellan radar. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
-      "Official NASA imagery: venus orbit sun. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+      "Official NASA imagery: venus. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Official NASA imagery: venus surface. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
       "Explain this line with accurate subject-matched imagery: Here is the puzzle: a huge collision or atmospheric tides may have changed its spin, and scientists are still investigating. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
       "Official NASA imagery: venus clouds. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
