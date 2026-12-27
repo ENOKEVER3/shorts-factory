@@ -4,7 +4,7 @@
   "story": "sv-029-tick-removal",
   "made_for_kids": false,
   "title": "Why you should never burn a tick off your skin",
-  "description": "You find a tick buried in your skin after a walk, and someone tells you to burn it off. Do not. Heat, petroleum jelly and nail polish can make the tick release more fluid into the bite.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.cdc.gov/ticks/after-a-tick-bite/index.html\n\nOriginal 3D animation and synthetic narration.\n\n#TickSafety #SurvivalTips #3DAnimation #Shorts",
+  "description": "You find a tick attached after a walk. Someone says burn it off. Do not use heat, petroleum jelly or nail polish. Remove it with tweezers instead.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.cdc.gov/ticks/after-a-tick-bite/index.html\n\nOriginal 3D animation and synthetic narration.\n\n#TickSafety #SurvivalTips #3DAnimation #Shorts",
   "tags": [
     "why you should never burn a tick off your skin",
     "how to remove a tick",
@@ -23,15 +23,15 @@
     "shorts"
   ],
   "lines": [
-    "You find a tick buried in your skin after a walk, and someone tells you to burn it off.",
-    "Do not. Heat, petroleum jelly and nail polish can make the tick release more fluid into the bite.",
-    "Different ticks can transmit different infections, and the risk varies with the species, place and how long it stays attached.",
+    "You find a tick attached after a walk. Someone says burn it off.",
+    "Do not use heat, petroleum jelly or nail polish. Remove it with tweezers instead.",
+    "Infection risk varies with tick species, location and attachment time.",
     "So speed matters more than any trick.",
-    "Use fine-tipped tweezers, grip the tick as close to your skin as you can, and pull straight up with steady pressure.",
+    "Grip close to the skin with fine-tipped tweezers and pull straight upward with steady pressure.",
     "Do not twist or squeeze its body, then clean the bite with soap or rubbing alcohol.",
-    "Over the next month, watch for a spreading red rash, sometimes shaped like a bullseye, along with fever, aches or tiredness.",
-    "See a doctor if any appear, because early antibiotics usually cure it, while untreated infection can reach joints, heart and nerves.",
-    "Remove a tick promptly and watch for symptoms. If the mouthparts remain and do not come out easily, leave them and seek advice."
+    "Watch for a spreading rash, fever, aches or unusual tiredness over the following weeks.",
+    "Contact a clinician if symptoms appear; early assessment matters.",
+    "Remove it promptly. If mouthparts remain and will not come out easily, leave them and seek advice."
   ],
   "stage_labels": [
     "ATTACHED TICK",

@@ -4,7 +4,7 @@
   "story": "sv-035-jellyfish-sting",
   "made_for_kids": false,
   "title": "Why fresh water makes a jellyfish sting worse",
-  "description": "A jellyfish brushes your leg, and someone on the beach offers the famous cure: urine. Do not use urine or rub the skin. Treatment differs by species and location, so get local lifeguard or medical guidance.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.mayoclinic.org/diseases-conditions/jellyfish-stings/diagnosis-treatment/drc-20353290\n\nOriginal 3D animation and synthetic narration.\n\n#BeachSafety #SurvivalTips #3DAnimation #Shorts",
+  "description": "A jellyfish brushes your leg. Someone offers urine as a cure. Do not use urine or rub the skin. Get local lifeguard guidance.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.mayoclinic.org/diseases-conditions/jellyfish-stings/diagnosis-treatment/drc-20353290\n\nOriginal 3D animation and synthetic narration.\n\n#BeachSafety #SurvivalTips #3DAnimation #Shorts",
   "tags": [
     "why fresh water makes a jellyfish sting worse",
     "jellyfish sting treatment",
@@ -23,15 +23,15 @@
     "shorts"
   ],
   "lines": [
-    "A jellyfish brushes your leg, and someone on the beach offers the famous cure: urine.",
-    "Do not use urine or rub the skin. Treatment differs by species and location, so get local lifeguard or medical guidance.",
-    "Tentacles leave thousands of tiny stinging capsules on the skin, and many of them have not fired yet.",
-    "Fresh water changes the salt balance around them and can set them off, and rubbing with a towel or sand does the same.",
-    "For many non-tropical stings, seawater rinsing and careful tentacle removal are advised; follow the lifeguard instructions where you are.",
-    "For many species vinegar stops the unfired capsules, although advice varies by region, so follow the local lifeguards.",
-    "Then soak the area in hot water, as hot as you can comfortably stand, for twenty to forty minutes to ease the pain.",
-    "Call emergency services for trouble breathing, chest pain, a sting over a large area, or any sting from a box jellyfish.",
-    "Avoid folk remedies and rubbing, and follow local advice for the jellyfish involved. Severe symptoms need emergency treatment."
+    "A jellyfish brushes your leg. Someone offers urine as a cure.",
+    "Do not use urine or rub the skin. Get local lifeguard guidance.",
+    "Tentacles leave tiny stinging capsules, including some that have not fired.",
+    "Fresh water and rubbing can trigger more capsules in some species.",
+    "For many stings, seawater rinsing and careful tentacle removal help. Follow local instructions.",
+    "Vinegar advice depends on species and location, so do not apply it blindly.",
+    "A lifeguard may recommend safely hot water for pain relief; avoid burns.",
+    "Breathing trouble, chest pain or a suspected box-jellyfish sting needs emergency help.",
+    "Skip folk remedies. Local guidance matters, and severe symptoms mean call now."
   ],
   "stage_labels": [
     "TENTACLE CONTACT",

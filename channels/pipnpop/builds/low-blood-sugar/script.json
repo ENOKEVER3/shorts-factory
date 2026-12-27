@@ -4,7 +4,7 @@
   "story": "sv-043-low-blood-sugar",
   "made_for_kids": false,
   "title": "What to do if a person with diabetes collapses",
-  "description": "A person with diabetes turns pale, sweaty and shaky, and starts making no sense. That is often low blood sugar, and the brain is running out of fuel.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.cdc.gov/diabetes/about/low-blood-sugar-hypoglycemia.html\nhttps://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines\n\nOriginal 3D animation and synthetic narration.\n\n#Diabetes #SurvivalTips #3DAnimation #Shorts",
+  "description": "A person with diabetes becomes sweaty, shaky and confused. That is often low blood sugar, and the brain is running out of fuel.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.cdc.gov/diabetes/about/low-blood-sugar-hypoglycemia.html\nhttps://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines\n\nOriginal 3D animation and synthetic narration.\n\n#Diabetes #SurvivalTips #3DAnimation #Shorts",
   "tags": [
     "what to do if a person with diabetes collapses",
     "low blood sugar what to do",
@@ -23,14 +23,14 @@
     "shorts"
   ],
   "lines": [
-    "A person with diabetes turns pale, sweaty and shaky, and starts making no sense.",
+    "A person with diabetes becomes sweaty, shaky and confused.",
     "That is often low blood sugar, and the brain is running out of fuel.",
-    "If they are awake and able to swallow, give fast sugar: about fifteen grams, such as half a cup of fruit juice or regular soda, or a tablespoon of sugar or honey.",
-    "Check their glucose again after fifteen minutes if a meter is available, follow their care plan, and get help if symptoms persist or worsen.",
+    "If awake and safe to swallow, give about fifteen grams of fast sugar, such as glucose tablets or regular juice.",
+    "Recheck after fifteen minutes if possible. Follow their care plan, and get help if symptoms persist or worsen.",
     "Diet drinks do nothing, and chocolate works too slowly.",
-    "The dangerous mistake comes when they are drowsy or unconscious: pouring juice into the mouth can send it into the lungs.",
-    "Instead, lay them on their side, call emergency services, and use their glucagon kit if they carry one and you know how.",
-    "Never inject insulin into someone who has collapsed, because if their sugar is low it can kill.",
+    "Never pour drinks into a drowsy or unconscious person: they could enter the lungs.",
+    "Call emergency services. If unconscious but breathing normally, position on their side; use prescribed glucagon if trained.",
+    "Do not give insulin to treat a collapse that may be caused by low blood sugar.",
     "Low blood sugar: sugar for the awake, an ambulance for the unconscious."
   ],
   "stage_labels": [
