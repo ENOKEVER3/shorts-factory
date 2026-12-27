@@ -1,0 +1,53 @@
+{
+  "slug": "scald-burn",
+  "scene": "survival_scald_burn.mjs",
+  "story": "sv-047-scald-burn",
+  "made_for_kids": false,
+  "title": "Why butter and ice make a burn worse",
+  "description": "Boiling water splashes across your hand, and someone reaches for butter or ice. Both are mistakes: butter traps heat in the skin, and ice can damage tissue that is already injured.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.nhs.uk/conditions/burns-and-scalds/treatment/\nhttps://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines\n\nOriginal 3D animation and synthetic narration.\n\n#BurnSafety #SurvivalTips #3DAnimation #Shorts",
+  "tags": [
+    "why butter and ice make a burn worse",
+    "how to treat a burn",
+    "burn first aid",
+    "should you put butter on a burn",
+    "ice on a burn",
+    "scald treatment",
+    "boiling water burn",
+    "first aid myths",
+    "survival tips",
+    "safety tips",
+    "emergency tips",
+    "3d animation",
+    "survival safety",
+    "how it works",
+    "shorts"
+  ],
+  "lines": [
+    "Boiling water splashes across your hand, and someone reaches for butter or ice.",
+    "Both are mistakes: butter traps heat in the skin, and ice can damage tissue that is already injured.",
+    "A burn keeps cooking after the heat is gone, because the deeper layers of skin stay hot.",
+    "So the first move is cool running water, for a full twenty minutes.",
+    "It works best straight away, but it still helps up to three hours after the burn.",
+    "Take off rings, watches and loose clothing near the burn before it swells, but leave anything that is stuck to the skin.",
+    "Then cover it loosely with cling film or a clean, non-fluffy cloth, and do not pop blisters.",
+    "Get medical care for a burn bigger than the person's palm, any burn on the face, hands, feet or joints, skin that looks white or charred, and every chemical or electrical burn.",
+    "For a burn: cool water, twenty minutes, and nothing from the kitchen."
+  ],
+  "stage_labels": [
+    "HOT WATER SCALD",
+    "NO BUTTER NO ICE",
+    "HEAT IN TISSUE",
+    "COOL RUNNING WATER",
+    "START COOLING PROMPTLY",
+    "REMOVE LOOSE JEWELRY",
+    "COVER WITHOUT PRESSURE",
+    "SERIOUS BURN HELP",
+    "COOL WATER TWENTY MIN"
+  ],
+  "fact_sources": [
+    "https://www.nhs.uk/conditions/burns-and-scalds/treatment/",
+    "https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines"
+  ],
+  "safety_wording_changes": [],
+  "rights": "Original procedural geometry, texture drawing and animation using the existing Three.js kit; original synthesized backing and sound effects. Narration and fonts retain the existing reel maker licensing requirements."
+}

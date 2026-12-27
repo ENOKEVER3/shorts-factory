@@ -1,0 +1,146 @@
+{
+  "approved_storyboard": "Owner: Use these 28; Lovable chat 2026-12-27 17:39 UTC.",
+  "status": "sources-ready-not-rendered",
+  "reels": [
+    {
+      "slug": "rip-current",
+      "story": "sv-021-rip-current",
+      "scene": "survival_rip_current.mjs"
+    },
+    {
+      "slug": "cold-water-shock",
+      "story": "sv-022-cold-water-shock",
+      "scene": "survival_cold_water_shock.mjs"
+    },
+    {
+      "slug": "delayed-drowning-signs",
+      "story": "sv-023-delayed-drowning-signs",
+      "scene": "survival_delayed_drowning_signs.mjs"
+    },
+    {
+      "slug": "quicksand",
+      "story": "sv-024-quicksand",
+      "scene": "survival_quicksand.mjs"
+    },
+    {
+      "slug": "lightning-open-field",
+      "story": "sv-025-lightning-open-field",
+      "scene": "survival_lightning_open_field.mjs"
+    },
+    {
+      "slug": "wasp-swarm",
+      "story": "sv-026-wasp-swarm",
+      "scene": "survival_wasp_swarm.mjs"
+    },
+    {
+      "slug": "dog-attack",
+      "story": "sv-027-dog-attack",
+      "scene": "survival_dog_attack.mjs"
+    },
+    {
+      "slug": "hypothermia-rain",
+      "story": "sv-028-hypothermia-rain",
+      "scene": "survival_hypothermia_rain.mjs"
+    },
+    {
+      "slug": "tick-removal",
+      "story": "sv-029-tick-removal",
+      "scene": "survival_tick_removal.mjs"
+    },
+    {
+      "slug": "snake-on-trail",
+      "story": "sv-030-snake-on-trail",
+      "scene": "survival_snake_on_trail.mjs"
+    },
+    {
+      "slug": "thin-ice",
+      "story": "sv-031-thin-ice",
+      "scene": "survival_thin_ice.mjs"
+    },
+    {
+      "slug": "low-head-dam",
+      "story": "sv-032-low-head-dam",
+      "scene": "survival_low_head_dam.mjs"
+    },
+    {
+      "slug": "sinkhole-warning-signs",
+      "story": "sv-033-sinkhole-warning-signs",
+      "scene": "survival_sinkhole_warning_signs.mjs"
+    },
+    {
+      "slug": "canyon-flash-flood",
+      "story": "sv-034-canyon-flash-flood",
+      "scene": "survival_canyon_flash_flood.mjs"
+    },
+    {
+      "slug": "jellyfish-sting",
+      "story": "sv-035-jellyfish-sting",
+      "scene": "survival_jellyfish_sting.mjs"
+    },
+    {
+      "slug": "heat-exhaustion-vs-heat-stroke",
+      "story": "sv-036-heat-exhaustion-vs-heat-stroke",
+      "scene": "survival_heat_exhaustion_vs_heat_stroke.mjs"
+    },
+    {
+      "slug": "spider-in-gloves",
+      "story": "sv-037-spider-in-gloves",
+      "scene": "survival_spider_in_gloves.mjs"
+    },
+    {
+      "slug": "coyote-encounter",
+      "story": "sv-038-coyote-encounter",
+      "scene": "survival_coyote_encounter.mjs"
+    },
+    {
+      "slug": "lost-in-the-woods",
+      "story": "sv-039-lost-in-the-woods",
+      "scene": "survival_lost_in_the_woods.mjs"
+    },
+    {
+      "slug": "poison-ivy-smoke",
+      "story": "sv-040-poison-ivy-smoke",
+      "scene": "survival_poison_ivy_smoke.mjs"
+    },
+    {
+      "slug": "severe-bleeding",
+      "story": "sv-041-severe-bleeding",
+      "scene": "survival_severe_bleeding.mjs"
+    },
+    {
+      "slug": "stroke-fast-check",
+      "story": "sv-042-stroke-fast-check",
+      "scene": "survival_stroke_fast_check.mjs"
+    },
+    {
+      "slug": "low-blood-sugar",
+      "story": "sv-043-low-blood-sugar",
+      "scene": "survival_low_blood_sugar.mjs"
+    },
+    {
+      "slug": "anaphylaxis",
+      "story": "sv-044-anaphylaxis",
+      "scene": "survival_anaphylaxis.mjs"
+    },
+    {
+      "slug": "nosebleed",
+      "story": "sv-045-nosebleed",
+      "scene": "survival_nosebleed.mjs"
+    },
+    {
+      "slug": "grit-in-the-eye",
+      "story": "sv-046-grit-in-the-eye",
+      "scene": "survival_grit_in_the_eye.mjs"
+    },
+    {
+      "slug": "scald-burn",
+      "story": "sv-047-scald-burn",
+      "scene": "survival_scald_burn.mjs"
+    },
+    {
+      "slug": "puncture-wound-tetanus",
+      "story": "sv-048-puncture-wound-tetanus",
+      "scene": "survival_puncture_wound_tetanus.mjs"
+    }
+  ]
+}

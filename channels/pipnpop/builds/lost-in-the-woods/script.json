@@ -1,0 +1,54 @@
+{
+  "slug": "lost-in-the-woods",
+  "scene": "survival_lost_in_the_woods.mjs",
+  "story": "sv-039-lost-in-the-woods",
+  "made_for_kids": false,
+  "title": "Why you should stop walking when you are lost",
+  "description": "The trail has vanished, the light is fading, and every tree looks the same. The urge is to walk faster, and that is how lost people end up miles from where searchers look.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost\n\nOriginal 3D animation and synthetic narration.\n\n#HikingSafety #SurvivalTips #3DAnimation #Shorts",
+  "tags": [
+    "why you should stop walking when you are lost",
+    "what to do if you get lost in the woods",
+    "lost while hiking",
+    "rule of threes survival",
+    "stop method hiking",
+    "wilderness survival tips",
+    "hiking safety tips",
+    "how to get found",
+    "survival tips",
+    "safety tips",
+    "emergency tips",
+    "3d animation",
+    "survival safety",
+    "how it works",
+    "shorts"
+  ],
+  "lines": [
+    "The trail has vanished, the light is fading, and every tree looks the same.",
+    "The urge is to walk faster, and that is how lost people end up miles from where searchers look.",
+    "Rescue teams teach one word, stop: sit down, think, observe, and plan.",
+    "Cold, injury and exposure can become urgent well before hunger. Prioritize shelter, safe water, signaling and an emergency call if possible.",
+    "So food is the least of your problems, and cold and wet come first.",
+    "If you are unsure of the way, stay put, especially near dark. Put on every layer, get out of the wind, and sit on branches or your pack, not bare ground.",
+    "Make yourself easy to find: bright clothing in the open, three blasts on a whistle, a light at night.",
+    "Before every hike, tell someone your route and return time.",
+    "When you are lost, staying still is how you get found."
+  ],
+  "stage_labels": [
+    "TRAIL LOST",
+    "STOP WANDERING",
+    "STOP THINK PLAN",
+    "SHELTER PRIORITY",
+    "COLD AND WET FIRST",
+    "STAY PUT INSULATE",
+    "SIGNAL FOR RESCUE",
+    "SHARE YOUR ROUTE",
+    "STAY PUT GET FOUND"
+  ],
+  "fact_sources": [
+    "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost"
+  ],
+  "safety_wording_changes": [
+    3
+  ],
+  "rights": "Original procedural geometry, texture drawing and animation using the existing Three.js kit; original synthesized backing and sound effects. Narration and fonts retain the existing reel maker licensing requirements."
+}

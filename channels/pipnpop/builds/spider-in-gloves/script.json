@@ -1,0 +1,52 @@
+{
+  "slug": "spider-in-gloves",
+  "scene": "survival_spider_in_gloves.mjs",
+  "story": "sv-037-spider-in-gloves",
+  "made_for_kids": false,
+  "title": "Why you should shake out gloves left in the shed",
+  "description": "You push your hand into a garden glove left in the shed all winter, and feel a sharp pinch. Many spider bites happen exactly this way, when a hiding spider is pressed against skin.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.cdc.gov/niosh/outdoor-workers/about/venomous-spiders.html\n\nOriginal 3D animation and synthetic narration.\n\n#HomeSafety #SurvivalTips #3DAnimation #Shorts",
+  "tags": [
+    "why you should shake out gloves left in the shed",
+    "spider bite what to do",
+    "brown recluse bite",
+    "black widow bite",
+    "spider in glove",
+    "how to avoid spider bites",
+    "spider bite first aid",
+    "garage safety tips",
+    "survival tips",
+    "safety tips",
+    "emergency tips",
+    "3d animation",
+    "survival safety",
+    "how it works",
+    "shorts"
+  ],
+  "lines": [
+    "You push your hand into a garden glove left in the shed all winter, and feel a sharp pinch.",
+    "Many spider bites happen exactly this way, when a hiding spider is pressed against skin.",
+    "Spiders such as the brown recluse and the black widow like dark, dry, undisturbed places: gloves, boots, woodpiles, boxes and folded clothes.",
+    "They do not hunt people. They bite when they are trapped.",
+    "So shake out gloves, shoes and clothing left in garages or sheds, and store them in sealed bags or bins.",
+    "Wear gloves when you move firewood or boxes, and look before you reach.",
+    "If you are bitten, wash the area with soap and water, apply a cool cloth, and raise the limb.",
+    "Get medical care for severe pain, muscle cramps, a growing sore or blister, fever, or any bite on a child, and take a photo of the spider if you safely can.",
+    "Most spiders want a hiding place, not a fight."
+  ],
+  "stage_labels": [
+    "GLOVE LEFT IN SHED",
+    "PRESSED AGAINST SKIN",
+    "DARK HIDING PLACES",
+    "NOT HUNTING PEOPLE",
+    "SHAKE OUT GLOVES",
+    "CHECK BEFORE REACHING",
+    "CLEAN AND COOL BITE",
+    "SEVERE SYMPTOMS HELP",
+    "LOOK BEFORE REACHING"
+  ],
+  "fact_sources": [
+    "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-spiders.html"
+  ],
+  "safety_wording_changes": [],
+  "rights": "Original procedural geometry, texture drawing and animation using the existing Three.js kit; original synthesized backing and sound effects. Narration and fonts retain the existing reel maker licensing requirements."
+}

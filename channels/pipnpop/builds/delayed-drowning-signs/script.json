@@ -1,0 +1,52 @@
+{
+  "slug": "delayed-drowning-signs",
+  "scene": "survival_delayed_drowning_signs.mjs",
+  "story": "sv-023-delayed-drowning-signs",
+  "made_for_kids": false,
+  "title": "Why a child can struggle to breathe hours after a pool scare",
+  "description": "A child goes under at the pool, coughs up water, seems fine, and hours later is struggling to breathe. People call this dry drowning or secondary drowning, although doctors simply call it drowning with delayed symptoms.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety.html\n\nOriginal 3D animation and synthetic narration.\n\n#PoolSafety #SurvivalTips #3DAnimation #Shorts",
+  "tags": [
+    "why a child can struggle to breathe hours after a pool scare",
+    "dry drowning symptoms",
+    "secondary drowning signs",
+    "delayed drowning symptoms",
+    "child coughing after swimming",
+    "pool safety for kids",
+    "drowning warning signs",
+    "water safety for parents",
+    "survival tips",
+    "safety tips",
+    "emergency tips",
+    "3d animation",
+    "survival safety",
+    "how it works",
+    "shorts"
+  ],
+  "lines": [
+    "A child goes under at the pool, coughs up water, seems fine, and hours later is struggling to breathe.",
+    "People call this dry drowning or secondary drowning, although doctors simply call it drowning with delayed symptoms.",
+    "It is rare, and it does not strike out of nowhere after an ordinary swim with no trouble in the water.",
+    "It follows a real scare: going under, choking on water, or needing to be pulled out.",
+    "Water that reaches the lungs can irritate them, so fluid builds up and breathing gets harder over the following hours.",
+    "The warning signs are a cough that will not stop, fast or hard breathing, chest pain, vomiting, or unusual sleepiness.",
+    "Those signs usually appear within a few hours, and they get worse instead of better.",
+    "If you see them after a water scare, do not wait until morning: get medical help right away.",
+    "After a near-drowning, watch the breathing, not the clock."
+  ],
+  "stage_labels": [
+    "AFTER A WATER SCARE",
+    "BREATHING SYMPTOMS",
+    "NOT A RANDOM DELAY",
+    "REAL WATER INCIDENT",
+    "LUNG IRRITATION",
+    "WATCH THE BREATHING",
+    "WORSENING SYMPTOMS",
+    "GET HELP NOW",
+    "BREATHING NOT CLOCK"
+  ],
+  "fact_sources": [
+    "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety.html"
+  ],
+  "safety_wording_changes": [],
+  "rights": "Original procedural geometry, texture drawing and animation using the existing Three.js kit; original synthesized backing and sound effects. Narration and fonts retain the existing reel maker licensing requirements."
+}

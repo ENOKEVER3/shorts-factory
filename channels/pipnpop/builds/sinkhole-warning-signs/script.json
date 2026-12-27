@@ -1,0 +1,52 @@
+{
+  "slug": "sinkhole-warning-signs",
+  "scene": "survival_sinkhole_warning_signs.mjs",
+  "story": "sv-033-sinkhole-warning-signs",
+  "made_for_kids": false,
+  "title": "The warning signs before a sinkhole opens",
+  "description": "A round patch of your lawn starts to sag, and a fresh crack runs across the driveway. Those can be early signs of a sinkhole forming under your feet.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.usgs.gov/special-topics/water-science-school/science/sinkholes\n\nOriginal 3D animation and synthetic narration.\n\n#HomeSafety #SurvivalTips #3DAnimation #Shorts",
+  "tags": [
+    "the warning signs before a sinkhole opens",
+    "sinkhole warning signs",
+    "how sinkholes form",
+    "sinkhole in yard what to do",
+    "signs of a sinkhole",
+    "what causes sinkholes",
+    "ground collapse",
+    "home safety tips",
+    "survival tips",
+    "safety tips",
+    "emergency tips",
+    "3d animation",
+    "survival safety",
+    "how it works",
+    "shorts"
+  ],
+  "lines": [
+    "A round patch of your lawn starts to sag, and a fresh crack runs across the driveway.",
+    "Those can be early signs of a sinkhole forming under your feet.",
+    "Sinkholes happen where water slowly dissolves rock such as limestone, leaving hidden hollows beneath the soil.",
+    "The ground above can hold for years, then give way after heavy rain, a drought, or a leaking pipe.",
+    "Watch for new cracks in walls or pavement, doors and windows that suddenly stick, leaning fence posts or trees, and round dips where rainwater pools.",
+    "If a hole opens, stay well back, because the edges are undercut and can collapse far wider than the opening looks.",
+    "Keep children and pets away, mark the area, and leave the building if the hole is near the house.",
+    "Then call your local emergency number or city office, and your insurer, before anyone tries to fill it in.",
+    "With a sinkhole, the solid-looking rim is the dangerous part."
+  ],
+  "stage_labels": [
+    "GROUND SAGS",
+    "HIDDEN VOID",
+    "ROCK DISSOLVES",
+    "GROUND CAN COLLAPSE",
+    "NEW CRACKS AND DIPS",
+    "STAY BACK FROM RIM",
+    "KEEP PEOPLE AWAY",
+    "CALL LOCAL AUTHORITIES",
+    "UNSTABLE EDGES"
+  ],
+  "fact_sources": [
+    "https://www.usgs.gov/special-topics/water-science-school/science/sinkholes"
+  ],
+  "safety_wording_changes": [],
+  "rights": "Original procedural geometry, texture drawing and animation using the existing Three.js kit; original synthesized backing and sound effects. Narration and fonts retain the existing reel maker licensing requirements."
+}

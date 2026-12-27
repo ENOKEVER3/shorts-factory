@@ -1,0 +1,52 @@
+{
+  "slug": "snake-on-trail",
+  "scene": "survival_snake_on_trail.mjs",
+  "story": "sv-030-snake-on-trail",
+  "made_for_kids": false,
+  "title": "What to do if you meet a snake on a trail",
+  "description": "You hear a dry rattle beside the trail, and a snake is coiled one step from your boot. Jumping, stamping, or trying to kill it is how many people get bitten.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html\n\nOriginal 3D animation and synthetic narration.\n\n#HikingSafety #SurvivalTips #3DAnimation #Shorts",
+  "tags": [
+    "what to do if you meet a snake on a trail",
+    "what to do if you see a snake",
+    "snake bite first aid",
+    "rattlesnake on trail",
+    "how to avoid snake bites",
+    "snake bite what not to do",
+    "hiking snake safety",
+    "venomous snake safety",
+    "survival tips",
+    "safety tips",
+    "emergency tips",
+    "3d animation",
+    "survival safety",
+    "how it works",
+    "shorts"
+  ],
+  "lines": [
+    "You hear a dry rattle beside the trail, and a snake is coiled one step from your boot.",
+    "Jumping, stamping, or trying to kill it is how many people get bitten.",
+    "Snakes bite people in defense, not for food, and they react to sudden movement.",
+    "Most can strike only about a third to half of their body length.",
+    "So freeze first, find where it is, then back away slowly and give it plenty of room.",
+    "If someone is bitten, keep them calm and still, take off rings and watches before swelling starts, and call emergency services.",
+    "Let the bitten limb rest in a comfortable position, and note the time of the bite.",
+    "Do not cut the wound, suck out venom, apply ice, or tie a tourniquet, because those old tricks add damage and waste time.",
+    "The treatment that works is antivenom in a hospital. With a snake, distance prevents the bite, and speed treats it."
+  ],
+  "stage_labels": [
+    "SNAKE ON TRAIL",
+    "DO NOT PROVOKE",
+    "DEFENSIVE BITE",
+    "KEEP YOUR DISTANCE",
+    "BACK AWAY SLOWLY",
+    "BITE CALL EMERGENCY",
+    "KEEP LIMB STILL",
+    "NO CUTTING OR SUCKING",
+    "HOSPITAL TREATMENT"
+  ],
+  "fact_sources": [
+    "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html"
+  ],
+  "safety_wording_changes": [],
+  "rights": "Original procedural geometry, texture drawing and animation using the existing Three.js kit; original synthesized backing and sound effects. Narration and fonts retain the existing reel maker licensing requirements."
+}

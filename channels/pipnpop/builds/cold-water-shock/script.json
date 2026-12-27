@@ -1,0 +1,54 @@
+{
+  "slug": "cold-water-shock",
+  "scene": "survival_cold_water_shock.mjs",
+  "story": "sv-022-cold-water-shock",
+  "made_for_kids": false,
+  "title": "Why cold water makes you gasp before you can swim",
+  "description": "You fall off a dock into cold water, and before you can think, your body takes one huge breath. That is cold water shock, and it can happen in water of sixty degrees Fahrenheit or below.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.weather.gov/safety/coldwater\n\nOriginal 3D animation and synthetic narration.\n\n#WaterSafety #SurvivalTips #3DAnimation #Shorts",
+  "tags": [
+    "why cold water makes you gasp before you can swim",
+    "cold water shock",
+    "what to do if you fall in cold water",
+    "float to live",
+    "cold water survival",
+    "cold water gasp reflex",
+    "drowning prevention",
+    "life jacket safety",
+    "survival tips",
+    "safety tips",
+    "emergency tips",
+    "3d animation",
+    "survival safety",
+    "how it works",
+    "shorts"
+  ],
+  "lines": [
+    "You fall off a dock into cold water, and before you can think, your body takes one huge breath.",
+    "That is cold water shock, and it can happen in water of sixty degrees Fahrenheit or below.",
+    "The gasp is a reflex, so if your face is under the surface, you breathe in water instead of air.",
+    "Then comes a minute or more of fast breathing you cannot control, while your heart rate and blood pressure jump.",
+    "Trying to swim hard during that minute is how strong swimmers drown just a few yards from safety.",
+    "So do not swim yet. Float first: lean back, spread your arms and legs, and keep your mouth clear of the water.",
+    "When breathing is controlled, call for help, grab a floating object, and only swim to safety if you can do so.",
+    "Near cold water, a life jacket does that floating for you.",
+    "In cold water, float first, and swim second."
+  ],
+  "stage_labels": [
+    "COLD WATER GASP",
+    "COLD SHOCK",
+    "AIRWAY ABOVE WATER",
+    "BREATHING REFLEX",
+    "DO NOT SPRINT",
+    "FLOAT FIRST",
+    "CALL FOR HELP",
+    "WEAR A LIFE JACKET",
+    "FLOAT THEN SWIM"
+  ],
+  "fact_sources": [
+    "https://www.weather.gov/safety/coldwater"
+  ],
+  "safety_wording_changes": [
+    6
+  ],
+  "rights": "Original procedural geometry, texture drawing and animation using the existing Three.js kit; original synthesized backing and sound effects. Narration and fonts retain the existing reel maker licensing requirements."
+}

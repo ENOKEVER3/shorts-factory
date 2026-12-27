@@ -1,0 +1,52 @@
+{
+  "slug": "canyon-flash-flood",
+  "scene": "survival_canyon_flash_flood.mjs",
+  "story": "sv-034-canyon-flash-flood",
+  "made_for_kids": false,
+  "title": "How a canyon can flood under a clear blue sky",
+  "description": "The sky above the canyon is blue, and a wall of brown water is already on its way. Flash floods in narrow canyons often come from storms many miles upstream that hikers never see or hear.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.weather.gov/safety/flood\n\nOriginal 3D animation and synthetic narration.\n\n#FloodSafety #SurvivalTips #3DAnimation #Shorts",
+  "tags": [
+    "how a canyon can flood under a clear blue sky",
+    "canyon flash flood",
+    "slot canyon flash flood",
+    "flash flood warning signs",
+    "how to survive a flash flood",
+    "hiking flash flood safety",
+    "desert flash flood",
+    "canyon hiking safety",
+    "survival tips",
+    "safety tips",
+    "emergency tips",
+    "3d animation",
+    "survival safety",
+    "how it works",
+    "shorts"
+  ],
+  "lines": [
+    "The sky above the canyon is blue, and a wall of brown water is already on its way.",
+    "Flash floods in narrow canyons often come from storms many miles upstream that hikers never see or hear.",
+    "Bare rock and hard desert soil shed rain like pavement, funnelling it all into one channel.",
+    "In a slot canyon there may be nowhere to climb, and the water arrives carrying logs, boulders and mud.",
+    "The warning signs are a sudden roar like a train, water turning muddy, floating twigs, or a stream that starts to rise.",
+    "Do not try to outrun it down the canyon. Climb to higher ground at once, even a few yards up.",
+    "Never camp in a dry wash, and never try to cross moving water.",
+    "Before any canyon hike, check the forecast for the whole area upstream, and stay out if storms are possible.",
+    "In canyon country, the flood can arrive without the rain."
+  ],
+  "stage_labels": [
+    "BLUE SKY FLOOD",
+    "RAIN UPSTREAM",
+    "WATERSHED RUNOFF",
+    "DEBRIS IN CHANNEL",
+    "RISING MUDDY WATER",
+    "CLIMB HIGHER",
+    "DO NOT CROSS",
+    "CHECK UPSTREAM WEATHER",
+    "RAIN CAN BE DISTANT"
+  ],
+  "fact_sources": [
+    "https://www.weather.gov/safety/flood"
+  ],
+  "safety_wording_changes": [],
+  "rights": "Original procedural geometry, texture drawing and animation using the existing Three.js kit; original synthesized backing and sound effects. Narration and fonts retain the existing reel maker licensing requirements."
+}

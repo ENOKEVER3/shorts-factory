@@ -1,0 +1,55 @@
+{
+  "slug": "rip-current",
+  "scene": "survival_rip_current.mjs",
+  "story": "sv-021-rip-current",
+  "made_for_kids": false,
+  "title": "Why you should never swim straight back in a rip current",
+  "description": "The water looks calm, yet you are swimming hard toward the beach and the beach keeps getting smaller. That is a rip current, a narrow river of water rushing back out to sea through a gap in the sandbar.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.weather.gov/safety/ripcurrent\n\nOriginal 3D animation and synthetic narration.\n\n#BeachSafety #SurvivalTips #3DAnimation #Shorts",
+  "tags": [
+    "why you should never swim straight back in a rip current",
+    "how to escape a rip current",
+    "rip current survival",
+    "what is a rip current",
+    "how to spot a rip current",
+    "beach safety tips",
+    "swim parallel to shore",
+    "ocean safety",
+    "survival tips",
+    "safety tips",
+    "emergency tips",
+    "3d animation",
+    "survival safety",
+    "how it works",
+    "shorts"
+  ],
+  "lines": [
+    "The water looks calm, yet you are swimming hard toward the beach and the beach keeps getting smaller.",
+    "That is a rip current, a narrow river of water rushing back out to sea through a gap in the sandbar.",
+    "It can move faster than an Olympic swimmer, so fighting it head-on only burns the strength you need to stay afloat.",
+    "A rip current usually carries you away from shore rather than pulling you under, but its size and strength vary with conditions.",
+    "So stop swimming at the shore, and swim sideways, along the beach, until the pull lets go.",
+    "If you cannot break free, float, wave one arm, and shout.",
+    "Once you are free of the current, swim at an angle away from it and toward shore, or keep floating and signaling for help.",
+    "Before you swim, look for a strip of darker, flatter water between the breakers: that calm gap is often the rip.",
+    "In a rip current, the way home is sideways first."
+  ],
+  "stage_labels": [
+    "PULLED FROM SHORE",
+    "SANDBAR GAP",
+    "DO NOT FIGHT IT",
+    "CURRENT GOES OUT",
+    "SWIM PARALLEL",
+    "FLOAT AND SIGNAL",
+    "ANGLE TOWARD SHORE",
+    "READ BEACH WARNINGS",
+    "SIDEWAYS FIRST"
+  ],
+  "fact_sources": [
+    "https://www.weather.gov/safety/ripcurrent"
+  ],
+  "safety_wording_changes": [
+    3,
+    6
+  ],
+  "rights": "Original procedural geometry, texture drawing and animation using the existing Three.js kit; original synthesized backing and sound effects. Narration and fonts retain the existing reel maker licensing requirements."
+}

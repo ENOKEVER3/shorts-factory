@@ -1,0 +1,54 @@
+{
+  "slug": "lightning-open-field",
+  "scene": "survival_lightning_open_field.mjs",
+  "story": "sv-025-lightning-open-field",
+  "made_for_kids": false,
+  "title": "What it means when your hair stands up in a storm",
+  "description": "In an open field your hair lifts on end, your skin tingles, and you hear a faint buzzing. That means electric charge is building around you, and lightning may be about to strike very close.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.weather.gov/safety/lightning-outdoors\n\nOriginal 3D animation and synthetic narration.\n\n#LightningSafety #SurvivalTips #3DAnimation #Shorts",
+  "tags": [
+    "what it means when your hair stands up in a storm",
+    "lightning safety tips",
+    "hair standing up lightning",
+    "what to do in a thunderstorm outside",
+    "lightning crouch",
+    "lightning strike survival",
+    "thunderstorm safety",
+    "when thunder roars go indoors",
+    "survival tips",
+    "safety tips",
+    "emergency tips",
+    "3d animation",
+    "survival safety",
+    "how it works",
+    "shorts"
+  ],
+  "lines": [
+    "In an open field your hair lifts on end, your skin tingles, and you hear a faint buzzing.",
+    "That means electric charge is building around you, and lightning may be about to strike very close.",
+    "Many people run for the nearest tree, one of the worst places, because current jumps from the trunk and spreads through the ground.",
+    "In fact most lightning injuries come from ground current and side flashes, not from direct hits.",
+    "Nowhere outdoors is safe, so the real rule is to get inside a building or a hard-topped car as soon as you hear thunder.",
+    "If you are caught with nowhere to go, move away from tall objects, water and metal fences, and spread your group out.",
+    "There is no safe posture outdoors in a thunderstorm, so keep moving toward a substantial building or enclosed hard-topped vehicle.",
+    "Then wait thirty minutes after the last thunder before going back out.",
+    "When thunder roars, go indoors."
+  ],
+  "stage_labels": [
+    "STORM WARNING",
+    "ELECTRICAL CHARGE",
+    "NOT UNDER A TREE",
+    "GROUND CURRENT",
+    "GO INDOORS",
+    "MOVE TO SAFE SHELTER",
+    "NOWHERE OUTSIDE SAFE",
+    "WAIT AFTER THUNDER",
+    "THUNDER GO INDOORS"
+  ],
+  "fact_sources": [
+    "https://www.weather.gov/safety/lightning-outdoors"
+  ],
+  "safety_wording_changes": [
+    6
+  ],
+  "rights": "Original procedural geometry, texture drawing and animation using the existing Three.js kit; original synthesized backing and sound effects. Narration and fonts retain the existing reel maker licensing requirements."
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "coyote-encounter",
+  "scene": "survival_coyote_encounter.mjs",
+  "story": "sv-038-coyote-encounter",
+  "made_for_kids": false,
+  "title": "What to do if a coyote will not back away",
+  "description": "A coyote is standing on the sidewalk ahead of you at dusk, and it is not backing away. Turning and running can trigger a chase, and crouching down makes you look smaller and weaker.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.humanesociety.org/resources/coyote-hazing\n\nOriginal 3D animation and synthetic narration.\n\n#WildlifeSafety #SurvivalTips #3DAnimation #Shorts",
+  "tags": [
+    "what to do if a coyote will not back away",
+    "what to do if you see a coyote",
+    "coyote encounter",
+    "coyote hazing",
+    "how to scare a coyote",
+    "coyote attack dog",
+    "wildlife safety tips",
+    "urban coyote",
+    "survival tips",
+    "safety tips",
+    "emergency tips",
+    "3d animation",
+    "survival safety",
+    "how it works",
+    "shorts"
+  ],
+  "lines": [
+    "A coyote is standing on the sidewalk ahead of you at dusk, and it is not backing away.",
+    "Turning and running can trigger a chase, and crouching down makes you look smaller and weaker.",
+    "Coyotes are naturally wary of people, but ones that find food near homes can lose that fear.",
+    "Wildlife agencies teach hazing: make yourself big and loud, so the animal learns that people mean trouble.",
+    "Stand tall, wave your arms, shout in a deep voice, clap, or shake a can of coins.",
+    "Keep the coyote an escape route and maintain a safe distance; never approach, corner or chase it, especially near pups or a den.",
+    "Pick up small children and small pets, keep dogs on a short leash, and back away slowly if it holds its ground.",
+    "Never feed coyotes, and report one that is aggressive or seems sick.",
+    "With a coyote, be big, be loud, and never be a food source."
+  ],
+  "stage_labels": [
+    "COYOTE NEAR YOU",
+    "DO NOT RUN",
+    "HABITUATED WILDLIFE",
+    "MAKE YOURSELF LARGE",
+    "LOUD AND UPRIGHT",
+    "LEAVE AN ESCAPE ROUTE",
+    "PROTECT CHILDREN PETS",
+    "NEVER FEED WILDLIFE",
+    "BIG LOUD SAFE DISTANCE"
+  ],
+  "fact_sources": [
+    "https://www.humanesociety.org/resources/coyote-hazing"
+  ],
+  "safety_wording_changes": [
+    5
+  ],
+  "rights": "Original procedural geometry, texture drawing and animation using the existing Three.js kit; original synthesized backing and sound effects. Narration and fonts retain the existing reel maker licensing requirements."
+}

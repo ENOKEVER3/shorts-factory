@@ -1,0 +1,56 @@
+{
+  "slug": "anaphylaxis",
+  "scene": "survival_anaphylaxis.mjs",
+  "story": "sv-044-anaphylaxis",
+  "made_for_kids": false,
+  "title": "How to use an epinephrine pen in an allergy emergency",
+  "description": "Minutes after a bite of food, a person's lips swell, hives spread, and their breathing turns to a wheeze. That is anaphylaxis, a whole-body allergic reaction that can close the airway and crash the blood pressure.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.foodallergy.org/resources/recognizing-and-treating-reaction-symptoms\nhttps://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines\n\nOriginal 3D animation and synthetic narration.\n\n#AllergyAwareness #SurvivalTips #3DAnimation #Shorts",
+  "tags": [
+    "how to use an epinephrine pen in an allergy emergency",
+    "how to use an epipen",
+    "anaphylaxis first aid",
+    "severe allergic reaction what to do",
+    "anaphylaxis symptoms",
+    "food allergy emergency",
+    "epinephrine auto injector",
+    "first aid tips",
+    "survival tips",
+    "safety tips",
+    "emergency tips",
+    "3d animation",
+    "survival safety",
+    "how it works",
+    "shorts"
+  ],
+  "lines": [
+    "Minutes after a bite of food, a person's lips swell, hives spread, and their breathing turns to a wheeze.",
+    "That is anaphylaxis, a whole-body allergic reaction that can close the airway and crash the blood pressure.",
+    "The common mistake is to wait, or to give an antihistamine tablet and hope, and tablets are far too slow.",
+    "Epinephrine is the treatment, and it works best when given early.",
+    "Use their auto-injector in the outer mid-thigh, through clothing if the instructions allow; follow that device for cap removal and hold time.",
+    "Call emergency services even if they improve, because the symptoms can return hours later.",
+    "Have them lie down with legs raised, or sit up if breathing is hard, and do not let them stand or walk.",
+    "If symptoms persist, a second prescribed dose may be needed after five minutes; follow the device instructions and emergency dispatcher advice.",
+    "In anaphylaxis, it is epinephrine first, and an ambulance always."
+  ],
+  "stage_labels": [
+    "SWELLING AND WHEEZE",
+    "ANAPHYLAXIS",
+    "DO NOT WAIT",
+    "EPINEPHRINE EARLY",
+    "FOLLOW DEVICE LABEL",
+    "CALL EMERGENCY ALWAYS",
+    "SAFE BODY POSITION",
+    "FOLLOW EMERGENCY ADVICE",
+    "EPINEPHRINE AND HELP"
+  ],
+  "fact_sources": [
+    "https://www.foodallergy.org/resources/recognizing-and-treating-reaction-symptoms",
+    "https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines"
+  ],
+  "safety_wording_changes": [
+    4,
+    7
+  ],
+  "rights": "Original procedural geometry, texture drawing and animation using the existing Three.js kit; original synthesized backing and sound effects. Narration and fonts retain the existing reel maker licensing requirements."
+}

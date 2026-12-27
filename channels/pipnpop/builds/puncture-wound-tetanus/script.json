@@ -1,0 +1,55 @@
+{
+  "slug": "puncture-wound-tetanus",
+  "scene": "survival_puncture_wound_tetanus.mjs",
+  "story": "sv-048-puncture-wound-tetanus",
+  "made_for_kids": false,
+  "title": "Why a small puncture wound can be more dangerous than a cut",
+  "description": "You step on an old nail, the wound barely bleeds, and you forget about it. That small, closed hole is exactly what tetanus bacteria need.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.cdc.gov/tetanus/about/index.html\nhttps://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines\n\nOriginal 3D animation and synthetic narration.\n\n#FirstAid #SurvivalTips #3DAnimation #Shorts",
+  "tags": [
+    "why a small puncture wound can be more dangerous than a cut",
+    "stepped on a nail what to do",
+    "puncture wound first aid",
+    "tetanus shot",
+    "does rust cause tetanus",
+    "tetanus symptoms",
+    "when to get a tetanus booster",
+    "first aid tips",
+    "survival tips",
+    "safety tips",
+    "emergency tips",
+    "3d animation",
+    "survival safety",
+    "how it works",
+    "shorts"
+  ],
+  "lines": [
+    "You step on an old nail, the wound barely bleeds, and you forget about it.",
+    "That small, closed hole is exactly what tetanus bacteria need.",
+    "Their spores live in soil, dust and manure all over the world, and rust has nothing to do with it. A rusty nail is simply a dirty nail that has been outdoors.",
+    "Deep in a puncture there is very little oxygen, so the spores wake up and release a toxin that attacks the nerves.",
+    "Days or weeks later come a stiff jaw, painful muscle spasms, and trouble swallowing.",
+    "Clean a small puncture with running water, gently wash around it with soap, and cover it. Do not dig into the wound or force it to bleed.",
+    "Leave anything large that is stuck in, and get medical care.",
+    "Then check your vaccine record: adults need a booster every ten years, and after a dirty wound, one if it has been more than five.",
+    "With a puncture, the booster matters more than the bandage."
+  ],
+  "stage_labels": [
+    "SMALL PUNCTURE",
+    "DEEP WOUND RISK",
+    "SOIL NOT RUST",
+    "TETANUS TOXIN",
+    "SIGNS NEED MEDICAL CARE",
+    "CLEAN WITH WATER",
+    "LEAVE EMBEDDED OBJECT",
+    "CHECK VACCINE HISTORY",
+    "CLINICIAN AND VACCINE"
+  ],
+  "fact_sources": [
+    "https://www.cdc.gov/tetanus/about/index.html",
+    "https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines"
+  ],
+  "safety_wording_changes": [
+    5
+  ],
+  "rights": "Original procedural geometry, texture drawing and animation using the existing Three.js kit; original synthesized backing and sound effects. Narration and fonts retain the existing reel maker licensing requirements."
+}

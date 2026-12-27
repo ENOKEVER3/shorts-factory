@@ -1,0 +1,56 @@
+{
+  "slug": "stroke-fast-check",
+  "scene": "survival_stroke_fast_check.mjs",
+  "story": "sv-042-stroke-fast-check",
+  "made_for_kids": false,
+  "title": "The one-minute check that spots a stroke",
+  "description": "A man's smile suddenly droops on one side, and his words come out jumbled. The common mistake is to let him lie down and wait to see if it passes.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.cdc.gov/stroke/signs-symptoms/index.html\nhttps://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines\n\nOriginal 3D animation and synthetic narration.\n\n#StrokeAwareness #SurvivalTips #3DAnimation #Shorts",
+  "tags": [
+    "the one-minute check that spots a stroke",
+    "stroke warning signs",
+    "fast stroke test",
+    "how to recognize a stroke",
+    "signs of a stroke",
+    "stroke symptoms",
+    "what to do if someone has a stroke",
+    "first aid tips",
+    "survival tips",
+    "safety tips",
+    "emergency tips",
+    "3d animation",
+    "survival safety",
+    "how it works",
+    "shorts"
+  ],
+  "lines": [
+    "A man's smile suddenly droops on one side, and his words come out jumbled.",
+    "The common mistake is to let him lie down and wait to see if it passes.",
+    "A stroke interrupts blood flow or causes bleeding in the brain. You cannot tell which at home, and both need emergency treatment.",
+    "The quick check is the word fast.",
+    "F is for face: ask for a smile, and look for one side drooping.",
+    "A is for arms: ask them to raise both, and see if one drifts down. S is for speech: ask them to repeat a simple sentence, and listen for slurring.",
+    "T is for time: if you see even one of these, call emergency services right away, even if the signs fade.",
+    "Record when symptoms began or when they were last well. Do not give food, drink or aspirin, and do not assume it is too late for treatment.",
+    "With a stroke, time lost is brain lost."
+  ],
+  "stage_labels": [
+    "FACE OR SPEECH CHANGE",
+    "DO NOT WAIT",
+    "STROKE IS EMERGENCY",
+    "FAST CHECK",
+    "F FACE DROOP",
+    "A ARMS S SPEECH",
+    "T TIME CALL NOW",
+    "NOTE ONSET TIME",
+    "TIME LOST BRAIN LOST"
+  ],
+  "fact_sources": [
+    "https://www.cdc.gov/stroke/signs-symptoms/index.html",
+    "https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines"
+  ],
+  "safety_wording_changes": [
+    2,
+    7
+  ],
+  "rights": "Original procedural geometry, texture drawing and animation using the existing Three.js kit; original synthesized backing and sound effects. Narration and fonts retain the existing reel maker licensing requirements."
+}

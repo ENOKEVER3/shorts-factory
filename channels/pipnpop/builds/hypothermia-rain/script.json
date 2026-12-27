@@ -1,0 +1,52 @@
+{
+  "slug": "hypothermia-rain",
+  "scene": "survival_hypothermia_rain.mjs",
+  "story": "sv-028-hypothermia-rain",
+  "made_for_kids": false,
+  "title": "Why you can get hypothermia on a cool rainy day",
+  "description": "It is fifty degrees and raining, far above freezing, and a hiker is shivering too hard to zip a jacket. Hypothermia does not need snow, and many cases happen in cool, wet, windy weather.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.cdc.gov/winter-weather/prevention/index.html\n\nOriginal 3D animation and synthetic narration.\n\n#HikingSafety #SurvivalTips #3DAnimation #Shorts",
+  "tags": [
+    "why you can get hypothermia on a cool rainy day",
+    "hypothermia in rain",
+    "signs of hypothermia",
+    "hypothermia above freezing",
+    "how to treat hypothermia",
+    "hiking in rain safety",
+    "cold weather survival",
+    "wet clothes hypothermia",
+    "survival tips",
+    "safety tips",
+    "emergency tips",
+    "3d animation",
+    "survival safety",
+    "how it works",
+    "shorts"
+  ],
+  "lines": [
+    "It is fifty degrees and raining, far above freezing, and a hiker is shivering too hard to zip a jacket.",
+    "Hypothermia does not need snow, and many cases happen in cool, wet, windy weather.",
+    "Water carries heat away from skin about twenty-five times faster than air, so soaked clothes work like a cold bath you keep wearing.",
+    "Wind strips away the rest, and the body's core temperature starts to fall.",
+    "The first signs are hard shivering, clumsy hands, slurred words and odd decisions: stumbles, mumbles, fumbles and grumbles.",
+    "When the shivering stops, that is not recovery. It is the body running out of fuel.",
+    "So get out of the wind and rain, swap wet layers for dry ones, cover the head, and give warm sweet drinks if the person is fully awake.",
+    "Warm the chest and neck first, handle them gently, and call for help if they are confused or drowsy.",
+    "Staying dry is what keeps you warm."
+  ],
+  "stage_labels": [
+    "COOL WET WEATHER",
+    "NOT JUST SNOW",
+    "WET LAYERS LOSE HEAT",
+    "WIND TAKES HEAT",
+    "SHIVERING AND CONFUSION",
+    "STOPPING IS NOT RECOVERY",
+    "DRY CLOTHES SHELTER",
+    "GET MEDICAL HELP",
+    "STAY DRY"
+  ],
+  "fact_sources": [
+    "https://www.cdc.gov/winter-weather/prevention/index.html"
+  ],
+  "safety_wording_changes": [],
+  "rights": "Original procedural geometry, texture drawing and animation using the existing Three.js kit; original synthesized backing and sound effects. Narration and fonts retain the existing reel maker licensing requirements."
+}

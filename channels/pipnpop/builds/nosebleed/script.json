@@ -1,0 +1,55 @@
+{
+  "slug": "nosebleed",
+  "scene": "survival_nosebleed.mjs",
+  "story": "sv-045-nosebleed",
+  "made_for_kids": false,
+  "title": "Why tilting your head back is wrong for a nosebleed",
+  "description": "Blood starts running from your nose, and someone tells you to tip your head back. That old advice sends the blood down your throat, where it can make you gag, cough or vomit.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.mayoclinic.org/first-aid/first-aid-nosebleeds/basics/art-20056683\nhttps://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines\n\nOriginal 3D animation and synthetic narration.\n\n#FirstAid #SurvivalTips #3DAnimation #Shorts",
+  "tags": [
+    "why tilting your head back is wrong for a nosebleed",
+    "how to stop a nosebleed",
+    "nosebleed first aid",
+    "nosebleed head back or forward",
+    "why do noses bleed",
+    "nosebleed that won't stop",
+    "first aid myths",
+    "first aid tips",
+    "survival tips",
+    "safety tips",
+    "emergency tips",
+    "3d animation",
+    "survival safety",
+    "how it works",
+    "shorts"
+  ],
+  "lines": [
+    "Blood starts running from your nose, and someone tells you to tip your head back.",
+    "That old advice sends the blood down your throat, where it can make you gag, cough or vomit.",
+    "Most nosebleeds come from tiny vessels just inside the front of the nose, on the wall between the nostrils.",
+    "So sit upright, lean slightly forward, and breathe through your mouth.",
+    "Pinch the soft part of your nose, just below the bony bridge, firmly between thumb and finger.",
+    "Hold it for a full ten to fifteen minutes by the clock, without letting go to check. Pinching the hard bridge does nothing.",
+    "Spit out any blood in your mouth, and afterward avoid blowing or picking your nose for a day.",
+    "Get urgent advice for bleeding that persists after sustained pressure, heavy bleeding, dizziness, an injury, or if you take blood thinners.",
+    "For a nosebleed: lean forward, pinch low, and wait."
+  ],
+  "stage_labels": [
+    "NOSEBLEED",
+    "DO NOT TILT BACK",
+    "FRONT NOSE VESSELS",
+    "LEAN FORWARD",
+    "PINCH SOFT NOSE",
+    "HOLD WITHOUT CHECKING",
+    "AVOID NOSE BLOWING",
+    "PERSISTENT BLEED HELP",
+    "FORWARD PINCH WAIT"
+  ],
+  "fact_sources": [
+    "https://www.mayoclinic.org/first-aid/first-aid-nosebleeds/basics/art-20056683",
+    "https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines"
+  ],
+  "safety_wording_changes": [
+    7
+  ],
+  "rights": "Original procedural geometry, texture drawing and animation using the existing Three.js kit; original synthesized backing and sound effects. Narration and fonts retain the existing reel maker licensing requirements."
+}

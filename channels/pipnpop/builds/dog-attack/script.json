@@ -1,0 +1,52 @@
+{
+  "slug": "dog-attack",
+  "scene": "survival_dog_attack.mjs",
+  "story": "sv-027-dog-attack",
+  "made_for_kids": false,
+  "title": "Why you should never run from an aggressive dog",
+  "description": "A loose dog is charging straight at you, and every instinct says run. Running is the worst choice, because fast movement triggers the chase instinct, and almost nobody outruns a dog.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.avma.org/resources-tools/pet-owners/dog-bite-prevention\n\nOriginal 3D animation and synthetic narration.\n\n#DogSafety #SurvivalTips #3DAnimation #Shorts",
+  "tags": [
+    "why you should never run from an aggressive dog",
+    "what to do if a dog attacks you",
+    "dog attack survival",
+    "how to stop a dog attack",
+    "aggressive dog what to do",
+    "dog bite first aid",
+    "dog bite prevention",
+    "stray dog safety",
+    "survival tips",
+    "safety tips",
+    "emergency tips",
+    "3d animation",
+    "survival safety",
+    "how it works",
+    "shorts"
+  ],
+  "lines": [
+    "A loose dog is charging straight at you, and every instinct says run.",
+    "Running is the worst choice, because fast movement triggers the chase instinct, and almost nobody outruns a dog.",
+    "Screaming and waving your arms can excite it even more.",
+    "So stop, stand still and side-on, keep your arms in, and avoid staring into its eyes, which a dog can read as a challenge.",
+    "Speak in a firm, low voice, and back away slowly once it loses interest.",
+    "If it attacks, put something between you and its teeth: a bag, a jacket, an umbrella, or a bicycle.",
+    "If you are knocked down, curl into a ball, tuck your chin, and cover your ears and neck with your fists and arms.",
+    "Afterward, wash any bite with soap and running water for several minutes and see a doctor the same day, because bites infect easily and rabies must be ruled out.",
+    "Facing an angry dog, stillness protects you better than speed."
+  ],
+  "stage_labels": [
+    "DOG APPROACHING",
+    "DO NOT RUN",
+    "DO NOT FLAIL",
+    "STAND SIDE ON",
+    "SLOW RETREAT",
+    "USE A BARRIER",
+    "PROTECT YOUR NECK",
+    "BITE GET MEDICAL CARE",
+    "STILLNESS NOT SPEED"
+  ],
+  "fact_sources": [
+    "https://www.avma.org/resources-tools/pet-owners/dog-bite-prevention"
+  ],
+  "safety_wording_changes": [],
+  "rights": "Original procedural geometry, texture drawing and animation using the existing Three.js kit; original synthesized backing and sound effects. Narration and fonts retain the existing reel maker licensing requirements."
+}

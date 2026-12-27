@@ -1,0 +1,54 @@
+{
+  "slug": "thin-ice",
+  "scene": "survival_thin_ice.mjs",
+  "story": "sv-031-thin-ice",
+  "made_for_kids": false,
+  "title": "How to climb out after falling through thin ice",
+  "description": "The ice cracks, and suddenly you are in freezing water up to your chest. The first danger is the gasp and panic breathing of cold shock, so hold the edge and spend a minute getting your breath under control.\n\nOriginal stylised 3D cutaway explaining the hazard and response. General information, not a medical diagnosis, certified training or a simulation. In an emergency contact local emergency services; follow local guidance and device instructions.\n\nBackground sources:\nhttps://www.dnr.state.mn.us/safety/ice/index.html\n\nOriginal 3D animation and synthetic narration.\n\n#IceSafety #SurvivalTips #3DAnimation #Shorts",
+  "tags": [
+    "how to climb out after falling through thin ice",
+    "how to survive falling through ice",
+    "fell through ice what to do",
+    "thin ice safety",
+    "ice self rescue",
+    "frozen lake safety",
+    "ice fishing safety",
+    "cold water survival",
+    "survival tips",
+    "safety tips",
+    "emergency tips",
+    "3d animation",
+    "survival safety",
+    "how it works",
+    "shorts"
+  ],
+  "lines": [
+    "The ice cracks, and suddenly you are in freezing water up to your chest.",
+    "The first danger is the gasp and panic breathing of cold shock, so hold the edge and spend a minute getting your breath under control.",
+    "Cold water quickly reduces useful strength, but there is no reliable countdown. Control your breathing and work toward escape immediately.",
+    "Do not try to climb straight up, because the edge keeps breaking and your legs hang down under the ice.",
+    "Turn back toward the way you came, since that ice held you a moment ago.",
+    "Lay your forearms flat on the ice, kick hard to bring your body level like a swimmer, and slide your chest forward like a seal.",
+    "Once you are out, do not stand. Roll away from the hole to spread your weight, then crawl.",
+    "If you cannot get out, rest your arms on the ice and call for help.",
+    "On thin ice: kick, pull, and roll."
+  ],
+  "stage_labels": [
+    "ICE BREAKS",
+    "CONTROL BREATHING",
+    "TIME VARIES",
+    "NOT STRAIGHT UP",
+    "BACK WHERE YOU CAME",
+    "KICK AND SLIDE",
+    "ROLL THEN CRAWL",
+    "HOLD EDGE SIGNAL",
+    "KICK PULL ROLL"
+  ],
+  "fact_sources": [
+    "https://www.dnr.state.mn.us/safety/ice/index.html"
+  ],
+  "safety_wording_changes": [
+    2
+  ],
+  "rights": "Original procedural geometry, texture drawing and animation using the existing Three.js kit; original synthesized backing and sound effects. Narration and fonts retain the existing reel maker licensing requirements."
+}
