@@ -243,6 +243,24 @@ def _get_json(url: str, headers: dict | None = None) -> dict:
         return json.loads(r.read())
 
 
+def _nasa_retry(operation):
+    """Retry transient NASA failures only, within the existing photo deadline."""
+    deadline = getattr(_PHOTO_STATE, 'deadline', time.monotonic() + 12)
+    for attempt in range(3):
+        try:
+            if time.monotonic() >= deadline:
+                raise TimeoutError('photo search budget exhausted')
+            return operation()
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
+            if isinstance(exc, urllib.error.HTTPError) and exc.code not in (408, 429, 500, 502, 503, 504):
+                raise
+            delay = 0.25 * (2 ** attempt)
+            if attempt == 2 or time.monotonic() + delay >= deadline:
+                raise
+            log(f'NASA request temporarily failed; retry {attempt + 2}/3')
+            time.sleep(delay)
+
+
 NASA_SKIP = re.compile(
     r"\b(?:logo|patch|insignia|poster|chart|graph|diagram|model|plot|spectrum|event|prize|ceremony|award|meeting|"
     r"briefing|conference|team|portrait|official|visit|students?|workshop|exhibit|signing|press|tour|"
@@ -260,7 +278,7 @@ def _nasa(query: str) -> list[tuple[str, str]]:
             return [tuple(x) for x in json.loads(cached.read_text())]
         except (ValueError, OSError):
             pass
-    data = _get_json("https://images-api.nasa.gov/search?" + urllib.parse.urlencode({"q": query, "media_type": "image"}))
+    data = _nasa_retry(lambda: _get_json("https://images-api.nasa.gov/search?" + urllib.parse.urlencode({"q": query, "media_type": "image"})))
     words = [w for w in re.findall(r"[a-z]+", query.lower()) if w not in _STOP]
     scored = []
     for item in data["collection"]["items"][:40]:
@@ -377,8 +395,10 @@ def find_photo(photo: dict, dst: Path, used: set[str]) -> str | None:
                 else:
                     for link in _size_links(url):
                         try:
-                            with urllib.request.urlopen(urllib.request.Request(link, headers=UA), timeout=_photo_timeout()) as r:
-                                dst.write_bytes(r.read(20_000_000))
+                            def download():
+                                with urllib.request.urlopen(urllib.request.Request(link, headers=UA), timeout=_photo_timeout()) as r:
+                                    return r.read(20_000_000)
+                            dst.write_bytes(_nasa_retry(download) if photo.get('source') == 'nasa' else download())
                         except urllib.error.HTTPError:
                             continue  # this size was never published; try the next one
                         if _valid_image(dst):
