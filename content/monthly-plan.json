@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:53:15.646898+00:00",
+  "generated_at": "2026-12-27T22:16:50.217967+00:00",
   "start_date": "2026-12-27",
   "end_date": "2027-01-25",
   "items": [
@@ -12,7 +12,7 @@
       "theme": "planet",
       "ending": "Same Sun, different path through the atmosphere. Which makes you stop more often: a blue sky or a red sunset?",
       "ending_type": "question",
-      "status": "ready"
+      "status": "published"
     },
     {
       "date": "2026-12-27",
@@ -34,7 +34,7 @@
       "theme": "planet",
       "ending": "Which is stranger: its ancient origin or its journey through life?",
       "ending_type": "question",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-28",
