@@ -429,6 +429,10 @@ def matching_photo(sentence: str, visual: str | None, photo: dict | None, title:
     if re.search(r"asteroid|meteor", text) and re.search(r"impact|hit|struck|crash|crater", text):
         return {"source": "nasa", "query": "meteor crater"}
     if photo and photo.get("query"):
+        if photo.get('source') == 'nasa' and photo['query'].casefold() == 'black hole dark':
+            resolved = dict(photo)
+            resolved['query'] = 'black hole'
+            return resolved
         return dict(photo)
     context = (visual or sentence or title).lower()
     for subject in ("bennu", "didymos", "voyager", "mars", "jupiter", "saturn", "asteroid", "moon", "earth", "sun"):

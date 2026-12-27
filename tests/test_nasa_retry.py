@@ -63,3 +63,11 @@ class NasaRetryTest(unittest.TestCase):
             self.assertEqual(visuals.find_photo({'source': 'nasa', 'query': 'earth'}, dst, set()), 'NASA')
             self.assertTrue(visuals._valid_image(dst))
             self.assertEqual(request.call_count, 2)
+
+    def test_black_hole_ending_fallback_keeps_the_exact_subject(self):
+        original = {'source': 'nasa', 'query': 'black hole dark'}
+        resolved = visuals.matching_photo('The centre remains unknown.', None, original, 'Black hole')
+        self.assertEqual(resolved, {'source': 'nasa', 'query': 'black hole'})
+        self.assertNotIn('alternates', original)
+        other = {'source': 'nasa', 'query': 'mars'}
+        self.assertEqual(visuals.matching_photo('Mars', None, other, 'Mars'), other)
