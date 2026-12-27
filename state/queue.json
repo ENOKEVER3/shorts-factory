@@ -298,6 +298,249 @@
         ],
         "_production_seconds": 63.53
       }
+    },
+    {
+      "script_id": "e-025-black-hole-fall",
+      "run_id": "52147712600",
+      "created_at": "2026-12-27T17:53:15+00:00",
+      "script": {
+        "id": "e-025-black-hole-fall",
+        "kind": "explainer",
+        "title": "What happens if you fall into a black hole",
+        "theme": "space",
+        "sentences": [
+          "A bigger black hole could let you cross its boundary before tearing you apart. Why?",
+          "Near a small black hole, gravity pulls harder on your feet than your head, stretching you: spaghettification.",
+          "For a giant black hole, the stretching can stay gentle until after you cross the event horizon.",
+          "The event horizon is the boundary where escaping would require going faster than light.",
+          "But someone watching from far away would see your image slow, redden and fade instead of crossing.",
+          "What lies at the centre is still unknown, because our current physics breaks down there.",
+          "In 2019, the Event Horizon Telescope captured the first image of a black hole's shadow.",
+          "These are predictions from relativity, not a journey anyone has survived.",
+          "The centre remains unknown. Which is stranger: crossing without an edge or appearing to freeze outside?"
+        ],
+        "photos": [
+          {
+            "source": "nasa",
+            "query": "black hole"
+          },
+          {
+            "source": "nasa",
+            "query": "black hole accretion disk"
+          },
+          {
+            "source": "nasa",
+            "query": "sagittarius a star"
+          },
+          {
+            "source": "nasa",
+            "query": "supermassive black hole"
+          },
+          {
+            "source": "nasa",
+            "query": "black hole illustration"
+          },
+          {
+            "source": "nasa",
+            "query": "black hole simulation"
+          },
+          {
+            "source": "nasa",
+            "query": "black hole"
+          },
+          {
+            "source": "nasa",
+            "query": "black hole"
+          },
+          {
+            "source": "nasa",
+            "query": "black hole"
+          }
+        ],
+        "visuals": [
+          "Explain this line with accurate subject-matched imagery: A bigger black hole could let you cross its boundary before tearing you apart. Why? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
+          "Labeled scientific black-hole tidal-force illustration: show the difference in gravitational pull, not a real person entering a black hole.",
+          "Official NASA imagery: sagittarius a star. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: supermassive black hole. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Explain this line with accurate subject-matched imagery: But someone watching from far away would see your image slow, redden and fade instead of crossing. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
+          "Official NASA imagery: black hole simulation. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: black hole. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: black hole. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Explain this line with accurate subject-matched imagery: The centre remains unknown. Which is stranger: crossing without an edge or appearing to freeze outside? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
+        ],
+        "tags": [
+          "what happens if you fall into a black hole",
+          "black hole",
+          "spaghettification",
+          "event horizon",
+          "black hole explained"
+        ],
+        "fact_sources": [
+          {
+            "url": "https://science.nasa.gov/universe/black-holes/",
+            "supports": "Topic background; narration distinguishes estimates, hypotheses and measured facts."
+          }
+        ],
+        "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
+        "narrative_style": "curiosity_mechanism_turn_question",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "beat": "escalation",
+            "sentence_indices": [
+              4
+            ]
+          },
+          {
+            "beat": "explanation",
+            "sentence_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "beat": "payoff_question",
+            "sentence_indices": [
+              8
+            ]
+          }
+        ],
+        "editorial_batch": "earth-mysteries-50",
+        "duration_target_seconds": 52.5,
+        "duration_target_range_seconds": [
+          50,
+          55
+        ],
+        "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+        "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+        "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+        "opening_text": "BIGGER CAN MEAN A GENTLER CROSSING",
+        "require_matched_scenes": true,
+        "_authored_photos": [
+          {
+            "source": "nasa",
+            "query": "black hole"
+          },
+          {
+            "source": "nasa",
+            "query": "black hole accretion disk"
+          },
+          {
+            "source": "nasa",
+            "query": "sagittarius a star"
+          },
+          {
+            "source": "nasa",
+            "query": "supermassive black hole"
+          },
+          {
+            "source": "nasa",
+            "query": "black hole illustration"
+          },
+          {
+            "source": "nasa",
+            "query": "black hole simulation"
+          },
+          {
+            "source": "nasa",
+            "query": "black hole"
+          },
+          {
+            "source": "nasa",
+            "query": "black hole"
+          },
+          {
+            "source": "nasa",
+            "query": "black hole dark"
+          }
+        ],
+        "_sources": [
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "matching real picture held",
+          "matching real picture held",
+          "matching real picture held"
+        ],
+        "_credits": [
+          "\"Behemoth Black Hole Found in an Unlikely Place\" - NASA (public domain)",
+          "\"Echo Mapping in a Black Hole Accretion Disk and Torus (Animation)\" - NASA (public domain)",
+          "\"Stormy seas in Sagittarius\" - NASA (public domain)",
+          "\"Hubble Helps Find Smallest Known Galaxy Containing a Supermassive Black Hole\" - NASA (public domain)",
+          "\"Active Galactic Nucleus\" - NASA (public domain)",
+          "\"Black Hole Simulation\" - NASA (public domain)"
+        ],
+        "_photo_queries": [
+          {
+            "source": "nasa",
+            "query": "black hole"
+          },
+          {
+            "source": "nasa",
+            "query": "black hole accretion disk"
+          },
+          {
+            "source": "nasa",
+            "query": "sagittarius a star"
+          },
+          {
+            "source": "nasa",
+            "query": "supermassive black hole"
+          },
+          {
+            "source": "nasa",
+            "query": "black hole illustration"
+          },
+          {
+            "source": "nasa",
+            "query": "black hole simulation"
+          },
+          {
+            "source": "nasa",
+            "query": "black hole"
+          },
+          {
+            "source": "nasa",
+            "query": "black hole"
+          },
+          {
+            "source": "nasa",
+            "query": "black hole"
+          }
+        ],
+        "_photo_seconds": 1.22,
+        "_voice": "kokoro",
+        "_narration_seconds": 52.68274376417233,
+        "_duration": 53.48274376417233,
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 76.2
+      }
     }
   ]
 }
