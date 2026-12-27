@@ -1,30 +1,8 @@
 {
-  "generated_at": "2026-12-26T21:50:17.663404+00:00",
-  "start_date": "2026-12-26",
-  "end_date": "2027-01-24",
+  "generated_at": "2026-12-27T13:16:01.374351+00:00",
+  "start_date": "2026-12-27",
+  "end_date": "2027-01-25",
   "items": [
-    {
-      "date": "2026-12-26",
-      "slot": "afternoon",
-      "hour_utc": 12,
-      "script_id": "e-023-sun-light-age",
-      "title": "Why sunlight you see today is thousands of years old",
-      "theme": "space",
-      "ending": "Which journey is stranger: escaping the Sun or crossing the space between us?",
-      "ending_type": "question",
-      "status": "ready"
-    },
-    {
-      "date": "2026-12-26",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "e-024-mars-sunset-blue",
-      "title": "Why sunsets on Mars are blue",
-      "theme": "space",
-      "ending": "Same physics, different atmosphere, a very different evening. Which sunset would you want to see in person: Earth's red or Mars' blue?",
-      "ending_type": "question",
-      "status": "ready"
-    },
     {
       "date": "2026-12-27",
       "slot": "afternoon",
@@ -34,7 +12,7 @@
       "theme": "planet",
       "ending": "Same Sun, different path through the atmosphere. Which makes you stop more often: a blue sky or a red sunset?",
       "ending_type": "question",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-27",
@@ -660,6 +638,28 @@
       "title": "What to do if you get lost in the woods",
       "theme": "curiosity",
       "ending": "When you are lost, staying in one place can help rescuers find you.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-25",
+      "slot": "afternoon",
+      "hour_utc": 12,
+      "script_id": "p-029-avalanche-burial",
+      "title": "Why an avalanche burial is a race against time",
+      "theme": "planet",
+      "ending": "In an avalanche, friends with a shovel are often the rescue that arrives in time.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-25",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "p-007-liquid-nitrogen-hand",
+      "title": "What happens if you dip your hand in liquid nitrogen",
+      "theme": "curiosity",
+      "ending": "The same cushion that protects you for a moment is why people underestimate it.",
       "ending_type": "payoff",
       "status": "planned"
     }
