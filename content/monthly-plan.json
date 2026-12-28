@@ -1,30 +1,8 @@
 {
-  "generated_at": "2026-12-27T22:16:50.217967+00:00",
-  "start_date": "2026-12-27",
-  "end_date": "2027-01-25",
+  "generated_at": "2026-12-28T16:37:22.004626+00:00",
+  "start_date": "2026-12-28",
+  "end_date": "2027-01-26",
   "items": [
-    {
-      "date": "2026-12-27",
-      "slot": "afternoon",
-      "hour_utc": 12,
-      "script_id": "e-021-sky-blue",
-      "title": "Why the sky is blue but sunsets are red",
-      "theme": "planet",
-      "ending": "Same Sun, different path through the atmosphere. Which makes you stop more often: a blue sky or a red sunset?",
-      "ending_type": "question",
-      "status": "published"
-    },
-    {
-      "date": "2026-12-27",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "e-025-black-hole-fall",
-      "title": "What happens if you fall into a black hole",
-      "theme": "space",
-      "ending": "The centre remains unknown. Which is stranger: crossing without an edge or appearing to freeze outside?",
-      "ending_type": "question",
-      "status": "ready"
-    },
     {
       "date": "2026-12-28",
       "slot": "afternoon",
@@ -45,7 +23,7 @@
       "theme": "biology",
       "ending": "Wear a properly fitted life jacket around cold water. Which danger did you expect first: uncontrolled breathing or falling body temperature?",
       "ending_type": "question",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-29",
@@ -660,6 +638,28 @@
       "title": "What happens if you dip your hand in liquid nitrogen",
       "theme": "curiosity",
       "ending": "The same cushion that protects you for a moment is why people underestimate it.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-26",
+      "slot": "afternoon",
+      "hour_utc": 12,
+      "script_id": "p-080-nosebleed-head-back",
+      "title": "Why you should not tilt your head back during a nosebleed",
+      "theme": "biology",
+      "ending": "For most nosebleeds, forward and firm pressure beats head back.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-26",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "p-012-lava-step",
+      "title": "What happens if you step on flowing lava",
+      "theme": "planet",
+      "ending": "Lava does not swallow you; it burns you while you stand on top of it.",
       "ending_type": "payoff",
       "status": "planned"
     }
