@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:54:01.547807+00:00",
+  "generated_at": "2026-12-29T01:54:03.973847+00:00",
   "start_date": "2026-12-28",
   "end_date": "2027-01-26",
   "items": [
@@ -12,7 +12,7 @@
       "theme": "planet",
       "ending": "Which is stranger: its ancient origin or its journey through life?",
       "ending_type": "question",
-      "status": "ready"
+      "status": "published"
     },
     {
       "date": "2026-12-28",
@@ -23,7 +23,7 @@
       "theme": "biology",
       "ending": "Wear a properly fitted life jacket around cold water. Which danger did you expect first: uncontrolled breathing or falling body temperature?",
       "ending_type": "question",
-      "status": "ready"
+      "status": "published"
     },
     {
       "date": "2026-12-29",
@@ -34,7 +34,7 @@
       "theme": "planet",
       "ending": "The partnership is real; a purposeful conversation is unproven. What should researchers test next: nutrients or carbon sharing?",
       "ending_type": "question",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-29",
