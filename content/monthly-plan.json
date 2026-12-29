@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:09:25.089109+00:00",
+  "generated_at": "2026-12-29T23:37:04.058200+00:00",
   "start_date": "2026-12-29",
   "end_date": "2027-01-27",
   "items": [
@@ -12,7 +12,7 @@
       "theme": "planet",
       "ending": "The partnership is real; a purposeful conversation is unproven. What should researchers test next: nutrients or carbon sharing?",
       "ending_type": "question",
-      "status": "ready"
+      "status": "published"
     },
     {
       "date": "2026-12-29",
@@ -23,7 +23,7 @@
       "theme": "space",
       "ending": "Sunrise to sunrise takes only about 117 Earth days. Which definition of a day were you picturing?",
       "ending_type": "question",
-      "status": "ready"
+      "status": "published"
     },
     {
       "date": "2026-12-30",
@@ -34,7 +34,7 @@
       "theme": "planet",
       "ending": "The dunes hide a very different past. Which evidence would you want to see first: ancient paintings or buried rivers?",
       "ending_type": "question",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-30",
