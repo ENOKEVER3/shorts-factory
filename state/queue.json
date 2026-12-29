@@ -317,6 +317,250 @@
         ],
         "_production_seconds": 62.7
       }
+    },
+    {
+      "script_id": "e-030-venus-day",
+      "run_id": "52546863398",
+      "created_at": "2026-12-29T15:00:42+00:00",
+      "script": {
+        "id": "e-030-venus-day",
+        "kind": "explainer",
+        "title": "Why a day on Venus is longer than its year",
+        "theme": "space",
+        "sentences": [
+          "Venus finishes a year before completing one rotation. But its sunrise-to-sunrise day tells a different story.",
+          "The planet takes about two hundred and forty-three Earth days to spin once.",
+          "But it orbits the Sun in only about two hundred and twenty-five days.",
+          "Stranger still, Venus spins backwards compared with most planets, so the Sun rises in the west.",
+          "Here is the puzzle: a huge collision or atmospheric tides may have changed its spin, and scientists are still investigating.",
+          "That atmosphere is so dense the surface pressure is about ninety times Earth's.",
+          "And it traps heat so well that the ground is hot enough to melt lead.",
+          "A rotation and a sunrise-to-sunrise solar day are different measurements.",
+          "Sunrise to sunrise takes only about 117 Earth days. Which definition of a day were you picturing?"
+        ],
+        "photos": [
+          {
+            "source": "nasa",
+            "query": "venus"
+          },
+          {
+            "source": "nasa",
+            "query": "earth blue marble"
+          },
+          {
+            "source": "nasa",
+            "query": "venus"
+          },
+          {
+            "source": "nasa",
+            "query": "venus surface"
+          },
+          {
+            "source": "nasa",
+            "query": "venus atmosphere"
+          },
+          {
+            "source": "nasa",
+            "query": "venus clouds"
+          },
+          {
+            "source": "nasa",
+            "query": "venus venera surface"
+          },
+          {
+            "source": "nasa",
+            "query": "venus venera surface"
+          },
+          {
+            "source": "nasa",
+            "query": "venus clouds"
+          }
+        ],
+        "visuals": [
+          "Explain this line with accurate subject-matched imagery: Venus finishes a year before completing one rotation. But its sunrise-to-sunrise day tells a different story. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
+          "Official NASA imagery: venus magellan radar. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: venus. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: venus surface. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Explain this line with accurate subject-matched imagery: Here is the puzzle: a huge collision or atmospheric tides may have changed its spin, and scientists are still investigating. Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed.",
+          "Official NASA imagery: venus clouds. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: venus venera surface. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: venus venera surface. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Explain this line with accurate subject-matched imagery: Sunrise to sunrise takes only about 117 Earth days. Which definition of a day were you picturing? Label illustrative footage/concepts; never imply a hypothetical or invisible mechanism was filmed."
+        ],
+        "tags": [
+          "why a day on venus is longer than its year",
+          "venus",
+          "day on venus",
+          "planets",
+          "venus explained"
+        ],
+        "fact_sources": [
+          {
+            "url": "https://science.nasa.gov/venus/venus-facts/",
+            "supports": "Topic background; narration distinguishes estimates, hypotheses and measured facts."
+          }
+        ],
+        "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
+        "narrative_style": "curiosity_mechanism_turn_question",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "beat": "escalation",
+            "sentence_indices": [
+              4
+            ]
+          },
+          {
+            "beat": "explanation",
+            "sentence_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "beat": "payoff_question",
+            "sentence_indices": [
+              8
+            ]
+          }
+        ],
+        "editorial_batch": "earth-mysteries-50",
+        "duration_target_seconds": 52.5,
+        "duration_target_range_seconds": [
+          50,
+          55
+        ],
+        "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+        "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+        "editorial_revision": "mak-motion-hooks-2026-12-20-v1",
+        "opening_text": "A DAY LONGER THAN A YEAR?",
+        "require_matched_scenes": true,
+        "_authored_photos": [
+          {
+            "source": "nasa",
+            "query": "venus"
+          },
+          {
+            "source": "nasa",
+            "query": "venus magellan radar"
+          },
+          {
+            "source": "nasa",
+            "query": "venus"
+          },
+          {
+            "source": "nasa",
+            "query": "venus surface"
+          },
+          {
+            "source": "nasa",
+            "query": "venus atmosphere"
+          },
+          {
+            "source": "nasa",
+            "query": "venus clouds"
+          },
+          {
+            "source": "nasa",
+            "query": "venus venera surface"
+          },
+          {
+            "source": "nasa",
+            "query": "venus venera surface"
+          },
+          {
+            "source": "nasa",
+            "query": "venus clouds"
+          }
+        ],
+        "_sources": [
+          "licensed photo (still, animated)",
+          "NASA 3D Earth model (rotation, explanatory time-compressed motion)",
+          "matching real picture held",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "matching real picture held",
+          "matching real picture held"
+        ],
+        "_credits": [
+          "\"Surface Warmth on a Venus Volcano\" - NASA (public domain)",
+          "\"Most Amazing High Definition Image of Earth - Blue Marble 2012\" - NASA (public domain)",
+          "\"Venus - Simple Cylindrical Map of Surface Western Half\" - NASA (public domain)",
+          "\"History of Chandra X-Ray Observatory\" - NASA (public domain)",
+          "\"Infrared Image of Low Clouds on Venus\" - NASA (public domain)",
+          "\"Venus - Venera 8 Landing Site in Navka Region\" - NASA (public domain)",
+          "Earth mesh and geographic texture: NASA 3D Resources (public domain)"
+        ],
+        "_photo_queries": [
+          {
+            "source": "nasa",
+            "query": "venus"
+          },
+          {
+            "source": "nasa",
+            "query": "earth blue marble"
+          },
+          {
+            "source": "nasa",
+            "query": "venus"
+          },
+          {
+            "source": "nasa",
+            "query": "venus surface"
+          },
+          {
+            "source": "nasa",
+            "query": "venus atmosphere"
+          },
+          {
+            "source": "nasa",
+            "query": "venus clouds"
+          },
+          {
+            "source": "nasa",
+            "query": "venus venera surface"
+          },
+          {
+            "source": "nasa",
+            "query": "venus venera surface"
+          },
+          {
+            "source": "nasa",
+            "query": "venus clouds"
+          }
+        ],
+        "_photo_seconds": 2.42,
+        "_voice": "kokoro",
+        "_narration_seconds": 52.68274376417233,
+        "_duration": 53.48274376417233,
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 63.99
+      }
     }
   ]
 }
