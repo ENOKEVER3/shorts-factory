@@ -271,6 +271,191 @@
         ],
         "_production_seconds": 44.34
       }
+    },
+    {
+      "script_id": "e-031-saturn-float",
+      "run_id": "52767937358",
+      "created_at": "2026-12-30T14:19:11+00:00",
+      "script": {
+        "id": "e-031-saturn-float",
+        "kind": "explainer",
+        "title": "Why Saturn could float in a giant bathtub",
+        "theme": "space",
+        "sentences": [
+          "Saturn is about ninety-five times more massive than Earth, yet it is lighter than water for its size.",
+          "Its average density is lower than water's, the only planet in our solar system like that.",
+          "That is because it is made mostly of hydrogen and helium, the two lightest elements.",
+          "So in an impossible bathtub big enough to hold it, Saturn would float.",
+          "Its spectacular rings are mostly chunks of water ice, some tiny as dust, some as big as houses.",
+          "Parts of the main rings are only about ten metres thick, though some structures rise kilometres above the ring plane.",
+          "Data from NASA's Cassini mission suggest the rings may be far younger than the planet.",
+          "The jewel of the solar system is mostly gas, wrapped in a thin coat of ice."
+        ],
+        "photos": [
+          {
+            "source": "nasa",
+            "query": "saturn cassini"
+          },
+          {
+            "source": "nasa",
+            "query": "saturn rings"
+          },
+          {
+            "source": "nasa",
+            "query": "saturn atmosphere"
+          },
+          {
+            "source": "stock",
+            "query": "bathtub water"
+          },
+          {
+            "source": "nasa",
+            "query": "saturn rings closeup"
+          },
+          {
+            "source": "nasa",
+            "query": "saturn rings edge"
+          },
+          {
+            "source": "nasa",
+            "query": "cassini saturn"
+          },
+          {
+            "source": "nasa",
+            "query": "saturn full"
+          }
+        ],
+        "visuals": [
+          "Official NASA imagery: saturn cassini. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: saturn rings. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: saturn atmosphere. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: bathtub water. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: saturn rings closeup. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: saturn rings edge. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: cassini saturn. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Official NASA imagery: saturn full. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+        ],
+        "tags": [
+          "why saturn could float in a giant bathtub",
+          "saturn",
+          "saturn float in water",
+          "density",
+          "saturn explained"
+        ],
+        "fact_sources": [
+          {
+            "url": "https://science.nasa.gov/saturn/facts/",
+            "supports": "Topic background; narration distinguishes estimates, hypotheses and measured facts."
+          }
+        ],
+        "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
+        "narrative_style": "cause_effect_4beat",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "problem",
+            "sentence_indices": [
+              1
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "beat": "payoff",
+            "sentence_indices": [
+              7
+            ]
+          }
+        ],
+        "editorial_batch": "earth-mysteries-50",
+        "duration_target_seconds": 52.5,
+        "duration_target_range_seconds": [
+          50,
+          55
+        ],
+        "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+        "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+        "_sources": [
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "nearest real picture held",
+          "licensed photo (still, animated)",
+          "nearest real picture held",
+          "licensed photo (still, animated)"
+        ],
+        "_credits": [
+          "\"Saturn from Far and Near Cassini-Huygens\" - NASA (public domain)",
+          "\"Saturn A-Ring\" - NASA (public domain)",
+          "\"Probing Saturn Atmosphere\" - NASA (public domain)",
+          "Photo by Curology on Unsplash",
+          "\"Outer Edge of Saturn A-ring\" - NASA (public domain)",
+          "\"Saturn in Full View\" - NASA (public domain)"
+        ],
+        "_photo_queries": [
+          {
+            "source": "nasa",
+            "query": "saturn cassini"
+          },
+          {
+            "source": "nasa",
+            "query": "saturn rings"
+          },
+          {
+            "source": "nasa",
+            "query": "saturn atmosphere"
+          },
+          {
+            "source": "stock",
+            "query": "bathtub water"
+          },
+          {
+            "source": "nasa",
+            "query": "saturn rings closeup"
+          },
+          {
+            "source": "nasa",
+            "query": "saturn rings edge"
+          },
+          {
+            "source": "nasa",
+            "query": "cassini saturn"
+          },
+          {
+            "source": "nasa",
+            "query": "saturn full"
+          }
+        ],
+        "_photo_seconds": 3.22,
+        "_voice": "kokoro",
+        "_narration_seconds": 46.63340136054422,
+        "_duration": 47.43340136054422,
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 41.1
+      }
     }
   ]
 }

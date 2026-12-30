@@ -1,30 +1,8 @@
 {
-  "generated_at": "2026-12-29T23:37:04.058200+00:00",
-  "start_date": "2026-12-29",
-  "end_date": "2027-01-27",
+  "generated_at": "2026-12-30T14:19:11.954319+00:00",
+  "start_date": "2026-12-30",
+  "end_date": "2027-01-28",
   "items": [
-    {
-      "date": "2026-12-29",
-      "slot": "afternoon",
-      "hour_utc": 12,
-      "script_id": "e-027-tree-network",
-      "title": "Why trees in a forest may be secretly connected",
-      "theme": "planet",
-      "ending": "The partnership is real; a purposeful conversation is unproven. What should researchers test next: nutrients or carbon sharing?",
-      "ending_type": "question",
-      "status": "published"
-    },
-    {
-      "date": "2026-12-29",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "e-030-venus-day",
-      "title": "Why a day on Venus is longer than its year",
-      "theme": "space",
-      "ending": "Sunrise to sunrise takes only about 117 Earth days. Which definition of a day were you picturing?",
-      "ending_type": "question",
-      "status": "published"
-    },
     {
       "date": "2026-12-30",
       "slot": "afternoon",
@@ -45,7 +23,7 @@
       "theme": "space",
       "ending": "The jewel of the solar system is mostly gas, wrapped in a thin coat of ice.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-31",
@@ -660,6 +638,28 @@
       "title": "Webb sees stars hidden inside dusty clouds",
       "theme": "space",
       "ending": "A dramatic picture becomes more meaningful when we ask what its light actually tells us about the physics.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-28",
+      "slot": "afternoon",
+      "hour_utc": 12,
+      "script_id": "p-011-dry-drowning",
+      "title": "Why drowning can be silent",
+      "theme": "biology",
+      "ending": "In water, the quiet swimmer may be the one who needs you most.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-28",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "p-017-submarine-implosion",
+      "title": "What happens inside a deep-sea implosion",
+      "theme": "curiosity",
+      "ending": "That is why deep-sea hulls are tested again and again, not trusted on hope.",
       "ending_type": "payoff",
       "status": "planned"
     }
