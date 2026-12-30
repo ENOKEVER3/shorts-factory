@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:45:33.754261+00:00",
+  "generated_at": "2026-12-30T23:38:58.163315+00:00",
   "start_date": "2026-12-30",
   "end_date": "2027-01-28",
   "items": [
@@ -12,7 +12,7 @@
       "theme": "planet",
       "ending": "The dunes hide a very different past. Which evidence would you want to see first: ancient paintings or buried rivers?",
       "ending_type": "question",
-      "status": "ready"
+      "status": "published"
     },
     {
       "date": "2026-12-30",
@@ -23,7 +23,7 @@
       "theme": "space",
       "ending": "The jewel of the solar system is mostly gas, wrapped in a thin coat of ice.",
       "ending_type": "payoff",
-      "status": "ready"
+      "status": "published"
     },
     {
       "date": "2026-12-31",
@@ -34,7 +34,7 @@
       "theme": "planet",
       "ending": "The roof of the world is not finished being built.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2026-12-31",
