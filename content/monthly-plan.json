@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:58:26.827128+00:00",
+  "generated_at": "2026-12-31T23:37:10.795714+00:00",
   "start_date": "2026-12-31",
   "end_date": "2027-01-29",
   "items": [
@@ -12,7 +12,7 @@
       "theme": "planet",
       "ending": "The roof of the world is not finished being built.",
       "ending_type": "payoff",
-      "status": "ready"
+      "status": "published"
     },
     {
       "date": "2026-12-31",
@@ -23,7 +23,7 @@
       "theme": "biology",
       "ending": "You are wearing a coat that renews itself all the time.",
       "ending_type": "payoff",
-      "status": "ready"
+      "status": "published"
     },
     {
       "date": "2027-01-01",
@@ -34,7 +34,7 @@
       "theme": "planet",
       "ending": "And the surface is dropping by roughly a metre a year as river water is diverted.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2027-01-01",
