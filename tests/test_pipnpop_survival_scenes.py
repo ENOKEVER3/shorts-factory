@@ -45,6 +45,9 @@ class SurvivalSceneTests(unittest.TestCase):
     def test_photo_survival_workflow_has_no_3d_bypass(self):
         workflow = (ROOT / '.github/workflows/pipnpop-survival.yml').read_text()
         self.assertNotIn('builds.publish', workflow)
+        self.assertNotIn('schedule:', workflow)
+        self.assertNotIn('cron:', workflow)
+        self.assertIn('DRY_RUN: "1"', workflow)
 
 
 if __name__ == '__main__':

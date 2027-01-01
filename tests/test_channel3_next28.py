@@ -1,4 +1,4 @@
-"""The approved next 28 are isolated vertical 3D sources, not ready posts."""
+"""The 28 corrected Channel 3 vertical 3D survival reels are approved and queued."""
 import json
 from pathlib import Path
 import unittest
@@ -34,11 +34,13 @@ class Next28Tests(unittest.TestCase):
         with self.assertRaises(ValueError):
             settings(1280, 720, 24, 52)
 
-    def test_sources_are_not_added_to_the_posting_queue_before_render(self):
+    def test_all_28_are_approved_and_queued_in_order(self):
         queue = json.loads((make.BUILDS / 'queue.json').read_text())
         batch = json.loads((make.BUILDS / 'next-28.json').read_text())['reels']
+        slugs = [row['slug'] for row in batch]
+        self.assertEqual(queue[-28:], slugs)
         for row in batch:
-            if not (make.BUILDS / row['slug'] / 'build.json').exists():
-                self.assertNotIn(row['slug'], queue)
-                with self.assertRaises(publish.BuildError):
-                    publish.load_build(row['slug'])
+            with self.subTest(slug=row['slug']):
+                folder, meta = publish.load_build(row['slug'])
+                self.assertIs(meta['approved'], True)
+                self.assertTrue(list(folder.glob('reel.mp4.part*')))

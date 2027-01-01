@@ -126,18 +126,20 @@ class SurvivalBatchTest(unittest.TestCase):
 
     def test_posts_at_the_same_times_as_makokogw(self):
         from datetime import datetime, timedelta, timezone
-        import re
         hours = lambda cfg: [(s['start_hour'], s['end_hour']) for s in cfg['slots_utc']]
         self.assertEqual(hours(CFG), hours(MAIN))
         self.assertEqual(CFG['day_rollover_hour_utc'], MAIN['day_rollover_hour_utc'])
-        crons = lambda text: re.findall(r'cron: "([^"]+)"', text)
-        self.assertEqual(crons(WORKFLOW), crons((ROOT / '.github' / 'workflows' / 'shorts.yml').read_text()))
         (first_start, _), (second_start, _) = hours(CFG)
         at = lambda h, m=0: datetime(2026, 12, 16, tzinfo=timezone.utc) + timedelta(hours=h, minutes=m)
         self.assertEqual(main.plan_post(CFG, [], at(first_start, 17))[0], 'midday')
         self.assertIsNone(main.plan_post(CFG, [], at(first_start - 1))[0])
         first = [{'date': '2026-12-16', 'slot': 'midday', 'uploaded_at': at(first_start, 30).isoformat()}]
         self.assertEqual(main.plan_post(CFG, first, at(second_start, 7))[0], 'night')
+
+    def test_photo_survival_workflow_has_no_schedule_and_stays_render_only(self):
+        self.assertNotIn('schedule:', WORKFLOW)
+        self.assertNotIn('cron:', WORKFLOW)
+        self.assertIn('DRY_RUN: "1"', WORKFLOW)
 
     def test_other_channels_keep_their_own_brand(self):
         with patch.object(metadata.trends, 'matches', return_value=[]):

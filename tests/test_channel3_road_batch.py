@@ -19,7 +19,7 @@ ROAD = ['brakes-fail-downhill', 'hydroplaning', 'stalled-on-train-tracks', 'stuc
 class RoadBatchTests(unittest.TestCase):
     def test_two_a_day_for_eight_days_follow_the_first_five(self):
         queue = json.loads((builds.BUILDS / 'queue.json').read_text())
-        self.assertEqual(queue, FIRST + ROAD)
+        self.assertEqual(queue[:len(FIRST + ROAD)], FIRST + ROAD)
         self.assertEqual(len(ROAD), 2 * 8)
 
     def test_every_story_has_its_own_code_drawn_scene(self):
