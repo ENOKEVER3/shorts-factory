@@ -197,6 +197,204 @@
         ],
         "_production_seconds": 82.49
       }
+    },
+    {
+      "script_id": "e-035-stomach-acid",
+      "run_id": "53154944864",
+      "created_at": "2027-01-01T14:58:02+00:00",
+      "script": {
+        "id": "e-035-stomach-acid",
+        "kind": "explainer",
+        "title": "Why your stomach acid does not digest your stomach",
+        "theme": "biology",
+        "sentences": [
+          "Your stomach acid is strong enough to dissolve some metals.",
+          "So why does it not eat through the stomach itself?",
+          "The stomach lining makes a thick layer of mucus that coats its walls.",
+          "Cells trap bicarbonate in that mucus, neutralising acid right at the surface.",
+          "The lining also replaces its surface cells every few days, repairing small damage.",
+          "When that defence fails, for example from certain bacteria or medicines, ulcers can form.",
+          "The bacterium Helicobacter pylori was proven to cause many ulcers, earning a Nobel Prize in 2005.",
+          "Pain or bleeding can have many causes, so persistent symptoms need medical assessment instead of guessing at a home treatment.",
+          "Inside you is a bath of acid, held back by a few millimetres of slime."
+        ],
+        "photos": [
+          {
+            "source": "stock",
+            "query": "stomach anatomy"
+          },
+          {
+            "source": "stock",
+            "query": "digestive system model"
+          },
+          {
+            "source": "stock",
+            "query": "stomach lining microscope"
+          },
+          {
+            "source": "stock",
+            "query": "lab chemistry"
+          },
+          {
+            "source": "stock",
+            "query": "cells microscope"
+          },
+          {
+            "source": "stock",
+            "query": "doctor endoscopy"
+          },
+          {
+            "source": "stock",
+            "query": "bacteria microscope"
+          },
+          {
+            "source": "stock",
+            "query": "bacteria microscope"
+          },
+          {
+            "source": "stock",
+            "query": "human stomach"
+          }
+        ],
+        "visuals": [
+          "Licensed documentary photograph: stomach anatomy. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: digestive system model. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: stomach lining microscope. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: lab chemistry. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: cells microscope. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: doctor endoscopy. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: bacteria microscope. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: bacteria microscope. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process.",
+          "Licensed documentary photograph: human stomach. Match the narrated subject; contextual images must not masquerade as direct proof of an invisible process."
+        ],
+        "tags": [
+          "why your stomach acid does not digest your stomach",
+          "stomach acid",
+          "digestion",
+          "human body",
+          "stomach acid explained"
+        ],
+        "fact_sources": [
+          {
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK537005/",
+            "supports": "Topic background; narration distinguishes estimates, hypotheses and measured facts."
+          }
+        ],
+        "fact_check_notes": "Key numerical, medical and safety claims reviewed against authoritative sources. General background sources are included; no source asserts a performance or retention guarantee. Hypotheticals are not forecasts. NASA artist concepts must be identified as illustrations, not photographs.",
+        "narrative_style": "cause_effect_4beat",
+        "story_beats": [
+          {
+            "beat": "hook",
+            "sentence_indices": [
+              0
+            ]
+          },
+          {
+            "beat": "problem",
+            "sentence_indices": [
+              1
+            ]
+          },
+          {
+            "beat": "mechanism",
+            "sentence_indices": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "beat": "payoff",
+            "sentence_indices": [
+              8
+            ]
+          }
+        ],
+        "editorial_batch": "earth-mysteries-50",
+        "duration_target_seconds": 52.5,
+        "duration_target_range_seconds": [
+          50,
+          55
+        ],
+        "duration_target_notes": "Editorial target; actual synthesized audio must be measured. No word-count timing guarantee, no padding, no truncated ending. Existing technical and audio quality checks remain mandatory.",
+        "metadata_audience": "US English; no invented topic-level view rankings or keyword volumes.",
+        "_sources": [
+          "illustrative stock video",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "illustrative stock video",
+          "licensed photo (still, animated)",
+          "licensed photo (still, animated)",
+          "illustrative stock video",
+          "nearest real picture held",
+          "licensed photo (still, animated)"
+        ],
+        "_credits": [
+          "Illustrative stock footage by u_u6puzc3oy8 on Pixabay: https://pixabay.com/videos/id-267026/ | https://pixabay.com/service/license-summary/ (illustrative)",
+          "Photo by Aakash Dhage on Unsplash",
+          "Photo by Ash Hayes on Unsplash",
+          "Illustrative stock footage by Roque_dg on Pixabay: https://pixabay.com/videos/id-197483/ | https://pixabay.com/service/license-summary/ (illustrative)",
+          "Photo by National Cancer Institute on Unsplash",
+          "Illustrative stock footage by umitsolmz on Pixabay: https://pixabay.com/videos/id-388990/ | https://pixabay.com/service/license-summary/ (illustrative)",
+          "Photo by Europeana on Unsplash"
+        ],
+        "_photo_queries": [
+          {
+            "source": "stock",
+            "query": "stomach anatomy"
+          },
+          {
+            "source": "stock",
+            "query": "digestive system model"
+          },
+          {
+            "source": "stock",
+            "query": "stomach lining microscope"
+          },
+          {
+            "source": "stock",
+            "query": "lab chemistry"
+          },
+          {
+            "source": "stock",
+            "query": "cells microscope"
+          },
+          {
+            "source": "stock",
+            "query": "doctor endoscopy"
+          },
+          {
+            "source": "stock",
+            "query": "bacteria microscope"
+          },
+          {
+            "source": "stock",
+            "query": "bacteria microscope"
+          },
+          {
+            "source": "stock",
+            "query": "human stomach"
+          }
+        ],
+        "_photo_seconds": 3.22,
+        "_voice": "kokoro",
+        "_narration_seconds": 48.650748299319716,
+        "_duration": 49.45074829931971,
+        "_captions": "whisper word timing",
+        "_sound_cues": [
+          {
+            "effect": "whoosh",
+            "time": 0.05,
+            "word": "(hook)",
+            "sentence_index": 0,
+            "timing": "opening hook"
+          }
+        ],
+        "_production_seconds": 52.74
+      }
     }
   ]
 }

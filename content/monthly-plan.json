@@ -1,30 +1,8 @@
 {
-  "generated_at": "2026-12-31T23:37:10.795714+00:00",
-  "start_date": "2026-12-31",
-  "end_date": "2027-01-29",
+  "generated_at": "2027-01-01T14:58:02.345063+00:00",
+  "start_date": "2027-01-01",
+  "end_date": "2027-01-30",
   "items": [
-    {
-      "date": "2026-12-31",
-      "slot": "afternoon",
-      "hour_utc": 12,
-      "script_id": "e-032-everest-growing",
-      "title": "Why Mount Everest is still getting taller",
-      "theme": "planet",
-      "ending": "The roof of the world is not finished being built.",
-      "ending_type": "payoff",
-      "status": "published"
-    },
-    {
-      "date": "2026-12-31",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "e-034-skin-replaced",
-      "title": "How your skin's surface continually renews itself",
-      "theme": "biology",
-      "ending": "You are wearing a coat that renews itself all the time.",
-      "ending_type": "payoff",
-      "status": "published"
-    },
     {
       "date": "2027-01-01",
       "slot": "afternoon",
@@ -45,7 +23,7 @@
       "theme": "biology",
       "ending": "Inside you is a bath of acid, held back by a few millimetres of slime.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2027-01-02",
@@ -660,6 +638,28 @@
       "title": "Why gas stations warn about static, not phones",
       "theme": "curiosity",
       "ending": "The danger is not the phone in your pocket; it is the spark you can carry.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-30",
+      "slot": "afternoon",
+      "hour_utc": 12,
+      "script_id": "p-086-flash-flood",
+      "title": "Why six inches of moving water can knock you down",
+      "theme": "planet",
+      "ending": "In a flood, you cannot judge the danger by the depth you see.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-30",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "p-046-death-cap",
+      "title": "Why the death cap mushroom is so dangerous",
+      "theme": "biology",
+      "ending": "With death caps, the danger hides behind an ordinary-looking mushroom.",
       "ending_type": "payoff",
       "status": "planned"
     }
