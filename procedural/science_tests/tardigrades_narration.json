@@ -1,0 +1,42 @@
+{
+  "script_id": "e-036-tardigrades",
+  "scope": "Isolated 3D test only. The production script bank is unchanged.",
+  "reason": "The unmodified nine sentences measure below the 50-55 s target with Kokoro am_adam at speed 1.0 (48.4 s even with the stage 8 detail). Relevant factual details were added instead of padding or slowing the voice.",
+  "additions": [
+    {
+      "stage": 8,
+      "text": "In orbit, many withstood the vacuum, but far fewer recovered after unfiltered solar ultraviolet.",
+      "sources": [
+        "https://www.cell.com/current-biology/fulltext/S0960-9822(08)00805-1"
+      ],
+      "supports": "Vacuum exposure alone did not reduce survival; recovery was much lower, though not zero, after combined vacuum and unfiltered solar radiation."
+    },
+    {
+      "stage": 1,
+      "text": ", and they walk on eight stubby legs",
+      "sources": [
+        "https://www.britannica.com/animal/tardigrade"
+      ],
+      "supports": "Tardigrades have four pairs of short legs."
+    },
+    {
+      "stage": 6,
+      "text": ", often within a few hours",
+      "sources": [
+        "https://www.britannica.com/animal/tardigrade"
+      ],
+      "supports": "Dried tuns typically resume activity within minutes to hours of rehydration."
+    }
+  ],
+  "sentences": [
+    "Tardigrades, also called water bears, are less than a millimetre long, and they walk on eight stubby legs.",
+    "Yet in 2007, some survived ten days exposed to open space on a satellite.",
+    "When their surroundings dry out, they curl into a shrivelled ball called a tun.",
+    "Their metabolism almost stops, and special proteins protect their cells.",
+    "In that state, they can endure extreme cold, high pressure and strong radiation.",
+    "Add water, and many wake up as if nothing happened, often within a few hours.",
+    "They are tough, but not immortal; heat and long exposure still kill them.",
+    "In orbit, many withstood the vacuum, but far fewer recovered after unfiltered solar ultraviolet. Their space survival was a controlled experiment, not evidence that water bears could reproduce normally on an exposed spacecraft hull.",
+    "Some of the hardiest animals on Earth live in the moss on your wall."
+  ]
+}
