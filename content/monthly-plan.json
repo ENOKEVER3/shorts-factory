@@ -1,30 +1,8 @@
 {
-  "generated_at": "2027-01-01T23:38:05.495215+00:00",
-  "start_date": "2027-01-01",
-  "end_date": "2027-01-30",
+  "generated_at": "2027-01-02T13:43:09.908931+00:00",
+  "start_date": "2027-01-02",
+  "end_date": "2027-01-31",
   "items": [
-    {
-      "date": "2027-01-01",
-      "slot": "afternoon",
-      "hour_utc": 12,
-      "script_id": "e-033-dead-sea-float",
-      "title": "Why floating is easier in the Dead Sea",
-      "theme": "planet",
-      "ending": "And the surface is dropping by roughly a metre a year as river water is diverted.",
-      "ending_type": "payoff",
-      "status": "published"
-    },
-    {
-      "date": "2027-01-01",
-      "slot": "evening",
-      "hour_utc": 21,
-      "script_id": "e-035-stomach-acid",
-      "title": "Why your stomach acid does not digest your stomach",
-      "theme": "biology",
-      "ending": "Inside you is a bath of acid, held back by a few millimetres of slime.",
-      "ending_type": "payoff",
-      "status": "published"
-    },
     {
       "date": "2027-01-02",
       "slot": "afternoon",
@@ -45,7 +23,7 @@
       "theme": "biology",
       "ending": "Some of the hardiest animals on Earth live in the moss on your wall.",
       "ending_type": "payoff",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "date": "2027-01-03",
@@ -660,6 +638,28 @@
       "title": "Why the death cap mushroom is so dangerous",
       "theme": "biology",
       "ending": "With death caps, the danger hides behind an ordinary-looking mushroom.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-31",
+      "slot": "afternoon",
+      "hour_utc": 12,
+      "script_id": "s-011-james-webb-first-light",
+      "title": "What the James Webb telescope is really seeing",
+      "theme": "space",
+      "ending": "Some of these galaxies may already be gone.",
+      "ending_type": "payoff",
+      "status": "planned"
+    },
+    {
+      "date": "2027-01-31",
+      "slot": "evening",
+      "hour_utc": 21,
+      "script_id": "p-097-arctic-polar-bear",
+      "title": "Why polar bears are especially dangerous",
+      "theme": "biology",
+      "ending": "In the Arctic, safety rules are built around the largest land predator.",
       "ending_type": "payoff",
       "status": "planned"
     }
